@@ -124,7 +124,9 @@ Straipsnio pakeitimai:
 
 3. Bendrovės veiklos objektas įstatuose nurodomas trumpai apibūdinant bendrovės ūkinės komercinės veiklos pobūdį.
 
-4. Bendrovės įstatuose nurodomas šaltinis, kuriame skelbiami bendrovės vieši pranešimai, turi būti Lietuvos Respublikos dienraštis arba Vyriausybės nustatyta tvarka juridinių asmenų registro tvarkytojo leidžiamas elektroninis leidinys viešiems pranešimams skelbti. Bendrovės įstatuose gali būti nustatyta, kad bendrovės vieši pranešimai skelbiami dviejuose šaltiniuose, t. y. ir įstatuose nurodytame dienraštyje, ir Vyriausybės nustatyta tvarka juridinių asmenų registro tvarkytojo leidžiamame elektroniniame leidinyje viešiems pranešimams skelbti.
+4. Bendrovės įstatuose nurodomas šaltinis, kuriame skelbiami bendrovės vieši pranešimai, turi būti Lietuvos Respublikos dienraštis arba Vyriausybės nustatyta tvarka juridinių asmenų registro duomenų tvarkytojo leidžiamas elektroninis leidinys viešiems pranešimams skelbti. Bendrovės įstatuose gali būti nustatyta, kad bendrovės vieši pranešimai skelbiami dviejuose šaltiniuose, tai yra ir įstatuose nurodytame dienraštyje, ir Vyriausybės nustatyta tvarka juridinių asmenų registro duomenų tvarkytojo leidžiamame elektroniniame leidinyje viešiems pranešimams skelbti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 5. Uždarosios akcinės bendrovės pavyzdinius įstatus tvirtina Vyriausybė ar jos įgaliota institucija.
 
@@ -134,7 +136,9 @@ Straipsnio pakeitimai:
 
 8. Steigiamos bendrovės įstatus turi pasirašyti visi steigėjai arba jų įgalioti asmenys.
 
-9. Steigiamos bendrovės įstatai netenka galios, jeigu jie nebuvo pateikti juridinių asmenų registro tvarkytojui per 6 mėnesius nuo dienos, kurią juos pasirašė visi steigėjai.
+9. Steigiamos bendrovės įstatai netenka galios, jeigu jie nebuvo pateikti juridinių asmenų registro duomenų tvarkytojui per 6 mėnesius nuo dienos, kurią juos pasirašė visi steigėjai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 10. Visuotiniam akcininkų susirinkimui priėmus sprendimą pakeisti bendrovės įstatus, surašomas visas pakeistų įstatų tekstas ir po juo pasirašo visuotinio akcininkų susirinkimo įgaliotas asmuo.
 
@@ -241,7 +245,9 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-77](../../pakeitimai/2020/XIV-77.md), 2020-12-15, paskelbta TAR 2020-12-22, i. k. 2020-28123
 
-6. Bendrovės steigimo sutartis pateikiama juridinių asmenų registro tvarkytojui kartu su kitais įstatymų nustatytais bendrovei įregistruoti reikalingais dokumentais. Steigimo sutartį pakeitus iki bendrovės įregistravimo, juridinių asmenų registro tvarkytojui kartu su steigimo sutartimi pateikiami ir pakeitimai.
+6. Bendrovės steigimo sutartis pateikiama juridinių asmenų registro duomenų tvarkytojui kartu su kitais bendrovei įregistruoti įstatymų nustatytais dokumentais. Steigimo sutartį pakeitus iki bendrovės įregistravimo, juridinių asmenų registro duomenų tvarkytojui kartu su steigimo sutartimi pateikiami ir pakeitimai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 7. Bendrovės steigimo akto turiniui taikomi bendrovės steigimo sutarčiai šio straipsnio 2 dalyje, išskyrus 10 ir 11 punktus, nustatyti reikalavimai. Steigimo aktui taip pat taikomos šio straipsnio 3–6 dalys.
 
@@ -285,7 +291,9 @@ Straipsnio punkto pakeitimai:
 
 9. Šio straipsnio 8 dalyje nurodyta turto vertinimo ataskaita turi būti pateikta steigėjams.
 
-10. Šio straipsnio 8 dalyje nurodyta turto vertinimo ataskaita kartu su kitais bendrovei įregistruoti įstatymų nustatytais dokumentais turi būti pateikta juridinių asmenų registro tvarkytojui.
+10. Šio straipsnio 8 dalyje nurodyta turto vertinimo ataskaita kartu su kitais bendrovei įregistruoti įstatymų nustatytais dokumentais turi būti pateikta juridinių asmenų registro duomenų tvarkytojui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 Straipsnio pakeitimai:
 [Nr. X-750](../../pakeitimai/2006/X-750.md), 2006-07-11, Žin., 2006, Nr. 82-3252 (2006-07-27)
@@ -306,7 +314,9 @@ Straipsnio pakeitimai:
 
 6) kompensuojamos steigimo išlaidos, atlyginimas už steigimą.
 
-2. Steigimo ataskaita pateikiama juridinių asmenų registro tvarkytojui kartu su kitais akcinei bendrovei įregistruoti įstatymų nustatytais dokumentais.
+2. Steigimo ataskaita pateikiama juridinių asmenų registro duomenų tvarkytojui kartu su kitais akcinei bendrovei įregistruoti įstatymų nustatytais dokumentais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 Straipsnio pakeitimai:
 [Nr. X-750](../../pakeitimai/2006/X-750.md), 2006-07-11, Žin., 2006, Nr. 82-3252 (2006-07-27)
@@ -331,17 +341,16 @@ BENDROVĖS REGISTRAVIMAS
 
 11 straipsnis. Bendrovės įregistravimas
 
-1. Bendrovė laikoma įsteigta nuo jos įregistravimo juridinių asmenų registre.
+1. Bendrovė laikoma įsteigta nuo jos įregistravimo juridinių asmenų registro informacinėje sistemoje.
 
-2. Bendrovė įregistruojama po to, kai yra įvertinti nepiniginiai įnašai, kuriais iš dalies apmokamos akcijos, sudaryta steigimo sutartis ar steigimo aktas, pasirašyti steigiamos bendrovės įstatai, įmokėti visi pradiniai įnašai už pasirašytas akcijas, įvyko steigiamasis susirinkimas (išskyrus šio Įstatymo 10 straipsnio 5 dalyje nustatytą atvejį), kuriame išrinktas pagal bendrovės įstatus visuotinio akcininkų susirinkimo renkamas bendrovės organas, patvirtinta akcinės bendrovės steigimo ataskaita, taip pat išrinkta valdyba (jeigu įstatuose nustatyta, kad ji sudaroma), išrinktas bendrovės vadovas ir įvykdytos kituose įstatymuose ir steigimo sutartyje ar steigimo akte nustatytos prievolės, taip pat juridinių asmenų registro tvarkytojui pateikti įstatymų nustatyti dokumentai.
+2. Bendrovė įregistruojama po to, kai yra įvertinti nepiniginiai įnašai, kuriais iš dalies apmokamos akcijos, sudaryta steigimo sutartis ar steigimo aktas, pasirašyti steigiamos bendrovės įstatai, įmokėti visi pradiniai įnašai už pasirašytas akcijas, įvyko steigiamasis susirinkimas (išskyrus šio Įstatymo 10 straipsnio 5 dalyje nustatytą atvejį), kuriame išrinktas pagal bendrovės įstatus visuotinio akcininkų susirinkimo renkamas bendrovės organas, patvirtinta akcinės bendrovės steigimo ataskaita, taip pat išrinkta valdyba (jeigu įstatuose nustatyta, kad ji sudaroma), išrinktas bendrovės vadovas ir įvykdytos kituose įstatymuose ir steigimo sutartyje ar steigimo akte nustatytos prievolės, taip pat juridinių asmenų registro duomenų tvarkytojui pateikti įstatymų nustatyti dokumentai.
 
 Straipsnio pakeitimai:
-[Nr. XI-564](../../pakeitimai/2009/XI-564.md), 2009-12-15, Žin., 2009, Nr. 154-6945 (2009-12-28)
-[Nr. XII-594](../../pakeitimai/2013/XII-594.md), 2013-11-14, Žin., 2013, Nr. 120-6058 (2013-11-23)
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
-12 straipsnis. Juridinių asmenų registro duomenys
+12 straipsnis. Juridinių asmenų registro informacinės sistemos duomenys
 
-1. Be Civilinio kodekso 2.66 straipsnyje išvardytų duomenų, juridinių asmenų registre nurodoma:
+1. Be Civilinio kodekso 2.66 straipsnyje išvardytų duomenų, juridinių asmenų registro informacinėje sistemoje nurodoma:
 
 1) duomenys apie stebėtojų tarybos narius, nurodant stebėtojų tarybos pirmininką, jų išrinkimo ir įgaliojimų pabaigos datos;
 
@@ -349,60 +358,32 @@ Straipsnio pakeitimai:
 
 3) kiekybinio atstovavimo taisyklė, jeigu bendrovės įstatuose nustatytas kiekybinis atstovavimas, bei duomenys apie asmenis, kurie pagal kiekybinio atstovavimo taisyklę turi teisę kartu veikti bendrovės vardu, jų teisių ribos, įgaliojimų terminas, jeigu jis yra nustatytas;
 
-4) duomenys apie bendrovės akcininką, tapatūs duomenims, nurodytiems šio Įstatymo 7 straipsnio 21 dalyje, visų akcijų įgijimo ir visų ar dalies akcijų perleidimo datos (steigiant bendrovę visų akcijų įgijimo data laikoma bendrovės įregistravimo juridinių asmenų registre data), kai bendrovės akcininkas yra vienas asmuo;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
+4) duomenys apie bendrovės akcininką, tapatūs duomenims, nurodytiems šio Įstatymo 7 straipsnio 21 dalyje, visų akcijų įgijimo ir visų ar dalies akcijų perleidimo datos (steigiant bendrovę visų akcijų įgijimo data laikoma bendrovės įregistravimo juridinių asmenų registro informacinėje sistemoje data), kai bendrovės akcininkas yra vienas asmuo;
 
-5) neteko galios nuo 2010-01-05;
+5) bendrovės veiklos laikotarpis, jeigu jis ribotas;
 
-6) bendrovės veiklos laikotarpis, jeigu jis ribotas;
+6) duomenys apie likvidatorių, jo paskyrimo ir įgaliojimų pabaigos datos, likvidatoriaus įgaliojimai, išskyrus numatytus įstatymuose ir bendrovės įstatuose;
 
-7) duomenys apie likvidatorių, jo paskyrimo ir įgaliojimų pabaigos datos, likvidatoriaus įgaliojimai, išskyrus numatytus įstatymuose ir bendrovės įstatuose;
+7) bendrovės interneto svetainės adresas, jeigu bendrovė ją turi.
 
-8) bendrovės interneto svetainės adresas, jeigu bendrovė ją turi.
+2. Šio straipsnio 1 dalies 1, 2, 3 ir 6 punktuose nurodyti duomenys apie fizinius asmenis yra fizinio asmens vardas, pavardė, asmens kodas ir korespondencijos adresas, o duomenys apie juridinius asmenis – juridinio asmens pavadinimas, teisinė forma, kodas ir buveinė. Apie užsienio valstybės fizinius asmenis papildomai nurodoma to asmens gimimo data (jeigu pagal užsienio valstybės teisės aktus asmens kodas nesuteikiamas, nurodoma tik gimimo data) ir valstybės, kuri išdavė asmens dokumentus, pavadinimas, o apie užsienio valstybės juridinius asmenis papildomai nurodoma valstybės, kurioje tas juridinis asmuo įregistruotas, pavadinimas, registras, kuriame juridinis asmuo įregistruotas, ir jo įregistravimo tame registre data.
 
-2. Šio straipsnio 1 dalies 1, 2, 3 ir 7 punktuose nurodyti duomenys apie fizinius asmenis yra fizinio asmens vardas, pavardė, asmens kodas ir korespondencijos adresas, o duomenys apie juridinius asmenis – juridinio asmens pavadinimas, teisinė forma, kodas ir buveinė. Apie užsienio valstybės fizinius asmenis papildomai nurodoma to asmens gimimo data (jeigu pagal užsienio valstybės teisės aktus asmens kodas nesuteikiamas, nurodoma tik gimimo data) ir valstybės, kuri išdavė asmens dokumentus, pavadinimas, o apie užsienio valstybės juridinius asmenis papildomai nurodoma valstybės, kurioje tas juridinis asmuo įregistruotas, pavadinimas, registras, kuriame juridinis asmuo įregistruotas, ir jo įregistravimo tame registre data.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
-[Nr. XIV-2637](../../pakeitimai/2024/XIV-2637.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09673
+3. Kai keičiami juridinių asmenų registro informacinės sistemos duomenys ar bendrovės įstatai arba turi būti teikiami kiti įstatymų numatyti dokumentai, bendrovės vadovas per įstatymų nustatytus terminus turi pateikti juridinių asmenų registro duomenų tvarkytojui bendrovės organo sprendimą patvirtinantį dokumentą, jeigu toks sprendimas būtinas pagal įstatymus, ir kitus teisės aktų nustatytus dokumentus, išskyrus šio straipsnio 4 dalyje nustatytą atvejį.
 
-3. Neteko galios nuo 2017-07-13.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
+4. Uždarosios akcinės bendrovės vadovas šio straipsnio 1 dalies 4 punkte nurodytus duomenis apie uždarosios akcinės bendrovės akcininką, visų akcijų įgijimo ir visų ar dalies akcijų perleidimo datas, kai uždarosios akcinės bendrovės akcininkas yra vienas asmuo, teikia Juridinių asmenų dalyvių informacinės sistemos duomenų tvarkytojui šio Įstatymo 411 straipsnio 2 dalyje nustatyta tvarka. Teikiant Juridinių asmenų dalyvių informacinės sistemos duomenų tvarkytojui šiuos duomenis, kartu Juridinių asmenų dalyvių informacinės sistemos nuostatuose nustatyta tvarka pateikiamas prašymas šiuos duomenis įregistruoti juridinių asmenų registro informacinėje sistemoje. Juridinių asmenų dalyvių informacinės sistemos duomenų tvarkytojas šiuos duomenis perduoda juridinių asmenų registro duomenų tvarkytojui per vieną darbo dieną nuo duomenų ir dokumentų pateikimo Juridinių asmenų dalyvių informacinės sistemos duomenų tvarkytojui dienos.
 
-4. Kai keičiami juridinių asmenų registro duomenys ar bendrovės įstatai arba turi būti teikiami kiti įstatymų numatyti dokumentai, bendrovės vadovas per įstatymų nustatytus terminus turi pateikti juridinių asmenų registro tvarkytojui bendrovės organo sprendimą patvirtinantį dokumentą, jeigu toks sprendimas būtinas pagal įstatymus, ir kitus teisės aktų nustatytus dokumentus, išskyrus šio straipsnio 5 dalyje nustatytą atvejį.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
+5. Bendrovė, turėdama santykių su trečiaisiais asmenimis, gali remtis juridinių asmenų registro informacinės sistemos duomenimis, informacija ir dokumentais tiktai po to, kai jie buvo viešai paskelbti juridinių asmenų registro informacinės sistemos nuostatų nustatyta tvarka, išskyrus atvejus, kai bendrovė įrodo, kad tretieji asmenys žinojo apie juos. Tačiau vykdant sandorius, sudarytus anksčiau nei šešioliktą dieną po viešo paskelbimo, remtis juridinių asmenų registro informacinės sistemos duomenimis, informacija ir dokumentais bendrovė negali, jeigu tretieji asmenys įrodo, kad apie juos negalėjo žinoti.
 
-5. Uždarosios akcinės bendrovės vadovas šio straipsnio 1 dalies 4 punkte nurodytus duomenis apie uždarosios akcinės bendrovės akcininką, visų akcijų įgijimo ir visų ar dalies akcijų perleidimo datas, kai uždarosios akcinės bendrovės akcininkas yra vienas asmuo, teikia Juridinių asmenų dalyvių informacinės sistemos tvarkytojui šio Įstatymo 411 straipsnio 2 dalyje nustatyta tvarka. Teikiant Juridinių asmenų dalyvių informacinės sistemos tvarkytojui šiuos duomenis, kartu Juridinių asmenų dalyvių informacinės sistemos nuostatuose nustatyta tvarka pateikiamas prašymas šiuos duomenis įregistruoti juridinių asmenų registre. Juridinių asmenų dalyvių informacinės sistemos tvarkytojas šiuos duomenis perduoda juridinių asmenų registro tvarkytojui per vieną darbo dieną nuo duomenų ir dokumentų pateikimo Juridinių asmenų dalyvių informacinės sistemos tvarkytojui dienos.
-Papildyta straipsnio dalimi:
-[Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
+6. Tretieji asmenys gali remtis bendrovės duomenimis, informacija ir dokumentais, dėl kurių sprendimai yra priimti, bet kurių pateikimo juridinių asmenų registro duomenų tvarkytojui ar įrašymo (įregistravimo) į juridinių asmenų registro informacinę sistemą formalumai dar nėra baigti. Tačiau pakeistais bendrovės įstatais tretieji asmenys gali remtis tik nuo jų įrašymo į juridinių asmenų registro informacinę sistemą.
 
-6. Bendrovė, turėdama santykių su trečiaisiais asmenimis, gali remtis juridinių asmenų registro duomenimis, informacija ir dokumentais tiktai po to, kai jie buvo viešai paskelbti juridinių asmenų registro nuostatų nustatyta tvarka, išskyrus atvejus, kai bendrovė įrodo, kad tretieji asmenys žinojo apie juos. Tačiau vykdant sandorius, sudarytus anksčiau nei šešioliktą dieną po viešo paskelbimo, remtis juridinių asmenų registro duomenimis, informacija ir dokumentais bendrovė negali, jeigu tretieji asmenys įrodo, kad apie juos negalėjo žinoti.
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
+7. Po to, kai juridinių asmenų registro duomenų tvarkytojas paskelbia duomenis apie asmenis, turinčius teisę veikti bendrovės vardu, bendrovė, turėdama santykių su trečiaisiais asmenimis, negali remtis asmenų, turinčių teisę veikti bendrovės vardu, išrinkimo procedūrų pažeidimu, išskyrus atvejus, kai bendrovė įrodo, kad tretieji asmenys apie tai žinojo.
 
-7. Tretieji asmenys gali remtis bendrovės duomenimis, informacija ir dokumentais, dėl kurių sprendimai yra priimti, bet kurių pateikimo juridinių asmenų registro tvarkytojui ar įregistravimo juridinių asmenų registre formalumai dar nėra baigti. Tačiau pakeistais bendrovės įstatais tretieji asmenys gali remtis tik nuo jų įregistravimo juridinių asmenų registre.
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
+8. Jeigu juridinių asmenų registro duomenų tvarkytojo paskelbti bendrovės duomenys ir informacija, taip pat bendrovės dokumentai ar nuorodos į dokumentus neatitinka juridinių asmenų registro informacinei sistemai pateiktų dokumentų, bendrovė, turėdama santykių su trečiaisiais asmenimis, negali remtis paskelbtu tekstu, tačiau tretieji asmenys gali remtis paskelbtu tekstu, išskyrus atvejus, kai bendrovė įrodo, kad tretieji asmenys yra susipažinę su juridinių asmenų registro informacinei sistemai pateiktais dokumentais.
 
-8. Po to, kai juridinių asmenų registro tvarkytojas paskelbia duomenis apie asmenis, turinčius teisę veikti bendrovės vardu, bendrovė, turėdama santykių su trečiaisiais asmenimis, negali remtis asmenų, turinčių teisę veikti bendrovės vardu, išrinkimo procedūrų pažeidimu, išskyrus atvejus, kai bendrovė įrodo, kad tretieji asmenys apie tai žinojo.
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
-
-9. Jeigu juridinių asmenų registro tvarkytojo paskelbti bendrovės duomenys ir informacija, taip pat bendrovės dokumentai ar nuorodos į dokumentus neatitinka juridinių asmenų registrui pateiktų dokumentų, bendrovė, turėdama santykių su trečiaisiais asmenimis, negali remtis paskelbtu tekstu, tačiau tretieji asmenys gali remtis paskelbtu tekstu, išskyrus atvejus, kai bendrovė įrodo, kad tretieji asmenys yra susipažinę su juridinių asmenų registrui pateiktais dokumentais.
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
-
-10. Bendrovė juridinių asmenų registro tvarkytojui gali savanoriškai teikti bendrovės įstatų ir kitų įstatymų numatytų dokumentų, taip pat juridinių asmenų registro duomenų vertimus į vieną ar kelias oficialias Europos Sąjungos valstybių narių kalbas. Pateikti vertimai turi būti viešai skelbiami juridinių asmenų registro nuostatų nustatyta tvarka. Jeigu juridinių asmenų registro tvarkytojui pateikti bendrovės duomenys ir dokumentai neatitinka jų vertimų, turėdama santykių su trečiaisiais asmenimis, bendrovė negali remtis šiais vertimais, tačiau tretieji asmenys gali jais remtis, išskyrus atvejus, kai bendrovė įrodo, kad tretieji asmenys yra susipažinę su juridinių asmenų registrui pateiktais bendrovės duomenimis ir dokumentais, kurių vertimais jie remiasi.
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
+9. Bendrovė juridinių asmenų registro duomenų tvarkytojui gali savanoriškai teikti bendrovės įstatų ir kitų įstatymų numatytų dokumentų, taip pat juridinių asmenų registro informacinės sistemos duomenų vertimus į vieną ar kelias oficialias Europos Sąjungos valstybių narių kalbas. Pateikti vertimai turi būti viešai skelbiami juridinių asmenų registro informacinės sistemos nuostatų nustatyta tvarka. Jeigu juridinių asmenų registro duomenų tvarkytojui pateikti bendrovės duomenys ir dokumentai neatitinka jų vertimų, turėdama santykių su trečiaisiais asmenimis, bendrovė negali remtis šiais vertimais, tačiau tretieji asmenys gali jais remtis, išskyrus atvejus, kai bendrovė įrodo, kad tretieji asmenys yra susipažinę su juridinių asmenų registro informacinei sistemai pateiktais bendrovės duomenimis ir dokumentais, kurių vertimais jie remiasi.
 
 Straipsnio pakeitimai:
-[Nr. X-750](../../pakeitimai/2006/X-750.md), 2006-07-11, Žin., 2006, Nr. 82-3252 (2006-07-27)
-[Nr. XI-564](../../pakeitimai/2009/XI-564.md), 2009-12-15, Žin., 2009, Nr. 154-6945 (2009-12-28)
-[Nr. XI-611](../../pakeitimai/2009/XI-611.md), 2009-12-22, Žin., 2010, Nr. 1-22 (2010-01-05)
-[Nr. XII-594](../../pakeitimai/2013/XII-594.md), 2013-11-14, Žin., 2013, Nr. 120-6058 (2013-11-23)
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 13 straipsnis. Turto įsigijimas iš akcinės bendrovės steigėjo
 
@@ -412,7 +393,9 @@ Straipsnio pakeitimai:
 
 3. Šio straipsnio 1 dalyje nurodyto turto vertė gali būti nustatoma nesilaikant šio straipsnio 2 dalyje nustatytų reikalavimų. Tokiu atveju mutatis mutandis taikomas šio Įstatymo 451 straipsnis.
 
-4. Turto vertinimo ataskaita arba šio Įstatymo 451 straipsnio 5 dalyje nurodyta pažyma ne vėliau kaip likus 10 dienų iki visuotinio akcininkų susirinkimo turi būti pateikta akcinei bendrovei ir juridinių asmenų registro tvarkytojui.
+4. Turto vertinimo ataskaita arba šio Įstatymo 451 straipsnio 5 dalyje nurodyta pažyma ne vėliau kaip likus 10 dienų iki visuotinio akcininkų susirinkimo turi būti pateikta akcinei bendrovei ir juridinių asmenų registro duomenų tvarkytojui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 5. Šio straipsnio reikalavimai netaikomi, kai turtas įsigyjamas verčiantis įprasta akcinės bendrovės ūkine veikla, taip pat sandoriams dėl vertybinių popierių, sudaromiems reguliuojamoje rinkoje, išskyrus tiesioginius sandorius.
 
@@ -527,7 +510,9 @@ Straipsnio pakeitimai:
 
 1. Balsavimo teisę visuotiniuose akcininkų susirinkimuose, vykstančiuose iki pirmosios akcijų emisijos apmokėjimo termino, nurodyto steigimo sutartyje, pabaigos, suteikia pasirašytos akcijos, už kurias įmokėti pradiniai įnašai. Balsavimo teisę kituose visuotiniuose akcininkų susirinkimuose suteikia tik visiškai apmokėtos akcijos.
 
-2. Jei visos bendrovės akcijos, suteikiančios balsavimo teisę, yra vienodos nominalios vertės, kiekviena akcija visuotiniame akcininkų susirinkime suteikia po vieną balsą. Jeigu akcijos, suteikiančios balsavimo teisę, yra skirtingos nominalios vertės, tai viena mažiausios nominalios vertės akcija jos savininkui suteikia vieną balsą, o kitų akcijų suteikiamų balsų skaičius yra lygus jų nominaliai vertei, padalytai iš mažiausios nominalios akcijos vertės.
+2. Jei visos bendrovės akcijos, suteikiančios balsavimo teisę, yra vienodos nominalios vertės, kiekviena akcija, išskyrus šio įstatymo 42 straipsnio 21 dalyje nurodytas daugiabalses akcijas, visuotiniame akcininkų susirinkime suteikia po vieną balsą. Jeigu akcijos, suteikiančios balsavimo teisę, yra skirtingos nominalios vertės, tai viena mažiausios nominalios vertės akcija, išskyrus daugiabalsę akciją, jos savininkui suteikia vieną balsą, o kitų akcijų suteikiamų balsų skaičius yra lygus jų nominaliai vertei, padalytai iš mažiausios nominalios akcijos vertės. Viena bendrovės daugiabalsė akcija visuotiniame akcininkų susirinkime suteikia bendrovės įstatuose šiai klasei nustatytą balsų skaičių. Viena daugiabalsė akcija gali suteikti ne daugiau kaip dešimt balsų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 3. Privilegijuotųjų akcijų suteikiamos balsavimo teisės nustatomos bendrovės įstatuose. Privilegijuotųjų akcijų, kurios nesuteikia balsavimo teisės, savininkams teisė balsuoti suteikiama šio Įstatymo nustatytais atvejais.
 Straipsnio dalies pakeitimai:
@@ -1729,7 +1714,9 @@ Straipsnio dalies pakeitimai:
 
 2) kitą dieną po visuotinio akcininkų susirinkimo, šiam neįvykus, – kitą dieną po pakartotinio visuotinio akcininkų susirinkimo dienos, jeigu bendrovės vadovą išrinko visuotinis akcininkų susirinkimas.
 
-6. Apie bendrovės vadovo išrinkimą, atšaukimą, taip pat darbo sutarties su juo pasibaigimą kitais pagrindais, bendrovės vadovą išrinkusio bendrovės organo įgaliotas asmuo ne vėliau kaip per 5 dienas privalo pranešti juridinių asmenų registro tvarkytojui. Jeigu bendrovės vadovą išrinkęs bendrovės organas nepriima sprendimo atšaukti atsistatydinimo pranešimą pateikusį vadovą, apie darbo sutarties su juo pasibaigimą juridinių asmenų registro tvarkytojui praneša atsistatydinęs bendrovės vadovas, pateikdamas dokumentus, patvirtinančius atsistatydinimo pranešimo pateikimą vadovą išrinkusiai valdybai ar stebėtojų tarybai, arba tuo atveju, kai vadovą išrinko visuotinis akcininkų susirinkimas, – dokumentus, patvirtinančius visuotinio akcininkų susirinkimo sušaukimą, šiam neįvykus, – patvirtinančius ir pakartotinio visuotinio akcininkų susirinkimo sušaukimą.
+6. Apie bendrovės vadovo išrinkimą, atšaukimą, taip pat darbo sutarties su juo pasibaigimą kitais pagrindais bendrovės vadovą išrinkusio bendrovės organo įgaliotas asmuo ne vėliau kaip per 5 dienas privalo pranešti juridinių asmenų registro duomenų tvarkytojui. Jeigu bendrovės vadovą išrinkęs bendrovės organas nepriima sprendimo atšaukti atsistatydinimo pranešimą pateikusį vadovą, apie darbo sutarties su juo pasibaigimą juridinių asmenų registro duomenų tvarkytojui praneša atsistatydinęs bendrovės vadovas ir pateikia dokumentus, patvirtinančius atsistatydinimo pranešimo pateikimą vadovą išrinkusiai valdybai ar stebėtojų tarybai, arba tuo atveju, kai vadovą išrinko visuotinis akcininkų susirinkimas, – dokumentus, patvirtinančius visuotinio akcininkų susirinkimo sušaukimą, šiam neįvykus, – patvirtinančius ir pakartotinio visuotinio akcininkų susirinkimo sušaukimą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 7. Bendrovės vadovas savo veikloje vadovaujasi įstatymais, kitais teisės aktais, bendrovės įstatais, visuotinio akcininkų susirinkimo sprendimais, stebėtojų tarybos bei valdybos sprendimais ir pareiginiais nuostatais.
 
@@ -1811,7 +1798,9 @@ Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
 [Nr. XIV-1540](../../pakeitimai/2022/XIV-1540.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24190
 
-12) bendrovės dokumentų ir duomenų pateikimą juridinių asmenų registro tvarkytojui;
+12) bendrovės dokumentų ir duomenų pateikimą juridinių asmenų registro duomenų tvarkytojui;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 [Nr. XIII-2249](../../pakeitimai/2019/XIII-2249.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11167
@@ -1864,9 +1853,10 @@ Straipsnio punkto numeracijos pakeitimas:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 
-14. Kai visas akcinės bendrovės akcijas įgyja vienas asmuo arba bendrovės visų akcijų savininkas perleidžia visas ar dalį bendrovės akcijų kitiems asmenims, asmuo įgyja dalį akcinės bendrovės akcijų iš šios akcinės bendrovės visų akcijų savininko, akcinės bendrovės vadovas apie tai ne vėliau kaip per 5 dienas nuo šio Įstatymo 14 straipsnio 4 dalyje nurodyto pranešimo gavimo dienos turi pranešti juridinių asmenų registro tvarkytojui.
+14. Kai visas akcinės bendrovės akcijas įgyja vienas asmuo arba bendrovės visų akcijų savininkas perleidžia visas ar dalį bendrovės akcijų kitiems asmenims, asmuo įgyja dalį akcinės bendrovės akcijų iš šios akcinės bendrovės visų akcijų savininko, akcinės bendrovės vadovas apie tai ne vėliau kaip per 5 dienas nuo šio Įstatymo 14 straipsnio 4 dalyje nurodyto pranešimo gavimo dienos turi pranešti juridinių asmenų registro duomenų tvarkytojui.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 15. Bendrovės vadovas turi užtikrinti, kad auditoriui, užtikrinimo specialistui būtų pateikti visi sutartyje su auditoriumi, audito įmone ar nepriklausomu užtikrinimo paslaugos teikėju nurodytam patikrinimui reikalingi bendrovės dokumentai.
 Straipsnio dalies pakeitimai:
@@ -2060,7 +2050,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
 
-5. Įsiteisėjus teismo sprendimui sumažinti bendrovės įstatinį kapitalą, bendrovės valdyba (jei valdyba nesudaroma − bendrovės vadovas) bendrovės įstatuose privalo atitinkamai pakeisti įstatinio kapitalo dydį bei akcijų skaičių ar (ir) nominalią vertę, taip pat anuliuoti akcijas. Pirmiausia anuliuojamos bendrovės įgytos savos akcijos. Jei to nepakanka, sumažinamos likusių akcijų nominalios vertės ar (ir) anuliuojama dalis akcijų. Akcijų skaičius visiems akcininkams mažinamas proporcingai skaičiui jiems nuosavybės teise priklausančių bendrovės akcijų, kurias jie turi pakeistų bendrovės įstatų įregistravimo juridinių asmenų registre dienos pabaigoje. Pakeisti bendrovės įstatai, pasirašyti valdybos pirmininko (jei valdyba nesudaroma − bendrovės vadovo), turi būti pateikti juridinių asmenų registro tvarkytojui ne vėliau kaip per 30 dienų nuo teismo sprendimo įsiteisėjimo. Kartu su įstatymų nustatytais dokumentais juridinių asmenų registro tvarkytojui turi būti pateiktas dokumentas, patvirtinantis akcijų anuliavimą, jeigu akcijos anuliuojamos.
+5. Įsiteisėjus teismo sprendimui sumažinti bendrovės įstatinį kapitalą, bendrovės valdyba (jei valdyba nesudaroma − bendrovės vadovas) bendrovės įstatuose privalo atitinkamai pakeisti įstatinio kapitalo dydį bei akcijų skaičių ar (ir) nominalią vertę, taip pat anuliuoti akcijas. Pirmiausia anuliuojamos bendrovės įgytos savos akcijos. Jei to nepakanka, sumažinamos likusių akcijų nominalios vertės ar (ir) anuliuojama dalis akcijų. Akcijų skaičius visiems akcininkams mažinamas proporcingai skaičiui jiems nuosavybės teise priklausančių bendrovės akcijų, kurias jie turi pakeistų bendrovės įstatų įrašymo į juridinių asmenų registro informacinę sistemą dienos pabaigoje. Pakeisti bendrovės įstatai, pasirašyti valdybos pirmininko (jei valdyba nesudaroma − bendrovės vadovo), turi būti pateikti juridinių asmenų registro duomenų tvarkytojui ne vėliau kaip per 30 dienų nuo teismo sprendimo įsiteisėjimo. Kartu su įstatymų nustatytais dokumentais juridinių asmenų registro duomenų tvarkytojui turi būti pateiktas dokumentas, patvirtinantis akcijų anuliavimą, jeigu akcijos anuliuojamos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
  Straipsnio pakeitimai:
 [Nr. XI-1798](../../pakeitimai/2011/XI-1798.md), 2011-12-15, Žin., 2011, Nr. 160-7565 (2011-12-28)
@@ -2186,7 +2178,7 @@ Straipsnio pakeitimai:
 
 411 straipsnis. Juridinių asmenų dalyvių informacinės sistemos duomenys
 
-1. Juridinių asmenų dalyvių informacinės sistemos tvarkytojui teikiami šie duomenys apie uždarosios akcinės bendrovės akcininkus:
+1. Juridinių asmenų dalyvių informacinės sistemos duomenų tvarkytojui teikiami šie duomenys apie uždarosios akcinės bendrovės akcininkus:
 
 1) duomenys apie akcininką, tapatūs duomenims, nurodytiems šio Įstatymo 7 straipsnio 21 dalyje;
 
@@ -2202,34 +2194,27 @@ Straipsnio pakeitimai:
 
 7) akcijų skaičiaus ir akcijos nominalios vertės keitimas nekeičiant įstatinio kapitalo dydžio, nurodant akcijų skaičiaus ir akcijos nominalios vertės keitimo datą.
 
-2. Šio straipsnio 1 dalyje nurodyti duomenys Juridinių asmenų dalyvių informacinės sistemos tvarkytojui pateikiami Juridinių asmenų dalyvių informacinės sistemos nuostatuose nustatyta tvarka. Uždarąją akcinę bendrovę įregistravus juridinių asmenų registre, duomenys apie uždarosios akcinės bendrovės akcininkus, parengti steigimo akto ar steigimo sutarties pagrindu, pateikiami Juridinių asmenų dalyvių informacinės sistemos tvarkytojui ne vėliau kaip per 5 dienas nuo uždarosios akcinės bendrovės įregistravimo juridinių asmenų registre. Pasikeitus uždarosios akcinės bendrovės akcininkams ar jų duomenims, duomenys apie uždarosios akcinės bendrovės akcininkus Juridinių asmenų dalyvių informacinės sistemos tvarkytojui pateikiami ne vėliau kaip per 5 dienas nuo dokumentų, kurių pagrindu daromi įrašai uždarosios akcinės bendrovės akcininkų – nematerialių akcijų savininkų – asmeninių vertybinių popierių sąskaitose ar materialių akcijų savininkų registravimo žurnale, gavimo dienos.
+2. Šio straipsnio 1 dalyje nurodyti duomenys Juridinių asmenų dalyvių informacinės sistemos duomenų tvarkytojui pateikiami Juridinių asmenų dalyvių informacinės sistemos nuostatuose nustatyta tvarka. Uždarąją akcinę bendrovę įregistravus juridinių asmenų registro informacinėje sistemoje, duomenys apie uždarosios akcinės bendrovės akcininkus, parengti steigimo akto ar steigimo sutarties pagrindu, pateikiami Juridinių asmenų dalyvių informacinės sistemos duomenų tvarkytojui ne vėliau kaip per 5 dienas nuo uždarosios akcinės bendrovės įregistravimo juridinių asmenų registro informacinėje sistemoje. Pasikeitus uždarosios akcinės bendrovės akcininkams ar jų duomenims, duomenys apie uždarosios akcinės bendrovės akcininkus Juridinių asmenų dalyvių informacinės sistemos duomenų tvarkytojui pateikiami ne vėliau kaip per 5 dienas nuo dokumentų, kurių pagrindu daromi įrašai uždarosios akcinės bendrovės akcininkų – nematerialių akcijų savininkų – asmeninių vertybinių popierių sąskaitose ar materialių akcijų savininkų registravimo žurnale, gavimo dienos.
 
-3. Už šio straipsnio 1 dalyje nurodytų duomenų pateikimą Juridinių asmenų dalyvių informacinės sistemos tvarkytojui atsakingas bendrovės vadovas.
+3. Už šio straipsnio 1 dalyje nurodytų duomenų pateikimą Juridinių asmenų dalyvių informacinės sistemos duomenų tvarkytojui atsakingas bendrovės vadovas.
 
-4. Ginčus dėl šio straipsnio 1 dalyje nurodytų duomenų ir jų pateikimo Juridinių asmenų dalyvių informacinės sistemos tvarkytojui sprendžia teismas.
+4. Ginčus dėl šio straipsnio 1 dalyje nurodytų duomenų ir jų pateikimo Juridinių asmenų dalyvių informacinės sistemos duomenų tvarkytojui sprendžia teismas.
 
 5. Juridinių asmenų dalyvių informacinėje sistemoje kaupiama informacija turintiems teisę ją gauti fiziniams ir juridiniams asmenims teikiama už atlyginimą, išskyrus atvejus, kai ji:
 
 1) teikiama uždarosios akcinės bendrovės akcininkams, kai Juridinių asmenų dalyvių informacinėje sistemoje tvarkomi duomenys apie juos, kartą per kalendorinius metus;
 
-2) perduodama susijusiems registrams, valstybės informacinėms sistemoms;
+2) perduodama informacinėms sistemoms;
 
-3) teikiama valstybės ir savivaldybių institucijoms ir įstaigoms teisės aktuose nustatytoms funkcijoms atlikti pagal prašymą ir (arba) sutartis.;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-849](../../pakeitimai/2017/XIII-849.md), 2017-12-07, paskelbta TAR 2017-12-18, i. k. 2017-20332
+3) teikiama valstybės ir savivaldybių institucijoms ir įstaigoms teisės aktuose nustatytoms funkcijoms atlikti pagal prašymą ir (arba) sutartis;
 
 4) teikiama žurnalistams Lietuvos Respublikos visuomenės informavimo įstatymo nustatytomis sąlygomis.
-Papildyta straipsnio punktu:
-[Nr. XIV-241](../../pakeitimai/2021/XIV-241.md), 2021-04-15, paskelbta TAR 2021-04-28, i. k. 2021-08845
 
 6. Atlyginimo už informacijos teikimą dydis neturi viršyti Juridinių asmenų dalyvių informacinės sistemos administravimo išlaidų kartu su pagrįsta investicijų grąža.
 
-Įstatymas papildytas straipsniu:
-[Nr. XI-564](../../pakeitimai/2009/XI-564.md), 2009-12-15, Žin., 2009, Nr. 154-6945 (2009-12-28)
-Straipsnio pakeitimai:
-[Nr. XII-594](../../pakeitimai/2013/XII-594.md), 2013-11-14, Žin., 2013, Nr. 120-6058 (2013-11-23)
 Straipsnio pakeitimai:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 42 straipsnis. Paprastosios ir privilegijuotosios akcijos
 
@@ -2240,6 +2225,10 @@ Straipsnio dalies pakeitimai:
 2. Bendrovė gali išleisti skirtingų klasių privilegijuotąsias akcijas. Privilegijuotosios akcijos be balso teisės negali sudaryti daugiau kaip 1/2 įstatinio kapitalo dalies. Bendrovės privilegijuotųjų akcijų klasės ir jų suteikiamos teisės nustatomos bendrovės įstatuose.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1540](../../pakeitimai/2022/XIV-1540.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24190
+
+21. Bendrovė, išskyrus akcinę bendrovę, kurios akcijomis leista prekiauti reguliuojamoje rinkoje, mažų ir vidutinių įmonių augimo rinkoje ar daugiašalėje prekybos sistemoje, kaip jos apibrėžtos Finansinių priemonių rinkų įstatyme, gali išleisti naujas akcijas arba, vadovaudamasi visuotinio akcininkų susirinkimo patvirtintu akcijų konvertavimo tvarkos aprašu, bendrovės išleistas paprastąsias akcijas konvertuoti į akcijas, suteikiančias daugiau negu vieną balsą, (toliau – daugiabalsės akcijos), keisti daugiabalsių akcijų, taip pat jų suteikiamų balsų skaičių, jeigu kvalifikuota balsų dauguma šiam sprendimui balsuodami atskirai pritaria kiekvienos klasės akcijų savininkai. Vienodas teises suteikiančios bendrovės daugiabalsės akcijos sudaro atskirą paprastųjų akcijų klasę. Daugiabalses akcijas perleidus, šios akcijos laikomos paprastosiomis akcijomis, kurios suteikia šio Įstatymo 17 straipsnio 2 dalyje nurodytą balsų skaičių ir nelaikomos daugiabalsėmis. Bendrovės įstatuose taip pat gali būti nustatomos papildomos daugiabalsių akcijų neturinčių akcininkų interesus užtikrinančios priemonės. Daugiabalses akcijas paveldėjus, šių akcijų suteikiamos teisės nesikeičia.
+Papildyta straipsnio dalimi:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 3. Visos paprastosios akcijos suteikia balso teisę. Paprastųjų akcijų savininkų teisė į dividendą įgyvendinama tik po to, kai yra įgyvendintos atitinkamos privilegijuotųjų akcijų savininkų turtinės teisės, jeigu bendrovės įstatuose nenustatyta kitaip.
 Straipsnio dalies pakeitimai:
@@ -2258,6 +2247,10 @@ Straipsnio dalies numeracijos pakeitimas:
 6. Bendrovės privilegijuotosios akcijos gali būti konvertuotos į paprastąsias akcijas arba kitos klasės privilegijuotąsias akcijas visuotinio akcininkų susirinkimo sprendimu, jeigu kvalifikuota balsų dauguma šiam sprendimui balsuodami atskirai pritaria kiekvienos klasės akcijų savininkai. Bendrovės privilegijuotosios akcijos konvertuojamos vadovaujantis visuotinio akcininkų susirinkimo patvirtintu akcijų konvertavimo tvarkos aprašu. Kai konvertuojamos ne visos visuotinio akcininkų susirinkimo, priėmusio sprendimą konvertuoti privilegijuotąsias akcijas į kitos klasės akcijas, sprendime numatytos akcijos ir šiame visuotinio akcininkų susirinkimo sprendime buvo numatyta tokia galimybė, bendrovės valdyba (jeigu valdyba nesudaroma – bendrovės vadovas) bendrovės įstatuose turi atitinkamai pakeisti akcijų skaičių pagal klases ir (ar) nominalią vertę ir pateikti pakeistus įstatus juridinių asmenų registro tvarkytojui. Konvertuodama privilegijuotąsias akcijas su kaupiamuoju dividendu į paprastąsias, taip pat į kitos klasės privilegijuotąsias akcijas su nekaupiamuoju dividendu, bendrovė turi visiškai atsiskaityti su privilegijuotųjų akcijų savininkais arba įsipareigoti įsiskolinimą padengti ne vėliau kaip iki kitų finansinių metų pabaigos.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1540](../../pakeitimai/2022/XIV-1540.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24190
+
+6. Bendrovės privilegijuotosios akcijos gali būti konvertuotos į paprastąsias akcijas arba kitos klasės privilegijuotąsias akcijas visuotinio akcininkų susirinkimo sprendimu, jeigu kvalifikuota balsų dauguma šiam sprendimui balsuodami atskirai pritaria kiekvienos klasės akcijų savininkai. Bendrovės privilegijuotosios akcijos konvertuojamos vadovaujantis visuotinio akcininkų susirinkimo patvirtintu akcijų konvertavimo tvarkos aprašu. Kai konvertuojamos ne visos visuotinio akcininkų susirinkimo, priėmusio sprendimą konvertuoti privilegijuotąsias akcijas į kitos klasės akcijas, sprendime numatytos akcijos ir šiame visuotinio akcininkų susirinkimo sprendime buvo numatyta tokia galimybė, bendrovės valdyba (jeigu valdyba nesudaroma – bendrovės vadovas) bendrovės įstatuose turi atitinkamai pakeisti akcijų skaičių pagal klases ir (ar) nominalią vertę ir pateikti pakeistus įstatus juridinių asmenų registro duomenų tvarkytojui. Konvertuodama privilegijuotąsias akcijas su kaupiamuoju dividendu į paprastąsias, taip pat į kitos klasės privilegijuotąsias akcijas su nekaupiamuoju dividendu, bendrovė turi visiškai atsiskaityti su privilegijuotųjų akcijų savininkais arba įsipareigoti įsiskolinimą padengti ne vėliau kaip iki kitų finansinių metų pabaigos.
+Papildyta straipsnio dalimi:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 7. Bendrovės, kuri išleidžia privilegijuotąsias akcijas, įstatuose turi būti nustatytas konkretus (nekintamas) privilegijuotųjų akcijų dividendo dydis procentais, skaičiuojant nuo akcijos nominalios vertės, arba jo apskaičiavimo tvarka.
 Straipsnio dalies pakeitimai:
@@ -2310,18 +2303,23 @@ Straipsnio pakeitimai:
 
 11. Bendrovei išperkant išperkamąsias akcijas, šio Įstatymo 54 straipsnio nuostatos netaikomos.
 
-12. Išpirkusi išperkamąsias akcijas, bendrovė turi sumažinti įstatinį kapitalą anuliuodama išpirktas akcijas. Bendrovei to nepadarius, įstatinis kapitalas sumažinamas anuliuojant akcijas teismo sprendimu. Teisę kreiptis į teismą turi bendrovės vadovas, valdyba, akcininkas ir kreditorius. Teismui priėmus sprendimą sumažinti bendrovės įstatinį kapitalą, bendrovės valdyba (jei valdyba nesudaroma – bendrovės vadovas) privalo bendrovės įstatuose atitinkamai pakeisti įstatinio kapitalo dydį bei akcijų skaičių ir atitinkamai anuliuoti bendrovės išpirktas akcijas. Pakeisti bendrovės įstatai turi būti pateikti juridinių asmenų registro tvarkytojui ne vėliau kaip per 30 dienų nuo teismo sprendimo įsiteisėjimo dienos.
+12. Išpirkusi išperkamąsias akcijas, bendrovė turi sumažinti įstatinį kapitalą anuliuodama išpirktas akcijas. Bendrovei to nepadarius, įstatinis kapitalas sumažinamas anuliuojant akcijas teismo sprendimu. Teisę kreiptis į teismą turi bendrovės vadovas, valdyba, akcininkas ir kreditorius. Teismui priėmus sprendimą sumažinti bendrovės įstatinį kapitalą, bendrovės valdyba (jei valdyba nesudaroma – bendrovės vadovas) privalo bendrovės įstatuose atitinkamai pakeisti įstatinio kapitalo dydį bei akcijų skaičių ir atitinkamai anuliuoti bendrovės išpirktas akcijas. Pakeisti bendrovės įstatai turi būti pateikti juridinių asmenų registro duomenų tvarkytojui ne vėliau kaip per 30 dienų nuo teismo sprendimo įsiteisėjimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
-13. Apie išperkamųjų akcijų išpirkimą bendrovės vadovas turi pranešti juridinių asmenų registro tvarkytojui per 10 dienų nuo išperkamųjų akcijų išpirkimo dienos. Pranešime turi būti nurodyta išpirktų išperkamųjų akcijų klasė, skaičius, jų nominali vertė.
+13. Apie išperkamųjų akcijų išpirkimą bendrovės vadovas turi pranešti juridinių asmenų registro duomenų tvarkytojui per 10 dienų nuo išperkamųjų akcijų išpirkimo dienos. Pranešime turi būti nurodyta išpirktų išperkamųjų akcijų klasė, skaičius, jų nominali vertė.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 Papildyta straipsniu:
 [Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 43 straipsnis. Darbuotojų akcijos
 
-1. Bendrovė, jeigu tai yra nustatyta jos įstatuose, gali išleisti darbuotojų akcijų statusą turinčių paprastųjų akcijų emisiją. Ši emisija negali būti išleidžiama tol, kol nepasibaigęs akcijų, pasirašytų bendrovės steigimo metu, apmokėjimo terminas. Darbuotojų akcijų statusą turinčioms akcijoms taikomus perleidimo apribojimus patvirtinantis dokumentas pateikiamas juridinių asmenų registro tvarkytojui per 10 dienų nuo sprendimo padidinti įstatinį kapitalą išleidžiant darbuotojų akcijų statusą turinčių paprastųjų akcijų emisiją priėmimo dienos.
+1. Bendrovė, jeigu tai yra nustatyta jos įstatuose, gali išleisti darbuotojų akcijų statusą turinčių paprastųjų akcijų emisiją. Ši emisija negali būti išleidžiama tol, kol nepasibaigęs akcijų, pasirašytų bendrovės steigimo metu, apmokėjimo terminas. Darbuotojų akcijų statusą turinčioms akcijoms taikomus perleidimo apribojimus patvirtinantis dokumentas pateikiamas juridinių asmenų registro duomenų tvarkytojui per 10 dienų nuo sprendimo padidinti įstatinį kapitalą išleidžiant darbuotojų akcijų statusą turinčių paprastųjų akcijų emisiją priėmimo dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 2. Teisę įsigyti darbuotojų akcijų turi tokias akcijas išleidusios bendrovės darbuotojai, išskyrus darbuotojus, kurie yra šios bendrovės stebėtojų tarybos ar valdybos nariai arba bendrovės vadovas.
 
@@ -2405,7 +2403,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1540](../../pakeitimai/2022/XIV-1540.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24190
 
-5. Jei didinant bendrovės įstatinį kapitalą akcijos visiškai ar iš dalies apmokamos nepiniginiu įnašu, įnašas turi būti įvertintas nepriklausomo turto vertintojo teisės aktų, reglamentuojančių turto vertinimą, nustatyta tvarka. Turto vertinimo ataskaitai taikomi reikalavimai, nustatyti šio Įstatymo 8 straipsnio 8 dalyje. Turto vertinimo ataskaita turi būti pateikta bendrovei iki akcijų pasirašymo. Turto vertinimo ataskaita turi būti pateikta juridinių asmenų registro tvarkytojui kartu su kitais dėl įstatinio kapitalo padidinimo pakeistiems bendrovės įstatams įregistruoti įstatymų nustatytais dokumentais.
+5. Jei didinant bendrovės įstatinį kapitalą akcijos visiškai ar iš dalies apmokamos nepiniginiu įnašu, įnašas turi būti įvertintas nepriklausomo turto vertintojo teisės aktų, reglamentuojančių turto vertinimą, nustatyta tvarka. Turto vertinimo ataskaitai taikomi reikalavimai, nustatyti šio Įstatymo 8 straipsnio 8 dalyje. Turto vertinimo ataskaita turi būti pateikta bendrovei iki akcijų pasirašymo. Turto vertinimo ataskaita turi būti pateikta juridinių asmenų registro duomenų tvarkytojui kartu su kitais dėl įstatinio kapitalo padidinimo pakeistiems bendrovės įstatams įregistruoti įstatymų nustatytais dokumentais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 6. Visuotinio akcininkų susirinkimo sprendime dėl įstatinio kapitalo padidinimo, be kita ko, turi būti nurodytas kiekvienas asmuo, kuris apmoka akcijas nepiniginiu įnašu (fizinio asmens vardas, pavardė, asmens kodas ir korespondencijos adresas; juridinio asmens pavadinimas, teisinė forma, kodas ir buveinė), akcijų, kurios apmokamos nepiniginiu įnašu, nominali vertė ir emisijos kaina.
 Straipsnio dalies pakeitimai:
@@ -2462,7 +2462,9 @@ Straipsnio punkto pakeitimai:
 
 6. Šio straipsnio 1 dalyje nustatytais atvejais nepiniginis įnašas turi būti perduotas bendrovei per pradinių įnašų mokėjimo terminą.
 
-7. Šio straipsnio 1 dalies 2 punkte, 3 ir 4 dalyse nurodyta turto vertinimo ataskaita kartu su kitais dėl įstatinio kapitalo padidinimo pakeistiems bendrovės įstatams įregistruoti įstatymų nustatytais dokumentais turi būti pateikta juridinių asmenų registro tvarkytojui. Šio straipsnio 5 dalyje nurodyta pažyma turi būti pateikta juridinių asmenų registro tvarkytojui ne vėliau kaip per vieną mėnesį nuo apmokėjimo nepiniginiu įnašu dienos.
+7. Šio straipsnio 1 dalies 2 punkte, 3 ir 4 dalyse nurodyta turto vertinimo ataskaita kartu su kitais dėl įstatinio kapitalo padidinimo pakeistiems bendrovės įstatams įregistruoti įstatymų nustatytais dokumentais turi būti pateikta juridinių asmenų registro duomenų tvarkytojui. Šio straipsnio 5 dalyje nurodyta pažyma turi būti pateikta juridinių asmenų registro duomenų tvarkytojui ne vėliau kaip per vieną mėnesį nuo apmokėjimo nepiniginiu įnašu dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 8. Už šiame straipsnyje nurodytų sąlygų laikymąsi yra atsakingas bendrovės vadovas.
 
@@ -2492,7 +2494,9 @@ Pastaba: Kai valstybė įsigyja naujai išleistas banko akcijas, Akcinių bendro
 
 6) išvada dėl finansinės pagalbos sandorio sudarymo.
 
-4. Šio straipsnio 3 dalyje nurodyta valdymo organo ataskaita kartu su visuotinio akcininkų susirinkimo sprendimu dėl finansinės pagalbos sandorio sudarymo per 10 dienų nuo sprendimo priėmimo dienos turi būti pateikta juridinių asmenų registro tvarkytojui.
+4. Šio straipsnio 3 dalyje nurodyta valdymo organo ataskaita kartu su visuotinio akcininkų susirinkimo sprendimu dėl finansinės pagalbos sandorio sudarymo per 10 dienų nuo sprendimo priėmimo dienos turi būti pateikta juridinių asmenų registro duomenų tvarkytojui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 5. Dėl fiziniams ir (ar) juridiniams asmenims suteiktos finansinės pagalbos bendrovės nuosavas kapitalas negali tapti mažesnis už bendrovės įstatinio kapitalo ir rezervų, išskyrus šio Įstatymo 38 straipsnio 1 dalies 9 punkte nurodytus kitus rezervus, sumą, įvertinus bendrovės nuosavo kapitalo sumažėjimą, kuris atsirastų bendrovei įsigijus savų akcijų ar jų įgijus per asmenį, veikiantį savo vardu, bet dėl šios bendrovės interesų.
 
@@ -2532,7 +2536,9 @@ Straipsnio dalies pakeitimai:
 
 5. Šio straipsnio 3 ir 4 dalių reikalavimai netaikomi akcijų perleidimo sutartims, kurios sudaromos reguliuojamoje rinkoje.
 
-6. Iki bendrovės įsteigimo arba dėl įstatinio kapitalo padidinimo pakeistų įstatų įregistravimo juridinių asmenų registre akcijas pasirašęs asmuo neturi teisės perleisti akcijų kitiems asmenims.
+6. Iki bendrovės įsteigimo arba dėl įstatinio kapitalo padidinimo pakeistų įstatų įrašymo į juridinių asmenų registro informacinę sistemą akcijas pasirašęs asmuo neturi teisės perleisti akcijų kitiems asmenims.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 7. Akcininkas neturi teisės perleisti kitiems asmenims nevisiškai apmokėtų akcijų.
 
@@ -2685,8 +2691,9 @@ Straipsnio pakeitimai:
 
 11. Sprendimo dėl akcijų suteikimo negali priimti bendrovės organas, kurio nariams akcijos suteikiamos.
 
-12. Akcijų suteikimo taisyklės skelbiamos bendrovės interneto svetainėje arba sudaroma galimybė bendrovės akcininkams, darbuotojams ir (ar) organų nariams ir, jeigu taip nustatyta šiose taisyklėse, kitiems asmenims su jomis susipažinti bendrovės buveinėje. Kai Akcijų suteikimo taisyklėse nustatomos disponavimo suteiktomis akcijomis sąlygos (suvaržymai), šių sąlygų (suvaržymų) faktą patvirtinantis dokumentas pateikiamas juridinių asmenų registro tvarkytojui per 10 darbo dienų nuo visuotinio akcininkų susirinkimo sprendimo dėl Akcijų suteikimo taisyklių patvirtinimo dienos.
-TAR pastaba. 471 straipsnio nuostatos netaikomos grupei, kaip ši sąvoka apibrėžta Akcinių bendrovių įstatymo 371 straipsnyje.
+12. Akcijų suteikimo taisyklės skelbiamos bendrovės interneto svetainėje arba sudaroma galimybė bendrovės akcininkams, darbuotojams ir (ar) organų nariams ir, jeigu taip nustatyta šiose taisyklėse, kitiems asmenims su jomis susipažinti bendrovės buveinėje. Kai Akcijų suteikimo taisyklėse nustatomos disponavimo suteiktomis akcijomis sąlygos (suvaržymai), šių sąlygų (suvaržymų) faktą patvirtinantis dokumentas pateikiamas juridinių asmenų registro duomenų tvarkytojui per 10 darbo dienų nuo visuotinio akcininkų susirinkimo sprendimo dėl Akcijų suteikimo taisyklių patvirtinimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 13. Šio straipsnio nuostatos netaikomos bendrovėms, kurių akcijos ar dalis akcijų, suteikiančių daugiau kaip 1/2 visų balsų šių bendrovių visuotiniame akcininkų susirinkime, priklauso valstybei ar savivaldybei nuosavybės teise, taip pat šių bendrovių dukterinėms bendrovėms.
 Papildyta straipsnio dalimi:
@@ -2744,17 +2751,27 @@ Straipsnio pakeitimai:
 
 4. Didinti įstatinį kapitalą bendrovė gali tik tada, kai visiškai apmokėtas jos įstatinis kapitalas (paskutinės laidos akcijų emisijos kaina).
 
-5. Dokumentas, patvirtinantis sprendimą padidinti įstatinį kapitalą, per 10 dienų nuo sprendimo priėmimo dienos turi būti pateiktas juridinių asmenų registro tvarkytojui. Kai visuotinis akcininkų susirinkimas priima sprendimą išleisti konvertuojamąsias obligacijas, dokumentas, patvirtinantis sprendimą padidinti įstatinį kapitalą, taip pat dokumentas, kuriame nurodyta akcijų, į kurias keičiamos konvertuojamosios obligacijos, klasė, skaičius, nominali vertė ir suteikiamos teisės, juridinių asmenų registro tvarkytojui pateikiamas per 10 dienų nuo visuotinio akcininkų susirinkimo sprendime nurodyto termino, per kurį, pasibaigus konvertuojamųjų obligacijų išpirkimo terminui, konvertuojamųjų obligacijų savininkai gali kreiptis dėl obligacijų konvertavimo į akcijas, pabaigos.
+5. Dokumentas, patvirtinantis sprendimą padidinti įstatinį kapitalą, per 10 dienų nuo sprendimo priėmimo dienos turi būti pateiktas juridinių asmenų registro duomenų tvarkytojui. Kai visuotinis akcininkų susirinkimas priima sprendimą išleisti konvertuojamąsias obligacijas, dokumentas, patvirtinantis sprendimą padidinti įstatinį kapitalą, taip pat dokumentas, kuriame nurodyta akcijų, į kurias keičiamos konvertuojamosios obligacijos, klasė, skaičius, nominali vertė ir suteikiamos teisės, juridinių asmenų registro duomenų tvarkytojui pateikiamas per 10 dienų nuo visuotinio akcininkų susirinkimo sprendime nurodyto termino, per kurį, pasibaigus konvertuojamųjų obligacijų išpirkimo terminui, konvertuojamųjų obligacijų savininkai gali kreiptis dėl obligacijų konvertavimo į akcijas, pabaigos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
-6. Tuo atveju, kai sprendimą padidinti įstatinį kapitalą pirmą kartą nuo tokios teisės suteikimo priima valdyba (jei valdyba nesudaroma – bendrovės vadovas), juridinių asmenų registro tvarkytojui kartu su šio straipsnio 5 dalyje nurodytu dokumentu turi būti pateiktas visuotinio akcininkų susirinkimo sprendimas suteikti teisę valdybai (jei valdyba nesudaroma – bendrovės vadovui) priimti sprendimą padidinti įstatinį kapitalą.
+6. Tuo atveju, kai sprendimą padidinti įstatinį kapitalą pirmą kartą nuo tokios teisės suteikimo priima valdyba (jei valdyba nesudaroma – bendrovės vadovas), juridinių asmenų registro duomenų tvarkytojui kartu su šio straipsnio 5 dalyje nurodytu dokumentu turi būti pateiktas visuotinio akcininkų susirinkimo sprendimas suteikti teisę valdybai (jei valdyba nesudaroma – bendrovės vadovui) priimti sprendimą padidinti įstatinį kapitalą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 7. Pirmumo teise įsigyti bendrovės išleidžiamų akcijų gali bendrovės akcininkai proporcingai nominaliai vertei akcijų, kurios jiems nuosavybės teise priklauso bendrovės organo, priėmusio sprendimą padidinti įstatinį kapitalą papildomais įnašais, sprendimo priėmimo dienos pabaigoje (akcinėje bendrovėje – teisių apskaitos dienos pabaigoje), išskyrus šio Įstatymo 57 straipsnyje nustatytas išimtis. Jeigu bendrovės, turinčios skirtingų klasių akcijas, įstatinis kapitalas didinamas išleidžiant vienos klasės akcijų emisiją, kitos klasės akcijų turintys akcininkai pirmumo teisę įsigyti bendrovės išleidžiamų akcijų įgyja po to, kai šia teise pasinaudojo tos klasės, kurios akcijos yra išleidžiamos, akcijų turintys akcininkai.
 
-8. Kai per akcijoms pasirašyti skirtą laiką pasirašytos ne visos akcijos, įstatinis kapitalas gali būti didinamas pasirašytų akcijų nominalių verčių suma, jeigu visuotinio akcininkų susirinkimo ar šio straipsnio 2 dalyje nurodytu atveju valdybos (jei valdyba nesudaroma – bendrovės vadovo), priėmusių sprendimą padidinti įstatinį kapitalą, sprendime buvo numatyta tokia galimybė. Remdamasi šiuo sprendimu, bendrovės valdyba (jei valdyba nesudaroma − bendrovės vadovas) bendrovės įstatuose turi atitinkamai pakeisti įstatinio kapitalo dydį bei akcijų skaičių ar (ir) nominalią jų vertę ir pateikti pakeistus įstatus juridinių asmenų registro tvarkytojui.
+8. Kai per akcijoms pasirašyti skirtą laiką pasirašytos ne visos akcijos, įstatinis kapitalas gali būti didinamas pasirašytų akcijų nominalių verčių suma, jeigu visuotinio akcininkų susirinkimo ar šio straipsnio 2 dalyje nurodytu atveju valdybos (jei valdyba nesudaroma – bendrovės vadovo), priėmusių sprendimą padidinti įstatinį kapitalą, sprendime buvo numatyta tokia galimybė. Remdamasi šiuo sprendimu, bendrovės valdyba (jei valdyba nesudaroma − bendrovės vadovas) bendrovės įstatuose turi atitinkamai pakeisti įstatinio kapitalo dydį bei akcijų skaičių ar (ir) nominalią jų vertę ir pateikti pakeistus įstatus juridinių asmenų registro duomenų tvarkytojui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
-9. Įstatinis kapitalas laikomas padidintu tik įregistravus pakeistus bendrovės įstatus juridinių asmenų registre. Visuotinio akcininkų susirinkimo ar šio straipsnio 2 dalyje nurodytu atveju valdybos (jei valdyba nesudaroma – bendrovės vadovo) sprendimas padidinti įstatinį kapitalą, išskyrus sprendimą dėl konvertuojamųjų obligacijų išleidimo, laikomas negaliojančiu, jeigu pakeisti bendrovės įstatai nebuvo pateikti juridinių asmenų registro tvarkytojui per 6 mėnesius nuo sprendimo padidinti įstatinį kapitalą priėmimo dienos. Pažeidus šį terminą, įnašai už pasirašytas akcijas jas pasirašiusio asmens rašytiniu pareikalavimu turi būti nedelsiant grąžinti be jokių atskaitymų.
+9. Įstatinis kapitalas laikomas padidintu tik įrašius pakeistus bendrovės įstatus į juridinių asmenų registro informacinę sistemą. Visuotinio akcininkų susirinkimo ar šio straipsnio 2 dalyje nurodytu atveju valdybos (jei valdyba nesudaroma – bendrovės vadovo) sprendimas padidinti įstatinį kapitalą, išskyrus sprendimą dėl konvertuojamųjų obligacijų išleidimo, laikomas negaliojančiu, jeigu pakeisti bendrovės įstatai nebuvo pateikti juridinių asmenų registro duomenų tvarkytojui per 6 mėnesius nuo sprendimo padidinti įstatinį kapitalą priėmimo dienos. Pažeidus šį terminą, įnašai už pasirašytas akcijas jas pasirašiusio asmens raštišku pareikalavimu turi būti nedelsiant grąžinti be jokių atskaitymų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
-10. Dėl įstatinio kapitalo padidinimo pakeistus įstatus įregistravus juridinių asmenų registre, uždarosios akcinės bendrovės vadovas įstatuose nustatyta tvarka turi pranešti akcininkams apie naujų materialių akcijų ar akcijų sertifikatų atsiėmimo tvarką. Akcijas iki jų atsiėmimo saugo bendrovė. Jei akcijos nematerialios, naujos akcijos fiksuojamos įrašais akcininkų asmeninėse vertybinių popierių sąskaitose.
+10. Dėl įstatinio kapitalo padidinimo pakeistus įstatus įrašius į juridinių asmenų registro informacinę sistemą, uždarosios akcinės bendrovės vadovas įstatuose nustatyta tvarka turi pranešti akcininkams apie naujų materialių akcijų ar akcijų sertifikatų atsiėmimo tvarką. Akcijas iki jų atsiėmimo saugo bendrovė. Jei akcijos nematerialios, naujos akcijos fiksuojamos įrašais akcininkų asmeninėse vertybinių popierių sąskaitose.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 Straipsnio pakeitimai:
 [Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
@@ -2765,9 +2782,13 @@ Straipsnio pakeitimai:
 
 2. Nemoki akcinė bendrovė gali didinti įstatinį kapitalą papildomais įnašais tik tuo atveju, kai naujas akcijas įsigyja jos akcininkai, darbuotojai ir kreditoriai.
 
-3. Išleidusios konvertuojamąsias obligacijas bendrovės įstatinis kapitalas didinamas išleidžiant naujas, konvertuojamųjų obligacijų išleidimo sprendime nurodytos klasės ir nominalios vertės akcijas, į kurias keičiamos konvertuojamosios obligacijos, jei jų savininkas per sprendime išleisti konvertuojamąsias obligacijas nustatytą terminą raštu pareiškė norą keisti šias obligacijas į akcijas. Akcijos už konvertuojamąsias obligacijas suteikiamos pasibaigus visuotinio akcininkų susirinkimo sprendime išleisti konvertuojamąsias obligacijas nustatytam terminui. Bendrovės valdyba (jei valdyba nesudaroma − bendrovės vadovas), pasibaigus visuotinio akcininkų susirinkimo sprendime išleisti konvertuojamąsias obligacijas nustatytam terminui ir jų savininkams raštu pareiškus norą keisti šias obligacijas į akcijas, turi bendrovės įstatuose atitinkamai pakeisti įstatinio kapitalo dydį bei akcijų skaičių ir pateikti pakeistus įstatus juridinių asmenų registro tvarkytojui. Šiuo atveju apmokėjimas už konvertuojamąsias obligacijas laikomas apmokėjimu už akcijas, į kurias pakeistos šios obligacijos.
+3. Išleidusios konvertuojamąsias obligacijas bendrovės įstatinis kapitalas didinamas išleidžiant naujas konvertuojamųjų obligacijų išleidimo sprendime nurodytos klasės ir nominalios vertės akcijas, į kurias keičiamos konvertuojamosios obligacijos, jei jų savininkas per sprendime išleisti konvertuojamąsias obligacijas nustatytą terminą raštu pareiškė norą keisti šias obligacijas į akcijas. Akcijos už konvertuojamąsias obligacijas suteikiamos pasibaigus visuotinio akcininkų susirinkimo sprendime išleisti konvertuojamąsias obligacijas nustatytam terminui. Bendrovės valdyba (jei valdyba nesudaroma − bendrovės vadovas), pasibaigus visuotinio akcininkų susirinkimo sprendime išleisti konvertuojamąsias obligacijas nustatytam terminui ir jų savininkams raštu pareiškus norą keisti šias obligacijas į akcijas, turi bendrovės įstatuose atitinkamai pakeisti įstatinio kapitalo dydį bei akcijų skaičių ir pateikti pakeistus įstatus juridinių asmenų registro duomenų tvarkytojui. Šiuo atveju apmokėjimas už konvertuojamąsias obligacijas laikomas apmokėjimu už akcijas, į kurias pakeistos šios obligacijos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
-4. Dėl įstatinio kapitalo padidinimo papildomais įnašais pakeisti bendrovės įstatai registruojami juridinių asmenų registre po to, kai yra pasirašytos akcijos ir įmokėti pradiniai įnašai.
+4. Dėl įstatinio kapitalo padidinimo papildomais įnašais pakeisti bendrovės įstatai įrašomi į juridinių asmenų registro informacinę sistemą po to, kai yra pasirašytos akcijos ir įmokėti pradiniai įnašai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 Straipsnio pakeitimai:
 [Nr. XI-393](../../pakeitimai/2009/XI-393--akciniu-bendroviu-istatymas-viii-1835.md), 2009-07-22, Žin., 2009, Nr. 93-3985 (2009-08-04)(įstatymo 50 straipsnio 2 dalies taikymas)
@@ -2777,7 +2798,9 @@ Pastaba: Kai valstybė įsigyja naujai išleistas banko akcijas, Akcinių bendro
 
 1. Įstatinis kapitalas gali būti didinamas iš bendrovės lėšų, tai yra iš nepaskirstytojo pelno, akcijų priedų ir rezervų (išskyrus finansinės pagalbos, savų akcijų ir privalomąjį rezervus). Įstatinis kapitalas iš bendrovės lėšų didinamas išleidžiant naujas akcijas, kurios neatlygintinai išduodamos akcininkams arba šio Įstatymo 471 straipsnyje nustatyta tvarka suteikiamos bendrovės, patronuojančios ar dukterinės bendrovės darbuotojams, įskaitant bendrovės, patronuojančios ar dukterinės bendrovės vadovą, stebėtojų tarybos nariams, valdybos nariams, arba padidinant anksčiau išleistų akcijų nominalias vertes.
 
-2. Sprendimą padidinti įstatinį kapitalą iš bendrovės lėšų visuotinis akcininkų susirinkimas arba, kai tokia teisė suteikta, valdyba (jei valdyba nesudaroma – bendrovės vadovas) priima vadovaudamiesi bendrovės finansinių ataskaitų rinkiniu. Jei sprendimas padidinti įstatinį kapitalą priimamas ne vėliau kaip praėjus 6 mėnesiams nuo finansinių metų pabaigos, gali būti vadovaujamasi metinių finansinių ataskaitų rinkiniu. Jei sprendimas padidinti įstatinį kapitalą priimamas praėjus 6 mėnesiams nuo finansinių metų pabaigos, tokį sprendimą priimančiam bendrovės organui turi būti pateiktas tarpinių finansinių ataskaitų rinkinys, parengtas ne anksčiau kaip likus 3 mėnesiams iki sprendimo padidinti įstatinį kapitalą priėmimo dienos. Siekiant įregistruoti pakeistus įstatus, juridinių asmenų registro tvarkytojui pateikiamas tarpinių finansinių ataskaitų rinkinys ir teisės aktų nustatyti dokumentai, reikalingi pakeistiems įstatams įregistruoti.
+2. Sprendimą padidinti įstatinį kapitalą iš bendrovės lėšų visuotinis akcininkų susirinkimas arba, kai tokia teisė suteikta, valdyba (jei valdyba nesudaroma – bendrovės vadovas) priima vadovaudamiesi bendrovės finansinių ataskaitų rinkiniu. Jei sprendimas padidinti įstatinį kapitalą priimamas ne vėliau kaip praėjus 6 mėnesiams nuo finansinių metų pabaigos, gali būti vadovaujamasi metinių finansinių ataskaitų rinkiniu. Jei sprendimas padidinti įstatinį kapitalą priimamas praėjus 6 mėnesiams nuo finansinių metų pabaigos, tokį sprendimą priimančiam bendrovės organui turi būti pateiktas tarpinių finansinių ataskaitų rinkinys, parengtas ne anksčiau kaip likus 3 mėnesiams iki sprendimo padidinti įstatinį kapitalą priėmimo dienos. Siekiant įregistruoti pakeistus įstatus, juridinių asmenų registro duomenų tvarkytojui pateikiamas tarpinių finansinių ataskaitų rinkinys ir teisės aktų nustatyti dokumentai, reikalingi pakeistiems įstatams įregistruoti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 3. Jeigu bendrovės balanse įrašyti nuostoliai, įstatinį kapitalą galima didinti tik iš perkainojimo rezervo.
 
@@ -2814,23 +2837,30 @@ Straipsnio punkto pakeitimai:
 
 5. Visuotiniam akcininkų susirinkimui priėmus sprendimą sumažinti įstatinį kapitalą vien tam, kad būtų panaikinti bendrovės balanse įrašyti nuostoliai, tame pačiame visuotiniame akcininkų susirinkime gali būti priimtas sprendimas padidinti bendrovės įstatinį kapitalą papildomais įnašais, išleidžiant naujas akcijas. Jeigu įstatinis kapitalas didinamas iki sprendimo sumažinti įstatinį kapitalą priėmimo buvusio dydžio ar daugiau, šio Įstatymo 53 straipsnio nuostatos netaikomos.
 
-6. Sprendimas sumažinti įstatinį kapitalą, siekiant akcininkams išmokėti bendrovės lėšų, priimamas vadovaujantis bendrovės finansinių ataskaitų rinkiniu. Jei visuotinio akcininkų susirinkimo sprendimas sumažinti įstatinį kapitalą priimamas ne vėliau kaip praėjus 6 mėnesiams nuo finansinių metų pabaigos, gali būti vadovaujamasi metinių finansinių ataskaitų rinkiniu. Jei sprendimas sumažinti įstatinį kapitalą priimamas praėjus 6 mėnesiams nuo finansinių metų pabaigos, visuotiniam akcininkų susirinkimui turi būti pateiktas tarpinių finansinių ataskaitų rinkinys, parengtas ne anksčiau kaip likus 3 mėnesiams iki visuotinio akcininkų susirinkimo. Sprendimas priimamas tik tuo atveju, kai bendrovės finansinių ataskaitų rinkinyje nėra nurodytų nepaskirstytųjų nuostolių ir ilgalaikių įsipareigojimų. Reikalavimas dėl ilgalaikių įsipareigojimų netaikomas, kai dėl to yra rašytinis visų kreditorių, kuriems bendrovė turi ilgalaikių įsipareigojimų, sutikimas. Siekiant įregistruoti pakeistus įstatus, juridinių asmenų registro tvarkytojui pateikiamas tarpinių finansinių ataskaitų rinkinys ir teisės aktų nustatyti dokumentai, reikalingi pakeistiems įstatams įregistruoti.
+6. Sprendimas sumažinti įstatinį kapitalą, siekiant akcininkams išmokėti bendrovės lėšų, priimamas vadovaujantis bendrovės finansinių ataskaitų rinkiniu. Jei visuotinio akcininkų susirinkimo sprendimas sumažinti įstatinį kapitalą priimamas ne vėliau kaip praėjus 6 mėnesiams nuo finansinių metų pabaigos, gali būti vadovaujamasi metinių finansinių ataskaitų rinkiniu. Jei sprendimas sumažinti įstatinį kapitalą priimamas praėjus 6 mėnesiams nuo finansinių metų pabaigos, visuotiniam akcininkų susirinkimui turi būti pateiktas tarpinių finansinių ataskaitų rinkinys, parengtas ne anksčiau kaip likus 3 mėnesiams iki visuotinio akcininkų susirinkimo. Sprendimas priimamas tik tuo atveju, kai bendrovės finansinių ataskaitų rinkinyje nėra nurodytų nepaskirstytųjų nuostolių ir ilgalaikių įsipareigojimų. Reikalavimas dėl ilgalaikių įsipareigojimų netaikomas, kai dėl to yra rašytinis visų kreditorių, kuriems bendrovė turi ilgalaikių įsipareigojimų, sutikimas. Siekiant įregistruoti pakeistus įstatus, juridinių asmenų registro duomenų tvarkytojui pateikiamas tarpinių finansinių ataskaitų rinkinys ir teisės aktų nustatyti dokumentai, reikalingi pakeistiems įstatams įregistruoti.
 Straipsnio dalies pakeitimai:
 [Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 7. Sprendimas sumažinti įstatinį kapitalą, siekiant akcininkams išmokėti bendrovės lėšų, negali būti priimtas, jei sprendimo priėmimo dieną bendrovė yra nemoki ar išmokėjusi lėšų akcininkams taptų nemoki.
 
-8. Sumažinus įstatinį kapitalą, siekiant akcininkams išmokėti bendrovės lėšų, su akcininkais atsiskaitoma tik pinigais. Pinigai akcininkams gali būti išmokami ne anksčiau, negu pakeisti bendrovės įstatai įregistruojami juridinių asmenų registre, ir turi būti išmokėti per vieną mėnesį nuo pakeistų bendrovės įstatų įregistravimo dienos. Išmokas turi teisę gauti asmenys, kurie visuotinio akcininkų susirinkimo, priėmusio sprendimą sumažinti įstatinį kapitalą, dienos pabaigoje (akcinėje bendrovėje – teisių apskaitos dienos pabaigoje) buvo bendrovės akcininkai ir turi šią teisę ar kitokiu teisėtu pagrindu turi tokią teisę, o išmokų dydžiai turi būti proporcingi jų turėtų akcijų nominalių verčių sumai. Per šioje dalyje nustatyto vieno mėnesio terminą išmokų negavę asmenys turi teisę jiems priklausančias lėšas išreikalauti iš bendrovės kaip jos kreditoriai. Akcininkui išmokėtą išmoką bendrovė gali išieškoti, jeigu akcininkas žinojo ar turėjo žinoti, kad išmoka yra paskirta ir (arba) išmokėta neteisėtai.
+8. Sumažinus įstatinį kapitalą, siekiant akcininkams išmokėti bendrovės lėšų, su akcininkais atsiskaitoma tik pinigais. Pinigai akcininkams gali būti išmokami ne anksčiau, negu pakeisti bendrovės įstatai įrašomi į juridinių asmenų registro informacinę sistemą, ir turi būti išmokėti per vieną mėnesį nuo pakeistų bendrovės įstatų įrašymo dienos. Išmokas turi teisę gauti asmenys, kurie visuotinio akcininkų susirinkimo, priėmusio sprendimą sumažinti įstatinį kapitalą, dienos pabaigoje (akcinėje bendrovėje – teisių apskaitos dienos pabaigoje) buvo bendrovės akcininkai ir turi šią teisę ar kitokiu teisėtu pagrindu turi tokią teisę, o išmokų dydžiai turi būti proporcingi jų turėtų akcijų nominalių verčių sumai. Per šioje dalyje nustatyto vieno mėnesio terminą išmokų negavę asmenys turi teisę jiems priklausančias lėšas išreikalauti iš bendrovės kaip jos kreditoriai. Akcininkui išmokėtą išmoką bendrovė gali išieškoti, jeigu akcininkas žinojo ar turėjo žinoti, kad išmoka yra paskirta ir (arba) išmokėta neteisėtai.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-556](../../pakeitimai/2017/XIII-556.md), 2017-06-29, paskelbta TAR 2017-07-12, i. k. 2017-12059
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
-9. Bendrovė, mažindama įstatinį kapitalą, pirmiausia turi anuliuoti tas jos išleistas akcijas, kurias yra įgijusi pati bendrovė ar jos dukterinės bendrovės. Likusių akcijų nominali vertė ar akcijų skaičius visiems akcininkams mažinamas proporcingai jiems nuosavybės teise priklausančių akcijų, kurias jie turi pakeistų bendrovės įstatų įregistravimo juridinių asmenų registre dienos pabaigoje, nominaliai vertei. Pakeistus bendrovės įstatus įregistravus juridinių asmenų registre, akcinė bendrovė per vieną darbo dieną privalo Centriniam vertybinių popierių depozitoriumui pateikti jo nustatytus dokumentus įrašams vertybinių popierių sąskaitose pakeisti.
+9. Bendrovė, mažindama įstatinį kapitalą, pirmiausia turi anuliuoti tas savo išleistas akcijas, kurias yra įgijusi pati bendrovė ar jos dukterinės bendrovės. Likusių akcijų nominali vertė ar akcijų skaičius visiems akcininkams mažinamas proporcingai jiems nuosavybės teise priklausančių akcijų, kurias jie turi pakeistų bendrovės įstatų įrašymo į juridinių asmenų registro informacinę sistemą dienos pabaigoje, nominaliai vertei. Pakeistus bendrovės įstatus įrašius į juridinių asmenų registro informacinę sistemą, akcinė bendrovė per vieną darbo dieną privalo Centriniam vertybinių popierių depozitoriumui pateikti jo nustatytus dokumentus įrašams vertybinių popierių sąskaitose pakeisti.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-465](../../pakeitimai/2017/XIII-465.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10825
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
-10. Dokumentas, patvirtinantis sprendimą sumažinti įstatinį kapitalą, per 10 dienų nuo sprendimo priėmimo turi būti pateiktas juridinių asmenų registro tvarkytojui.
+10. Dokumentas, patvirtinantis sprendimą sumažinti įstatinį kapitalą, per 10 dienų nuo sprendimo priėmimo turi būti pateiktas juridinių asmenų registro duomenų tvarkytojui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
-11. Įstatinis kapitalas laikomas sumažintu tik pakeistus įstatus įregistravus juridinių asmenų registre. Visuotinio akcininkų susirinkimo sprendimas sumažinti įstatinį kapitalą laikomas negaliojančiu, jeigu pakeisti bendrovės įstatai nebuvo pateikti juridinių asmenų registro tvarkytojui per 6 mėnesius nuo visuotinio akcininkų susirinkimo, priėmusio sprendimą sumažinti įstatinį kapitalą, dienos, išskyrus šio įstatymo 53 straipsnio 6 dalyje nurodytą atvejį.
+11. Įstatinis kapitalas laikomas sumažintu tik pakeistus įstatus įrašius į juridinių asmenų registro informacinę sistemą. Visuotinio akcininkų susirinkimo sprendimas sumažinti įstatinį kapitalą laikomas negaliojančiu, jeigu pakeisti bendrovės įstatai nebuvo pateikti juridinių asmenų registro duomenų tvarkytojui per 6 mėnesius nuo visuotinio akcininkų susirinkimo, priėmusio sprendimą sumažinti įstatinį kapitalą, dienos, išskyrus šio įstatymo 53 straipsnio 6 dalyje nurodytą atvejį.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 Straipsnio pakeitimai:
 [Nr. X-1015](../../pakeitimai/2007/X-1015.md), 2007-01-12, Žin., 2007, Nr. 12-489 (2007-01-30)
@@ -2843,7 +2873,9 @@ Straipsnio pakeitimai:
 
 2. Mažindama įstatinį kapitalą, bendrovė privalo savo prievolių įvykdymą papildomai užtikrinti kiekvienam to pareikalavusiam savo kreditoriui, išskyrus šio straipsnio 4 dalyje nustatytus atvejus.
 
-3. Prievolių įvykdymo papildomo užtikrinimo gali reikalauti kreditorius, kurio teisės atsirado ir nepasibaigė iki juridinių asmenų registro tvarkytojo paskelbimo apie visuotinio akcininkų susirinkimo ar teismo sprendimą sumažinti bendrovės įstatinį kapitalą dienos. Bendrovės kreditorius savo reikalavimus gali pateikti bendrovei ne vėliau kaip per 2 mėnesius nuo juridinių asmenų registro tvarkytojo paskelbimo apie sprendimą sumažinti bendrovės įstatinį kapitalą dienos.
+3. Prievolių įvykdymo papildomo užtikrinimo gali reikalauti kreditorius, kurio teisės atsirado ir nepasibaigė iki juridinių asmenų registro duomenų tvarkytojo paskelbimo apie visuotinio akcininkų susirinkimo ar teismo sprendimą sumažinti bendrovės įstatinį kapitalą dienos. Bendrovės kreditorius savo reikalavimus gali pateikti bendrovei ne vėliau kaip per 2 mėnesius nuo juridinių asmenų registro duomenų tvarkytojo paskelbimo apie sprendimą sumažinti bendrovės įstatinį kapitalą dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 4. Bendrovė gali neteikti kreditoriams prievolių įvykdymo papildomo užtikrinimo, jei tenkinama bent viena iš šių sąlygų:
 
@@ -2855,7 +2887,9 @@ Straipsnio pakeitimai:
 
 5. Ginčus dėl prievolių įvykdymo papildomo užtikrinimo bendrovei mažinant įstatinį kapitalą sprendžia teismas.
 
-6. Dėl įstatinio kapitalo sumažinimo pakeisti bendrovės įstatai pateikiami juridinių asmenų registro tvarkytojui po to, kai buvo įvykdyti visi šio straipsnio 1 ir 2 dalyse nustatyti veiksmai, bet ne anksčiau kaip praėjus 2 mėnesiams nuo juridinių asmenų registro tvarkytojo paskelbimo apie visuotinio akcininkų susirinkimo ar teismo sprendimą sumažinti bendrovės įstatinį kapitalą dienos ir ne vėliau kaip praėjus 6 mėnesiams nuo sprendimo sumažinti įstatinį kapitalą priėmimo dienos, išskyrus šio straipsnio 7 dalyje nurodytą atvejį. Pakeisti dėl įstatinio kapitalo sumažinimo bendrovės įstatai gali būti pateikti juridinių asmenų registro tvarkytojui nesilaikant šioje dalyje nustatyto 2 mėnesių termino, jeigu tenkinama bent viena iš šių sąlygų:
+6. Dėl įstatinio kapitalo sumažinimo pakeisti bendrovės įstatai pateikiami juridinių asmenų registro duomenų tvarkytojui po to, kai buvo įvykdyti visi šio straipsnio 1 ir 2 dalyse nustatyti veiksmai, bet ne anksčiau kaip praėjus 2 mėnesiams nuo juridinių asmenų registro duomenų tvarkytojo paskelbimo apie visuotinio akcininkų susirinkimo ar teismo sprendimą sumažinti bendrovės įstatinį kapitalą dienos ir ne vėliau kaip praėjus 6 mėnesiams nuo sprendimo sumažinti įstatinį kapitalą priėmimo dienos, išskyrus šio straipsnio 7 dalyje nurodytą atvejį. Pakeisti dėl įstatinio kapitalo sumažinimo bendrovės įstatai gali būti pateikti juridinių asmenų registro duomenų tvarkytojui nesilaikant šioje dalyje nustatyto 2 mėnesių termino, jeigu tenkinama bent viena iš šių sąlygų:
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 1) bendrovė neturi kreditorinių įsiskolinimų ir apie įstatinio kapitalo mažinimą buvo viešai paskelbta, kaip nustatyta šio straipsnio 1 dalyje;
 
@@ -2863,7 +2897,9 @@ Straipsnio pakeitimai:
 
 3) įstatinis kapitalas mažinamas, kad būtų ištaisytos įstatinio kapitalo sudarymo ar didinimo metu padarytos klaidos.
 
-7. Jei teisme nagrinėjamas ginčas dėl prievolių įvykdymo papildomo užtikrinimo, dėl įstatinio kapitalo sumažinimo pakeisti įstatai negali būti pateikiami juridinių asmenų registro tvarkytojui iki teismo sprendimo įsiteisėjimo.
+7. Jei teisme nagrinėjamas ginčas dėl prievolių įvykdymo papildomo užtikrinimo, dėl įstatinio kapitalo sumažinimo pakeisti įstatai negali būti pateikiami juridinių asmenų registro duomenų tvarkytojui iki teismo sprendimo įsiteisėjimo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 8. Jei bendrovės įstatų pakeitimai dėl įstatinio kapitalo sumažinimo buvo įregistruoti bendrovei pažeidus šio straipsnio reikalavimus dėl prievolių įvykdymo papildomo užtikrinimo kreditoriams, įstatinio kapitalo mažinimas teismo sprendimu pripažįstamas negaliojančiu.
 
@@ -2888,7 +2924,9 @@ Straipsnio pakeitimai:
 
 3) naujai nustatomas bendrovės išleistų tos pačios klasės akcijų skaičius ir akcijos nominali vertė.
 
-5. Bendrovės išleistų tos pačios klasės akcijų skaičius ir akcijos nominali vertė, nekeičiant įstatinio kapitalo dydžio, laikomi pakeistais tik įregistravus pakeistus bendrovės įstatus juridinių asmenų registre.
+5. Bendrovės išleistų tos pačios klasės akcijų skaičius ir akcijos nominali vertė, nekeičiant įstatinio kapitalo dydžio, laikomi pakeistais tik įrašius pakeistus bendrovės įstatus į juridinių asmenų registro informacinę sistemą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 6. Bendrovės išleistų tos pačios klasės akcijų skaičiaus ir akcijos nominalios vertės keitimui, nekeičiant įstatinio kapitalo dydžio, mutatis mutandis taikomos šio Įstatymo 49 straipsnio 1, 5 ir 10 dalys.
 Straipsnio dalies pakeitimai:
@@ -2946,7 +2984,9 @@ Straipsnio dalies pakeitimai:
 
 12. Jei bendrovė nepaskelbia akcijų negaliojančiomis ir jų neanuliuoja, kaip nurodyta šio straipsnio 11 dalyje, akcijos pripažįstamos negaliojančiomis ir atitinkamai sumažinamas įstatinis kapitalas teismo sprendimu. Teisę kreiptis į teismą turi bendrovės vadovas, valdyba, akcininkas ir kreditorius.
 
-13. Teismui priėmus sprendimą sumažinti bendrovės įstatinį kapitalą, bendrovės valdyba (jei valdyba nesudaroma − bendrovės vadovas) privalo bendrovės įstatuose atitinkamai pakeisti įstatinio kapitalo dydį bei akcijų skaičių ir atitinkamai anuliuoti bendrovės savas akcijas. Pakeisti bendrovės įstatai turi būti pateikti juridinių asmenų registro tvarkytojui ne vėliau kaip per 30 dienų nuo teismo sprendimo įsiteisėjimo.
+13. Teismui priėmus sprendimą sumažinti bendrovės įstatinį kapitalą, bendrovės valdyba (jei valdyba nesudaroma − bendrovės vadovas) privalo bendrovės įstatuose atitinkamai pakeisti įstatinio kapitalo dydį bei akcijų skaičių ir atitinkamai anuliuoti bendrovės savas akcijas. Pakeisti bendrovės įstatai turi būti pateikti juridinių asmenų registro duomenų tvarkytojui ne vėliau kaip per 30 dienų nuo teismo sprendimo įsiteisėjimo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 14. Už šio straipsnio 3, 4, 5, 6, 7 ir 11 dalyse nurodytų sąlygų laikymąsi yra atsakingas bendrovės vadovas.
 
@@ -3049,20 +3089,27 @@ Straipsnio punkto pakeitimai:
 
 6. Pirmumo teise įsigyti bendrovės išleidžiamų konvertuojamųjų obligacijų gali bendrovės akcininkai proporcingai nominaliai vertei akcijų, kurios jiems nuosavybės teise priklauso visuotinio akcininkų susirinkimo, priėmusio sprendimą išleisti konvertuojamąsias obligacijas, dienos pabaigoje (akcinėje bendrovėje – teisių apskaitos dienos pabaigoje), išskyrus šio Įstatymo 57 straipsnyje nustatytas išimtis.
 
-7. Dokumentas, patvirtinantis sprendimą išleisti konvertuojamąsias obligacijas, per 10 dienų nuo sprendimo priėmimo turi būti pateiktas juridinių asmenų registro tvarkytojui.
+7. Dokumentas, patvirtinantis sprendimą išleisti konvertuojamąsias obligacijas, per 10 dienų nuo sprendimo priėmimo turi būti pateiktas juridinių asmenų registro duomenų tvarkytojui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 Straipsnio pakeitimai:
 [Nr. X-1540](../../pakeitimai/2008/X-1540.md), 2008-05-15, Žin., 2008, Nr. 63-2378 (2008-06-03)
 
 57 straipsnis. Bendrovės išleidžiamų akcijų ar konvertuojamųjų obligacijų įsigijimas pasinaudojant pirmumo teise
 
-1. Pranešimas apie pasiūlymą pasinaudojant pirmumo teise įsigyti akcinės bendrovės akcijų ar konvertuojamųjų obligacijų ir terminą, per kurį šia teise gali būti pasinaudota, turi būti viešai paskelbtas įstatuose nurodytame šaltinyje. Pranešimas ne vėliau kaip pirmą viešo paskelbimo įstatuose nurodytame šaltinyje dieną turi būti pateiktas juridinių asmenų registro tvarkytojui.
+1. Pranešimas apie pasiūlymą pasinaudojant pirmumo teise įsigyti akcinės bendrovės akcijų ar konvertuojamųjų obligacijų ir terminą, per kurį šia teise gali būti pasinaudota, turi būti viešai paskelbtas įstatuose nurodytame šaltinyje. Pranešimas ne vėliau kaip pirmą viešo paskelbimo įstatuose nurodytame šaltinyje dieną turi būti pateiktas juridinių asmenų registro duomenų tvarkytojui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
-2. Pranešimas apie pasiūlymą pasinaudojant pirmumo teise įsigyti uždarosios akcinės bendrovės akcijų ar konvertuojamųjų obligacijų ir terminą, per kurį šia teise gali būti pasinaudota, turi būti viešai paskelbtas įstatuose nurodytame šaltinyje arba kiekvienam uždarosios akcinės bendrovės akcininkui įteikiamas pasirašytinai ar išsiunčiamas registruotu laišku. Pranešimas ne vėliau kaip pirmą viešo paskelbimo įstatuose nurodytame šaltinyje ar pranešimo įteikimo ar registruoto laiško išsiuntimo dieną turi būti pateiktas juridinių asmenų registro tvarkytojui.
+2. Pranešimas apie pasiūlymą pasinaudojant pirmumo teise įsigyti uždarosios akcinės bendrovės akcijų ar konvertuojamųjų obligacijų ir terminą, per kurį šia teise gali būti pasinaudota, turi būti viešai paskelbtas įstatuose nurodytame šaltinyje arba kiekvienam uždarosios akcinės bendrovės akcininkui įteikiamas pasirašytinai ar išsiunčiamas registruotu laišku. Pranešimas ne vėliau kaip pirmą viešo paskelbimo įstatuose nurodytame šaltinyje ar pranešimo įteikimo ar registruoto laiško išsiuntimo dieną turi būti pateiktas juridinių asmenų registro duomenų tvarkytojui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
-3. Visuotinio akcininkų susirinkimo arba, kai teisė spręsti dėl įstatinio kapitalo didinimo suteikta valdybai (jei valdyba nesudaroma – bendrovės vadovui), valdybos (jei valdyba nesudaroma – bendrovės vadovo) nustatytas terminas, per kurį akcininkas, pasinaudodamas pirmumo teise, gali įsigyti akcijų ar konvertuojamųjų obligacijų, negali būti trumpesnis kaip 14 dienų nuo juridinių asmenų registro tvarkytojo viešo paskelbimo dienos ar nuo pranešimo įteikimo ar registruoto laiško išsiuntimo uždarosios akcinės bendrovės akcininkui dienos.
+3. Visuotinio akcininkų susirinkimo arba, kai teisė spręsti dėl įstatinio kapitalo didinimo suteikta valdybai (jei valdyba nesudaroma – bendrovės vadovui), valdybos (jei valdyba nesudaroma – bendrovės vadovo) nustatytas terminas, per kurį akcininkas, pasinaudodamas pirmumo teise, gali įsigyti akcijų ar konvertuojamųjų obligacijų, negali būti trumpesnis kaip 14 dienų nuo juridinių asmenų registro duomenų tvarkytojo viešo paskelbimo dienos ar nuo pranešimo įteikimo ar registruoto laiško išsiuntimo uždarosios akcinės bendrovės akcininkui dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 4. Akcinės bendrovės akcininkai turi teisę Lietuvos banko nustatyta tvarka perleisti kitiems asmenims pirmumo teisę įsigyti akcinės bendrovės išleidžiamų akcijų ar konvertuojamųjų obligacijų.
 
@@ -3093,7 +3140,9 @@ Straipsnio punkto pakeitimai:
 
 7. Pirmumo teisė įsigyti bendrovės išleidžiamų akcijų ar konvertuojamųjų obligacijų gali būti atšaukta tik visiems bendrovės akcininkams.
 
-8. Sprendimas dėl pirmumo teisės atšaukimo per 10 dienų turi būti pateiktas juridinių asmenų registro tvarkytojui.
+8. Sprendimas dėl pirmumo teisės atšaukimo per 10 dienų turi būti pateiktas juridinių asmenų registro duomenų tvarkytojui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 Straipsnio pakeitimai:
 [Nr. X-715](../../pakeitimai/2006/X-715.md), 2006-06-22, Žin., 2006, Nr. 77-2964 (2006-07-14)
@@ -3113,15 +3162,17 @@ Skirsnio pavadinimas keistas:
 
 2. Bendrovės metinių finansinių ataskaitų rinkinį, išskyrus atvejus, kai Civilinio kodekso 2.106 straipsnio 2, 3, 4 ir 7 punktuose nustatytais atvejais bendrovė likviduojama, tvirtina eilinis visuotinis akcininkų susirinkimas. Jeigu bendrovės metinių finansinių ataskaitų auditas pagal įstatymus yra privalomas, tvirtinamas tik audituotas metinių finansinių ataskaitų rinkinys.
 
-3. Bendrovės metinių finansinių ataskaitų rinkinys kartu su vadovybės ataskaita ir auditoriaus išvada (jeigu auditas privalomas pagal įstatymus) bei tvarumo atskaitomybės užtikrinimo išvada, kai į vadovybės ataskaitą pagal Įmonių ir įmonių grupių atskaitomybės įstatymą privalo būti įtraukta informacija tvarumo klausimais, per 5 mėnesius nuo finansinių metų pabaigos turi būti pateiktas juridinių asmenų registro tvarkytojui. Kai Civilinio kodekso 2.106 straipsnio 2, 3, 4 ir 7 punktuose nustatytais atvejais bendrovė likviduojama, jos nepatvirtintas metinių finansinių ataskaitų rinkinys juridinių asmenų registro tvarkytojui pateikiamas per 5 mėnesius nuo finansinių metų pabaigos.
+3. Bendrovės metinių finansinių ataskaitų rinkinys kartu su vadovybės ataskaita ir auditoriaus išvada (jeigu auditas privalomas pagal įstatymus) bei tvarumo atskaitomybės užtikrinimo išvada, kai į vadovybės ataskaitą pagal Įmonių ir įmonių grupių atskaitomybės įstatymą privalo būti įtraukta informacija tvarumo klausimais, per 5 mėnesius nuo finansinių metų pabaigos turi būti pateiktas juridinių asmenų registro duomenų tvarkytojui. Kai Civilinio kodekso 2.106 straipsnio 2, 3, 4 ir 7 punktuose nustatytais atvejais bendrovė likviduojama, jos nepatvirtintas metinių finansinių ataskaitų rinkinys juridinių asmenų registro duomenų tvarkytojui pateikiamas per 5 mėnesius nuo finansinių metų pabaigos.
 Straipsnio dalies pakeitimai:
 [Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 4. Jeigu pagal įstatymus bendrovė privalo parengti metinių konsoliduotųjų finansinių ataskaitų rinkinį ir konsoliduotąją vadovybės ataskaitą, tokiam finansinių ataskaitų rinkiniui ir tokiai vadovybės ataskaitai mutatis mutandis taikomos šio Įstatymo nuostatos dėl bendrovės metinių finansinių ataskaitų rinkinio ir vadovybės ataskaitos.
 
-5. Jeigu šio Įstatymo 601 straipsnio 3 dalyje nustatyta tvarka bendrovė priima sprendimą dėl dividendų už trumpesnį negu finansiniai metai laikotarpį skyrimo, bendrovės tarpinių finansinių ataskaitų rinkinys per 30 dienų nuo bendrovės organo sprendimo skirti dividendus už trumpesnį negu finansiniai metai laikotarpį priėmimo turi būti pateiktas juridinių asmenų registro tvarkytojui.
+5. Jeigu šio Įstatymo 601 straipsnio 3 dalyje nustatyta tvarka bendrovė priima sprendimą dėl dividendų už trumpesnį negu finansiniai metai laikotarpį skyrimo, bendrovės tarpinių finansinių ataskaitų rinkinys per 30 dienų nuo bendrovės organo sprendimo skirti dividendus už trumpesnį negu finansiniai metai laikotarpį priėmimo turi būti pateiktas juridinių asmenų registro duomenų tvarkytojui.
 Straipsnio dalies pakeitimai:
 [Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 Straipsnio pakeitimai:
 [Nr. XIV-2820](../../pakeitimai/2024/XIV-2637.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12157
@@ -3304,11 +3355,15 @@ Straipsnio pakeitimai:
 
 1. Sprendimą dėl reorganizavimo priima kiekvienos reorganizuojamos ir dalyvaujančios reorganizavime bendrovės visuotiniai akcininkų susirinkimai, išskyrus šiame Įstatyme nustatytas išimtis. Kai bendrovėje yra skirtingų klasių akcijų, sprendimas priimamas, jeigu jam balsuodami atskirai pritaria kiekvienos klasės akcijų savininkai (taip pat ir akcijų, nesuteikiančių balsavimo teisės, savininkai).
 
-2. Sprendimas dėl reorganizavimo gali būti priimtas ne anksčiau kaip praėjus 30 dienų nuo dienos, kai juridinių asmenų registro tvarkytojas paskelbia apie gautas reorganizavimo sąlygas ar bendrovės interneto svetainės, kurioje skelbiamos reorganizavimo sąlygos, nuorodą, suteikiančią prieigą prie šių reorganizavimo sąlygų ir paskelbimo bendrovės interneto svetainėje datos, kaip nustatyta šio Įstatymo 63 straipsnio 9 ar 10 dalyje.
+2. Sprendimas dėl reorganizavimo gali būti priimtas ne anksčiau kaip praėjus 30 dienų nuo dienos, kai juridinių asmenų registro duomenų tvarkytojas paskelbia apie gautas reorganizavimo sąlygas ar bendrovės interneto svetainės, kurioje skelbiamos reorganizavimo sąlygos, nuorodą, suteikiančią prieigą prie šių reorganizavimo sąlygų ir paskelbimo bendrovės interneto svetainėje datos, kaip nustatyta šio Įstatymo 63 straipsnio 9 ar 10 dalyje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 3. Sprendimu dėl reorganizavimo turi būti patvirtintos reorganizavimo sąlygos ir pakeisti tęsiančių veiklą bendrovių įstatai ar priimti po reorganizavimo sukuriamų naujų bendrovių įstatai.
 
-4. Dokumentas, patvirtinantis visuotinio akcininkų susirinkimo sprendimą reorganizuoti bendrovę, ne vėliau kaip per 5 dienas turi būti pateiktas juridinių asmenų registro tvarkytojui.
+4. Dokumentas, patvirtinantis visuotinio akcininkų susirinkimo sprendimą reorganizuoti bendrovę, ne vėliau kaip per 5 dienas turi būti pateiktas juridinių asmenų registro duomenų tvarkytojui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 Straipsnio pakeitimai:
 [Nr. XI-564](../../pakeitimai/2009/XI-564.md), 2009-12-15, Žin., 2009, Nr. 154-6945 (2009-12-28)
@@ -3344,7 +3399,9 @@ Straipsnio punkto pakeitimai:
 
 12) reorganizuojamų ir dalyvaujančių reorganizavime bendrovių organų nariams ir reorganizavimo sąlygas vertinantiems ekspertams suteikiamos specialios teisės.
 
-2. Reorganizavimo sąlygos turi būti įvertintos auditoriaus ar audito įmonės, su kuria sutartį sudaro kiekviena reorganizuojama ir dalyvaujanti reorganizavime bendrovė. Jeigu norima sudaryti sutartį su bendru auditoriumi ar audito įmone, tokiam auditoriui ar audito įmonei turi pritarti juridinių asmenų registro tvarkytojas.
+2. Reorganizavimo sąlygos turi būti įvertintos auditoriaus ar audito įmonės, su kuria sutartį sudaro kiekviena reorganizuojama ir dalyvaujanti reorganizavime bendrovė. Jeigu norima sudaryti sutartį su bendru auditoriumi ar audito įmone, tokiam auditoriui ar audito įmonei turi pritarti juridinių asmenų registro duomenų tvarkytojas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 3. Auditorius ar audito įmonė turi parengti reorganizavimo sąlygų vertinimo ataskaitą, kurioje, be kita ko, turi būti:
 
@@ -3362,15 +3419,23 @@ Straipsnio punkto pakeitimai:
 
 7. Pasiūlymus dėl reorganizavimo sąlygų gali teikti stebėtojų taryba, valdyba, bendrovės vadovas ir akcininkai, kuriems nuosavybės teise priklausančių bendrovės akcijų nominali vertė yra ne mažesnė kaip 1/3 įstatinio kapitalo.
 
-8. Reorganizavimo sąlygos juridinių asmenų registro tvarkytojui turi būti pateiktos ne vėliau kaip pirmą viešo paskelbimo apie jų sudarymą bendrovės įstatuose nurodytame šaltinyje dieną. Kartu su reorganizavimo sąlygomis juridinių asmenų registro tvarkytojui turi būti pateikta reorganizavimo sąlygų vertinimo ataskaita, jeigu ji rengiama.
+8. Reorganizavimo sąlygos juridinių asmenų registro duomenų tvarkytojui turi būti pateiktos ne vėliau kaip pirmą viešo paskelbimo apie jų sudarymą bendrovės įstatuose nurodytame šaltinyje dieną. Kartu su reorganizavimo sąlygomis juridinių asmenų registro duomenų tvarkytojui turi būti pateikta reorganizavimo sąlygų vertinimo ataskaita, jeigu ji rengiama.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
-9. Juridinių asmenų registro tvarkytojas paskelbia apie gautas reorganizavimo sąlygas.
+9. Juridinių asmenų registro duomenų tvarkytojas paskelbia apie gautas reorganizavimo sąlygas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
-10. Šio straipsnio 9 dalyje nustatytas reikalavimas netaikomas, jeigu bendrovė ne vėliau kaip pirmą viešo paskelbimo apie reorganizavimo sąlygų sudarymą bendrovės įstatuose nurodytame šaltinyje dieną juridinių asmenų registro tvarkytojui kartu su šio straipsnio 8 dalyje nurodytais dokumentais pateikia bendrovės interneto svetainės, kurioje skelbiamos reorganizavimo sąlygos, nuorodą, suteikiančią prieigą prie šių reorganizavimo sąlygų ir jų paskelbimo bendrovės interneto svetainėje datos. Tokiu atveju juridinių asmenų registro tvarkytojas paskelbia bendrovės pateiktą interneto svetainės nuorodą.
+10. Šio straipsnio 9 dalyje nustatytas reikalavimas netaikomas, jeigu bendrovė ne vėliau kaip pirmą viešo paskelbimo apie reorganizavimo sąlygų sudarymą bendrovės įstatuose nurodytame šaltinyje dieną juridinių asmenų registro duomenų tvarkytojui kartu su šio straipsnio 8 dalyje nurodytais dokumentais pateikia bendrovės interneto svetainės, kurioje skelbiamos reorganizavimo sąlygos, nuorodą, suteikiančią prieigą prie šių reorganizavimo sąlygų ir jų paskelbimo bendrovės interneto svetainėje datos. Tokiu atveju juridinių asmenų registro duomenų tvarkytojas paskelbia bendrovės pateiktą interneto svetainės nuorodą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 11. Šio straipsnio 10 dalyje nurodytu atveju bendrovė visą laikotarpį, prasidedantį ne vėliau kaip pirmą viešo paskelbimo apie reorganizavimo sąlygų sudarymą bendrovės įstatuose nurodytame šaltinyje dieną ir pasibaigiantį ne anksčiau kaip reorganizavimo pabaigos dieną, reorganizavimo sąlygas privalo viešai ir neatlygintinai skelbti savo interneto svetainėje ir nurodyti jų paskelbimo šioje interneto svetainėje datą.
 
-12. Juridinių asmenų registro tvarkytojas informaciją apie gautas reorganizavimo sąlygas ar bendrovės pateiktą interneto svetainės nuorodą skelbia iki reorganizavimo pabaigos. Su šia informacija ar nuoroda kiekvienas asmuo turi teisę susipažinti neatlygintinai.
+12. Juridinių asmenų registro duomenų tvarkytojas informaciją apie gautas reorganizavimo sąlygas ar bendrovės pateiktą interneto svetainės nuorodą skelbia iki reorganizavimo pabaigos. Su šia informacija ar nuoroda kiekvienas asmuo turi teisę susipažinti neatlygintinai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 13. Nuo viešo paskelbimo bendrovės įstatuose nurodytame šaltinyje apie reorganizavimo sąlygų sudarymą dienos bendrovė, kuri po reorganizavimo pasibaigia, įgyja reorganizuojamos bendrovės statusą, o bendrovė, kuri po reorganizavimo tęsia veiklą, − dalyvaujančios reorganizavime bendrovės statusą.
 
@@ -3383,7 +3448,9 @@ Straipsnio pakeitimai:
 
 64 straipsnis. Ataskaita apie numatomą reorganizavimą
 
-1. Kiekvienos reorganizuojamos ir dalyvaujančios reorganizavime akcinės bendrovės valdyba (jeigu valdyba nesudaroma − vadovas) privalo parengti išsamią rašytinę ataskaitą. Ataskaitoje turi būti nurodyti reorganizavimo tikslai, paaiškintos reorganizavimo sąlygos, veiklos tęstinumas ir nurodyti reorganizavimo terminai, teisiniai bei ekonominiai reorganizavimo sąlygų pagrindai, ypač nustatant akcijų keitimo santykį ir akcijų paskirstymo po reorganizavimo veiksiančių bendrovių akcininkams taisykles. Ataskaita turi būti pateikta juridinių asmenų registro tvarkytojui ne vėliau kaip likus 30 dienų iki visuotinio akcininkų susirinkimo, kurio darbotvarkėje numatyta priimti sprendimą dėl bendrovės reorganizavimo. Ataskaitoje turi būti pateikta informacija apie reorganizavimo sąlygų vertinimo ataskaitos parengimą ir duomenys apie juridinių asmenų registro tvarkytoją, kur saugomos reorganizuojamų ir dalyvaujančių reorganizavime akcinių bendrovių dokumentų bylos.
+1. Kiekvienos reorganizuojamos ir dalyvaujančios reorganizavime akcinės bendrovės valdyba (jeigu valdyba nesudaroma − vadovas) privalo parengti išsamią rašytinę ataskaitą. Ataskaitoje turi būti nurodyti reorganizavimo tikslai, paaiškintos reorganizavimo sąlygos, veiklos tęstinumas ir nurodyti reorganizavimo terminai, teisiniai bei ekonominiai reorganizavimo sąlygų pagrindai, ypač nustatant akcijų keitimo santykį ir akcijų paskirstymo po reorganizavimo veiksiančių bendrovių akcininkams taisykles. Ataskaita turi būti pateikta juridinių asmenų registro duomenų tvarkytojui ne vėliau kaip likus 30 dienų iki visuotinio akcininkų susirinkimo, kurio darbotvarkėje numatyta priimti sprendimą dėl bendrovės reorganizavimo. Ataskaitoje turi būti pateikta informacija apie reorganizavimo sąlygų vertinimo ataskaitos parengimą ir duomenys apie juridinių asmenų registro duomenų tvarkytoją, kur saugomos reorganizuojamų ir dalyvaujančių reorganizavime akcinių bendrovių dokumentų bylos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 2. Šio straipsnio 1 dalyje nurodyta ataskaita apie numatomą akcinės bendrovės reorganizavimą nerengiama, jeigu visi kiekvienos reorganizuojamos ir dalyvaujančios reorganizavime akcinės bendrovės akcininkai su tuo sutinka. Akcinės bendrovės akcininkų sutikimas išreiškiamas šio Įstatymo 63 straipsnio 5 dalyje nurodyta forma.
 
@@ -3447,7 +3514,9 @@ Papildyta straipsniu:
 
 3. Bendrovė gali neteikti prievolių įvykdymo papildomo užtikrinimo, jei jos įsipareigojimų kreditoriui įvykdymas yra pakankamai užtikrintas įkeitimu, hipoteka, laidavimu ar garantija. Ginčus dėl prievolių įvykdymo papildomo užtikrinimo sprendžia teismas.
 
-4. Juridinių asmenų registro tvarkytojui negali būti teikiami dokumentai dėl bendrovių, kurios veiks po reorganizavimo, ar jų įstatų įregistravimo bei dokumentai dėl bendrovių, kurios po reorganizavimo pasibaigs, išregistravimo, jeigu nėra papildomai užtikrintas prievolių įvykdymas to reikalaujančiam kreditoriui, kaip nustatyta šio straipsnio 1 ir 2 dalyse, taip pat iki teismo sprendimo įsiteisėjimo, jeigu teisme nagrinėjamas ginčas dėl prievolių įvykdymo papildomo užtikrinimo.
+4. Juridinių asmenų registro duomenų tvarkytojui negali būti teikiami dokumentai dėl bendrovių, kurios veiks po reorganizavimo, ar jų įstatų įregistravimo bei dokumentai dėl bendrovių, kurios po reorganizavimo pasibaigs, išregistravimo, jeigu nėra papildomai užtikrintas prievolių įvykdymas to reikalaujančiam kreditoriui, kaip nustatyta šio straipsnio 1 ir 2 dalyse, taip pat iki teismo sprendimo įsiteisėjimo, jeigu teisme nagrinėjamas ginčas dėl prievolių įvykdymo papildomo užtikrinimo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 5. Reorganizuojamos ar dalyvaujančios reorganizavime bendrovės obligacijų savininkai turi šio straipsnio 1 ir 2 dalyse nurodytas kreditorių teises, o bendrovė obligacijų savininkų atžvilgiu turi šio straipsnio 1, 3 ir 4 dalyse nurodytas teises ir pareigas.
 
@@ -3473,7 +3542,9 @@ Straipsnio pakeitimai:
 
 68 straipsnis. Reorganizuojamų bendrovių turto, teisių ir pareigų perėjimas
 
-1. Reorganizuotų bendrovių visas turtas, teisės ir pareigos pereina po reorganizavimo veiksiančioms bendrovėms nuo naujai sukurtų bendrovių įregistravimo ar po reorganizavimo tęsiančių veiklą bendrovių pakeistų įstatų įregistravimo juridinių asmenų registre, jeigu reorganizavimo sąlygose nenustatyta kitaip. Turtas, teisės ir prievolės bendrovėms priskiriamos pagal reorganizavimo sąlygas.
+1. Reorganizuotų bendrovių visas turtas, teisės ir pareigos pereina po reorganizavimo veiksiančioms bendrovėms nuo naujai sukurtų bendrovių įregistravimo ar po reorganizavimo tęsiančių veiklą bendrovių pakeistų įstatų įrašymo į juridinių asmenų registro informacinę sistemą, jeigu reorganizavimo sąlygose nenustatyta kitaip. Turtas, teisės ir prievolės bendrovėms priskiriamos pagal reorganizavimo sąlygas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 2. Jei skaidomos bendrovės koks nors turtas pagal reorganizavimo sąlygas nėra priskirtas kuriai nors iš bendrovių, veiksiančių po reorganizavimo, šį turtą ar lėšas, gautas jį pardavus, perima visos po reorganizavimo veiksiančios bendrovės proporcingai nuosavo kapitalo, priskirto kiekvienai iš tų bendrovių pagal reorganizavimo sąlygas, daliai.
 
@@ -3489,13 +3560,19 @@ Straipsnio pakeitimai:
 
 1. Reorganizavimas laikomas baigtu, kai įregistruojamos visos po reorganizavimo sukurtos naujos bendrovės ar įregistruojami visų tęsiančių veiklą bendrovių pakeisti įstatai.
 
-2. Iki bendrovės, kuri po reorganizavimo tęs veiklą, dokumentų pateikimo juridinių asmenų registro tvarkytojui sušaukiamas šios bendrovės visuotinis akcininkų susirinkimas tais atvejais, kai tai numatyta šiame Įstatyme ar reorganizavimo sąlygose. Šiame visuotiniame akcininkų susirinkime turi teisę dalyvauti ir balsuoti tiek po reorganizavimo tęsiančios veiklą bendrovės akcininkai, tiek po reorganizavimo pasibaigiančių bendrovių akcininkai, kuriems pagal reorganizavimo sąlygas priskirtos po reorganizavimo tęsiančios veiklą bendrovės akcijos.
+2. Iki bendrovės, kuri po reorganizavimo tęs veiklą, dokumentų pateikimo juridinių asmenų registro duomenų tvarkytojui sušaukiamas šios bendrovės visuotinis akcininkų susirinkimas tais atvejais, kai tai numatyta šiame Įstatyme ar reorganizavimo sąlygose. Šiame visuotiniame akcininkų susirinkime turi teisę dalyvauti ir balsuoti tiek po reorganizavimo tęsiančios veiklą bendrovės akcininkai, tiek po reorganizavimo pasibaigiančių bendrovių akcininkai, kuriems pagal reorganizavimo sąlygas priskirtos po reorganizavimo tęsiančios veiklą bendrovės akcijos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
-3. Po reorganizavimo sukuriama nauja bendrovė įregistruojama po to, kai įvyko šios bendrovės visuotinis akcininkų susirinkimas, išrinkęs pagal įstatus visuotinio akcininkų susirinkimo renkamus bendrovės organus, kai yra išrinkti valdyba (jeigu įstatuose nustatyta, kad valdyba sudaroma), bendrovės vadovas ir juridinių asmenų registro tvarkytojui pateikti įstatymuose nurodyti dokumentai.
+3. Po reorganizavimo sukuriama nauja bendrovė įregistruojama po to, kai įvyko šios bendrovės visuotinis akcininkų susirinkimas, išrinkęs pagal įstatus visuotinio akcininkų susirinkimo renkamus bendrovės organus, kai yra išrinkti valdyba (jeigu įstatuose nustatyta, kad valdyba sudaroma), bendrovės vadovas ir juridinių asmenų registro duomenų tvarkytojui pateikti įstatymuose nurodyti dokumentai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 4. Šio straipsnio 2 ir 3 dalyse nurodyti visuotiniai akcininkų susirinkimai gali spręsti visus visuotinio akcininkų susirinkimo kompetencijai priskirtus klausimus.
 
-5. Reorganizuota bendrovė pasibaigia nuo jos išregistravimo iš juridinių asmenų registro.
+5. Reorganizuota bendrovė pasibaigia nuo jos išregistravimo iš juridinių asmenų registro informacinės sistemos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 6. Reorganizuotos ir dalyvavusios reorganizavime bendrovės valdymo organų nariai, rengę ir įgyvendinę reorganizavimo sąlygas, bei pagal bendrovės sutartį su auditoriumi ar audito įmone reorganizavimo sąlygas vertinę ekspertai įstatymų nustatyta tvarka turi atlyginti dėl jų kaltės padarytą žalą tų bendrovių akcininkams.
 
@@ -3513,9 +3590,13 @@ Straipsnio pakeitimai:
 
 2) kiekvienam po reorganizavimo tęsiančios veiklą bendrovės akcininkui šio Įstatymo 65 straipsnio 2 dalyje nustatyta tvarka sudaroma galimybė susipažinti su šio Įstatymo 65 straipsnio 2 dalies 1, 2 ir 3 punktuose nurodytais dokumentais. Tokiu atveju taip pat taikomos šio Įstatymo 65 straipsnio 3 ir 4 dalys;
 
-3) vienas ar keli po reorganizavimo tęsiančios veiklą bendrovės akcininkai, kuriems priklausančios akcijos suteikia ne mažiau kaip 1/20 visų balsų, per 30 dienų nuo dienos, kai juridinių asmenų registro tvarkytojas paskelbia apie gautas reorganizavimo sąlygas ar bendrovės interneto svetainės, kurioje skelbiamos reorganizavimo sąlygos, nuorodą, suteikiančią prieigą prie šių reorganizavimo sąlygų ir jų paskelbimo bendrovės interneto svetainėje datos, kaip nustatyta šio Įstatymo 63 straipsnio 9 ar 10 dalyje, turi teisę pareikalauti, kad būtų sušauktas po reorganizavimo tęsiančios veiklą bendrovės visuotinis akcininkų susirinkimas, tačiau akcininkai šia teise nepasinaudoja.
+3) vienas ar keli po reorganizavimo tęsiančios veiklą bendrovės akcininkai, kuriems priklausančios akcijos suteikia ne mažiau kaip 1/20 visų balsų, per 30 dienų nuo dienos, kai juridinių asmenų registro duomenų tvarkytojas paskelbia apie gautas reorganizavimo sąlygas ar bendrovės interneto svetainės, kurioje skelbiamos reorganizavimo sąlygos, nuorodą, suteikiančią prieigą prie šių reorganizavimo sąlygų ir jų paskelbimo bendrovės interneto svetainėje datos, kaip nustatyta šio Įstatymo 63 straipsnio 9 ar 10 dalyje, turi teisę pareikalauti, kad būtų sušauktas po reorganizavimo tęsiančios veiklą bendrovės visuotinis akcininkų susirinkimas, tačiau akcininkai šia teise nepasinaudoja.
+Straipsnio punkto pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
-3. Jeigu šio straipsnio 2 dalyje nustatytu atveju visuotinis akcininkų susirinkimas nešaukiamas, sprendimą dėl reorganizavimo prijungimo būdu pasibaigus šio straipsnio 2 dalies 3 punkte nurodytam terminui priima po reorganizavimo tęsiančios veiklą bendrovės valdyba, jeigu valdyba nesudaroma – bendrovės vadovas. Sprendimu dėl reorganizavimo patvirtinamos reorganizavimo sąlygos ir pakeisti po reorganizavimo tęsiančios veiklą bendrovės įstatai. Dokumentas, patvirtinantis sprendimą reorganizuoti bendrovę, ne vėliau kaip per 5 dienas turi būti pateiktas juridinių asmenų registro tvarkytojui.
+3. Jeigu šio straipsnio 2 dalyje nustatytu atveju visuotinis akcininkų susirinkimas nešaukiamas, sprendimą dėl reorganizavimo prijungimo būdu pasibaigus šio straipsnio 2 dalies 3 punkte nurodytam terminui priima po reorganizavimo tęsiančios veiklą bendrovės valdyba, jeigu valdyba nesudaroma – bendrovės vadovas. Sprendimu dėl reorganizavimo patvirtinamos reorganizavimo sąlygos ir pakeisti po reorganizavimo tęsiančios veiklą bendrovės įstatai. Dokumentas, patvirtinantis sprendimą reorganizuoti bendrovę, ne vėliau kaip per 5 dienas turi būti pateiktas juridinių asmenų registro duomenų tvarkytojui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 Straipsnio pakeitimai:
 [Nr. X-1805](../../pakeitimai/2008/X-1805.md), 2008-11-11, Žin., 2008, Nr. 135-5241 (2008-11-25)
@@ -3529,7 +3610,9 @@ Straipsnio pakeitimai:
 
 2) kiekvienam po reorganizavimo tęsiančios veiklą bendrovės akcininkui šio Įstatymo 65 straipsnio 2 dalyje nustatyta tvarka sudaroma galimybė susipažinti su joje nurodytais dokumentais. Tokiu atveju taip pat taikomos šio Įstatymo 65 straipsnio 3, 4, 5 ir 6 dalys;
 
-3) vienas ar keli po reorganizavimo tęsiančios veiklą bendrovės akcininkai, kuriems priklausančios akcijos suteikia ne mažiau kaip 1/20 visų balsų, per 30 dienų nuo dienos, kai juridinių asmenų registro tvarkytojas paskelbia apie gautas reorganizavimo sąlygas ar bendrovės interneto svetainės, kurioje skelbiamos reorganizavimo sąlygos, nuorodą, suteikiančią prieigą prie šių reorganizavimo sąlygų ir jų paskelbimo bendrovės interneto svetainėje datos, kaip nustatyta šio Įstatymo 63 straipsnio 9 ar 10 dalyje, turi teisę pareikalauti, kad būtų sušauktas po reorganizavimo tęsiančios veiklą bendrovės visuotinis akcininkų susirinkimas, tačiau akcininkai šia teise nepasinaudoja.
+3) vienas ar keli po reorganizavimo tęsiančios veiklą bendrovės akcininkai, kuriems priklausančios akcijos suteikia ne mažiau kaip 1/20 visų balsų, per 30 dienų nuo dienos, kai juridinių asmenų registro duomenų tvarkytojas paskelbia apie gautas reorganizavimo sąlygas ar bendrovės interneto svetainės, kurioje skelbiamos reorganizavimo sąlygos, nuorodą, suteikiančią prieigą prie šių reorganizavimo sąlygų ir jų paskelbimo bendrovės interneto svetainėje datos, kaip nustatyta šio Įstatymo 63 straipsnio 9 ar 10 dalyje, turi teisę pareikalauti, kad būtų sušauktas po reorganizavimo tęsiančios veiklą bendrovės visuotinis akcininkų susirinkimas, tačiau akcininkai šia teise nepasinaudoja.
+Straipsnio punkto pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 2. Prijungimui, kai po reorganizavimo tęsianti veiklą bendrovė yra ne mažiau kaip 90 procentų prijungiamos bendrovės akcijų savininkė, netaikomos šio Įstatymo 63 straipsnio 2, 3, 4 ir 5 dalys, 64 straipsnis ir 65 straipsnio 2, 3, 4, 5 ir 6 dalys, jeigu kitų prijungiamos bendrovės akcininkų reikalavimu bendrovė iki reorganizavimo pabaigos išperka jų akcijas. Akcijų išpirkimui taikomos šio Įstatymo 67 straipsnio 4 dalies nuostatos.
 
@@ -3592,7 +3675,9 @@ Straipsnio dalies pakeitimai:
 
 9. Šio straipsnio 8 dalyje nurodytam oficialiam siūlymui taikomos Vertybinių popierių įstatymo nuostatos, reglamentuojančios privalomus oficialius siūlymus, jeigu ši dalis nenustato kitaip. Oficialų siūlymą teikia akcininkai, kurie balsavo už sprendimą pertvarkyti akcinę bendrovę. Šią prievolę už kitus akcininkus turi teisę įvykdyti vienas ar keletas akcininkų. Oficialaus siūlymo metu parduoti akcijas turi teisę akcininkai, sprendimo pertvarkyti akcinę bendrovę priėmimo metu balsavę prieš ar nebalsavę.
 
-10. Dokumentas, patvirtinantis sprendimą pertvarkyti bendrovę, turi būti pateiktas juridinių asmenų registro tvarkytojui ne vėliau kaip pirmą viešo paskelbimo dieną.
+10. Dokumentas, patvirtinantis sprendimą pertvarkyti bendrovę, turi būti pateiktas juridinių asmenų registro duomenų tvarkytojui ne vėliau kaip pirmą viešo paskelbimo dieną.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 11. Nuo sprendimo pertvarkyti bendrovę dienos ji įgyja pertvarkomos bendrovės teisinį statusą.
 
@@ -3604,7 +3689,9 @@ Straipsnio dalies pakeitimai:
 
 2) už turtą, išskyrus perleidžiamuosius vertybinius popierius ar pinigų rinkos priemones, kurio vertė nustatyta pagal atskirų turto vienetų vertes iš praėjusių finansinių metų audituotų metinių finansinių ataskaitų rinkinių, laikantis šio Įstatymo 45¹ straipsnio procedūrų, nustatytų to straipsnio 1 dalies 2 punkte nurodytam turtui.
 
-14. Pertvarkant kitos teisinės formos juridinį asmenį į bendrovę, turto vertinimo ataskaita arba šio Įstatymo 45¹ straipsnio 5 dalyje nurodyta pažyma ne vėliau kaip prieš 10 dienų iki sprendimo dėl pertvarkymo priėmimo dienos turi būti pateikta juridinių asmenų registro tvarkytojui.
+14. Pertvarkant kitos teisinės formos juridinį asmenį į bendrovę, turto vertinimo ataskaita arba šio Įstatymo 451 straipsnio 5 dalyje nurodyta pažyma ne vėliau kaip prieš 10 dienų iki sprendimo dėl pertvarkymo priėmimo dienos turi būti pateikta juridinių asmenų registro duomenų tvarkytojui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 15. Pertvarkant kitos teisinės formos juridinį asmenį į bendrovę, jos įstatinis kapitalas turi būti ne mažesnis už šio Įstatymo 2 straipsnyje nustatytą minimalų kapitalą. Jeigu pertvarkant kitos teisinės formos juridinį asmenį į bendrovę neužtenka šio juridinio asmens turto šio Įstatymo 2 straipsnyje nustatytam minimaliam įstatiniam kapitalui sudaryti arba įsipareigojimai viršija turto vertę, pertvarkomo juridinio asmens dalyviai turi teisę mokėti papildomus įnašus.
 
@@ -3630,9 +3717,13 @@ Straipsnio dalies pakeitimai:
 
 24. Į mažąją bendriją gali būti pertvarkoma bendrovė, kurios visų akcijų savininkai yra fiziniai asmenys ir jų yra ne daugiau kaip 10.
 
-25. Naujos teisinės formos juridinio asmens steigimo dokumentai įregistruojami juridinių asmenų registre ir pakeičiami juridinių asmenų registro duomenys po to, kai yra išrinkti (sudaryti) naujos teisinės formos juridinio asmens valdymo organai, suteiktas papildomas prievolių įvykdymo užtikrinimas to pareikalavusiems kreditoriams ir atsirado įstatymuose numatytos aplinkybės, taip pat pateikti įstatymuose nustatyti dokumentai. Pakeisti steigimo dokumentai netenka galios, jeigu jie nebuvo pateikti juridinių asmenų registro tvarkytojui per 6 mėnesius nuo sprendimo pertvarkyti bendrovę priėmimo.
+25. Naujos teisinės formos juridinio asmens steigimo dokumentai įrašomi į juridinių asmenų registro informacinę sistemą ir juridinių asmenų registro informacinės sistemos duomenys pakeičiami po to, kai yra išrinkti (sudaryti) naujos teisinės formos juridinio asmens valdymo organai, suteiktas papildomas prievolių įvykdymo užtikrinimas to pareikalavusiems kreditoriams ir atsirado įstatymuose numatytos aplinkybės, taip pat pateikti įstatymuose nustatyti dokumentai. Pakeisti steigimo dokumentai netenka galios, jeigu jie nebuvo pateikti juridinių asmenų registro duomenų tvarkytojui per 6 mėnesius nuo sprendimo pertvarkyti bendrovę priėmimo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
-26. Pertvarkymas laikomas baigtu nuo naujos teisinės formos juridinio asmens pakeistų steigimo dokumentų įregistravimo juridinių asmenų registre dienos.
+26. Pertvarkymas laikomas baigtu nuo naujos teisinės formos juridinio asmens pakeistų steigimo dokumentų įrašymo į juridinių asmenų registro informacinę sistemą dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 Straipsnio pakeitimai:
 [Nr. X-271](../../pakeitimai/2005/X-271.md), 2005-06-23, Žin., 2005, Nr. 84-3109 (2005-07-12)
@@ -3645,7 +3736,9 @@ Straipsnio pakeitimai:
 
 1. Bendrovė gali būti likviduojama Civilinio kodekso nustatytais juridinių asmenų likvidavimo pagrindais.
 
-2. Sprendimą likviduoti bendrovę priima visuotinis akcininkų susirinkimas, juridinių asmenų registro tvarkytojas arba teismas Civilinio kodekso nustatytais atvejais. Kai sprendimą likviduoti bendrovę priima juridinių asmenų registro tvarkytojas, bendrovė likviduojama taikant Civilinio kodekso nuostatas, reglamentuojančias juridinio asmens likvidavimą juridinių asmenų registro tvarkytojo iniciatyva.
+2. Sprendimą likviduoti bendrovę priima visuotinis akcininkų susirinkimas, juridinių asmenų registro duomenų tvarkytojas arba teismas Civilinio kodekso nustatytais atvejais. Kai sprendimą likviduoti bendrovę priima juridinių asmenų registro duomenų tvarkytojas, bendrovė likviduojama taikant Civilinio kodekso nuostatas, reglamentuojančias juridinio asmens likvidavimą juridinių asmenų registro duomenų tvarkytojo iniciatyva.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 3. Visuotinis akcininkų susirinkimas negali priimti sprendimo likviduoti nemokią bendrovę.
 
@@ -3661,11 +3754,15 @@ Straipsnio dalies pakeitimai:
 
 8. Visuotinis akcininkų susirinkimas gali nustatyti kitą (ne sprendimo priėmimo dienos) datą, nuo kurios įsigalioja sprendimas dėl bendrovės likvidavimo, tačiau ši data negali būti ankstesnė kaip sprendimo likviduoti bendrovę priėmimo diena.
 
-9. Jei likvidavimo pagrindas yra laikotarpio, kuriam buvo įsteigta bendrovė, pabaiga, likus ne mažiau kaip 3 mėnesiams iki šio laikotarpio pabaigos, visuotinis akcininkų susirinkimas turi priimti sprendimą dėl bendrovės likvidavimo ir išrinkti likvidatorių arba priimti sprendimą pratęsti veiklos laikotarpį ir pakeisti bendrovės įstatus. Šiuo atveju priėmus sprendimą likviduoti bendrovę, bendrovė likviduojamos bendrovės statusą įgyja kitą dieną po įstatuose nustatyto veiklos laikotarpio pabaigos. Jei visuotinis akcininkų susirinkimas per nustatytą terminą likvidatoriaus neišrenka, akcininkai, kuriems priklausančios akcijos suteikia ne mažiau kaip 1/10 visų balsų, taip pat juridinių asmenų registro tvarkytojas turi teisę kreiptis į teismą, kad šis paskirtų likvidatorių.
+9. Jei likvidavimo pagrindas yra laikotarpio, kuriam buvo įsteigta bendrovė, pabaiga, likus ne mažiau kaip 3 mėnesiams iki šio laikotarpio pabaigos, visuotinis akcininkų susirinkimas turi priimti sprendimą dėl bendrovės likvidavimo ir išrinkti likvidatorių arba priimti sprendimą pratęsti veiklos laikotarpį ir pakeisti bendrovės įstatus. Šiuo atveju priėmus sprendimą likviduoti bendrovę, bendrovė likviduojamos bendrovės statusą įgyja kitą dieną po įstatuose nustatyto veiklos laikotarpio pabaigos. Jei visuotinis akcininkų susirinkimas per nustatytą terminą likvidatoriaus neišrenka, akcininkai, kuriems priklausančios akcijos suteikia ne mažiau kaip 1/10 visų balsų, taip pat juridinių asmenų registro duomenų tvarkytojas turi teisę kreiptis į teismą, kad šis paskirtų likvidatorių.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 10. Apie bendrovės likvidavimą likvidatorius turi viešai paskelbti įstatuose nurodytame šaltinyje tris kartus ne mažesniais kaip 30 dienų intervalais arba viešai paskelbti įstatuose nurodytame šaltinyje vieną kartą ir pranešti visiems bendrovės kreditoriams raštu. Skelbime ar pranešime turi būti nurodyti visi Civilinio kodekso 2.44 straipsnyje nurodyti duomenys apie bendrovę.
 
-11. Likvidatorius ne vėliau kaip pirmą viešo paskelbimo apie bendrovės likvidavimą dieną turi pateikti juridinių asmenų registro tvarkytojui dokumentus, patvirtinančius sprendimą likviduoti bendrovę, ir duomenis apie save.
+11. Likvidatorius ne vėliau kaip pirmą viešo paskelbimo apie bendrovės likvidavimą dieną turi pateikti juridinių asmenų registro duomenų tvarkytojui dokumentus, patvirtinančius sprendimą likviduoti bendrovę, ir duomenis apie save.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 12. Likviduojant bendrovę, akcijas pasirašę, bet jų neapmokėję asmenys turi jas apmokėti akcijų pasirašymo sutartyje nustatyta tvarka. Akcijas pasirašę asmenys gali būti atleisti nuo neįmokėtų įnašų tokios dalies, kurią jie atgautų skirstant likviduojamos bendrovės turtą, tik tuo atveju, kai bendrovės likvidavimo pagrindas yra bendrovės steigimo pripažinimas negaliojančiu vadovaujantis Civilinio kodekso 2.114 straipsniu ir bendrovė gali patenkinti prisiimtus įsipareigojimus kreditoriams.
 
@@ -3677,7 +3774,9 @@ Straipsnio dalies pakeitimai:
 
 16. Sprendimą atšaukti bendrovės likvidavimą gali priimti sprendimą likviduoti bendrovę priėmęs visuotinis akcininkų susirinkimas ar teismas. Sprendimas likviduoti bendrovę negali būti atšauktas, jei bent vienas akcininkas gavo dalį likviduojamos bendrovės turto.
 
-17. Dokumentai, patvirtinantys sprendimą likviduoti bendrovę, taip pat atšaukti likvidavimą, turi būti pateikti juridinių asmenų registro tvarkytojui.
+17. Dokumentai, patvirtinantys sprendimą likviduoti bendrovę, taip pat atšaukti likvidavimą, turi būti pateikti juridinių asmenų registro duomenų tvarkytojui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 Straipsnio pakeitimai:
 [Nr. XI-564](../../pakeitimai/2009/XI-564.md), 2009-12-15, Žin., 2009, Nr. 154-6945 (2009-12-28)
@@ -3699,7 +3798,9 @@ Straipsnio pakeitimai:
 
 5) parengti bendrovės likvidavimo aktą. Bendrovės likvidavimo akte aprašoma likvidavimo eiga ir patvirtinama, kad atlikti visi su likvidavimu susiję veiksmai;
 
-6) pateikti juridinių asmenų registro tvarkytojui bendrovės likvidavimo pabaigos finansinę ataskaitą arba finansines ataskaitas, kaip nurodyta šios dalies 1 punkte, bendrovės likvidavimo aktą ir kitus dokumentus, reikalingus likviduotai bendrovei išregistruoti;
+6) pateikti juridinių asmenų registro duomenų tvarkytojui bendrovės likvidavimo pabaigos finansinę ataskaitą arba finansines ataskaitas, kaip nurodyta šios dalies 1 punkte, bendrovės likvidavimo aktą ir kitus dokumentus, reikalingus likviduotai bendrovei išregistruoti;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 7) inicijuoti bendrovės interneto svetainės adreso panaikinimą, jeigu bendrovė jį turi.
 
@@ -3733,9 +3834,9 @@ UŽSIENIO BENDROVIŲ FILIALAI
 
 3) kitose šio straipsnio 1 ir 2 punktuose nenurodytose valstybėse įsteigtų juridinių asmenų, kurių teisinės formos yra panašios į bendrovių teisines formas, filialai.
 
-2. Užsienio bendrovės filialas laikomas įsteigtu nuo jo įregistravimo juridinių asmenų registre.
+2. Užsienio bendrovės filialas laikomas įsteigtu nuo jo įregistravimo juridinių asmenų registro informacinėje sistemoje.
 
-3. Juridinių asmenų registrui pateikiami tik šio Įstatymo 76 straipsnyje nurodyti dokumentai ir 77 straipsnyje nurodyti duomenys. Už dokumentų ir duomenų pateikimą juridinių asmenų registrui atsako užsienio bendrovės filialo vadovas.
+3. Juridinių asmenų registro informacinei sistemai pateikiami tik šio Įstatymo 76 straipsnyje nurodyti dokumentai ir 77 straipsnyje nurodyti duomenys. Už dokumentų ir duomenų pateikimą juridinių asmenų registro informacinei sistemai atsako užsienio bendrovės filialo vadovas.
 
 4. Užsienio bendrovių filialų dokumentuose, kuriuos jie naudoja turėdami santykių su kitais asmenimis, turi būti Civilinio kodekso 2.44 straipsnyje nurodyta informacija apie filialą įsteigusią užsienio bendrovę bei nurodytas registras, kuriame kaupiami ir saugomi duomenys apie užsienio bendrovės filialą, ir užsienio bendrovės filialo kodas. Registras, kuriame įregistruota užsienio bendrovė, nenurodomas, jei užsienio bendrovei taikoma teisė nereikalauja įregistravimo.
 
@@ -3743,61 +3844,47 @@ UŽSIENIO BENDROVIŲ FILIALAI
 
 6. Užsienio bendrovės filialas savo veikloje vadovaujasi Civiliniu kodeksu, šiuo ir kitais Lietuvos Respublikos įstatymais bei kitais teisės aktais.
 
-7. Apie užsienio bendrovės filialo veiklos nutraukimą filialo vadovas turi viešai paskelbti Vyriausybės nustatyta tvarka juridinių asmenų registro tvarkytojo leidžiamame elektroniniame leidinyje viešiems pranešimams skelbti tris kartus ne mažesniais kaip 30 dienų intervalais arba viešai paskelbti šiame leidinyje vieną kartą ir pranešti visiems kreditoriams raštu. Skelbime ar pranešime turi būti šio straipsnio 4 dalyje nurodyti duomenys ir terminas kreditorių reikalavimams pareikšti, kuris negali būti trumpesnis kaip 2 mėnesiai nuo viešo paskelbimo dienos.
+7. Apie užsienio bendrovės filialo veiklos nutraukimą filialo vadovas turi viešai paskelbti Vyriausybės nustatyta tvarka juridinių asmenų registro duomenų tvarkytojo leidžiamame elektroniniame leidinyje viešiems pranešimams skelbti tris kartus ne mažesniais kaip 30 dienų intervalais arba viešai paskelbti šiame leidinyje vieną kartą ir pranešti visiems kreditoriams raštu. Skelbime ar pranešime turi būti šio straipsnio 4 dalyje nurodyti duomenys ir terminas kreditorių reikalavimams pareikšti, kuris negali būti trumpesnis kaip 2 mėnesiai nuo viešo paskelbimo dienos.
 
 8. Viešai paskelbus apie užsienio bendrovės filialo veiklos nutraukimą, užsienio bendrovės filialo kreditoriai turi teisę reikalauti įvykdyti prievolę ar kad užsienio bendrovė, kuriai priklauso filialas, suteiktų papildomą prievolių įvykdymo užtikrinimą. Ginčus dėl prievolių įvykdymo ar papildomo užtikrinimo sprendžia teismas.
 
-9. Juridinių asmenų registro tvarkytojui negali būti teikiami dokumentai dėl užsienio bendrovės filialo išregistravimo, jeigu nėra įvykdytos prievolės ar papildomai užtikrintas prievolių įvykdymas to pareikalavusiems kreditoriams, taip pat iki teismo sprendimo įsiteisėjimo, jeigu teisme nagrinėjamas ginčas dėl prievolių įvykdymo ar papildomo užtikrinimo.
+9. Juridinių asmenų registro duomenų tvarkytojui negali būti teikiami dokumentai dėl užsienio bendrovės filialo išregistravimo, jeigu nėra įvykdytos prievolės ar papildomai užtikrintas prievolių įvykdymas to pareikalavusiems kreditoriams, taip pat iki teismo sprendimo įsiteisėjimo, jeigu teisme nagrinėjamas ginčas dėl prievolių įvykdymo ar papildomo užtikrinimo.
 
 10. Veiklą nutraukusio užsienio bendrovės filialo dokumentai iki filialo išregistravimo perduodami saugoti įmonėms Dokumentų ir archyvų įstatymo nustatyta tvarka.
-Papildymas 11 dalimi įsigalioja dieną, kurią pradeda veikti Europos Sąjungos valstybių narių centrinių, komercinių ir bendrovių registrų sąveikos sistema:
 
-11. Juridinių asmenų registro tvarkytojas, per Europos Sąjungos valstybių narių ir Europos ekonominei erdvei priklausančių valstybių centrinių, komercinių ir bendrovių registrų sąveikos sistemą gavęs informaciją apie likvidavimo procedūrų kitoje Europos Sąjungos valstybėje narėje ar Europos ekonominei erdvei priklausančioje valstybėje įsteigtai ribotos atsakomybės bendrovei pradėjimą, pertvarkymo, reorganizavimo ar buveinės perkėlimo į kitą Europos Sąjungos valstybę narę ar Europos ekonominei erdvei priklausančią valstybę procedūrų kitoje Europos Sąjungos valstybėje narėje ar Europos ekonominei erdvei priklausančioje valstybėje įsteigtai ribotos atsakomybės bendrovei pradėjimą ar jų pabaigą, nedelsdamas, bet ne vėliau kaip kitą darbo dieną nuo šios informacijos gavimo dienos, apie tai informuoja tos bendrovės filialą. Nuo tos dienos, kai juridinių asmenų registro tvarkytojas gauna informaciją apie šioje dalyje nurodytų procedūrų pradžią, bendrovės filialas įgyja atitinkamai likviduojamos užsienio bendrovės filialo, pertvarkomos užsienio bendrovės filialo, reorganizuojamos užsienio bendrovės filialo, perkeliančios buveinę į kitą Europos Sąjungos valstybę narę ar Europos ekonominei erdvei priklausančią valstybę užsienio bendrovės filialo statusą ir jo netenka tą dieną, kai juridinių asmenų registro tvarkytojas gauna informaciją apie šių procedūrų pabaigą. Šiais atvejais mutatis mutandis taikomos šio straipsnio 7, 9, 10 dalys.
-Papildymas 12 dalimi įsigalioja dieną, kurią pradeda veikti Europos Sąjungos valstybių narių centrinių, komercinių ir bendrovių registrų sąveikos sistema:
+11. Juridinių asmenų registro duomenų tvarkytojas, per Europos Sąjungos valstybių narių ir Europos ekonominei erdvei priklausančių valstybių centrinių, komercinių ir bendrovių registrų sąveikos sistemą gavęs informaciją apie likvidavimo procedūrų kitoje Europos Sąjungos valstybėje narėje ar Europos ekonominei erdvei priklausančioje valstybėje įsteigtai ribotos atsakomybės bendrovei pradėjimą, pertvarkymo, reorganizavimo ar buveinės perkėlimo į kitą Europos Sąjungos valstybę narę ar Europos ekonominei erdvei priklausančią valstybę procedūrų kitoje Europos Sąjungos valstybėje narėje ar Europos ekonominei erdvei priklausančioje valstybėje įsteigtai ribotos atsakomybės bendrovei pradėjimą ar jų pabaigą, nedelsdamas, bet ne vėliau kaip kitą darbo dieną nuo šios informacijos gavimo dienos apie tai informuoja tos bendrovės filialą. Nuo tos dienos, kai juridinių asmenų registro duomenų tvarkytojas gauna informaciją apie šioje dalyje nurodytų procedūrų pradžią, bendrovės filialas įgyja atitinkamai likviduojamos užsienio bendrovės filialo, pertvarkomos užsienio bendrovės filialo, reorganizuojamos užsienio bendrovės filialo, perkeliančios buveinę į kitą Europos Sąjungos valstybę narę ar Europos ekonominei erdvei priklausančią valstybę užsienio bendrovės filialo statusą ir jo netenka tą dieną, kai juridinių asmenų registro duomenų tvarkytojas gauna informaciją apie šių procedūrų pabaigą. Šiais atvejais mutatis mutandis taikomos šio straipsnio 7, 9, 10 dalys.
 
-12. Juridinių asmenų registro tvarkytojas, per Europos Sąjungos valstybių narių ir Europos ekonominei erdvei priklausančių valstybių centrinių, komercinių ir bendrovių registrų sąveikos sistemą gavęs informaciją apie nemokumo procedūrų (bankroto, restruktūrizavimo ar kitų analogiškų nemokiai bendrovei taikomų procedūrų) kitoje Europos Sąjungos valstybėje narėje ar Europos ekonominei erdvei priklausančioje valstybėje įsteigtai ribotos atsakomybės bendrovei pradėjimą ar jų pabaigą, nedelsdamas, bet ne vėliau kaip kitą darbo dieną nuo šios informacijos gavimo dienos, apie tai informuoja tos bendrovės filialą. Nuo tos dienos, kai juridinių asmenų registro tvarkytojas gauna informaciją apie šioje dalyje nurodytų procedūrų pradžią, bendrovės filialas įgyja nemokios užsienio bendrovės filialo statusą ir jo netenka tą dieną, kai juridinių asmenų registro tvarkytojas gauna informaciją apie šių procedūrų pabaigą. Užsienio bendrovės filialo vadovas turi apie tai nedelsdamas viešai paskelbti Vyriausybės nustatyta tvarka juridinių asmenų registro tvarkytojo leidžiamame elektroniniame leidinyje viešiems pranešimams skelbti ir ne vėliau kaip pirmą viešo paskelbimo dieną pranešti visiems kreditoriams raštu.
-Papildymas 13 dalimi įsigalioja dieną, kurią pradeda veikti Europos Sąjungos valstybių narių centrinių, komercinių ir bendrovių registrų sąveikos sistema:
+12. Juridinių asmenų registro duomenų tvarkytojas, per Europos Sąjungos valstybių narių ir Europos ekonominei erdvei priklausančių valstybių centrinių, komercinių ir bendrovių registrų sąveikos sistemą gavęs informaciją apie nemokumo procedūrų (bankroto, restruktūrizavimo ar kitų analogiškų nemokiai bendrovei taikomų procedūrų) kitoje Europos Sąjungos valstybėje narėje ar Europos ekonominei erdvei priklausančioje valstybėje įsteigtai ribotos atsakomybės bendrovei pradėjimą ar jų pabaigą, nedelsdamas, bet ne vėliau kaip kitą darbo dieną nuo šios informacijos gavimo dienos apie tai informuoja tos bendrovės filialą. Nuo tos dienos, kai juridinių asmenų registro duomenų tvarkytojas gauna informaciją apie šioje dalyje nurodytų procedūrų pradžią, bendrovės filialas įgyja nemokios užsienio bendrovės filialo statusą ir jo netenka tą dieną, kai juridinių asmenų registro duomenų tvarkytojas gauna informaciją apie šių procedūrų pabaigą. Užsienio bendrovės filialo vadovas turi apie tai nedelsdamas viešai paskelbti Vyriausybės nustatyta tvarka juridinių asmenų registro duomenų tvarkytojo leidžiamame elektroniniame leidinyje viešiems pranešimams skelbti ir ne vėliau kaip pirmą viešo paskelbimo dieną pranešti visiems kreditoriams raštu.
 
-13. Užsienio bendrovės filialas filialo vadovo iniciatyva turi būti išregistruotas iš juridinių asmenų registro iki užsienio bendrovės išregistravimo, išskyrus atvejus, kai užsienio bendrovė išregistruota iš registro šią bendrovę pertvarkius, reorganizavus ar jos buveinę perkėlus į kitą Europos Sąjungos valstybę narę ar Europos ekonominei erdvei priklausančią valstybę.
+13. Užsienio bendrovės filialas filialo vadovo iniciatyva turi būti išregistruotas iš juridinių asmenų registro informacinės sistemos iki užsienio bendrovės išregistravimo, išskyrus atvejus, kai užsienio bendrovė išregistruota iš registro informacinės sistemos šią bendrovę pertvarkius, reorganizavus ar jos buveinę perkėlus į kitą Europos Sąjungos valstybę narę ar Europos ekonominei erdvei priklausančią valstybę.
 
 Straipsnio pakeitimai:
-[Nr. X-1805](../../pakeitimai/2008/X-1805.md), 2008-11-11, Žin., 2008, Nr. 135-5241 (2008-11-25)
-[Nr. XI-564](../../pakeitimai/2009/XI-564.md), 2009-12-15, Žin., 2009, Nr. 154-6945 (2009-12-28)
-[Nr. XII-985](../../pakeitimai/2014/XII-985.md), 2014-06-26, paskelbta TAR 2014-07-07, i. k. 2014-09904
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
-76 straipsnis. Juridinių asmenų registrui pateikiami užsienio bendrovės ir jos filialo dokumentai
+76 straipsnis. Juridinių asmenų registro informacinei sistemai pateikiami užsienio bendrovės ir jos filialo dokumentai
 
-1. Juridinių asmenų registrui turi būti pateikiami šie užsienio bendrovės ir jos filialo dokumentai:
+1. Juridinių asmenų registro informacinei sistemai turi būti pateikiami šie užsienio bendrovės ir jos filialo dokumentai:
 
 1) registro, kuriame saugoma užsienio bendrovės byla, išrašas, patvirtinantis, kad užsienio bendrovė įregistruota registre;
 
 2) užsienio bendrovės steigimo dokumentai, steigimo sutartis ir įstatai, jeigu tai yra atskiri dokumentai, taip pat visi šių dokumentų pakeitimai;
 
-3) ne vėliau kaip per 12 mėnesių nuo finansinių metų, už kuriuos parengti toliau šiame  punkte nurodyti dokumentai, paskutinės dienos užsienio bendrovės metinių finansinių ataskaitų rinkinys ir vadovybės ataskaita arba tvarumo ataskaita (jeigu rengiama pagal valstybės, kurioje įsteigta užsienio bendrovė, teisę) kartu su auditoriaus išvada (tais atvejais, kai auditas yra privalomas pagal valstybės, kurioje įsteigta užsienio bendrovė, teisę) bei tvarumo atskaitomybės užtikrinimo išvada, kai į vadovybės ataskaitą valstybės, kurioje įsteigta užsienio bendrovė, teisę privalo būti įtraukta informacija tvarumo klausimais arba teikiama tvarumo ataskaita, taip pat, jeigu turi būti rengiami, metinių konsoliduotųjų finansinių ataskaitų rinkinys ir konsoliduotoji vadovybės ataskaita arba konsoliduotoji tvarumo ataskaita (jeigu rengiama pagal valstybės, kurioje įsteigta užsienio bendrovė, teisę) kartu su auditoriaus išvada (tais atvejais, kai auditas yra privalomas pagal valstybės, kurioje įsteigta užsienio bendrovė, teisę) bei tvarumo atskaitomybės užtikrinimo išvada, kai į konsoliduotąją vadovybės ataskaitą pagal valstybės, kurioje įsteigta užsienio bendrovė, teisę privalo būti įtraukta informacija tvarumo klausimais arba teikiama konsoliduotoji tvarumo ataskaita;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2820](../../pakeitimai/2024/XIV-2637.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12157
+3) ne vėliau kaip per 12 mėnesių nuo finansinių metų, už kuriuos parengti toliau šiame punkte nurodyti dokumentai, paskutinės dienos užsienio bendrovės metinių finansinių ataskaitų rinkinys ir vadovybės ataskaita arba tvarumo ataskaita (jeigu rengiama pagal valstybės, kurioje įsteigta užsienio bendrovė, teisę) kartu su auditoriaus išvada (tais atvejais, kai auditas yra privalomas pagal valstybės, kurioje įsteigta užsienio bendrovė, teisę) bei tvarumo atskaitomybės užtikrinimo išvada, kai į vadovybės ataskaitą pagal valstybės, kurioje įsteigta užsienio bendrovė, teisę privalo būti įtraukta informacija tvarumo klausimais arba teikiama tvarumo ataskaita, taip pat, jeigu turi būti rengiami, metinių konsoliduotųjų finansinių ataskaitų rinkinys ir konsoliduotoji vadovybės ataskaita arba konsoliduotoji tvarumo ataskaita (jeigu rengiama pagal valstybės, kurioje įsteigta užsienio bendrovė, teisę) kartu su auditoriaus išvada (tais atvejais, kai auditas yra privalomas pagal valstybės, kurioje įsteigta užsienio bendrovė, teisę) bei tvarumo atskaitomybės užtikrinimo išvada, kai į konsoliduotąją vadovybės ataskaitą pagal valstybės, kurioje įsteigta užsienio bendrovė, teisę privalo būti įtraukta informacija tvarumo klausimais arba teikiama konsoliduotoji tvarumo ataskaita;
 
 4) dokumentai, patvirtinantys nemokiai bendrovei taikomas procedūras.
 
-2. Jeigu šio Įstatymo 75 straipsnio 1 dalies 3 punkte nurodytų užsienio bendrovių metinių finansinių ataskaitų rinkinys sudaromas vadovaujantis kitokiais, negu Europos Sąjungoje taikomi, reikalavimais, turi būti sudarytas ir vietoj šio straipsnio 1 dalies 3 punkte nurodyto užsienio bendrovės metinių finansinių ataskaitų rinkinio juridinių asmenų registrui pateiktas užsienio bendrovės filialo metinių finansinių ataskaitų rinkinys. Užsienio bendrovės filialo metinių finansinių ataskaitų rinkinys sudaromas finansinę apskaitą ir finansinę atskaitomybę reglamentuojančių Lietuvos Respublikos teisės aktų nustatyta tvarka.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-688](../../pakeitimai/2021/XIV-688.md), 2021-11-23, paskelbta TAR 2021-12-03, i. k. 2021-25115
+2. Jeigu šio Įstatymo 75 straipsnio 1 dalies 3 punkte nurodytų užsienio bendrovių metinių finansinių ataskaitų rinkinys sudaromas vadovaujantis kitokiais, negu Europos Sąjungoje taikomi, reikalavimais, turi būti sudarytas ir vietoj šio straipsnio 1 dalies 3 punkte nurodyto užsienio bendrovės metinių finansinių ataskaitų rinkinio juridinių asmenų registro informacinei sistemai pateiktas užsienio bendrovės filialo metinių finansinių ataskaitų rinkinys. Užsienio bendrovės filialo metinių finansinių ataskaitų rinkinys sudaromas finansinę apskaitą ir finansinę atskaitomybę reglamentuojančių Lietuvos Respublikos teisės aktų nustatyta tvarka.
 
 3. Šio straipsnio 1 dalies 1 ir 2 punktuose nurodyti dokumentai turi būti legalizuoti teisės aktų nustatyta tvarka, išskyrus tarptautinių sutarčių nustatytus atvejus.
 
-4. Neteko galios nuo 2026-07-01
-Straipsnio dalies naikinimas:
-[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
-
-5. Šio Įstatymo 75 straipsnio 1 dalies 3 punkte nurodytos užsienio bendrovės be dokumentų, nurodytų šio straipsnio 1 dalyje, bent kartą per metus juridinių asmenų registrui turi pateikti dokumentą, patvirtinantį užsienio bendrovės pasirašyto kapitalo dydį, jeigu pasirašyto kapitalo dydis nėra nurodytas šio straipsnio 1 dalies 2 punkte nurodytuose dokumentuose.
+4. Šio Įstatymo 75 straipsnio 1 dalies 3 punkte nurodytos užsienio bendrovės, be dokumentų, nurodytų šio straipsnio 1 dalyje, bent kartą per metus juridinių asmenų registro informacinei sistemai turi pateikti dokumentą, patvirtinantį užsienio bendrovės pasirašyto kapitalo dydį, jeigu pasirašyto kapitalo dydis nėra nurodytas šio straipsnio 1 dalies 2 punkte nurodytuose dokumentuose.
 
 Straipsnio pakeitimai:
-[Nr. XI-354](../../pakeitimai/2009/XI-354.md), 2009-07-17, Žin., 2009, Nr. 91-3914 (2009-07-31)
-[Nr. XII-985](../../pakeitimai/2014/XII-985.md), 2014-06-26, paskelbta TAR 2014-07-07, i. k. 2014-09904
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
-77 straipsnis. Juridinių asmenų registro duomenys apie užsienio bendrovę ir jos filialą
+77 straipsnis. Juridinių asmenų registro informacinės sistemos duomenys apie užsienio bendrovę ir jos filialą
 
-1. Juridinių asmenų registre apie užsienio bendrovę ir jos filialą nurodomi šie duomenys:
+1. Juridinių asmenų registro informacinėje sistemoje apie užsienio bendrovę ir jos filialą nurodomi šie duomenys:
 
 1) filialo adresas;
 
@@ -3810,20 +3897,16 @@ Straipsnio pakeitimai:
 5) duomenys apie tai, ar šios dalies 4 punkte nurodyti asmenys, veikdami užsienio bendrovės vardu, gali veikti vienvaldiškai ar privalo veikti bendrai, jų teisių ribos, įgaliojimų terminas, jeigu jis yra nustatytas;
 
 6) duomenys apie filialo vadovą, jo paskyrimo bei įgaliojimų pabaigos datos;
-Straipsnio punkto pakeitimai:
-[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 7) užsienio bendrovės likvidatorių paskyrimo data, kai bendrovė likviduojama, duomenys apie likvidatorius, jų teisių ribos;
-Straipsnio punkto pakeitimai:
-[Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
 
 8) užsienio bendrovės pasibaigimo data;
 
 9) filialo veiklos nutraukimo data.
 
-2. Apie šio Įstatymo 75 straipsnio 1 dalies 1 ir 2 punktuose nurodytų užsienio bendrovių filialus juridinių asmenų registre, be šio straipsnio 1 dalyje nustatytų duomenų, taip pat nurodomas registras, kuriame laikoma užsienio bendrovės byla, ir bendrovės numeris tame registre.
+2. Apie šio Įstatymo 75 straipsnio 1 dalies 1 ir 2 punktuose nurodytų užsienio bendrovių filialus juridinių asmenų registro informacinėje sistemoje, be šio straipsnio 1 dalyje nustatytų duomenų, taip pat nurodomas registras, kuriame laikoma užsienio bendrovės byla, ir bendrovės numeris tame registre.
 
-3. Apie šio Įstatymo 75 straipsnio 1 dalies 3 punkte nurodytų užsienio bendrovių filialus juridinių asmenų registre, be šio straipsnio 1 dalyje nustatytų, taip pat nurodomi šie duomenys:
+3. Apie šio Įstatymo 75 straipsnio 1 dalies 3 punkte nurodytų užsienio bendrovių filialus juridinių asmenų registro informacinėje sistemoje, be šio straipsnio 1 dalyje nustatytų, taip pat nurodomi šie duomenys:
 
 1) užsienio bendrovei taikoma teisė;
 
@@ -3834,7 +3917,7 @@ Straipsnio punkto pakeitimai:
 4) užsienio bendrovės pasirašyto kapitalo dydis, jeigu šis dydis nėra pažymėtas užsienio bendrovės steigimo dokumentuose.
 
 Straipsnio pakeitimai:
-[Nr. XI-564](../../pakeitimai/2009/XI-564.md), 2009-12-15, Žin., 2009, Nr. 154-6945 (2009-12-28)
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 DEŠIMTASIS skirsnis
 BAIGIAMOSIOS NUOSTATOS ir įstatymo įsigaliojimas
@@ -3855,28 +3938,69 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-827](../../pakeitimai/2021/XIV-827.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27719
 [Nr. XV-849](../../pakeitimai/2025/XV-386.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06958
 
-3. Uždarosios akcinės bendrovės, įsteigtos iki 2014 m. sausio 1 d., kuriose yra daugiau negu vienas akcininkas ir kurių akcininkai ar duomenys apie juos nesikeitė nuo 2014 m. sausio 1 d. iki 2014 m. liepos 1 d., šio Įstatymo 411 straipsnio 2 dalies 2–6 punktuose nurodytus duomenis apie savo akcininkus Juridinių asmenų dalyvių informacinės sistemos tvarkytojui turi pateikti iki 2014 m. liepos 10 d.
+3. Reguliuojamos rinkos operatorius, administruojantis reguliuojamą rinką, reguliuojamos rinkos operatoriai, administruojantys daugiašales prekybos sistemas, taip pat finansų maklerio įmonės negali apriboti bendrovės akcijų įtraukimo į prekybą dėl to, kad bendrovė yra išleidusi šio Įstatymo 42 straipsnio 21 dalyje nurodytas daugiabalses akcijas
+Papildyta straipsnio dalimi:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
-4. Šio Įstatymo nuostatos dėl dividendų už trumpesnį negu finansiniai metai laikotarpį skyrimo netaikomos bankams, kitoms kredito ir finansų įstaigoms, elektroninių pinigų įstaigoms, mokėjimo įstaigoms, reguliuojamosios rinkos operatoriui, kaip jis apibrėžiamas Finansinių priemonių rinkų įstatyme, Centriniam vertybinių popierių depozitoriumui, draudimo ir perdraudimo įmonėms.
+4. Bendrovė, išleidusi daugiabalses akcijas ir ketinanti savo akcijas įtraukti į prekybą reguliuojamoje rinkoje, mažų ir vidutinių įmonių augimo rinkoje ar daugiašalėje prekybos sistemoje, rengdama prospektą, Europos Sąjungos augimo prospektą arba informacinį dokumentą, šiame dokumente turi pateikti informaciją apie:
+
+1) bendrovės išleistų visų akcijų skaičių ir nurodyti akcijų, įskaitant į prekybą neįtraukiamas akcijas, klases. Taip pat turi būti nurodytos kiekvienos akcijų klasės suteikiamos teisės ir pareigos, jų procentinė dalis kapitale arba tos klasės akcijų skaičiaus procentinė dalis, skaičiuojama nuo visų akcijų, ir bendras balsų skaičius, kurį tos klasės akcijos suteikia;
+
+2) akcijų perleidimo apribojimus, taip pat bendrovei žinomus akcininkų tarpusavio susitarimus, galinčius lemti tokius apribojimus;
+
+3) akcijų suteikiamų teisių apribojimus, taip pat bendrovei žinomus akcininkų tarpusavio susitarimus, galinčius lemti tokius apribojimus;
+
+4) bendrovei žinomus akcininkus, kuriems priklausančios daugiabalsės akcijos suteikia daugiau kaip 5 procentus balsų visuotiniame akcininkų susirinkime, ir fizinius ar juridinius asmenis, turinčius teisę naudotis šiomis balsavimo teisėmis tokių akcininkų vardu. Akcininko ar kito įgalioto asmens, kuris yra fizinis asmuo, tapatybei atskleisti nurodomas vardas ir pavardė; juridinio asmens tapatybei atskleisti nurodomas pavadinimas, kodas, registras, kuriame kaupiami ir saugomi duomenys apie šį asmenį
+
+Papildyta straipsnio dalimi:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
+
+5. Pasikeitus šio straipsnio 4 dalyje nurodytai informacijai, kuri buvo pateikta prospekte, Europos Sąjungos augimo prospekte arba informaciniame dokumente, bendrovė, kurios akcijomis leista prekiauti reguliuojamoje rinkoje, mažų ir vidutinių įmonių augimo rinkoje ar daugiašalėje prekybos sistemoje, privalo šią informaciją pateikti metinių finansinių ataskaitų rinkinyje
+Papildyta straipsnio dalimi:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
+
+6. Finansų maklerio įmonės ir reguliuojamos rinkos operatoriai, valdantys daugiašales prekybos sistemas, privalo laikytis pagal Direktyvos (ES) 2024/2810 5 straipsnio 5 dalį Europos Komisijos priimto teisės akto nustatytų techninių reguliavimo standartų (toliau šioje dalyje – techniniai reguliavimo standartai) ir aiškiai nurodyti, kad bendrovių, kurios yra išleidusios daugiabalses akcijas ir kurių akcijos įtrauktos į prekybą toje daugiašalėje sistemoje, akcijos yra daugiabalsės akcijos. Daugiabalses akcijas išleidusios bendrovės, ketinančios savo akcijas įtraukti į prekybą reguliuojamoje rinkoje, mažų ir vidutinių įmonių augimo rinkoje ar daugiašalėje prekybos sistemoje, laikydamosi techninių reguliavimo standartų, turi informuoti atitinkamas finansų maklerio įmones ir rinkos operatorius apie išleistas daugiabalses akcijas.
+Papildyta straipsnio dalimi:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
+
+7. Uždarosios akcinės bendrovės, įsteigtos iki 2014 m. sausio 1 d., kuriose yra daugiau negu vienas akcininkas ir kurių akcininkai ar duomenys apie juos nesikeitė nuo 2014 m. sausio 1 d. iki 2014 m. liepos 1 d., šio Įstatymo 411 straipsnio 2 dalies 2–6 punktuose nurodytus duomenis apie savo akcininkus Juridinių asmenų dalyvių informacinės sistemos tvarkytojui turi pateikti iki 2014 m. liepos 10 d.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
+
+8. Šio Įstatymo nuostatos dėl dividendų už trumpesnį negu finansiniai metai laikotarpį skyrimo netaikomos bankams, kitoms kredito ir finansų įstaigoms, elektroninių pinigų įstaigoms, mokėjimo įstaigoms, reguliuojamosios rinkos operatoriui, kaip jis apibrėžiamas Finansinių priemonių rinkų įstatyme, Centriniam vertybinių popierių depozitoriumui, draudimo ir perdraudimo įmonėms.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-465](../../pakeitimai/2017/XIII-465.md), 2017-06-20, paskelbta TAR 2017-06-27, i. k. 2017-10825
 [Nr. XV-386](../../pakeitimai/2025/XV-386.md), 2025-06-30, paskelbta TAR 2025-07-02, i. k. 2025-12139
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
-5. Jeigu bendrovės steigimo sutartis ar steigimo aktas sudaryti iki 2014 m. gruodžio 31 d., tačiau bendrovei įregistruoti juridinių asmenų registre reikalingus dokumentus juridinių asmenų registro tvarkytojui numatoma pateikti po šios datos, įstatinio kapitalo dydis ir akcijų nominali vertė bendrovės steigimo sutartyje ar steigimo akte ir įstatuose nurodomi eurais euro centų tikslumu.
+9. Jeigu bendrovės steigimo sutartis ar steigimo aktas sudaryti iki 2014 m. gruodžio 31 d., tačiau bendrovei įregistruoti juridinių asmenų registre reikalingus dokumentus juridinių asmenų registro tvarkytojui numatoma pateikti po šios datos, įstatinio kapitalo dydis ir akcijų nominali vertė bendrovės steigimo sutartyje ar steigimo akte ir įstatuose nurodomi eurais euro centų tikslumu.
 Papildyta straipsnio dalimi:
 [Nr. XII-1224](../../pakeitimai/2014/X-750--2014-10-23.md), 2014-10-14, paskelbta TAR 2014-10-22, i. k. 2014-14524
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
-6. Jeigu visuotinio akcininkų susirinkimo sprendimas pakeisti bendrovės įstatus priimtas iki 2014 m. gruodžio 31 d., tačiau pakeisti įstatai juridinių asmenų registro tvarkytojui numatomi pateikti po šios datos, įstatinio kapitalo dydis ir akcijų nominali vertė įstatuose nurodomi eurais euro centų tikslumu. Akcijų nominalios vertės išraiška litais pakeičiama į išraišką eurais euro centų tikslumu Lietuvos Respublikos euro įvedimo Lietuvos Respublikoje įstatyme nustatyta tvarka. Įstatinio kapitalo dydis lygus visų pasirašytų bendrovės akcijų nominalių verčių eurais euro centų tikslumu sumai.
+10. Jeigu visuotinio akcininkų susirinkimo sprendimas pakeisti bendrovės įstatus priimtas iki 2014 m. gruodžio 31 d., tačiau pakeisti įstatai juridinių asmenų registro tvarkytojui numatomi pateikti po šios datos, įstatinio kapitalo dydis ir akcijų nominali vertė įstatuose nurodomi eurais euro centų tikslumu. Akcijų nominalios vertės išraiška litais pakeičiama į išraišką eurais euro centų tikslumu Lietuvos Respublikos euro įvedimo Lietuvos Respublikoje įstatyme nustatyta tvarka. Įstatinio kapitalo dydis lygus visų pasirašytų bendrovės akcijų nominalių verčių eurais euro centų tikslumu sumai.
 Papildyta straipsnio dalimi:
 [Nr. XII-1224](../../pakeitimai/2014/X-750--2014-10-23.md), 2014-10-14, paskelbta TAR 2014-10-22, i. k. 2014-14524
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
-7. Bendrovių, įsteigtų iki 2014 m. gruodžio 31 d., įstatų keitimą, kai jie keičiami dėl įstatuose nurodyto įstatinio kapitalo dydžio ir akcijų nominalios vertės išraiškos litais keitimo į išraišką eurais, ir kitų dėl euro įvedimo atsirandančių pareigų vykdymą šis Įstatymas reglamentuoja tiek, kiek Lietuvos Respublikos akcinių bendrovių ir uždarųjų akcinių bendrovių įstatinio kapitalo ir vertybinių popierių nominalios vertės išraiškos eurais ir šių bendrovių įstatų keitimo įstatymas nenustato kitaip.
+11. Bendrovių, įsteigtų iki 2014 m. gruodžio 31 d., įstatų keitimą, kai jie keičiami dėl įstatuose nurodyto įstatinio kapitalo dydžio ir akcijų nominalios vertės išraiškos litais keitimo į išraišką eurais, ir kitų dėl euro įvedimo atsirandančių pareigų vykdymą šis Įstatymas reglamentuoja tiek, kiek Lietuvos Respublikos akcinių bendrovių ir uždarųjų akcinių bendrovių įstatinio kapitalo ir vertybinių popierių nominalios vertės išraiškos eurais ir šių bendrovių įstatų keitimo įstatymas nenustato kitaip.
 Papildyta straipsnio dalimi:
 [Nr. XII-1224](../../pakeitimai/2014/X-750--2014-10-23.md), 2014-10-14, paskelbta TAR 2014-10-22, i. k. 2014-14524
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
-8. Nuo 2015 m. sausio 1 d. juridinių asmenų registrui pateikiamuose bendrovių įstatuose įstatinio kapitalo dydis ir akcijų nominali vertė turi būti nurodyti eurais euro centų tikslumu.
+12. Nuo 2015 m. sausio 1 d. juridinių asmenų registrui pateikiamuose bendrovių įstatuose įstatinio kapitalo dydis ir akcijų nominali vertė turi būti nurodyti eurais euro centų tikslumu.
 Papildyta straipsnio dalimi:
 [Nr. XII-1224](../../pakeitimai/2014/X-750--2014-10-23.md), 2014-10-14, paskelbta TAR 2014-10-22, i. k. 2014-14524
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
+
+13. Šiame straipsnyje vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Finansinių priemonių rinkų įstatyme, Vertybinių popierių įstatyme.
+Papildyta straipsnio dalimi:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 Straipsnio pakeitimai:
 [Nr. X-1015](../../pakeitimai/2007/X-1015.md), 2007-01-12, Žin., 2007, Nr. 12-489 (2007-01-30)
@@ -3926,15 +4050,20 @@ priedas
 
 2. 2009 m. rugsėjo 16 d. Europos Parlamento ir Tarybos direktyva 2009/102/EB bendrovių teisės srityje dėl vienanarių privačių ribotos atsakomybės bendrovių.
 
-3. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos direktyva 2013/34/ES dėl tam tikrų rūšių įmonių metinių finansinių ataskaitų, konsoliduotųjų finansinių ataskaitų ir susijusių pranešimų, kuria iš dalies keičiama Europos Parlamento ir Tarybos direktyva 2006/43/EB ir panaikinamos Tarybos direktyvos 78/660/EEB ir 83/349/EEB, su paskutiniais pakeitimais, padarytais 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos Direktyva (ES) 2022/2464.
+3. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos direktyva 2013/34/ES dėl tam tikrų rūšių įmonių metinių finansinių ataskaitų, konsoliduotųjų finansinių ataskaitų ir susijusių pranešimų, kuria iš dalies keičiama Europos Parlamento ir Tarybos direktyva 2006/43/EB ir panaikinamos Tarybos direktyvos 78/660/EEB ir 83/349/EEB, su paskutiniais pakeitimais, padarytais 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos direktyva (ES) 2022/2464.
 Punkto pakeitimai:
 [Nr. XIV-2820](../../pakeitimai/2024/XIV-2637.md), 2024-06-25, paskelbta TAR 2024-06-30, i. k. 2024-12157
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 4. 2017 m. gegužės 17 d. Europos Parlamento ir Tarybos direktyva (ES) 2017/828, kuria iš dalies keičiamos Direktyvos 2007/36/EB nuostatos, susijusios su akcininkų ilgalaikio dalyvavimo skatinimu.
 
 5. 2017 m. birželio 14 d. Europos Parlamento ir Tarybos direktyva (ES) 2017/1132 dėl tam tikrų bendrovių teisės aspektų su paskutiniais pakeitimais, padarytais 2019 m. birželio 20 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/1151.
 Punkto pakeitimai:
 [Nr. XIV-1540](../../pakeitimai/2022/XIV-1540.md), 2022-11-17, paskelbta TAR 2022-11-29, i. k. 2022-24190
+
+6. 2024 m. spalio 23 d. Europos Parlamento ir Tarybos Direktyva (ES) 2024/2810 dėl daugiabalses akcijas apimančių akcijų struktūrų bendrovėse, kurios siekia įtraukti savo akcijas į prekybą daugiašalėje prekybos sistemoje.
+Papildyta punktu:
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
 
 Priedo pakeitimai:
 [Nr. X-750](../../pakeitimai/2006/X-750.md), 2006-07-11, Žin., 2006, Nr. 82-3252 (2006-07-27)
@@ -4243,3 +4372,8 @@ Lietuvos Respublikos akcinių bendrovių įstatymo Nr. VIII-1835 2, 15, 17, 19, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-849](../../pakeitimai/2025/XV-386.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06958
 Lietuvos Respublikos akcinių bendrovių įstatymo Nr. VIII-1835 26-2, 78 straipsnių ir priedo pakeitimo įstatymas
+
+27.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1045](../../pakeitimai/2026/XV-1045.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11117
+Lietuvos Respublikos akcinių bendrovių įstatymo Nr. VIII-1835 4, 7, 8, 9, 11, 12, 13, 17, 37, 38, 41-1, 42, 42-1, 43, 45, 45-1, 45-2, 46, 47-1, 49, 50, 51, 52, 53, 53-1, 54, 56, 57, 58, 62, 63, 64, 66, 68, 69, 70, 70-1, 72, 73, 74, 75, 76, 77, 78 straipsnių ir priedo pakeitimo įstatymas
