@@ -19,7 +19,9 @@ BENDROSIOS NUOSTATOS
 
 1. Garbės policijos rėmėjas – Lietuvos policijoje (toliau – policija) ar Lietuvos kariuomenėje netarnaujantis Lietuvos Respublikos pilietis ar Lietuvos Respublikoje nuolat gyvenantis kitos Europos Sąjungos valstybės narės pilietis, kurie savo noru padeda policijai švietėjiška, intelektine veikla, teisėkūros iniciatyvomis, idėjomis ir pasiūlymais viešosios tvarkos bei visuomenės saugumo srityje.
 
-2. Jaunasis policijos rėmėjas – policijos rėmėjas nuo 12 iki 18 metų amžiaus, padedantis teritorinėms policijos ir švietimo (ugdymo) įstaigoms vykdyti vaikų nusikalstamumo ir kitų teisės pažeidimų prevenciją, kurti saugią aplinką mokyklose ir jų prieigose. Jaunųjų policijos rėmėjų veikla reglamentuojama Lietuvos policijos generalinio komisaro (toliau – policijos generalinis komisaras) įsakymu.
+2. Jaunasis policijos rėmėjas – policijos rėmėjas nuo 12 iki 20 metų amžiaus, besimokantis pagal vidurinio ugdymo programą, padedantis teritorinėms policijos ir švietimo (ugdymo) įstaigoms vykdyti vaikų nusikalstamumo ir kitų teisės pažeidimų prevenciją, kurti saugią aplinką mokyklose ir jų prieigose. Jaunųjų policijos rėmėjų veikla reglamentuojama Lietuvos policijos generalinio komisaro (toliau – policijos generalinis komisaras) įsakymu.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1044](../../pakeitimai/2026/XV-1044.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11116
 
 3. Policijos rėmėjas – policijoje ar Lietuvos kariuomenėje netarnaujantis Lietuvos Respublikos pilietis ar Lietuvos Respublikoje nuolat gyvenantis kitos Europos Sąjungos valstybės narės pilietis, kurie šio bei kitų įstatymų ir teisės aktų nustatyta tvarka aktyviais veiksmais savo noru padeda policijai saugoti viešąją tvarką ar kitaip užkerta kelią nusikalstamoms veikoms ir kitiems teisės pažeidimams.
 
@@ -119,7 +121,9 @@ ATLEIDIMAS IŠ POLICIJOS RĖMĖJŲ
 
 7 straipsnis. Priėmimas į policijos rėmėjus
 
-1. Policijos rėmėju gali tapti ne jaunesnis kaip 18 metų mokantis lietuvių kalbą Lietuvos Respublikos pilietis ar Lietuvos Respublikoje nuolat gyvenantis kitos Europos Sąjungos valstybės narės pilietis, turintis ne žemesnį kaip vidurinį išsilavinimą, pagal asmenines ir moralines savybes tinkantis būti policijos rėmėju. Lietuvos Respublikoje nuolat gyvenantis kitos Europos Sąjungos valstybės narės pilietis yra asmuo, kuris deklaravo gyvenamąją vietą Lietuvos Respublikoje ir kurio duomenys apie gyvenamąją vietą Lietuvos Respublikoje įrašyti Lietuvos Respublikos gyventojų registre.
+1. Policijos rėmėju gali būti ne jaunesnis kaip 16 metų lietuvių kalbą mokantis Lietuvos Respublikos pilietis ar Lietuvos Respublikoje nuolat gyvenantis kitos Europos Sąjungos valstybės narės pilietis, turintis ne žemesnį kaip vidurinį išsilavinimą, pagal asmenines ir moralines savybes tinkantys būti policijos rėmėjais. Lietuvos Respublikoje nuolat gyvenantis kitos Europos Sąjungos valstybės narės pilietis yra asmuo, kuris yra deklaravęs gyvenamąją vietą Lietuvos Respublikoje ir kurio duomenys apie gyvenamąją vietą Lietuvos Respublikoje įrašyti Lietuvos Respublikos gyventojų registre.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1044](../../pakeitimai/2026/XV-1044.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11116
 
 2. Norintis tapti policijos rėmėju asmuo pateikia prašymą policijos įstaigos ar jos struktūrinio padalinio vadovui. Prašyme jis įsipareigoja vykdyti šiame įstatyme nustatytus policijos rėmėjui keliamus reikalavimus. Lietuvos šaulių sąjungos, kitų asociacijų, kurių įstatuose viena iš funkcijų numatyta teisės pažeidimų prevencija, vadovai gali pateikti rekomenduojamų būti policijos rėmėjais asmenų sąrašus kartu su sąraše esančių asmenų prašymais tapti policijos rėmėjais.
 
@@ -291,3 +295,8 @@ Lietuvos Respublikos policijos rėmėjų įstatymo Nr. VIII-800 pakeitimo įstat
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XII-2368](../../pakeitimai/2016/XII-2368.md), 2016-05-19, paskelbta TAR 2016-05-27, i. k. 2016-14170
 Lietuvos Respublikos policijos rėmėjų įstatymo Nr. VIII-800 2 ir 17 straipsnių, šeštojo skirsnio pavadinimo pakeitimo ir 18 straipsnio pripažinimo netekusiu galios įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1044](../../pakeitimai/2026/XV-1044.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11116
+Lietuvos Respublikos policijos rėmėjų įstatymo Nr. VIII-800 2 ir 7 straipsnių pakeitimo įstatymas
