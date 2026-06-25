@@ -2557,9 +2557,11 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XV-945](../../pakeitimai/2026/XV-945.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08446
 
-31. Išnaudojus nustatytą kvotą, abi šakos kolektyvinės sutarties šalys kartu gali vieną kartą per kalendorinius metus siūlyti socialinės apsaugos ir darbo ministrui nustatyti papildomą kvotą, kurios dydis gali būti ne daugiau kaip 20 procentų darbuotojų, kuriems taikoma šakos kolektyvinė sutartis. Socialinės apsaugos ir darbo ministras, įvertinęs Užimtumo tarnybos direktoriaus pateiktą išvadą dėl šakos kolektyvinės sutarties šalių siūlymo pagal šio straipsnio 1 dalį ir suderinęs su vidaus reikalų ministru, priima sprendimą dėl papildomos kvotos nustatymo. Jeigu nustatoma papildoma kvota, ji taikoma siūlymo nustatyti papildomą kvotą teikimo metu kolektyvinę sutartį pasirašiusių darbdavių organizacijos nariams.
+31. Išnaudojus nustatytą kvotą, abi šakos kolektyvinės sutarties šalys kartu gali vieną kartą per kalendorinius metus siūlyti socialinės apsaugos ir darbo ministrui nustatyti papildomą kvotą, kurios dydis gali būti ne daugiau kaip 20 procentų darbuotojų – profesinės sąjungos narių,  kuriems taikoma šakos kolektyvinė sutartis. Socialinės apsaugos ir darbo ministras, įvertinęs Užimtumo tarnybos direktoriaus pateiktą išvadą dėl šakos kolektyvinės sutarties šalių siūlymo pagal šio straipsnio 1 dalį ir suderinęs su vidaus reikalų ministru, priima sprendimą dėl papildomos kvotos nustatymo. Jeigu nustatoma papildoma kvota, ji taikoma siūlymo nustatyti papildomą kvotą teikimo metu kolektyvinę sutartį pasirašiusių darbdavių organizacijos nariams.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2784](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11777
+Straipsnio dalies pakeitimai:
+[Nr. XV-1062](../../pakeitimai/2026/XV-1062.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11236
 
 4. Kvotos nustatymo kalendoriniams metams ir papildomos kvotos nustatymo tvarką nustato socialinės apsaugos ir darbo ministras, suderinęs su vidaus reikalų ministru.
 
@@ -5213,10 +5215,6 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2348](../../pakeitimai/2015/XI-392--2015-03-01.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12439
 
-11. Užsieniečių registras yra valstybės registras.
-Papildyta straipsnio dalimi:
-[Nr. XII-1396](../../pakeitimai/2015/XI-392--2015-03-01.md), 2014-12-09, paskelbta TAR 2014-12-18, i. k. 2014-19923
-
 2. Užsieniečių registrą steigia ir jo nuostatus tvirtina Lietuvos Respublikos Vyriausybė. Užsieniečių registro valdytoja yra Lietuvos Respublikos vidaus reikalų ministerija, šio registro tvarkytojus paskiria Lietuvos Respublikos Vyriausybė.
 
 3. Užsieniečių registro duomenys tvarkomi vadovaujantis šiuo Įstatymu, Asmens duomenų teisinės apsaugos įstatymu ir kitais teisės aktais, Europos Sąjungos teisės aktais bei tarptautinėmis sutartimis.
@@ -5692,3 +5690,8 @@ Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ Nr.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-945](../../pakeitimai/2026/XV-945.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08446
 Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ Nr. IX-2206 pakeitimo įstatymas
+
+43.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1062](../../pakeitimai/2026/XV-1062.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11236
+Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ Nr. IX-2206 57-1 straipsnio pakeitimo įstatymas
