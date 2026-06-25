@@ -647,7 +647,12 @@ Teisė naudoti Lietuvos valstybės vardą ir Lietuvos Respublikos heraldikos obj
 
 1) bent vienas valstybės tarnautojas, atitinkantis šio straipsnio 5 ir 6 dalyse nustatytus bendruosius ir specialiuosius reikalavimus;
 
-2) kolegialaus organo nepriklausomi nariai – fiziniai asmenys (ne mažiau kaip 1/2 valstybės ir (ar) savivaldybės valdomos bendrovės įstatuose nurodyto kolegialaus organo narių skaičiaus), atitinkantys šio straipsnio 5, 6 ir 7 dalyse nurodytus bendruosius, specialiuosius ir nepriklausomumo reikalavimus.
+2) kolegialaus organo nepriklausomi nariai – fiziniai asmenys (ne mažiau kaip 1/2 valstybės ir (ar) savivaldybės valdomos bendrovės įstatuose nurodyto kolegialaus organo narių skaičiaus), atitinkantys šio straipsnio 5, 6 ir 7 dalyse nurodytus bendruosius, specialiuosius ir nepriklausomumo reikalavimus;
+
+3) darbuotojų atstovai kolegialiame valdymo organe (ne mažiau kaip 1/5 valstybės ir (ar) savivaldybės valdomos bendrovės įstatuose nurodyto valdybos narių skaičiaus, bet ne mažiau kaip vienas), atitinkantys šio straipsnio 5 dalyje nurodytus bendruosius reikalavimus, šio straipsnio 6 dalyje nurodytus atranką inicijuojančio subjekto nustatytus specialiuosius reikalavimus ir šio straipsnio 7 dalies 3 ir 5 punktuose nurodytus nepriklausomumo reikalavimus.
+TAR pastaba: Iki 2026-10-31 suformuotos sudėties valstybės ir (ar) savivaldybės valdomų bendrovių kolegialūs valdymo organai veiklą tęsia iki kadencijos pabaigos. 23 straipsnio 1 dalies 3 punkte nustatytas darbuotojų atstovų dalyvavimo valstybės ir (ar) savivaldybės valdomos bendrovės visuotinio akcininkų susirinkimo renkamame kolegialiame valdymo organe reikalavimas taikomas tik nuo 2026-11-01 formuojamai valdymo organo sudėčiai.
+Papildyta straipsnio punktu:
+[Nr. XV-1060](../../pakeitimai/2026/XV-1060.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11234
 
 2. Valstybės ir (ar) savivaldybės valdomos bendrovės dukterinės bendrovės visuotinio akcininkų susirinkimo renkamame kolegialiame priežiūros ar valdymo organe kolegialaus organo nepriklausomų narių skaičius turi būti ne mažesnis kaip 1/3 valstybės ir (ar) savivaldybės valdomos bendrovės dukterinės bendrovės įstatuose nurodyto kolegialaus organo narių skaičiaus.
 
@@ -1083,3 +1088,8 @@ Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir dis
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-527](../../pakeitimai/2025/XV-527.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19759
 Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo Nr. VIII-729 pakeitimo įstatymas
+
+28.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1060](../../pakeitimai/2026/XV-1060.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11234
+Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo Nr. VIII-729 23 straipsnio pakeitimo įstatymas
