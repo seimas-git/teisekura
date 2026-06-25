@@ -1441,10 +1441,11 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2976](../pakeitimai/2020/XIII-2976.md), 2020-05-21, paskelbta TAR 2020-05-29, i. k. 2020-11675
 
-3. Asmuo, kuris prokuroro nutarimu yra apklausiamas apie savo galimai padarytą nusikalstamą veiką, turi teisę apklausos metu turėti įgaliotąjį atstovą, reikalauti būti pripažintas įtariamuoju. Tokiam asmeniui netaikoma atsakomybė, numatyta šio Kodekso 83 straipsnio 2 ir 4 dalyse.
-
+3. Asmuo, kuris prokuroro nutarimu yra apklausiamas apie savo galimai padarytą nusikalstamą veiką, turi teisę apklausos metu turėti įgaliotąjį atstovą, reikalauti būti pripažintas įtariamuoju. Tokiam asmeniui netaikoma atsakomybė, numatyta šio Kodekso 83 straipsnio 2 ir 4 dalyse. Šios dalies nuostatos gali būti taikomos tik asmeniui, nurodytam šio Kodekso 32 straipsnyje.
 Straipsnio pakeitimai:
 [Nr. X-1236](../pakeitimai/2007/X-1236.md), 2007-06-28, Žin., 2007, Nr. 81-3312 (2007-07-21)
+Straipsnio dalies pakeitimai:
+[Nr. XV-1090](../pakeitimai/2026/XV-1090.md), 2026-06-25, paskelbta TAR 2026-07-02, i. k. 2026-11475
 
 83 straipsnis. Liudytojo pareigos ir atsakomybė
 
@@ -8118,3 +8119,8 @@ Lietuvos Respublikos baudžiamojo proceso kodekso 310, 324 ir 385 straipsnių pa
 Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
 [Nr. KT44-A-N4/2026](../pakeitimai/2026/KT44-A-N4_2026.md), 2026-06-11, paskelbta TAR 2026-06-11, i. k. 2026-10256
 Dėl Lietuvos Respublikos bausmių vykdymo kodekso 83 straipsnio 3 punkto (2024 m. gegužės 7 d. redakcija) atitikties Lietuvos Respublikos Konstitucijai
+
+83.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1090](../pakeitimai/2026/XV-1090.md), 2026-06-25, paskelbta TAR 2026-07-02, i. k. 2026-11475
+Lietuvos Respublikos baudžiamojo proceso kodekso 82 straipsnio pakeitimo įstatymas
