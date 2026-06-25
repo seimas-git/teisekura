@@ -73,10 +73,14 @@ VTEK NARIAI
 
 6 straipsnis. Reikalavimai VTEK nariui
 
-VTEK nariu gali būti skiriamas nepriekaištingos reputacijos Lietuvos Respublikos pilietis, turintis aukštąjį universitetinį bakalauro ir magistro arba vienpakopį universitetinį išsilavinimą ir ne mažesnę kaip 3 metų darbo viešajame sektoriuje patirtį. VTEK nariui taikomi Lietuvos Respublikos valstybės tarnybos įstatymo 5 straipsnio 3 dalyje nustatyti nepriekaištingos reputacijos reikalavimai.
+1. VTEK nariu gali būti skiriamas nepriekaištingos reputacijos Lietuvos Respublikos pilietis, turintis aukštąjį universitetinį bakalauro ir magistro arba vienpakopį universitetinį išsilavinimą ir ne mažesnę kaip 3 metų darbo viešajame sektoriuje patirtį.
+
+2. VTEK nariams ir į šias pareigas pretenduojantiems asmenims taikomi Lietuvos Respublikos valstybės tarnybos įstatyme įstaigų vadovams nustatyti nepriekaištingos reputacijos reikalavimai. VTEK narys ar į šias pareigas pretenduojantis asmuo taip pat nelaikomas nepriekaištingos reputacijos, jeigu nėra praėję 4 metai nuo dienos, kai jam buvo taikyta tarnybinė ar drausminė atsakomybė už elgesio (etikos) normų, Viešųjų ir privačių interesų derinimo įstatymo ar Lobistinės veiklos įstatymo pažeidimą.
 
 Straipsnio pakeitimai:
 [Nr. XIV-2169](../../pakeitimai/2023/XIV-2169.md), 2023-09-19, paskelbta TAR 2023-09-21, i. k. 2023-18496
+TAR pastaba. Nustatytas nepriekaištingos reputacijos kriterijus dėl tarnybinės ar drausminės atsakomybės už elgesio (etikos) normų, Lietuvos Respublikos viešųjų ir privačių interesų derinimo įstatymo ar Lietuvos Respublikos lobistinės veiklos įstatymo pažeidimą taikymo netaikomas iki įstatymo įsigaliojimo į pareigas paskirtam Vyriausiosios tarnybinės etikos komisijos nariui už jo iki šio įstatymo įsigaliojimo padarytą elgesio (etikos) normų, Viešųjų ir privačių interesų derinimo įstatymo ar Lobistinės veiklos įstatymo pažeidimą
+[Nr. XV-1074](../../pakeitimai/2026/XV-1074.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11527
 
 7 straipsnis. VTEK nario skyrimas ir kadencija
 
@@ -751,3 +755,8 @@ Lietuvos Respublikos Vyriausiosios tarnybinės etikos komisijos įstatymo Nr. X-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-365](../../pakeitimai/2025/XV-365.md), 2025-06-26, paskelbta TAR 2025-06-30, i. k. 2025-12026
 Lietuvos Respublikos Vyriausiosios tarnybinės etikos komisijos įstatymo Nr. X-1666 18 ir 29 straipsnių pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1074](../../pakeitimai/2026/XV-1074.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11527
+Lietuvos Respublikos vyriausiosios tarnybinės etikos komisijos įstatymo Nr. X-1666 6 straipsnio pakeitimo įstatymas
