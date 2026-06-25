@@ -31,89 +31,180 @@ Bendrosios nuostatos
 
 5. Erdvinių duomenų ir naudojimosi jais paslaugų sąveikumas – galimybė be daugkartinio žmogaus įsikišimo sujungti erdvinių duomenų rinkinius ir tarpusavyje suderinti naudojimosi erdviniais duomenimis paslaugas taip, kad būtų gautas darnus rezultatas ir padidėtų erdvinių duomenų rinkinių ir paslaugų pridėtinė vertė.
 
-6. Erdvinių duomenų rinkinys – susistemintų ir metodiškai sutvarkytų erdvinių duomenų visuma.
+6. Erdvinių duomenų naudotojas (toliau – naudotojas) – fizinis asmuo arba juridinis asmuo, kita organizacija ar jų padalinys, kuriems pateikti erdviniai duomenys arba suteikta prieiga prie jų.
+Papildyta straipsnio dalimi:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-7. Geodezija – mokslo ir gamybinės veiklos sritis, apimanti visos Žemės ar jos dalies formos bei dydžio tikslinimą, gravitacinio bei geomagnetinio lauko ir erdvinės taškų padėties Žemės paviršiuje (virš ar žemiau šio paviršiaus) matavimus ir koordinačių nustatymą koordinačių sistemoje, susietoje su Žemės masės centru ir jos sukimosi ašimi.
+7. Erdvinių duomenų rinkinys – susistemintų ir metodiškai sutvarkytų erdvinių duomenų visuma.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-8. Geodezininkas – geodezijos ir kartografijos darbus atliekantis fizinis asmuo, turintis Nacionalinės žemės tarnybos prie Aplinkos ministerijos, kitos Europos Sąjungos valstybės narės ar Europos ekonominės erdvės valstybės kompetentingos institucijos išduotą kvalifikacijos pažymėjimą arba kitą dokumentą, kuriuo suteikiama teisė atlikti šiuos darbus.
+8. Geodezija – mokslo ir gamybinės veiklos sritis, apimanti visos Žemės ar jos dalies formos bei dydžio tikslinimą, gravitacinio bei geomagnetinio lauko ir erdvinės taškų padėties Žemės paviršiuje (virš ar žemiau šio paviršiaus) matavimus ir koordinačių nustatymą koordinačių sistemoje, susietoje su Žemės masės centru ir jos sukimosi ašimi.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
+
+9. Geodezininkas – geodezijos ir kartografijos darbus atliekantis fizinis asmuo, turintis Nacionalinės žemės tarnybos prie Aplinkos ministerijos, kitos Europos Sąjungos valstybės narės ar Europos ekonominės erdvės valstybės kompetentingos institucijos išduotą kvalifikacijos pažymėjimą arba kitą dokumentą, kuriuo suteikiama teisė atlikti šiuos darbus.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1321](../../pakeitimai/2022/XIV-1321.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15649
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-9. Geodezinis pagrindas – geodezinių tinklų, jų koordinačių ir aukščių visuma.
+10. Geodezinis pagrindas – geodezinių tinklų, jų koordinačių ir aukščių visuma.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-10. Geodezinis punktas – geodezinis ženklas ir jo apsaugos zona.
+11. Geodezinis punktas – geodezinis ženklas ir jo apsaugos zona.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-11. Geodezinis tinklas – žemės paviršiuje įtvirtintų ir geodeziniais matavimais susietų geodezinių ženklų visuma. pagal nustatomus parametrus skirstomas į globalinės padėties nustatymo sistemos (GPNS), planimetrinį, vertikalųjį, gravimetrinį, magnetometrinį, GPNS nuolatinių stočių, o pagal užimamą teritoriją – į pasaulinį, žemyninį, valstybinį, savivaldybės ir specialųjį.
+12. Geodezinis tinklas – žemės paviršiuje įtvirtintų ir geodeziniais matavimais susietų geodezinių ženklų visuma. pagal nustatomus parametrus skirstomas į globalinės padėties nustatymo sistemos (GPNS), planimetrinį, vertikalųjį, gravimetrinį, magnetometrinį, GPNS nuolatinių stočių, o pagal užimamą teritoriją – į pasaulinį, žemyninį, valstybinį, savivaldybės ir specialųjį.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-12. Geodezinis ženklas – vietovėje įtvirtintas specialios konstrukcijos įrenginys su žymeniu geodezinio tinklo parametrams fiksuoti.
+13. Geodezinis ženklas – vietovėje įtvirtintas specialios konstrukcijos įrenginys su žymeniu geodezinio tinklo parametrams fiksuoti.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-13. Geoidas – sunkio lauko ekvipotencialinis paviršius, einantis per geodezinių aukščių sistemos pradžią.
+14. Geoidas – sunkio lauko ekvipotencialinis paviršius, einantis per geodezinių aukščių sistemos pradžią.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-14. Georeferencinio pagrindo kadastras – valstybės kadastras, kuriame registruojami stabilūs Žemės paviršiaus gamtiniai ir antropogeniniai objektai.
+15. Georeferencinio pagrindo kadastras – valstybės kadastras, kuriame registruojami stabilūs Žemės paviršiaus gamtiniai ir antropogeniniai objektai.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-15. Georeferencinio pagrindo žemėlapis – žemėlapis, kuriame vaizduojami Žemės paviršiaus gamtiniai ir antropogeniniai objektai.
+16. Georeferencinio pagrindo žemėlapis – žemėlapis, kuriame vaizduojami Žemės paviršiaus gamtiniai ir antropogeniniai objektai.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-16. globalinė padėties nustatymo sistema (GPNS) – specialiųjų dirbtinių Žemės palydovų ir prietaisų visuma erdvinėms geodezinėms koordinatėms nustatyti radionavigaciniu metodu.
+17. globalinė padėties nustatymo sistema (GPNS) – specialiųjų dirbtinių Žemės palydovų ir prietaisų visuma erdvinėms geodezinėms koordinatėms nustatyti radionavigaciniu metodu.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-17. Inžinerinis tinklas – iki statinio nutiestas kilnojamasis arba nekilnojamasis vandentiekio, nuotekų šalinimo, šilumos, naftos, dujų ar kito kuro arba technologinis vamzdynas, elektros perdavimo, energijos ir elektroninių ryšių tinklas kartu su maitinimo šaltiniais ir įrenginiais.
+18. Inžinerinis tinklas – iki statinio nutiestas kilnojamasis arba nekilnojamasis vandentiekio, nuotekų šalinimo, šilumos, naftos, dujų ar kito kuro arba technologinis vamzdynas, elektros perdavimo, energijos ir elektroninių ryšių tinklas kartu su maitinimo šaltiniais ir įrenginiais.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-18. Inžinerinių tinklų planas – dokumentas, kurį sudaro dvi dalys: inžinerinių tinklų ir su jų eksploatacija susijusių požeminių bei antžeminių statinių ir (arba) kitų antropogeninių objektų erdvinių duomenų rinkinys, kuriame šie objektai vaizduojami grafiniais elementais ir apibūdinamos jų savybės, ir planas, kuriame šio erdvinių duomenų rinkinio objektai vaizduojami tam tikru masteliu ir sutartiniais ženklais.
+19. Inžinerinių tinklų planas – dokumentas, kurį sudaro dvi dalys: inžinerinių tinklų ir su jų eksploatacija susijusių požeminių bei antžeminių statinių ir (arba) kitų antropogeninių objektų erdvinių duomenų rinkinys, kuriame šie objektai vaizduojami grafiniais elementais ir apibūdinamos jų savybės, ir planas, kuriame šio erdvinių duomenų rinkinio objektai vaizduojami tam tikru masteliu ir sutartiniais ženklais.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-19. Kartografavimas – kartografinių kūrinių sudarymas, gamyba ir leidyba.
+20. Kartografavimas – kartografinių kūrinių sudarymas, gamyba ir leidyba.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-20. Kartografija – mokslo ir gamybinės veiklos sritis, apimanti gamtinių ir antropogeninių objektų, esančių Žemės paviršiuje, virš jo ar žemiau jo, taip pat gamtinių, antropogeninių ir socialinių reiškinių grafinį modeliavimą, erdvinių duomenų rinkinių tvarkymą ir kartografinių kūrinių sudarymą.
+21. Kartografija – mokslo ir gamybinės veiklos sritis, apimanti gamtinių ir antropogeninių objektų, esančių Žemės paviršiuje, virš jo ar žemiau jo, taip pat gamtinių, antropogeninių ir socialinių reiškinių grafinį modeliavimą, erdvinių duomenų rinkinių tvarkymą ir kartografinių kūrinių sudarymą.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-21. Kartografinė projekcija – Žemės elipsoido arba jo dalies paviršiaus vaizdavimo plokštumoje matematinis pagrindas, naudojamas sudarant žemėlapius.
+22. Kartografinė projekcija – Žemės elipsoido arba jo dalies paviršiaus vaizdavimo plokštumoje matematinis pagrindas, naudojamas sudarant žemėlapius.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-22. Kartografinis kūrinys – geodezijos ir kartografijos darbų rezultatas, kuriuo vaizduojami gamtiniai, antropogeniniai objektai ir (ar) gamtiniai, antropogeniniai ir socialiniai reiškiniai, jų išsidėstymas erdvėje ir ryšiai.
+23. Kartografinis kūrinys – geodezijos ir kartografijos darbų rezultatas, kuriuo vaizduojami gamtiniai, antropogeniniai objektai ir (ar) gamtiniai, antropogeniniai ir socialiniai reiškiniai, jų išsidėstymas erdvėje ir ryšiai.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-23. Lietuvos erdvinės informacijos infrastruktūra – erdvinių duomenų rinkinių, jų tvarkymo priemonių, metaduomenų, tinklo paslaugų, technologijų, susitarimų dėl prieigos prie duomenų rinkinių, keitimosi ir naudojimosi jais, taip pat erdvinių duomenų rinkinių informacijos valdymo procesų ir procedūrų, jų koordinavimo ir stebėsenos visuma.
+24. Lietuvos erdvinės informacijos infrastruktūra – erdvinių duomenų rinkinių, jų tvarkymo priemonių, metaduomenų, tinklo paslaugų, technologijų, susitarimų dėl prieigos prie duomenų rinkinių, keitimosi ir naudojimosi jais, taip pat erdvinių duomenų rinkinių informacijos valdymo procesų ir procedūrų, jų koordinavimo ir stebėsenos visuma.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-24. Lietuvos erdvinės informacijos portalas – valstybės informacinė sistema, kuria centralizuotai teikiamos naudojimosi erdvinių duomenų rinkinių duomenimis ir susijusiais metaduomenimis paslaugos.
+25. Lietuvos erdvinės informacijos portalas – valstybės informacinė sistema, kuria centralizuotai teikiamos naudojimosi erdvinių duomenų rinkinių duomenimis ir susijusiais metaduomenimis paslaugos.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-25. Lietuvos Respublikos globalinės padėties nustatymo sistemos nuolatinių stočių tinklas (toliau – LitPOS) – valstybės geodezinių tinklų informacinė sistema pagrindiniams geodeziniams duomenims realiuoju laiku teikti.
+26. Lietuvos Respublikos globalinės padėties nustatymo sistemos nuolatinių stočių tinklas (toliau – LitPOS) – valstybės geodezinių tinklų informacinė sistema pagrindiniams geodeziniams duomenims realiuoju laiku teikti.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-26. Metaduomenys – duomenys, kuriais apibūdinami erdvinių duomenų rinkiniai ir paslaugos ir kurie reikalingi šiems dalykams surasti, įvertinti ir naudoti.
+27. Metaduomenys – duomenys, kuriais apibūdinami erdvinių duomenų rinkiniai ir paslaugos ir kurie reikalingi šiems dalykams surasti, įvertinti ir naudoti.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-27. Naudojimosi erdviniais duomenimis paslaugos – naudojimosi erdvinių duomenų rinkinių duomenimis arba susijusiais metaduomenimis paslaugos, kurias galima teikti kompiuterinėmis programomis.
+28. Naudojimosi erdviniais duomenimis paslaugos – naudojimosi erdvinių duomenų rinkinių duomenimis arba susijusiais metaduomenimis paslaugos, kurias galima teikti kompiuterinėmis programomis.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-28. Nuotolinis skenavimas – žemės ar kito paviršiaus taškų erdvinių duomenų nustatymas erdvinio skenavimo įranga.
+29. Nuotolinis skenavimas – žemės ar kito paviršiaus taškų erdvinių duomenų nustatymas erdvinio skenavimo įranga.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-29. Ortofotografinis žemėlapis – žemėlapis, sudaromas naudojant aerofotografines nuotraukas ir erdvinio paviršiaus modelio duomenis.
+30. Ortofotografinis planas – planas, sudaromas naudojant aerofotografines nuotraukas, neįvertinant erdvinio paviršiaus modelio duomenų.
+Papildyta straipsnio dalimi:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-30. Palydovinė nuotrauka – iš dirbtinio Žemės palydovo daroma Žemės paviršiaus nuotrauka erdvinių duomenų rinkiniams arba žemėlapiams gaminti.
+31. Ortofotografinis žemėlapis – žemėlapis, sudaromas naudojant aerofotografines nuotraukas ir erdvinio paviršiaus modelio duomenis.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-31. Savivaldybės erdvinių duomenų rinkinys – susistemintų ir metodiškai sutvarkytų savivaldybės teritorijos gamtinių ir antropogeninių objektų, esančių Žemės paviršiuje, virš jo ar žemiau jo, išskyrus kitų fizinių ir juridinių asmenų valdomus inžinerinius tinklus, valstybinės reikšmės kelius ir geležinkelių infrastruktūrą, erdvinių duomenų, atitinkančių 1:2 000 ir stambesnio mastelio erdvinių duomenų rinkiniams keliamus tikslumo reikalavimus, visuma.
+32. Palydovinė nuotrauka – iš dirbtinio Žemės palydovo daroma Žemės paviršiaus nuotrauka erdvinių duomenų rinkiniams arba žemėlapiams gaminti.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-32. Savivaldybės geodezinis tinklas – savivaldybės teritorijos arba jos dalies geodezinis tinklas, įtvirtintas sutankinant valstybinį geodezinį tinklą.
+33. Savivaldybės erdvinių duomenų rinkinys – susistemintų ir metodiškai sutvarkytų savivaldybės teritorijos gamtinių ir antropogeninių objektų, esančių Žemės paviršiuje, virš jo ar žemiau jo, išskyrus kitų fizinių ir juridinių asmenų valdomus inžinerinius tinklus, valstybinės reikšmės kelius ir geležinkelių infrastruktūrą, erdvinių duomenų, atitinkančių 1:2 000 ir stambesnio mastelio erdvinių duomenų rinkiniams keliamus tikslumo reikalavimus, visuma.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-33. Specialusis geodezinis tinklas – konkrečių objektų statybai įrengtas geodezinis tinklas.
+34. Savivaldybės geodezinis tinklas – savivaldybės teritorijos arba jos dalies geodezinis tinklas, įtvirtintas sutankinant valstybinį geodezinį tinklą.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-34. Teminė kartografija – mokslo ir gamybinės veiklos sritis, apimanti teminių erdvinių duomenų rinkinių tvarkymą, teminių žemėlapių ar planų sudarymą.
+35. Specialusis geodezinis tinklas – konkrečių objektų statybai įrengtas geodezinis tinklas.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-35. Teminis žemėlapis – žemėlapis, kuriame vaizduojami tam tikros temos erdviniai objektai ar reiškiniai.
+36. Teminė kartografija – mokslo ir gamybinės veiklos sritis, apimanti teminių erdvinių duomenų rinkinių tvarkymą, teminių žemėlapių ar planų sudarymą.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-36. Teminių geodezijos ir kartografijos darbų užsakovas – Lietuvos Respublikos ar kitos valstybės narės, taip pat trečiosios šalies fizinis asmuo, juridinis asmuo, kita organizacija, jų padalinys, užsakantys teminių geodezijos ir kartografijos darbų atlikimo paslaugas.
+37. Teminis žemėlapis – žemėlapis, kuriame vaizduojami tam tikros temos erdviniai objektai ar reiškiniai.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-37. Topografijos ir inžinerinės infrastruktūros informacinė sistema - valstybės informacinė sistema, skirta gamtinių ir antropogeninių objektų, esančių Žemės paviršiuje, virš jo ar žemiau jo, bei suprojektuotų ir numatomų įrengti objektų erdviniams duomenims centralizuotai tvarkyti ir teikti informacinių technologijų priemonėmis, taip pat su šiais duomenimis susijusioms elektroninėms paslaugoms teikti.
+38. Teminių geodezijos ir kartografijos darbų užsakovas – Lietuvos Respublikos ar kitos valstybės narės, taip pat trečiosios šalies fizinis asmuo, juridinis asmuo, kita organizacija, jų padalinys, užsakantys teminių geodezijos ir kartografijos darbų atlikimo paslaugas.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-38. Topografinis planas – dokumentas, kurį sudaro dvi dalys: gamtinių ir antropogeninių objektų, esančių Žemės paviršiuje, virš jo ar žemiau jo, erdvinių duomenų rinkinys, kuriame šie objektai vaizduojami grafiniais elementais ir apibūdinamos jų savybės, ir planas, kuriame šio erdvinių duomenų rinkinio objektai vaizduojami tam tikru masteliu ir sutartiniais ženklais.
+39. Topografijos ir inžinerinės infrastruktūros informacinė sistema - valstybės informacinė sistema, skirta gamtinių ir antropogeninių objektų, esančių Žemės paviršiuje, virš jo ar žemiau jo, bei suprojektuotų ir numatomų įrengti objektų erdviniams duomenims centralizuotai tvarkyti ir teikti informacinių technologijų priemonėmis, taip pat su šiais duomenimis susijusioms elektroninėms paslaugoms teikti.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-39. Topografinis žemėlapis – žemėlapis, kuriame kartografinėje projekcijoje tam tikru masteliu ir sutartiniais ženklais vaizduojami gamtiniai ir antropogeniniai objektai, esantys Žemės paviršiuje, virš jo ar žemiau jo.
+40. Topografinis planas – dokumentas, kurį sudaro dvi dalys: gamtinių ir antropogeninių objektų, esančių Žemės paviršiuje, virš jo ar žemiau jo, erdvinių duomenų rinkinys, kuriame šie objektai vaizduojami grafiniais elementais ir apibūdinamos jų savybės, ir planas, kuriame šio erdvinių duomenų rinkinio objektai vaizduojami tam tikru masteliu ir sutartiniais ženklais.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-40. Valstybinis erdvinių duomenų rinkinys – susistemintų ir metodiškai sutvarkytų Lietuvos Respublikos teritorijos, jos išskirtinės ekonominės zonos ir kontinentinio šelfo Baltijos jūroje gamtinių ir antropogeninių objektų erdvinių duomenų visuma.
+41. Topografinis žemėlapis – žemėlapis, kuriame kartografinėje projekcijoje tam tikru masteliu ir sutartiniais ženklais vaizduojami gamtiniai ir antropogeniniai objektai, esantys Žemės paviršiuje, virš jo ar žemiau jo.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-41. Valstybinis geodezinis pagrindas – valstybinių geodezinių tinklų, jų koordinačių ir aukščių visuma.
+42. Valstybinis erdvinių duomenų rinkinys – susistemintų ir metodiškai sutvarkytų Lietuvos Respublikos teritorijos, jos išskirtinės ekonominės zonos ir kontinentinio šelfo Baltijos jūroje gamtinių ir antropogeninių objektų erdvinių duomenų visuma.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-42. Vietovardis – oficialus, tarminis arba istorinis Lietuvos geografinio objekto pavadinimas.
+43. Valstybinis geodezinis pagrindas – valstybinių geodezinių tinklų, jų koordinačių ir aukščių visuma.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-43. Žemėlapio arba plano mastelis – linijos ilgio žemėlapyje (plane) ir vietovės atitinkamos linijos horizontalios projekcijos santykis.
+44. Vietovardis – oficialus, tarminis arba istorinis Lietuvos geografinio objekto pavadinimas.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-44. Žemėlapis – kartografinis kūrinys, kuriame gamtiniai, antropogeniniai objektai ir (ar) gamtiniai, antropogeniniai ir socialiniai reiškiniai vaizduojami nustatytu masteliu ir sutartiniais ženklais kartografinėje projekcijoje.
+45. Žemėlapio arba plano mastelis – linijos ilgio žemėlapyje (plane) ir vietovės atitinkamos linijos horizontalios projekcijos santykis.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-45. Žemėlapių nomenklatūra – tarptautinė ar (ir) nacionalinė žemėlapių skaidymo lapais ir indeksavimo sistema.
+46. Žemėlapis – kartografinis kūrinys, kuriame gamtiniai, antropogeniniai objektai ir (ar) gamtiniai, antropogeniniai ir socialiniai reiškiniai vaizduojami nustatytu masteliu ir sutartiniais ženklais kartografinėje projekcijoje.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
-46. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kai jos apibrėžtos Lietuvos Respublikos elektroninių ryšių įstatyme ir Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme.
+47. Žemėlapių nomenklatūra – tarptautinė ar (ir) nacionalinė žemėlapių skaidymo lapais ir indeksavimo sistema.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
+
+48. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kai jos apibrėžtos Lietuvos Respublikos elektroninių ryšių įstatyme ir Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme.
+
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
 II skyrius
 geodezinė IR kartografinė veikla
@@ -186,7 +277,11 @@ geodezinė IR kartografinė veikla
 
 13) pastatų fasadų fotogrametriniai matavimai;
 
-14) nuotolinis skenavimas.
+14) nuotolinis skenavimas;
+
+15) konkrečios teritorijos aerofotografavimas ir (ar) ortofotografinių žemėlapių ir ortofotografinių planų sudarymas.
+Papildyta straipsnio punktu:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
 2. Vykdant šio straipsnio 1 dalyje nurodytus darbus sukuriama teminė geodezinės ir kartografinės veiklos produkcija: specialieji geodeziniai tinklai, jų sudarymo ir atnaujinimo medžiaga, tam tikros temos erdvinių duomenų rinkiniai, žemėlapiai, planai, erdviniai paviršiaus modeliai, aerofotografinės nuotraukos ir kita geodezinės ir kartografinės veiklos produkcija (toliau - teminė geodezinės ir kartografinės veiklos produkcija).
 
@@ -289,7 +384,9 @@ Straipsnio dalies pakeitimai:
 
 8) geodezijos ir kartografijos darbų, valstybinių erdvinių duomenų rinkinių ir žemėlapių bei savivaldybės erdvinių duomenų rinkinio sudarymo techninius reglamentus ir specifikacijas;
 
-9) valstybinių erdvinių duomenų rinkinių ir žemėlapių naudojimo tvarkos aprašą;
+9) valstybinių erdvinių duomenų teikimo ir naudojimo tvarkos aprašą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
 10) topografinių planų ir inžinerinių tinklų planų derinimo tvarkos aprašą;
 
@@ -829,7 +926,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies naikinimas:
 [Nr. XIV-2127](../../pakeitimai/2023/XIV-2127.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14315
 
-25 straipsnis. Topografijos ir inžinerinės infrastruktūros informacinės sistemos erdviniai duomenys, jų teisinis statusas ir prieiga prie jų
+25 straipsnis. Topografijos ir inžinerinės infrastruktūros informacinės sistemos erdviniai duomenys, jų naudojimas ir teikimas
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
 1. Topografijos ir inžinerinės infrastruktūros informacinės sistemos erdvinius duomenis sudaro:
 
@@ -839,11 +938,9 @@ Straipsnio dalies naikinimas:
 
 2. Topografijos ir inžinerinės infrastruktūros informacinės sistemos erdviniai duomenys privalo būti naudojami teritorijų planavimo, statybos, nekilnojamųjų daiktų kadastro duomenų nustatymo, teritorijų, kuriose taikomos specialiosios žemės naudojimo sąlygos, duomenų nustatymo ir kituose susijusiuose procesuose.
 
-3. Prieiga prie erdvinių duomenų per Topografijos ir inžinerinės infrastruktūros informacinę sistemą yra vieša, išskyrus inžinerinių tinklų erdvinius duomenis. Prieigos prie inžinerinių tinklų erdvinių duomenų per Topografijos ir inžinerinės infrastruktūros informacinę sistemą ribojimai yra šie:
-
-1) inžinerinių tinklų erdviniai duomenys teikiami ne didesnės kaip 10 ha teritorijos. Jeigu Topografijos ir inžinerinės infrastruktūros informacinės sistemos paslaugų gavėjui reikalingi didesnės negu 10 ha teritorijos inžinerinių tinklų erdviniai duomenys, jie teikiami šių objektų valdytojų inžinerinius tinklus valdančių institucijų ar įmonių nustatyta tvarka;
-
-2) inžinerinių tinklų erdviniai duomenys vaizduojami 1:500 ir smulkesniu masteliu.
+3. Neteko galios nuo 2026-08-01
+Straipsnio dalies naikinimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
 4. Topografijos ir inžinerinės infrastruktūros informacinės sistemos erdviniai duomenys teikiami neatlygintinai.
 
@@ -912,7 +1009,10 @@ Straipsnio dalies pakeitimai:
 2. LitPOS duomenys ir kokybės parametrai teikiami neatlygintinai.
 
 VII SKYRIUS
-VALSTYBINIŲ ERDVINIŲ DUOMENŲ RINKINIŲ IR ŽEMĖLAPIŲ AUTORIŲ TEISIŲ APSAUGA IR JŲ NAUDOJIMO TVARKA
+VALSTYBINIŲ ERDVINIŲ DUOMENŲ RINKINIŲ IR ŽEMĖLAPIŲ AUTORIŲ TEISIŲ APSAUGA, VALSTYBINĖS, TEMINĖS IR SAVIVALDYBĖS GEODEZINĖS IR KARTOGRAFINĖS VEIKLOS PRODUKCIJOS TEIKIMAS IR NAUDOJIMAS
+
+Pakeistas skyriaus pavadinimas:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
 30 straipsnis. Valstybinių erdvinių duomenų rinkinių ir žemėlapių autorių teisių apsauga
 
@@ -922,13 +1022,55 @@ VALSTYBINIŲ ERDVINIŲ DUOMENŲ RINKINIŲ IR ŽEMĖLAPIŲ AUTORIŲ TEISIŲ APSAU
 
 3. Originalūs teminės kartografijos darbai laikomi mokslo darbais, o išleisti jie prilyginami mokslinėms publikacijoms.
 
-31 straipsnis. Valstybinių erdvinių duomenų rinkinių ir žemėlapių naudojimo tvarka
+31 straipsnis. Valstybinės geodezinės ir kartografinės veiklos produkcijos teikimas ir naudojimas
 
-1. Valstybiniai erdvinių duomenų rinkiniai ir žemėlapiai pagal tarptautinį „Creative Commons“ autorių teisių modelį priskiriami duomenų rinkinio pakartotinio naudojimo licencijos tipui.
+1. Valstybinė geodezinės ir kartografinės veiklos produkcija, išskyrus šio straipsnio 2 dalyje nurodytus erdvinius duomenis, yra vieša.
 
-2. Valstybiniai erdvinių duomenų rinkiniai ir žemėlapiai naudotojui teikiami aplinkos ministro tvirtinamame Valstybinių erdvinių duomenų rinkinių ir žemėlapių naudojimo tvarkos apraše nustatyta tvarka.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1321](../../pakeitimai/2022/XIV-1321.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15649
+2. Viešai nėra skelbiami šie erdviniai duomenys:
+
+1) valstybinė geodezinės ir kartografinės veiklos produkcija, sukurta vykdant šio įstatymo 4 straipsnio 1 dalies 9 punkte nurodytus valstybinius geodezijos ir kartografijos darbus;
+
+2) Lietuvos Respublikos teritorijos valstybiniai ortofotografiniai žemėlapiai, kuriuose neapribotas Žemės paviršiuje ar virš jo esančių gamtinių ir antropogeninių objektų atpažinimas teritorijose, nurodytose Lietuvos Respublikos žvalgybos įstatymo 5 straipsnio 3 dalyje ir Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 3 straipsnio 4 dalyje;
+
+3) palydovinės nuotraukos ar jų pagrindu sudaryti valstybiniai erdvinių duomenų rinkiniai ir žemėlapiai, jeigu palydovinių nuotraukų teikėjas nesuteikė teisės šiuos erdvinius duomenis viešai skelbti bet kokiu būdu, padaryti šiuos duomenis viešai prieinamus internete ar platinti ir kitaip perduoti tretiesiems asmenims.
+
+3. Valstybiniai erdvinių duomenų rinkiniai ir žemėlapiai, kita valstybinė geodezinės ir kartografinės veiklos produkcija naudotojams teikiami neatlygintinai aplinkos ministro tvirtinamame valstybinių erdvinių duomenų teikimo ir naudojimo tvarkos apraše nustatyta tvarka.
+
+4. Šio straipsnio 2 dalyje nurodyti erdviniai duomenys teikiami tik valstybės institucijoms ir įstaigoms teisės aktuose nustatytoms funkcijoms vykdyti pagal duomenų teikimo sutartį, kurioje turi būti nurodytas šių duomenų naudojimo tikslas ir įrašyta, kad gauti duomenys gali būti naudojami tik sutartyje nurodytu tikslu, be teisės juos viešai skelbti bet kokiu būdu, padaryti šiuos duomenis viešai prieinamus internete ar platinti ir kitaip perduoti tretiesiems asmenims.
+
+Straipsnio pakeitimai:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
+
+311 straipsnis. Prieiga prie teminės ir savivaldybės geodezinės ir kartografinės veiklos produkcijos, jos teikimas ir naudojimas
+
+1. Teminė geodezinės ir kartografinės veiklos produkcija ir savivaldybės geodezinės ir kartografinės veiklos produkcija, išskyrus šio straipsnio 2 dalyje nurodytus erdvinius duomenis, yra vieša.
+
+2. Viešai nėra skelbiami šie erdviniai duomenys:
+
+1) nacionaliniam saugumui užtikrinti svarbių įrenginių ir turto, nurodyto Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo 4 priede, požeminės infrastruktūros erdviniai duomenys;
+
+2) inžinerinių tinklų ir jų įrenginių erdviniai duomenys, kai objekto padėties ir aukščio vidutinė kvadratinė paklaida yra 5–100 cm;
+
+3) inžinerinės infrastruktūros, susijusios su Lietuvos Respublikos teritorinėje jūroje ir (ar) Lietuvos Respublikos išskirtinėje ekonominėje zonoje Baltijos jūroje įrengtomis atsinaujinančius išteklius naudojančiomis elektrinėmis, erdviniai duomenys;
+
+4) ortofotografiniai žemėlapiai ir ortofotografiniai planai, kuriuose neapribotas Žemės paviršiuje ar virš jo esančių gamtinių ir antropogeninių objektų atpažinimas teritorijose, nurodytose Žvalgybos įstatymo 5 straipsnio 3 dalyje ir Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo 3 straipsnio 4 dalyje.
+
+3. Prieiga prie šio straipsnio 2 dalies 2 ir 3 punktuose nurodytų erdvinių duomenų teikiama tik šio straipsnio 6 dalyje nurodytiems naudotojams, kurie savo tapatybę patvirtina elektroninės atpažinties srities teisės aktuose nustatytomis asmens atpažinties priemonėmis.
+
+4. Teminė geodezinės ir kartografinės veiklos produkcija, savivaldybės geodezinės ir kartografinės veiklos produkcija teikiama šių duomenų valdytojų nustatyta tvarka.
+
+5. Šio straipsnio 2 dalies 1 punkte nurodyti erdviniai duomenys teikiami tik Lietuvos Respublikos, kitų Europos Sąjungos valstybių narių, Europos ekonominės erdvės valstybių ir (ar) Šiaurės Atlanto sutarties organizacijos (NATO) valstybių narių naudotojams šio įstatymo 5 straipsnio 1 dalies 9 ir 10 punktuose nurodytiems geodezijos ir kartografijos darbams vykdyti nacionaliniam saugumui užtikrinti svarbių įrenginių ir turto teritorijose.
+
+6. Šio straipsnio 2 dalies 2 ir 3 punktuose nurodyti erdviniai duomenys teikiami tik Lietuvos Respublikos, kitų Europos Sąjungos valstybių narių, Europos ekonominės erdvės valstybių ir (ar) Šiaurės Atlanto sutarties organizacijos (NATO) valstybių narių naudotojams.
+
+7. Šio straipsnio 2 dalies 4 punkte nurodyti erdviniai duomenys teikiami tik valstybės institucijoms ir įstaigoms teisės aktuose nustatytoms funkcijoms vykdyti.
+
+8. Šio straipsnio 2 dalyje nurodyti erdviniai duomenys teikiami šio straipsnio 5–7 dalyse nurodytiems naudotojams pagal duomenų teikimo sutartį, kurioje turi būti nurodytas šių duomenų naudojimo tikslas ir įrašyta, kad gauti duomenys gali būti naudojami tik sutartyje nurodytu tikslu, be teisės juos viešai skelbti bet kokiu būdu, padaryti šiuos duomenis viešai prieinamus internete ar platinti ir kitaip perduoti tretiesiems asmenims.
+
+9. Šio straipsnio 2 dalyje nurodytų erdvinių duomenų teikimo sutarties formą, suderinę ją su Aplinkos ministerija, tvirtina šių duomenų valdytojai.
+
+Papildyta straipsniu:
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
 
 VIII SKYRIUS
 BAIGIAMOSIOS NUOSTATOS
@@ -1004,3 +1146,8 @@ Lietuvos Respublikos geodezijos ir kartografijos įstatymo Nr. IX-415 2, 7, 9, 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2127](../../pakeitimai/2023/XIV-2127.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14315
 Lietuvos Respublikos geodezijos ir kartografijos įstatymo Nr. IX-415 9, 10, 12, 13, 14, 15, 16, 24, 27 ir 29 straipsnių pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1073](../../pakeitimai/2026/XV-1073.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11526
+Lietuvos Respublikos geodezijos ir kartografijos įstatymo Nr. IX-415 pakeitimo įstatymas
