@@ -106,7 +106,9 @@ Straipsnio dalies pakeitimai:
 
 1) Lietuvos Respublikos Seime ir Lietuvos Respublikos Vyriausybėje – Seimo Etikos ir procedūrų komisija;
 
-2) savivaldybių tarybose – savivaldybių tarybų sprendimu iš jų narių ir gyvenamųjų vietovių bendruomenių atstovų sudarytos etikos komisijos.
+2) savivaldybių tarybose – savivaldybių tarybų sprendimu sudarytos etikos komisijos.
+Straipsnio punkto pakeitimai:
+[Nr. XV-1087](../pakeitimai/2026/XV-1087.md), 2026-06-25, paskelbta TAR 2026-07-02, i. k. 2026-11473
 
 2. Parlamentinių politinių partijų ir jų pavaduotojų, kurie nėra Seimo ar savivaldybių tarybų nariai arba nėra paskirti į Vyriausybės nario pareigas, elgesio, kuriuo pažeidžiami šiame kodekse numatyti valstybės politikų elgesio principai ir nuostatos, tyrimą atlieka Vyriausioji tarnybinės etikos komisija.
 
@@ -116,13 +118,16 @@ Straipsnio dalies pakeitimai:
 
 1. Valstybės politiko elgesio tyrimas Komisijoje gali būti pradėtas, kai yra bent vienas iš šių pagrindų:
 
-1) fizinio ar juridinio asmens skundas, kreipimasis ar pranešimas (toliau – skundas) apie valstybės politiko galimai padarytą šiame kodekse nustatytų valstybės politikų elgesio principų, nuostatų ar institucijos, kurioje politikas eina pareigas, veiklą reglamentuojančiuose teisės aktuose valstybės politikui nustatytų reikalavimų pažeidimą (toliau – pažeidimas);
+1) pasirašytas fizinio ar juridinio asmens (ar jų atstovų) skundas, kreipimasis ar pranešimas (toliau – skundas) apie valstybės politiko galimai padarytą šiame kodekse nustatytų valstybės politikų elgesio principų, nuostatų ar institucijos, kurioje politikas eina pareigas, veiklą reglamentuojančiuose teisės aktuose valstybės politikui nustatytų reikalavimų pažeidimą (toliau – pažeidimas). Elektroninių ryšių priemonėmis teikiamas kreipimasis turi būti pasirašytas kvalifikuotu elektroniniu parašu arba suformuotas tokiu būdu, kuris užtikrina elektroninę asmens atpažintį ir teksto autentiškumą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1087](../pakeitimai/2026/XV-1087.md), 2026-06-25, paskelbta TAR 2026-07-02, i. k. 2026-11473
 
 2) visuomenės informavimo priemonėse paskelbta pagrįsta informacija apie valstybės politiko galimai padarytą pažeidimą.
 
-2. Valstybės politiko elgesio tyrimas pradedamas ne vėliau kaip per 10 dienų nuo šio straipsnio 1 dalyje nurodyto pagrindo atsiradimo. Komisija tiria galimus pažeidimus, jeigu nuo jų padarymo praėjo ne daugiau kaip vieni metai. Anoniminiai skundai nenagrinėjami. Komisijos atliekamas pažeidimo tyrimas turi būti baigtas ne vėliau kaip per tris mėnesius nuo tyrimo pradžios. Į šį terminą neįskaičiuojamas politiko laikinojo nedarbingumo, atostogų laikas ir laikas, kai politikas yra išvykęs į tarnybinę komandiruotę. Prireikus Komisija gali, bet ne ilgiau kaip vienam mėnesiui pratęsti šioje dalyje nustatytą tyrimo terminą.
+2. Valstybės politiko elgesio tyrimas pradedamas ne vėliau kaip per 10 darbo dienų nuo šio straipsnio 1 dalyje nurodyto pagrindo atsiradimo dienos. Komisija tiria galimus pažeidimus, jeigu nuo jų padarymo praėjo ne daugiau kaip vieni metai. Anoniminiai skundai nenagrinėjami. Komisijos atliekamas pažeidimo tyrimas turi būti baigtas ne vėliau kaip per tris mėnesius nuo tyrimo pradžios. Į šį terminą neįskaičiuojamas politiko laikinojo nedarbingumo, atostogų laikas ir laikas, kai politikas yra išvykęs į tarnybinę komandiruotę. Prireikus Komisija gali pratęsti šioje dalyje nustatytą tyrimo terminą, bet ne ilgiau kaip vienam mėnesiui.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2276](../pakeitimai/2019/XIII-2276.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11197
+[Nr. XV-1087](../pakeitimai/2026/XV-1087.md), 2026-06-25, paskelbta TAR 2026-07-02, i. k. 2026-11473
 
 3. Atlikdama tyrimą, Komisija turi teisę:
 
@@ -166,9 +171,10 @@ Straipsnio dalies pakeitimai:
 
 11. Komisija, atlikusi tyrimą, ne vėliau kaip per 5 darbo dienas nuo tyrimo pabaigos savo posėdyje vertina tyrimo metu surinktus duomenis ir priima šio kodekso 9 straipsnyje numatytus sprendimus. Apie Komisijos posėdžio vietą ir laiką ne vėliau kaip prieš 5 dienas iki posėdžio pradžios turi būti pranešta valstybės politikui. Jo neatvykimas į Komisijos posėdį ar paaiškinimo nepateikimas nekliudo Komisijai priimti sprendimą.
 
-12. Pakartotiniai skundai apie galimą politiko padarytą pažeidimą nenagrinėjami, išskyrus atvejus, kai gautame skunde yra nurodomos naujos aplinkybės, kurios nebuvo ir negalėjo būti žinomos atlikto tyrimo metu, ir dėl to Komisijos priimtas sprendimas yra galimai neteisingas. Dėl pakartotinio tyrimo būtinumo sprendžia Komisija ne vėliau kaip per 10 dienų nuo tokio skundo gavimo. Komisijai nusprendus pradėti pakartotinį tyrimą, jis atliekamas pagal šiame straipsnyje nustatytas procedūras.
+12. Pakartotiniai skundai apie galimą politiko padarytą pažeidimą nenagrinėjami, išskyrus atvejus, kai gautame skunde yra nurodomos naujos aplinkybės, kurios nebuvo ir negalėjo būti žinomos atlikto tyrimo metu, ir dėl to Komisijos priimtas sprendimas yra galimai neteisingas. Dėl pakartotinio tyrimo būtinumo sprendžia Komisija ne vėliau kaip per 10 darbo dienų nuo tokio skundo gavimo dienos. Komisijai nusprendus pradėti pakartotinį tyrimą, jis atliekamas pagal šiame straipsnyje nustatytas procedūras.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2183](../pakeitimai/2015/XII-2183.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20886
+[Nr. XV-1087](../pakeitimai/2026/XV-1087.md), 2026-06-25, paskelbta TAR 2026-07-02, i. k. 2026-11473
 
 13. Po kiekvieno Komisijos posėdžio gali būti parengiamas pranešimas visuomenės informavimo priemonėms. Pranešimą raštu arba žodžiu gali pateikti tik Komisijos pirmininkas ar Komisijos įgaliotas jos narys ir tik tokį, kokį įgaliojo pateikti Komisija.
 
@@ -241,3 +247,8 @@ Lietuvos Respublikos valstybės politikų elgesio kodekso 2, 5, 7 ir 9 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2276](../pakeitimai/2019/XIII-2276.md), 2019-06-27, paskelbta TAR 2019-07-05, i. k. 2019-11197
 Lietuvos Respublikos valstybės politikų elgesio kodekso 7 ir 10 straipsnių pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1087](../pakeitimai/2026/XV-1087.md), 2026-06-25, paskelbta TAR 2026-07-02, i. k. 2026-11473
+Lietuvos Respublikos valstybės politikų elgesio kodekso 6 ir 7 straipsnių pakeitimo įstatymas
