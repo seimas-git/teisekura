@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Lietuvos aidas 1991, Nr. 151-0; Žin. 1991, Nr.24-635, i. k. 0911010ISTA00I-1607
 
-TAR pastaba. Prašymai dėl valstybinės žemės sklypo pirkimo išsimokėtinai, kurie pateikti, bet neišnagrinėti iki 2026 m. balandžio 30 d., nagrinėjami ir procedūros baigiamos iki 2026 m. balandžio 30 d. galiojusia tvarka ir sąlygomis.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XV-705](../../pakeitimai/2025/XV-705.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23004
-Lietuvos Respublikos žemės reformos įstatymo Nr. I-1607 4, 8, 10, 16, 18, 19, 20 ir 21 straipsnių pakeitimo įstatymas
-
 Nauja įstatymo redakcija:
 Nr. VIII-370, 97.07.02, Žin., 1997, Nr.69-1735 (97.07.23)
 
@@ -105,9 +100,17 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1269](../../pakeitimai/2018/XIII-1269.md), 2018-06-14, paskelbta TAR 2018-06-26, i. k. 2018-10514
 
-6. Valstybinių draustinių, valstybinių parkų ir biosferos stebėsenos teritorijose esančių draustinių, rekreacinių zonų teritorijose esanti valstybinė žemė neparduodama, išskyrus atvejus, kai parduodami namų valdų, asmeninio ūkio, taip pat mėgėjų sodo ir sodininkų bendrijų bendrojo naudojimo žemės sklypai bei tarp privačios žemės sklypų įsiterpę žemės ūkio veiklai tinkami naudoti ne didesni kaip 1 ha žemės plotai. Šie įsiterpę žemės plotai privačion nuosavybėn be aukciono gali būti parduodami tik gretimų žemės sklypų savininkams, nesilaikant šio įstatymo 10 straipsnyje nustatytos eilės.
+6. Valstybinių draustinių, valstybinių parkų ir biosferos stebėsenos teritorijose esančių draustinių, rekreacinių zonų teritorijose esanti valstybinė žemė neparduodama, išskyrus atvejus, kai parduodami:
+
+1) namų valdų, asmeninio ūkio, taip pat mėgėjų sodo ir sodininkų bendrijų bendrojo naudojimo žemės sklypai;
+
+2) tarp privačios žemės sklypų įsiterpę žemės ūkio veiklai tinkami naudoti ne didesni kaip 1 ha žemės plotai. Šie įsiterpę žemės plotai privačion nuosavybėn be aukciono gali būti parduodami tik gretimų žemės sklypų savininkams, nesilaikant šio įstatymo 10 straipsnyje nustatytos eilės;
+
+3) Žemės įstatyme nustatytus reikalavimus, taikomus įsiterpusiam žemės plotui teritorijoje, kurioje numatoma formuoti vienbučių ir dvibučių gyvenamųjų pastatų bei daugiabučių gyvenamųjų pastatų ir bendrabučių teritorijų naudojimo būdo valstybinės žemės sklypus, atitinkantys ir su privačiais kitos paskirties vienbučių ir dvibučių gyvenamųjų pastatų bei daugiabučių gyvenamųjų pastatų ir bendrabučių teritorijų naudojimo būdo žemės sklypais besiribojantys įsiterpę ne didesni kaip 0,04 ha žemės plotai. Kai šiuos įsiterpusius žemės plotus sudaro siaura juosta, šlaitas ar griovys ir jų plotai gali būti padidinti Žemės įstatymo nustatyta tvarka.
+
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2125](../../pakeitimai/2023/XIV-2125.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14313
+[Nr. XV-1068](../../pakeitimai/2026/XV-1068.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11543
 
 7. Sodininkų bendrijoms, šių bendrijų nariams ir kitiems asmenims valstybinė žemė parduodama Vyriausybės nustatyta tvarka. Sodininkų bendrijai skirtoje mėgėjų sodo teritorijoje ne aukciono būdu parduodama žemė, reikalinga bendro naudojimo statinių išdėstymui, rekreacijai. Fiziniams asmenims mėgėjų sodo teritorijoje ne aukciono būdu parduodami jų naudojami žemės sklypai. Tais atvejais, kai keičiant mėgėjų sodo teritorijos žemės valdos projektą ar teritorijų planavimo dokumentą atskiro žemės sklypo neįmanoma suformuoti ir atliekamos žemės nenumatoma naudoti sodininkų bendrijos bei visuomenės poreikiams, ji ne aukciono būdu pirmiausia parduodama sodų sklypų, kurie tiesiogiai ribojasi su parduodamu sklypu, savininkams, o jeigu šie atsisako, – kitiems sodų sklypų savininkams uždaro aukciono būdu arba, jeigu jis neįvyksta, atviro aukciono būdu.
 
@@ -389,11 +392,12 @@ Nr. VIII-1757, 00.06.27, Žin., 2000, Nr.56-1649 (00.07.12)
 
 17 straipsnis. Prašymų įsigyti valstybinės žemės ar ja naudotis nagrinėjimas
 
-Prašymus susigrąžinti nuosavybėn, gauti nuosavybėn neatlygintinai ir pirkti valstybinę žemę, mišką ir vandens telkinius nagrinėja ir sprendimus priima Nacionalinė žemės tarnyba. Prašymus išsinuomoti valstybinę žemę ir naudotis valstybine žeme nagrinėja ir sprendimus priima Nacionalinė žemės tarnyba, savivaldybių tarybos ar kita įstatymų nustatyta institucija Civilinio kodekso ir Žemės įstatymo nustatyta tvarka.
+Prašymus susigrąžinti nuosavybėn, gauti nuosavybėn neatlygintinai ir pirkti valstybinę žemę, mišką ir vandens telkinius nagrinėja ir sprendimus priima Nacionalinė žemės tarnyba. Prašymus išsinuomoti valstybinę žemę ir naudotis valstybine žeme nagrinėja ir sprendimus priima Nacionalinė žemės tarnyba, savivaldybių merai ar kita įstatymų nustatyta institucija Žemės įstatymo ir kitų įstatymų nustatyta tvarka.
 
 Straipsnio pakeitimai:
 [Nr. XIV-1312](../../pakeitimai/2022/XIV-1312.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15639
 [Nr. XIV-2125](../../pakeitimai/2023/XIV-2125.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14313
+[Nr. XV-1068](../../pakeitimai/2026/XV-1068.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11543
 
 18 straipsnis. Skundų dėl žemės reformos vykdytojų sprendimų ir (ar) dėl valstybinės žemės patikėtinių veiklos, susijusios su valstybinės žemės patikėjimo teisės įgyvendinimu, pateikimo ir nagrinėjimo tvarka
 Pakeistas straipsnio pavadinimas:
@@ -450,11 +454,12 @@ V skyrius
 
 19 straipsnis. Žemės reformos žemėtvarkos projektų sudarymas ir žemės servitutų nustatymas
 
-1. Žemės reformai reikalingi žemės reformos žemėtvarkos projektai rengiami ir tvirtinami Vyriausybės nustatyta tvarka pagal aplinkos ministro tvirtinamą metodiką. Kai priėmus sprendimą dėl žemės reformos žemėtvarkos projektui rengti parinktos teritorijos ribų patvirtinimo pateikta iki 10 prašymų atkurti nuosavybės teises į žemę, mišką ir vandens telkinius, suteikti nuosavybėn neatlygintinai, parduoti, išnuomoti, perduoti neatlygintinai naudotis ar patikėjimo teise valstybinę žemę, aplinkos ministro nustatyta tvarka pagal šio įstatymo 10 straipsnyje nustatytą eiliškumą rengiami žemės sklypų planai, kurie prilyginami žemės reformos žemėtvarkos projektams. Žemės reformos žemėtvarkos projektų rengimo darbai yra šie: sprendimo dėl žemės reformos žemėtvarkos projektų organizavimo priėmimas, reikalavimų žemės reformos žemėtvarkos projektams rengti išdavimas, žemės reformos žemėtvarkos projektų sprendinių viešinimas, derinimas, tikrinimas ir žemės reformos žemėtvarkos projektų patvirtinimas. Patvirtinus žemės reformos žemėtvarkos projektus, atliekami projektų įgyvendinimo darbai: vietovėje paženklinamas žemės sklypas, nustatant jo ribų posūkio taškų ir riboženklių koordinates valstybinėje koordinačių sistemoje, parengiama nekilnojamojo daikto kadastro duomenų byla ir nustatyti kadastro duomenys Lietuvos Respublikos nekilnojamojo turto kadastro įstatymo nustatyta tvarka įrašomi į Nekilnojamojo turto kadastrą ir registrą.
+1. Žemės reformai reikalingi žemės reformos žemėtvarkos projektai rengiami ir tvirtinami Vyriausybės nustatyta tvarka pagal aplinkos ministro tvirtinamą metodiką. Kai priėmus sprendimą dėl žemės reformos žemėtvarkos projektui rengti parinktos teritorijos ribų patvirtinimo pateikta iki 10 prašymų atkurti nuosavybės teises į žemę, mišką ir vandens telkinius, suteikti nuosavybėn neatlygintinai, parduoti, išnuomoti, perduoti neatlygintinai naudotis ar patikėjimo teise valstybinę žemę, aplinkos ministro nustatyta tvarka pagal šio įstatymo 10 straipsnyje nustatytą eiliškumą rengiami žemės sklypų planai, kurie prilyginami žemės reformos žemėtvarkos projektams. Žemės reformos žemėtvarkos projektų rengimo darbai yra šie: sprendimo dėl žemės reformos žemėtvarkos projektų organizavimo priėmimas, reikalavimų žemės reformos žemėtvarkos projektams rengti išdavimas, žemės reformos žemėtvarkos projektų sprendinių viešinimas, derinimas, tikrinimas ir žemės reformos žemėtvarkos projektų tvirtinimas. Patvirtinus žemės reformos žemėtvarkos projektus, atliekami projektų įgyvendinimo darbai: vietovėje paženklinamas ir (ar) parodomas žemės sklypas, nustatant jo ribų posūkio taškų ir riboženklių koordinates valstybinėje koordinačių sistemoje, parengiama nekilnojamojo daikto kadastro duomenų byla ir nustatyti kadastro duomenys Lietuvos Respublikos nekilnojamojo turto kadastro įstatymo nustatyta tvarka įrašomi į Nekilnojamojo turto registrų informacinę sistemą.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1312](../../pakeitimai/2022/XIV-1312.md), 2022-06-30, paskelbta TAR 2022-07-15, i. k. 2022-15639
 [Nr. XIV-2125](../../pakeitimai/2023/XIV-2125.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14313
 [Nr. XV-213](../../pakeitimai/2025/XV-213.md), 2025-05-15, paskelbta TAR 2025-05-28, i. k. 2025-09428
+[Nr. XV-1068](../../pakeitimai/2026/XV-1068.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11543
 
 2. Žemės reformos žemėtvarkos projektai, kuriuose projektuojami žemės sklypai piliečių nuosavybės teisėms atkurti ir naudojami asmeninio ūkio žemės sklypai, rengiami ir įgyvendinami valstybės lėšomis, o kitais atvejais – fizinių ar juridinių asmenų, užsienio organizacijų, juridinių asmenų ar užsienio organizacijų filialų lėšomis, išskyrus Žemės įstatymo 22 straipsnio 2 dalies 8 punkte nustatytą atvejį. Žemės reformos žemėtvarkos projektai, kuriuose suprojektuoti žemės sklypai piliečių nuosavybės teisėms atkurti ir naudojami asmeninio ūkio žemės sklypai, fizinių asmenų pageidavimu gali būti įgyvendinami jų lėšomis. Asmenų lėšomis atliekamų žemės reformos žemėtvarkos projektų rengimo ir įgyvendinimo darbų apmokėjimo tvarką nustato Vyriausybė.
 Straipsnio dalies pakeitimai:
@@ -516,7 +521,9 @@ Straipsnio pakeitimai:
 
 2. Žemės savininkams ir žemės naudotojams išduodami žemės nuosavybę ir žemės naudojimo teisę patvirtinantys dokumentai. Šie dokumentai parengiami ir išduodami Vyriausybės nustatyta tvarka.
 
-3. Vietovėje paženklintos privačios žemės, miško sklypų ribos vėliau atliekant kadastrinius matavimus nekeičiamos, o už nustatytą žemės, miško sklypo ploto skirtumą, neviršijantį Vyriausybės nustatyto leistino matavimo tikslumo, valstybei arba privačios žemės savininkui nekompensuojama. Tuo atveju, jeigu atlikus žemės, miško sklypo kadastrinius matavimus nustatoma, kad žemės, miško sklypo ploto skirtumas viršija leistiną matavimo tikslumą ir išmatuoto žemės, miško sklypo plotas yra mažesnis, šio žemės, miško sklypo savininkui kompensuojama pinigais Vyriausybės nustatyta tvarka.
+3. Vietovėje paženklintos privačios žemės, miško sklypų ribos vėliau atliekant kadastrinius matavimus nekeičiamos, o už nustatytą žemės, miško sklypo ploto skirtumą, neviršijantį aplinkos ministro nustatyto leistino matavimo tikslumo, valstybei arba privačios žemės savininkui nekompensuojama. Jeigu atlikus žemės, miško sklypo kadastrinius matavimus nustatoma, kad žemės, miško sklypo ploto skirtumas viršija leistiną matavimo tikslumą ir išmatuoto žemės, miško sklypo plotas yra mažesnis, šio žemės, miško sklypo savininkui valstybė, o kai išmatuoto žemės, miško sklypo plotas yra didesnis, šio žemės, miško sklypo savininkas valstybei kompensuoja pinigais. Aplinkos ministras nustato žemės, miško sklypo ploto skirtumo, viršijančio leistino matavimo tikslumą, kompensavimo tvarką.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1068](../../pakeitimai/2026/XV-1068.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11543
 
 Straipsnio pakeitimai:
 Nr. VIII-1757, 00.06.27, Žin., 2000, Nr.56-1649 (00.07.12)
@@ -788,3 +795,8 @@ Lietuvos Respublikos žemės reformos įstatymo Nr. I-1607 13 straipsnio pakeiti
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-705](../../pakeitimai/2025/XV-705.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-23004
 Lietuvos Respublikos žemės reformos įstatymo Nr. I-1607 4, 8, 10, 16, 18, 19, 20 ir 21 straipsnių pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1068](../../pakeitimai/2026/XV-1068.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11543
+Lietuvos Respublikos žemės reformos įstatymo Nr. I-1607 8, 15, 16, 17, 19, 21 straipsnių pakeitimo ir Įstatymo papildymo 16-1, 16-2, 16-3 ir 16-4 straipsniais įstatymas
