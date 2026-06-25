@@ -1,5 +1,10 @@
 Įstatymas paskelbtas: Žin. 2000, Nr. 111-3574, i. k. 1001010ISTA00IX-110
 
+TAR pastaba. Motinystės ir tėvystės išmokos už vaikus, įvaikintus iki 2026 m. spalio 31 d., skiriamos ir mokamos iki 2026 m. spalio 31 d. galiojusia Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatyme nustatyta tvarka.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1061](../../pakeitimai/2026/XV-1061.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11235
+Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo Nr. IX-110 5 ir 23 straipsnių pakeitimo įstatymas
+
 Nauja redakcija nuo 2017-01-01:
 [Nr. XII-2501](../../pakeitimai/2016/XII-2501.md), 2016-06-28, paskelbta TAR 2016-07-15, i. k. 2016-20641
 
@@ -143,11 +148,9 @@ Papildyta straipsnio punktu:
 
 3. Motinystės, tėvystės ir vaiko priežiūros išmokos skiriamos turintiems teisę jas gauti apdraustiesiems asmenims šiais atvejais:
 
-1) motinystės – apdraustajam asmeniui nėštumo ir gimdymo atostogų metu arba nėštumo ir gimdymo laikotarpiu, išskyrus atvejus, numatytus šio įstatymo 16 straipsnio 3 dalyje, arba 30 kalendorinių dienų atostogų, darbdavio suteiktų įmotėms pagal Lietuvos Respublikos darbo kodekso 132 straipsnio 2 dalį, metu, jeigu įmotei anksčiau nebuvo suteiktos vaiko priežiūros atostogos tam pačiam vaikui prižiūrėti arba jeigu įvaikintas ne sutuoktinio vaikas;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2229](../../pakeitimai/2023/XIV-2054--2024-01-01.md), 2023-11-09, paskelbta TAR 2023-11-21, i. k. 2023-22374
+1) motinystės – apdraustajam asmeniui nėštumo ir gimdymo atostogų metu arba nėštumo ir gimdymo laikotarpiu, išskyrus atvejus, numatytus šio įstatymo 16 straipsnio 3 dalyje, arba 30 kalendorinių dienų atostogų, darbdavio suteiktų įmotėms pagal Lietuvos Respublikos darbo kodekso 132 straipsnio 2 dalį, metu, jeigu įvaikintas ne sutuoktinio vaikas;
 
-2) tėvystės – apdraustajam asmeniui tėvystės atostogų metu arba tėvystės laikotarpiu, arba tėvystės atostogų, suteiktų pagal Lietuvos Respublikos darbo kodekso 133 straipsnio 2 dalį, metu, jeigu įtėviui anksčiau nebuvo suteiktos vaiko priežiūros atostogos tam pačiam vaikui prižiūrėti arba jeigu įvaikintas ne sutuoktinio vaikas;
+2) tėvystės – apdraustajam asmeniui tėvystės atostogų metu arba tėvystės laikotarpiu, arba tėvystės atostogų, suteiktų pagal Darbo kodekso 133 straipsnio 2 dalį, metu, jeigu įvaikintas ne sutuoktinio vaikas;
 
 3) vaiko priežiūros – apdraustajam asmeniui vaiko priežiūros atostogų metu, kol vaikui sueis 18 arba 24 mėnesiai, arba vaiko priežiūros laikotarpiu, išskyrus atvejus, numatytus šio įstatymo 22 straipsnio 1 dalies 2 punkte ir šio įstatymo 22 straipsnio 3 dalyje, arba vaiko priežiūros atostogų, suteiktų pagal Darbo kodekso 134 straipsnio 2 dalį, metu, išskyrus atvejus, numatytus šio įstatymo 22 straipsnio 1 dalies 2 punkte, bet ne ilgiau, iki vaikui sukaks 18 metų, jeigu įmotė (įtėvis) anksčiau negavo vaiko priežiūros išmokos tam pačiam vaikui prižiūrėti arba jeigu įvaikintas ne sutuoktinio vaikas.
 
@@ -157,6 +160,7 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-2323](../../pakeitimai/2019/XIII-2323.md), 2019-07-11, paskelbta TAR 2019-07-23, i. k. 2019-12116
 [Nr. XIV-1190](../../pakeitimai/2022/XIV-752--2023-01-01.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15179
 [Nr. XIV-2054](../../pakeitimai/2023/XIV-2054.md), 2023-06-13, paskelbta TAR 2023-06-23, i. k. 2023-12583
+[Nr. XV-1061](../../pakeitimai/2026/XV-1061.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11235
 
 4. Pagal Valstybinio socialinio draudimo įstatymą motinystės socialiniu draudimu draudžiami asmenys, kuriems nėštumo ir gimdymo, tėvystės ir vaiko priežiūros atostogos nesuteikiamos, nėštumo ir gimdymo laikotarpiu remiantis nėštumo ir gimdymo atostogų pažymėjimu prilyginami asmenims, kuriems suteiktos nėštumo ir gimdymo atostogos, o remiantis Lietuvos Respublikos gyventojų registro duomenimis apie vaiko gimimą (vaiko vardas, pavardė, asmens kodas (jei neturi, – gimimo data), motinos ir tėvo vardas, pavardė, asmens kodas (jei neturi, – gimimo data) arba vaiko gimimo faktą patvirtinančiu dokumentu, jeigu duomenų apie vaiko gimimą nėra Lietuvos Respublikos gyventojų registre, ir jų Valstybinio socialinio draudimo fondo valdybos teritoriniam skyriui (toliau – Fondo valdybos teritorinis skyrius) pateiktu Valstybinio socialinio draudimo fondo valdybos prie Socialinės apsaugos ir darbo ministerijos direktoriaus (toliau – Fondo valdybos direktorius) patvirtintos formos pranešimu apie pasirinktą tėvystės laikotarpį ar vaiko priežiūros laikotarpį, – asmenims, kuriems suteiktos tėvystės ar vaiko priežiūros atostogos. Šios dalies nuostatos mutatis mutandis taikomos nustatant neturinčių darbo ar tarnybos santykių įmočių, kurioms nesuteikiamos 30 kalendorinių dienų atostogos pagal Darbo kodekso 132 straipsnio 2 dalį, teisę gauti motinystės išmoką už 30 kalendorinių dienų laikotarpį.
 Straipsnio dalies pakeitimai:
@@ -704,9 +708,10 @@ Papildyta straipsnio dalimi:
 
 4. Tėvystės atostogų metu tėvui, gaunančiam tėvystės išmoką, vaiko priežiūros išmoka nemokama.
 
-5. Apdraustojo asmens, turinčio teisę į vaiko priežiūros išmoką, vaikui teisės aktų nustatyta tvarka nustačius laikinąją ar nuolatinę globą ar apdraustajam asmeniui, turinčiam teisę gauti vaiko priežiūros išmoką, teismo sprendimu apribojus tėvų (tėvo ar motinos) valdžią arba apdraustąjį asmenį teismo nutartimi atleidus ar nušalinus nuo globėjo pareigų, ši išmoka neskiriama arba jos mokėjimas nutraukiamas kitą dieną po laikinosios globos nustatymo kitam globėjui arba teismo sprendimo ar nutarties įsiteisėjimo dienos, jeigu teismas nenutaria jų vykdyti skubiai, Ligos ir motinystės socialinio draudimo išmokų nuostatuose nustatyta tvarka.
+5. Apdraustojo asmens, turinčio teisę į vaiko priežiūros išmoką, vaikui valstybinės vaiko teisių apsaugos institucijos sprendimu nustačius laikinąją globą ar teismo nutartimi – nuolatinę globą arba apdraustąjį asmenį, globojantį vaiką, valstybinės vaiko teisių apsaugos institucijos sprendimu ar teismo nutartimi atleidus ar nušalinus nuo globėjo pareigų, ši išmoka neskiriama arba jos mokėjimas nutraukiamas nuo valstybinės vaiko teisių apsaugos institucijos sprendimo priėmimo dienos arba nuo teismo nutarties įsiteisėjimo dienos ar nuo teismo nutartyje nurodytos datos (skubaus vykdymo atveju – nuo nutarties vykdymo pradžios) Ligos ir motinystės socialinio draudimo išmokų nuostatuose nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-831](../../pakeitimai/2017/XIII-245.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20050
+[Nr. XV-1061](../../pakeitimai/2026/XV-1061.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11235
 
 24 straipsnis. Vaiko priežiūros išmokos dydis
 
@@ -1297,3 +1302,8 @@ Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo Nr. IX-1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-1124](../../pakeitimai/2026/XV-1124.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11782
 Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo Nr. IX-110 17, 18, 21, 22, 24, 25, 26 ir 28 straipsnių pakeitimo įstatymas
+
+43.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1061](../../pakeitimai/2026/XV-1061.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11235
+Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo Nr. IX-110 5 ir 23 straipsnių pakeitimo įstatymas
