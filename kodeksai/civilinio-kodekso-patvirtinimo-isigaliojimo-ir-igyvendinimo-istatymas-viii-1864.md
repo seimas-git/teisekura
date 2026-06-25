@@ -13943,103 +13943,179 @@ Asmuo, iš kurio priteistas dėl suluošinimo ar kitokio sveikatos sužalojimo a
 
 2. Įstatymų nustatytais atvejais mokama laidojimo pašalpa įskaitoma į laidojimo išlaidas.
 
-Ketvirtasis skirsnis
-Atsakomybė už žalą, ATSIRADUSIĄ DĖL NETINKAMOS KOKYBĖS produktŲ ar paslaugŲ
+KETVIRTASIS SKIRSNIS
+ATSAKOMYBĖ UŽ ŽALĄ, ATSIRADUSIĄ DĖL NETINKAMOS KOKYBĖS GAMINIŲ
 
-6.292 straipsnis. Gamintojo ir paslaugų teikėjo atsakomybė
+6.292 straipsnis. Ekonominės veiklos vykdytojo atsakomybė
 
-1. Gamintojas ar paslaugų teikėjas privalo atlyginti dėl netinkamos kokybės produktų ar netinkamos kokybės paslaugų atsiradusią žalą.
+1. Ekonominės veiklos vykdytojas šio skirsnio nustatytais atvejais ir tvarka privalo atlyginti dėl netinkamos kokybės gaminių atsiradusią žalą.
 
-2. Gamintoju laikomas galutinio produkto, produkto dalies arba žaliavų gamintojas, paslaugų teikėjas ar kitas asmuo, kuris pažymėdamas produktą (paslaugas) savo vardu, prekės ženklu ar kitu skiriamuoju žymeniu nurodo save kaip gamintoją (paslaugų teikėją).
+2. Gaminio ar jo komponento gamintojas turi atlyginti ir dėl gaminio komponento, kuris buvo integruotas į gamintojo kontroliuojamą gaminį arba susietas su juo, atsiradusią žalą. Kaip gamintojas atsako ir asmuo, kuris iš esmės pakeičia gamintojo nekontroliuojamą gaminį ir pateikia jį rinkai arba pradeda naudoti. Kitų ekonominės veiklos vykdytojų atsakomybė nedaro poveikio gamintojo atsakomybei.
 
-3. Kiekvienas asmuo, kuris dėl savo verslo importuoja į Europos ekonominės erdvės valstybių teritoriją netinkamos kokybės produktą turėdamas tikslą jį parduoti, išnuomoti ar kitaip paskirstyti, atsako kaip gamintojas.
+3. Gamintojas laikomas vykdančiu gaminio kontrolę, kai:
 
-4. Jeigu produkto gamintojo neįmanoma nustatyti, kiekvienas produktą realizavęs asmuo laikomas gamintoju, išskyrus atvejus, kai jis per protingą terminą praneša nukentėjusiam asmeniui apie produkto gamintoją arba apie produktą patiekusį asmenį. Ši taisyklė taikoma ir tais atvejais, kai produktas buvo importuotas nenurodant jo importuotojo, nors jo gamintojas žinomas.
+1) integruoja komponentą į gaminį, su juo susieja ar tiekia komponentą arba, atsižvelgdamas į trečiosios šalies veiksmus, leidžia arba sutinka integruoti komponentą į gaminį, su juo susieti ar tiekti komponentą, įskaitant programinės įrangos naujinius ar patobulinimus, arba leidžia ar sutinka keisti gaminį, įskaitant gaminio esminius pakeitimus;
 
-5. Šio skirsnio normos taikomos tik tais atvejais, kai produktai (paslaugos) įsigyjami vartojimo, o ne verslo tikslais.
+2) pats arba per trečiąją šalį gali tiekti programinės įrangos naujinius arba patobulinimus.
 
-Straipsnio pakeitimai:
-Nr. IX-2172, 2004-04-27, Žin., 2004, Nr. 72-2495 (2004-04-30)
+4. Gaminio ar komponento importuotojas arba įgaliotasis atstovas privalo atlyginti dėl netinkamos kokybės gaminių atsiradusią žalą, jeigu gaminio ar komponento gamintojas yra įsteigtas Europos Sąjungai nepriklausančioje valstybėje. Jeigu neįmanoma nustatyti Europos Sąjungoje įsteigto importuotojo ar įgaliotojo atstovo, atlyginti žalą privalo realizavimo paslaugų teikėjas.
 
-6.293 straipsnis. Produkto ir paslaugų samprata
+5. Platintojas privalo atlyginti dėl netinkamos kokybės gaminių atsiradusią žalą, jeigu neįmanoma nustatyti Europos Sąjungoje įsteigto gamintojo, komponento gamintojo, importuotojo, įgaliotojo asmens ar realizavimo paslaugų teikėjo, o platintojas per mėnesį nuo nukentėjusio asmens prašymo gavimo dienos nepraneša nukentėjusiam asmeniui nors apie vieną iš jų ar netinkamos kokybės gaminį jam pateikusį kitą platintoją. Šios dalies nuostatos taip pat taikomos bet kuriam interneto platformos, kaip ji apibrėžiama 2022 m. spalio 19 d. Europos Parlamento ir Tarybos reglamente (ES) 2022/2065 dėl bendrosios skaitmeninių paslaugų rinkos, kuriuo iš dalies keičiama Direktyva 2000/31/EB, (Skaitmeninių paslaugų akte), paslaugų teikėjui, kuris nėra ekonominės veiklos vykdytojas, jeigu toje interneto platformoje vartotojai gali sudaryti nuotolinės prekybos sutartis su prekiautojais ir jeigu tenkinamos šio reglamento 6 straipsnio 3 dalyje nustatytos sąlygos.
 
-1. Šiame skirsnyje vartojamas terminas „produktas“ reiškia kiekvieną kilnojamąjį daiktą (turtą), įskaitant pirminius žemės ūkio produktus ir žvėrieną (paukštieną), taip pat kilnojamąjį daiktą (turtą), kuris įeina į kitą kilnojamąjį ar nekilnojamąjį daiktą. Produktu laikoma ir elektros energija.
+6. Šio skirsnio normos taikomos, kai atsakomybė kyla dėl fiziniam asmeniui padarytos žalos.
 
-2. Šiame skirsnyje vartojamas terminas „paslauga“ reiškia veiklą, kuria tenkinamas konkretus materialus ar nematerialus vartotojo poreikis, išskyrus sveikatos priežiūros, teisines, švietimo, šiluminės energijos, dujų, vandens tiekimo, nuotėkų šalinimo ir transporto paslaugas.
+6.293 straipsnis. Ekonominės veiklos vykdytojo samprata ir kitos šiame skirsnyje vartojamos sąvokos
+
+1. Ekonominės veiklos vykdytoju laikomas:
+
+1) gamintojas – asmuo, kuris sukuria ar pagamina gaminį, įskaitant ir gaminį savo reikmėms, arba pristato jį kaip gamintojas, t. y. ant gaminio nurodo savo vardą, pavardę ar pavadinimą, prekių ženklą ar kitus skiriamuosius ženklus;
+
+2) komponento gamintojas;
+
+3) susijusios skaitmeninės paslaugos teikėjas;
+
+4) įgaliotasis atstovas – Europos Sąjungoje įsteigtas asmuo, kuriam raštu suteikiami gamintojo įgaliojimai vykdyti konkrečias užduotis to gamintojo vardu;
+
+5) importuotojas – asmuo, kuris pateikia Europos Sąjungos rinkai gaminį ar jo komponentą iš trečiosios valstybės;
+
+6) realizavimo paslaugų teikėjas – asmuo, kuris, neturėdamas gaminio nuosavybės teisių, vykdydamas komercinę veiklą teikia bent dvi iš šių paslaugų: gaminio sandėliavimo, pakavimo, adresavimo ir siuntimo, išskyrus pašto paslaugas, kaip jos suprantamos pagal Lietuvos Respublikos pašto įstatymą, siuntinių pristatymo paslaugas, kaip jos suprantamos pagal 2018 m. balandžio 18 d. Europos Parlamento ir Tarybos reglamentą (ES) 2018/644 dėl tarptautinių siuntinių pristatymo paslaugų, ar bet kokias kitas krovinių vežimo paslaugas;
+
+7) platintojas – tiekimo grandinėje veikiantis asmuo, kuris tiekia gaminį rinkai, bet nėra to gaminio gamintojas ar importuotojas.
+
+2. Gaminys suprantamas kaip kilnojamasis daiktas, taip pat daiktas, kuris yra kito kilnojamojo ar nekilnojamojo daikto dalis arba yra su juo susietas. Gaminiu laikoma ir elektros energija, skaitmeninė gamybos rinkmena, žaliava ir programinė įranga.
+
+3. Skaitmeninė gamybos rinkmena suprantama kaip kilnojamojo daikto skaitmeninė versija arba skaitmeninis šablonas, kuriuose yra funkcinė informacija, būtina daiktui pagaminti sudarant sąlygas automatiškai valdyti mašinas ar įrankius.
+
+4. Susijusi skaitmeninė paslauga suprantama kaip skaitmeninė paslauga, išskyrus interneto prieigos paslaugas, integruota į gaminį arba su juo susieta taip, kad be jos gaminys negalėtų atlikti vienos ar daugiau savo funkcijų.
+
+5. Komponentas suprantamas kaip daiktas ar nematerialus civilinių teisių objektas, žaliava arba susijusi skaitmeninė paslauga, integruoti į gaminį arba su juo susieti.
+
+6. Gaminio esminis pakeitimas suprantamas kaip pateikto rinkai ar pradėto naudoti gaminio pakeitimas, kuris pagal teisės aktų, reglamentuojančių gaminių saugą, nustatytas taisykles laikomas esminiu. Jeigu nenustatyta, kas laikoma esminiu pakeitimu, jis suprantamas kaip gaminio pakeitimas, kuriuo keičiamos pradinės gaminio eksploatacinės savybės, paskirtis ar tipas, kai atliekant gamintojo pradinį rizikos vertinimą tas pakeitimas nebuvo numatytas, ir keičiamas pavojaus pobūdis, sukuriamas naujas pavojus arba padidinamas rizikos lygis.
+
+7. Pateikimas rinkai suprantamas kaip gaminio tiekimas Europos Sąjungos rinkai pirmą kartą.
+
+8. Pradėjimas naudoti suprantamas kaip pirmas gaminio panaudojimas Europos Sąjungoje vykdant komercinę veiklą už atlygį arba neatlygintinai tokiomis aplinkybėmis, kuriomis tas gaminys nebuvo pateiktas rinkai prieš pirmą jo panaudojimą.
+
+9. Tiekimas rinkai suprantamas kaip gaminio, skirto platinti, vartoti ar naudoti Europos Sąjungos rinkoje, tiekimas vykdant komercinę veiklą už atlygį arba neatlygintinai.
 
 6.294 straipsnis. Netinkamos kokybės samprata
 
-1. Produktas (paslaugos) yra netinkamos kokybės, jeigu jis neatitinka saugos reikalavimų, kurių protingai gali tikėtis vartotojas. Ar produktas (paslaugos) yra tinkamos ar netinkamos kokybės, nustatoma atsižvelgiant į:
+1. Gaminys yra laikomas netinkamos kokybės, jeigu jis neatitinka gaminių saugą reglamentuojančiais teisės aktais nustatytų ar kitų saugos reikalavimų, kurių tikėtis turi teisę fizinis asmuo. Ar gaminys yra tinkamos ar netinkamos kokybės, nustatoma atsižvelgiant į:
 
-1) nurodomas produkto (paslaugų) savybes (reklamą);
+1) nurodomą gaminio aprašymą ir savybes (reklamą), įskaitant jo ženklinimą, dizainą, technines savybes, sudėtį, pakuotę ir surinkimo, montavimo, naudojimo, priežiūros instrukcijas;
 
-2) tai, ar produktą (paslaugas) galima naudoti tam, kam tikimasi jį naudoti;
+2) tai, ar gaminį galima naudoti tam, kam pagrįstai tikimasi jį naudoti;
 
-3) laiką, kai produktas (paslaugos) buvo išleistas į apyvartą;
+3) gaminio bet kokios gebos toliau mokytis ar įgyti naujų savybių, kai gaminys buvo pateiktas rinkai ar pradėtas naudoti, poveikį tam gaminiui;
 
-4) produkto (paslaugų) konstrukcinius, receptinius ar kitokius trūkumus;
+4) pagrįstai numatomą kitų gaminių, kurie, kaip galima tikėtis, bus naudojami kartu, be kita ko, susiejant gaminius, poveikį tam gaminiui;
 
-5) kitas aplinkybes.
+5) momentą, kai gaminys buvo pateiktas rinkai ar pradėtas naudoti, arba, jeigu gaminį pateikus rinkai ar pradėjus naudoti gamintojas toliau jį kontroliuoja, momentą, kai gamintojas nustoja gaminį kontroliuoti;
 
-2. Negalima produkto laikyti netinkamos kokybės tik dėl to, kad vėliau į apyvartą išleistas geresnis produktas.
+6) gaminio saugos reikalavimus, įskaitant su sauga susijusius kibernetinio saugumo reikalavimus;
+
+7) bet kokius su gaminio sauga susijusius gaminio atšaukimo arba kitus taisomuosius veiksmus, kuriuos vykdo ekonominės veiklos vykdytojai ar tokius veiksmus atlikti įgaliotos institucijos;
+
+8) konkrečius naudotojų grupės, kuriai naudoti skirtas gaminys, poreikius;
+
+9) nustatant gaminio, kurio paskirtis yra iš esmės užtikrinti, kad nebūtų sukelta žala, kokybę – bet kokius gaminio trūkumus, kliudančius įgyvendinti tą paskirtį;
+
+10) kitas aplinkybes.
+
+2. Negalima gaminio laikyti netinkamos kokybės tik dėl to, kad rinkai jau pateiktas ar vėliau bus pateiktas arba pradėtas naudoti geresnis gaminys, įskaitant atnaujintus ar patobulintus gaminius.
 
 6.295 straipsnis. Atsakomybės sąlygos
 
-Žala atlyginama, jeigu nukentėjęs asmuo įrodo, kad žalos padaryta, kad produktas (paslauga) yra netinkamos kokybės ir kad egzistuoja priežastinis netinkamos kokybės ir nuostolių ryšys.
+Žala atlyginama, jeigu nukentėjęs asmuo įrodo, kad žalos padaryta, kad gaminys yra netinkamos kokybės ir kad egzistuoja priežastinis netinkamos kokybės ir nuostolių ryšys.
 
 6.296 straipsnis. Solidarioji atsakomybė
 
-Jeigu žala atsirado dėl kelių asmenų (pavyzdžiui, netinkamos kokybės produkto gamintojo ir asmens, įkomponavusio šį produktą į kitą daiktą) veiksmų, šie asmenys atsako solidariai.
+1. Jeigu žala atsirado dėl dviejų ar daugiau ekonominės veiklos vykdytojų veiksmų, šie asmenys atsako solidariai.
 
-6.297 straipsnis. Nukentėjusio asmens kaltė
+2. Gamintojas, integruojantis į gaminį programinės įrangos komponentą, neturi teisės pareikšti atgręžtinio reikalavimo žalą padariusio netinkamos kokybės programinės įrangos komponento gamintojui, jeigu yra visos šios sąlygos:
 
-Jeigu nukentėjęs ar turintis teisę reikalauti žalos atlyginimo asmuo dėl savo kaltės prisidėjo prie žalos atsiradimo ar padidėjimo, žalos atlyginimo dydis gali būti sumažintas arba žala apskritai gali būti neatlyginama atsižvelgiant į visas bylos aplinkybes.
+1) programinės įrangos komponento gamintojas šio programinės įrangos komponento pateikimo rinkai metu buvo labai maža įmonė arba maža įmonė;
+
+2) šios teisės atsisakyta gamintojo, kuris programinės įrangos komponentą integravo į gaminį, su programinės įrangos komponento gamintoju sudarytoje sutartyje.
+
+6.297 straipsnis. Įrodinėjimo pareiga
+
+1. Preziumuojama, kad gaminys yra netinkamos kokybės, jeigu nustatoma nors viena iš šių aplinkybių:
+
+1) atsakovas teismui pareikalavus neatskleidė turimų svarbių įrodymų, kurių prašė ir kurių svarbą pateiktais faktais ir kitais įrodymais teismui pagrindė ieškovas;
+
+2) ieškovas įrodo, kad gaminys neatitinka teisės aktų, reglamentuojančių gaminių saugą, reikalavimų, kuriais siekiama apsaugoti nuo žalos, kurią patyrė nukentėjęs asmuo, keliamos rizikos;
+
+3) ieškovas įrodo, kad žala padaryta dėl akivaizdaus gaminio gedimo naudojant gaminį pagal numatytą paskirtį arba įprastomis aplinkybėmis.
+
+2. Priežastinis gaminio netinkamos kokybės ir patirtų nuostolių ryšys preziumuojamas, jeigu nustatoma, kad gaminys yra netinkamos kokybės ir patirti nuostoliai atitinka įprastai tokios kokybės gaminio sukeliamą žalą.
+
+3. Preziumuojama, kad gaminys yra netinkamos kokybės ir (arba) egzistuoja priežastinis netinkamos kokybės ir nuostolių ryšys, jeigu, atsižvelgiant į visas bylos aplinkybes, nepriklausomai nuo to, ar buvo laikomasi šiame straipsnyje ir Civilinio proceso kodekse nustatytų taisyklių dėl įrodymų išreikalavimo, yra visos šios sąlygos:
+
+1) ieškovas, norėdamas įrodyti, kad gaminys yra netinkamos kokybės ir (arba) yra priežastinis netinkamos kokybės ir nuostolių ryšys, susiduria su pernelyg dideliais sunkumais, įskaitant ir sunkumus, kylančius dėl techninio ar mokslinio sudėtingumo;
+
+2) ieškovas tikėtinai pagrindžia, kad gaminys yra netinkamos kokybės ir (arba) egzistuoja priežastinis netinkamos kokybės ir nuostolių ryšys.
+
+4. Bylos šalis turi teisę prašyti teismo įpareigoti kitą šalį Civilinio proceso kodekso nustatyta tvarka teikiamus įrodymus byloje pateikti lengvai prieinamu ir lengvai suprantamu būdu, jeigu toks pateikimas būtų proporcingas šalies, privalančios atskleisti įrodymus, išlaidoms ir pastangoms. Teismas gali įpareigoti pateikti įrodymus nurodytu būdu ir savo iniciatyva.
 
 6.298 straipsnis. Atleidimas nuo atsakomybės
 
-1. Gamintojas atleidžiamas nuo atsakomybės, jeigu įrodo, kad:
+1. Ekonominės veiklos vykdytojas atleidžiamas nuo atsakomybės, jeigu įrodo nors vieną iš šių pagrindų:
 
-1) ne jis išleido produktą į apyvartą;
+1) tikėtina, kad gaminys tuo metu, kai buvo pateiktas rinkai, pradėtas naudoti ar platintojo tiekiamas rinkai, nebuvo netinkamos kokybės arba kad kokybė pablogėjo vėliau, išskyrus atvejus, kai gamintojo kontroliuojamo gaminio netinkamą kokybę lėmė:
 
-2) atsižvelgiant į aplinkybes, yra pagrindas manyti, kad produktas išleidimo į apyvartą metu nebuvo netinkamos kokybės arba kad kokybė pablogėjo vėliau;
+a) susijusi skaitmeninė paslauga;
 
-3) produktas nebuvo pagamintas turint tikslą jį parduoti, išnuomoti ar kitaip paskirstyti verslo tikslais arba nebuvo pagamintas ar paskirstytas gamintojo ūkinės veiklos metu;
+b) programinė įranga, įskaitant programinės įrangos naujinius arba patobulinimus;
 
-4) produkto kokybė pablogėjo dėl atitinkamų valstybės institucijų nustatytų privalomų taisyklių laikymosi;
+c) programinės įrangos naujinių arba patobulinimų, būtinų saugai užtikrinti, trūkumas;
 
-5) mokslo ir techninių žinių lygis produkto išleidimo į apyvartą metu nebuvo toks, kad leistų nustatyti netinkamą kokybę;
+d) gaminio esminis pakeitimas;
 
-6) jo pagamintas produktas buvo įkomponuotas į kitą produktą ir žala atsirado dėl kito produkto konstrukcijos arba dėl viso produkto gamintojo pateiktų vartojimo taisyklių.
+2) gaminio kokybė pablogėjo dėl privalomų teisės aktų reikalavimų laikymosi;
 
-2. Gamintojo atsakomybė nemažinama, jeigu žala atsirado ir dėl netinkamos produkto kokybės, ir dėl trečiojo asmens veiksmų ar neveikimo.
+3) objektyvus mokslo ir techninių žinių lygis gaminio pateikimo rinkai ar pradėjimo jį naudoti metu arba laikotarpiu, kai gaminys buvo kontroliuojamas gamintojo, nebuvo toks, kad leistų nustatyti netinkamą kokybę.
 
-3. Gamintojo atsakomybė gali būti sumažinta arba jis gali būti visiškai atleistas nuo atsakomybės, jeigu atsižvelgiant į visas aplinkybes žala atsirado ir dėl netinkamos produkto kokybės, ir dėl nukentėjusio ar kito asmens, už kurį šis atsako, kaltės.
+2. Nuo atsakomybės taip pat atleidžiami:
 
-4. Įstatymai gali nustatyti kitas paslaugų teikėjo atleidimo nuo atsakomybės sąlygas, negu nustatyta šio straipsnio 1 dalyje.
+1) gamintojas ar importuotojas – jeigu įrodo, kad nepateikė gaminio rinkai arba nepradėjo jo naudoti;
 
-Straipsnio pakeitimai:
-Nr. IX-2172, 2004-04-27, Žin., 2004, Nr. 72-2495 (2004-04-30)
+2) platintojas – jeigu įrodo, kad netiekė gaminio rinkai;
+
+3) komponento gamintojas – jeigu įrodo, kad gaminio, į kurį integruotas komponentas, netinkamą kokybę lėmė gaminio konstrukcija arba komponento gamintojui duoti gamintojo nurodymai;
+
+4) asmuo, kuris pakeičia gaminį, – jeigu įrodo, kad netinkama gaminio kokybė, dėl kurios padaryta žala, yra susijusi su gaminio dalimi, kuriai pakeitimas nedaro poveikio.
+
+3. Ekonominės veiklos vykdytojo atsakomybė nemažinama, jeigu žala atsirado ir dėl netinkamos gaminio kokybės, ir dėl trečiojo asmens veiksmų ar neveikimo.
+
+4. Ekonominės veiklos vykdytojo atsakomybė gali būti sumažinta arba jis gali būti visiškai atleistas nuo atsakomybės, jeigu, atsižvelgiant į visas aplinkybes, žala atsirado ir dėl netinkamos gaminio kokybės, ir dėl nukentėjusio ar kito asmens, už kurį šis atsako, kaltės.
 
 6.299 straipsnis. Atlygintina žala
 
-1. Šiame skirsnyje vartojamas terminas „žala“ reiškia:
+1. Pagal šį skirsnį atlyginama:
 
-1) dėl gyvybės atėmimo ar sveikatos sužalojimo atsiradusią žalą, įskaitant neturtinę;
+1) dėl gyvybės atėmimo ar sveikatos sužalojimo atsiradusi žala, įskaitant žalą psichikos sveikatai;
 
-2) nukentėjusio asmens turtui, kuris yra skirtas ir paprastai buvo naudojamas asmeniniams poreikiams tenkinti, išskyrus patį netinkamos kokybės produktą, padarytą ne mažesnę kaip penkių šimtų eurų žalą. Ši suma netaikoma, kai žala atsirado dėl netinkamos kokybės paslaugų.
-Straipsnio punkto pakeitimai:
-[Nr. XII-1240](../pakeitimai/2014/XII-1091.md), 2014-10-16, paskelbta TAR 2014-10-22, i. k. 2014-14518
+2) žala, atsiradusi dėl duomenų, kaip jie apibrėžiami 2022 m. gegužės 30 d. Europos Parlamento ir Tarybos reglamente (ES) 2022/868 dėl Europos duomenų valdymo, kuriuo iš dalies keičiamas Reglamentas (ES) 2018/1724, (Duomenų valdymo akte), kurie nenaudojami profesiniais tikslais, sunaikinimo ar sugadinimo;
 
-2. Šio skirsnio nuostatos netaikomos atlyginant branduolinę žalą.
+3) bet kokiam turtui padaryta žala, išskyrus žalą, padarytą:
 
-Straipsnio pakeitimai:
-Nr. IX-2172, 2004-04-27, Žin., 2004, Nr. 72-2495 (2004-04-30)
+a) netinkamos kokybės gaminiui;
+
+b) gaminiui, sugadintam netinkamos kokybės komponento, kurį gaminio gamintojas integravo į gaminį arba su šiuo gaminiu susiejo gamintojui kontroliuojant;
+
+c) išimtinai profesiniais tikslais naudojamam turtui.
+
+2. Šio skirsnio nuostatos netaikomos atlyginant žalą, atsiradusią dėl branduolinės avarijos, taip pat žalą, atsiradusią dėl laisvosios ir atvirosios programinės įrangos, sukurtos arba tiekiamos nevykdant komercinės veiklos.
 
 6.300 straipsnis. Ieškinio senatis
 
-1. Ieškiniai dėl nuostolių (žalos), atsiradusių vartojant netinkamos kokybės produktus (paslaugas), gali būti pareiškiami per trejus metus nuo tos dienos, kurią nukentėjęs asmuo sužinojo arba turėjo sužinoti apie jam padarytą žalą, trūkumą ir kas yra gamintojas.
+1. Ieškiniai dėl nuostolių (žalos), atsiradusių vartojant netinkamos kokybės gaminius, gali būti pareiškiami per trejus metus nuo tos dienos, kurią nukentėjęs asmuo sužinojo arba turėjo sužinoti apie jam padarytą žalą, trūkumą ir atsakingo ekonominės veiklos vykdytojo tapatybę.
 
-2. Teisė pareikšti šio straipsnio 1 dalyje nurodytą ieškinį išnyksta suėjus dešimties metų terminui nuo tos dienos, kurią produkto gamintojas išleido žalos padariusį produktą į apyvartą.
+2. Teisė pareikšti šio straipsnio 1 dalyje nurodytą ieškinį išnyksta suėjus dešimties metų terminui nuo tos dienos, kurią netinkamos kokybės gaminys buvo pateiktas rinkai ar pradėtas naudoti, o jeigu gaminys buvo pakeistas iš esmės, – nuo dienos, kurią, atlikus gaminio esminius pakeitimus, tas gaminys buvo pradėtas tiekti rinkai arba pradėtas naudoti. Jeigu teismas pripažįsta, kad teise pareikšti šio straipsnio 1 dalyje nurodytą ieškinį per nurodytą dešimties metų terminą nukentėjęs asmuo negalėjo pasinaudoti dėl vėliau išaiškėjusio savo suluošinimo arba kitokio sveikatos sužalojimo, ši teisė išnyksta suėjus dvidešimt penkerių metų terminui.
+
+Skirsnio pakeitimai:
+[Nr. XV-1080](../pakeitimai/2026/XV-1080.md), 2026-06-25, paskelbta TAR 2026-07-02, i. k. 2026-11472
 
 Penktasis skirsnis
 DĖL klaidinančiOS reklamOS ATSIRADUSIOS  ŽALOS atlyginimas
@@ -20842,6 +20918,10 @@ Priedo pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XV-779](../pakeitimai/2026/XV-779.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05180
 
+11. 2024 m. spalio 23 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/2853 dėl atsakomybės už gaminius su trūkumais, kuria panaikinama Tarybos direktyva 85/374/EEB.
+Papildyta straipsnio dalimi:
+[Nr. XV-1080](../pakeitimai/2026/XV-1080.md), 2026-06-25, paskelbta TAR 2026-07-02, i. k. 2026-11472
+
 Priedo pakeitimai:
 [Nr. XIV-281](../pakeitimai/2021/XIV-281.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09683
 [Nr. XIV-466](../pakeitimai/2021/XIII-2723.md), 2021-06-29, paskelbta TAR 2021-07-14, i. k. 2021-15844
@@ -21522,3 +21602,8 @@ Lietuvos Respublikos civilinio kodekso 3.72, 3.194, 3.211, 3.217, 3.224, 3.243, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-779](../pakeitimai/2026/XV-779.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05180
 Lietuvos Respublikos civilinio kodekso 6.363, 6.364, 6.364-1, 6.364-2 straipsnių ir priedo pakeitimo įstatymas
+
+90.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1080](../pakeitimai/2026/XV-1080.md), 2026-06-25, paskelbta TAR 2026-07-02, i. k. 2026-11472
+Lietuvos Respublikos civilinio kodekso šeštosios knygos III dalies XXII skyriaus ketvirtojo skirsnio ir priedo pakeitimo įstatymas
