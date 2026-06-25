@@ -51,7 +51,9 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XV-381](../../pakeitimai/2025/XV-381.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12036
 
-6. Riboženklis – žemės sklypo ribas vietovėje žymintis ženklas, atitinkantis Lietuvos Respublikos Vyriausybės įgaliotos institucijos nustatytą standartą ir teisiškai saugomas įstatymų nustatyta tvarka.
+6. Neteko galios nuo 2026-08-01
+Straipsnio dalies naikinimas:
+[Nr. XV-1067](../../pakeitimai/2026/XV-1067.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11522
 
 61. Specialiosios paskirties projektas – stambiam projektui, Vyriausybės nutarimu pripažintam užtikrinančiu neatidėliotinus valstybės saugumo ir gynybos poreikius, arba gynybos ir saugumo pramonės produktų gamybos vystymo projektui, arba gynybos ir saugumo pramonės projektui, arba gynybos ir saugumo pramonės produktų gamybos vystymo projektui įgyvendinti neurbanizuotoje ir neurbanizuojamoje teritorijoje rengiamas žemės valdos projektas, kuriame nustatomas žemės sklypo (-ų) formavimas, pertvarkymas, paėmimas visuomenės poreikiams, naudojimo sąlygos (paskirtis, naudojimo būdas, apribojimai, servitutai).
 Papildyta straipsnio dalimi:
@@ -101,9 +103,13 @@ Straipsnio dalies pakeitimai:
 
 23. Žemės sklypo padalijimas – žemės sklypo formavimo ir pertvarkymo būdas, kai vienas žemės sklypas padalijamas į du ar daugiau žemės sklypų.
 
-24. Žemės sklypo riba – linija tarp žemės sklypų, paženklinta riboženkliais vietovėje arba sutampanti su nuolatiniais kraštovaizdžio elementais ir grafiškai pažymėta žemės sklypo plane.
+24. Žemės sklypo riba – linija tarp žemės sklypų, kuri gali būti paženklinta riboženkliais vietovėje arba sutampanti su nuolatiniais kraštovaizdžio elementais ir grafiškai pažymėta žemės sklypo plane.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1067](../../pakeitimai/2026/XV-1067.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11522
 
-25. Žemės sklypų formavimas ir pertvarkymas – visuma žemėtvarkos veiksmų, apimančių žemės sklypų projektavimą, šių sklypų ribų ženklinimą vietovėje, kadastro duomenų nustatymą ir jų įrašymą į Nekilnojamojo turto kadastrą.
+25. Žemės sklypų formavimas ir pertvarkymas – visuma žemėtvarkos veiksmų, apimančių žemės sklypų projektavimą, šių sklypų ribų ženklinimą arba parodymą vietovėje, kadastro duomenų nustatymą ir jų įrašymą į Nekilnojamojo turto registrų informacinę sistemą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1067](../../pakeitimai/2026/XV-1067.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11522
 
 26. Žemės sklypų perdalijimas (amalgamacija) – bendros žemės sklypų ribos pakeitimas, kai žemės sklypo dalis atidalijama ir prijungiama prie kito žemės sklypo neformuojant atskirų atidalijamų žemės sklypų.
 
@@ -1258,7 +1264,9 @@ Straipsnio dalies pakeitimai:
 
 2. Valstybė, savivaldybė ir kiti asmenys, kurių žemės sklypai priskirti žemės konsolidacijos projekto teritorijai, turi pirmumo teisę pirkti šioje teritorijoje esantį parduodamą privačios žemės sklypą ta kaina, kuria jis parduodamas, ir kitomis vienodomis sąlygomis, išskyrus atvejus, kai žemė parduodama iš viešųjų varžytynių. Šios pirmumo teisės įgyvendinimo tvarka nustatoma Žemės konsolidacijos projektų rengimo ir įgyvendinimo taisyklėse.
 
-3. Parduodant privačią žemę valstybinių parkų konservacinio, ekologinės apsaugos ir rekreacinio prioriteto zonose, valstybiniuose draustiniuose bei kitose saugomose teritorijose, kurioms suteiktas Europos ekologinio tinklo „Natura 2000“ statusas, pirmumą ją pirkti tomis pačiomis sąlygomis pardavėjo ir pirkėjo sutarta kaina turi valstybė. Kaina, kurią valstybė gali mokėti už perkamus privačios žemės sklypus, negali viršyti šių žemės sklypų vidutinės rinkos vertės, apskaičiuotos atliekant vertinimą masiniu būdu Vyriausybės įgaliotos institucijos nustatyta tvarka.
+3. Parduodant privačią žemę valstybinių parkų konservacinio, ekologinės apsaugos ir rekreacinio prioriteto zonose, valstybiniuose draustiniuose bei kitose saugomose teritorijose, kurioms suteiktas Europos ekologinio tinklo „Natura 2000“ statusas, pirmumą ją pirkti tomis pačiomis sąlygomis pardavėjo ir pirkėjo sutarta kaina turi valstybė. Kaina, kurią valstybė gali mokėti už perkamus privačios žemės sklypus, negali viršyti šių žemės sklypų vidutinės rinkos vertės, apskaičiuotos atliekant vertinimą masiniu būdu Vyriausybės nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1067](../../pakeitimai/2026/XV-1067.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11522
 
 4. Žemės savininkas apie sprendimą parduoti žemės sklypą ir pardavimo sąlygas privalo registruotąja pašto siunta, įteikiama pasirašytinai arba raštu per Nacionalinę elektroninių siuntų pristatymo, naudojant pašto tinklą, informacinę sistemą (toliau – E. pristatymo sistema), jeigu asmens E. pristatymo sistemos elektroninio pristatymo dėžutė yra neaktyvi, pranešimas ar informacija jam siunčiami Viešojo administravimo įstatymo 9 straipsnio 6 dalyje nurodyta tvarka, pranešti šio straipsnio 1 dalyje nurodytam statinių ir įrenginių, esančių parduodamame žemės sklype, savininkui, o kai žemės sklypas parduodamas šio straipsnio 3 dalyje nurodytais atvejais, – Nacionalinės žemės tarnybos administracijos padaliniui. Statinių ir įrenginių savininkas ar Nacionalinės žemės tarnybos vadovas arba jo įgaliotas viešojo administravimo funkcijas vykdančiame Nacionalinės žemės tarnybos padalinyje vadovaujamas pareigas einantis valstybės tarnautojas sprendimą pirkti tokį žemės sklypą ar atsisakyti jį pirkti turi priimti per 30 dienų nuo pranešimo gavimo dienos. Jeigu statinių ar įrenginių savininkas ar Nacionalinės žemės tarnybos vadovas arba jo įgaliotas viešojo administravimo funkcijas vykdančiame Nacionalinės žemės tarnybos padalinyje vadovaujamas pareigas einantis valstybės tarnautojas atsisako pirkti žemės sklypą arba per nustatytą terminą nepriima sprendimo, privačios žemės savininkas gali perleisti žemės sklypą kitiems asmenims. Jeigu pirmumo teisę pirkti tą patį parduodamą žemės sklypą turintys šio straipsnio 1 ir 3 dalyse nurodyti subjektai šioje dalyje nustatyta tvarka priima sprendimą pirkti tokį žemės sklypą, žemės sklypas parduodamas šio straipsnio 1 dalyje nurodytam subjektui.
 Straipsnio dalies pakeitimai:
@@ -2966,3 +2974,8 @@ Lietuvos Respublikos žemės įstatymo Nr. I-446 2, 7, 8, 9, 10, 11, 13, 13-1, 1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-535](../../pakeitimai/2025/XV-535.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19767
 Lietuvos Respublikos žemės įstatymo Nr. I-446 7, 9 ir 11 straipsnių pakeitimo įstatymas
+
+54.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1067](../../pakeitimai/2026/XV-1067.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11522
+Lietuvos Respublikos žemės įstatymo Nr. I-446 2, 7, 8, 9, 10, 11, 22, 23, 29, 30, 32, 36-1, 36-2, 37, 40, 41, 45, 46, 47, 48, 49, 51, 52, 60, 62 ir 64 straipsnių pakeitimo, Įstatymo papildymo 41-1, 41-2, 41-3, 41-4 straipsniais ir 56 straipsnio pripažinimo netekusiu galios įstatymas
