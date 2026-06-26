@@ -1393,16 +1393,6 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2223](../pakeitimai/2019/XIII-2223.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10337
 
-7) įsiteisėjus teismo nutarčiai iškelti juridinio asmens bankroto ar restruktūrizavimo bylą. Šiuo atveju grąžinamas už pareiškimą dėl juridinio asmens bankroto ar restruktūrizavimo bylos iškėlimo sumokėtas žyminis mokestis;
-Papildyta straipsnio punktu:
-[Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
-Straipsnio punkto pakeitimai:
-[Nr. XIII-2223](../pakeitimai/2019/XIII-2223.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10337
-
-8) įsiteisėjus teismo nutarčiai tenkinti atskirąjį skundą bankroto ar restruktūrizavimo bylose;
-Papildyta straipsnio punktu:
-[Nr. XIII-2223](../pakeitimai/2019/XIII-2223.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10337
-
 9) panaikinus sprendimą dėl absoliučių jo negaliojimo pagrindų. Šiuo atveju yra grąžinamas žyminis mokestis, sumokėtas už atitinkamą apeliacinį ar kasacinį skundą;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-2751](../pakeitimai/2016/XII-2113--2017-01-01.md), 2016-11-08, paskelbta TAR 2016-11-17, i. k. 2016-26956
@@ -8905,11 +8895,16 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIV-2652](../pakeitimai/2024/XIV-2138--2024-07-01.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09690
 
-7. Jeigu mirusio skolininko turtą paveldi valstybė, išskyrus atvejus, kai vykdomas išieškojimas iš įkeisto turto, sustabdydamas vykdomąją bylą, antstolis privalo panaikinti skolininko turto areštą.
+7. Šio straipsnio 4, 5 ir 6 dalių nuostatos netaikomos išieškant išlaikymą, žalos, padarytos suluošinimu ar kitokiu sveikatos sužalojimu, taip pat maitintojo gyvybės atėmimu, atlyginimą.
+Papildyta straipsnio dalimi:
+[Nr. XV-1041](../pakeitimai/2026/XV-922.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11114
+
+8. Jeigu mirusio skolininko turtą paveldi valstybė, išskyrus atvejus, kai vykdomas išieškojimas iš įkeisto turto, sustabdydamas vykdomąją bylą, antstolis privalo panaikinti skolininko turto areštą.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2285](../pakeitimai/2019/XIII-2285.md), 2019-07-09, paskelbta TAR 2019-07-24, i. k. 2019-12174
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-2652](../pakeitimai/2024/XIV-2138--2024-07-01.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09690
+[Nr. XV-1041](../pakeitimai/2026/XV-922.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11114
 
 Straipsnio pakeitimai:
 [Nr. XI-1480](../pakeitimai/2011/XI-1480.md), 2011-06-21, Žin., 2011, Nr. 85-4126 (2011-07-13)
@@ -12003,3 +11998,18 @@ Lietuvos Respublikos civilinio proceso kodekso 499 ir 502 straipsnių pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-700](../pakeitimai/2025/XV-700.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22993
 Lietuvos Respublikos civilinio proceso kodekso 95, 95-1, 142 straipsnių pakeitimo ir Kodekso papildymo priedu įstatymas
+
+73.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-922](../pakeitimai/2026/XV-922.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08257
+Lietuvos Respublikos civilinio proceso kodekso 87 straipsnio pakeitimo įstatymas
+
+74.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1028](../pakeitimai/2026/XV-922.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11104
+Lietuvos Respublikos civilinio proceso kodekso 82, 108, 145, 192, 590, 593, 596, 601, 602, 609, 610, 611, 614, 624-1, 626, 627, 631, 632, 634, 636, 648, 650, 651, 654, 656, 661, 663, 668, 685, 689, 702, 706, 710, 713, 723, 727, 731, 732, 753, 754, 755 ir 771-1 straipsnių pakeitimo įstatymo Nr. XIV-2317 43 straipsnio pakeitimo įstatymas
+
+75.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1041](../pakeitimai/2026/XV-922.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11114
+Lietuvos Respublikos civilinio proceso kodekso 626 straipsnio pakeitimo įstatymas
