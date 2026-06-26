@@ -335,7 +335,9 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-3109](../../pakeitimai/2024/XIV-3109.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20357
 
-7. Suvestinė teisės akto redakcija (tais atvejais, kai viename teisės akte numatytas skirtingas tam tikrų keičiamo teisės akto nuostatų įsigaliojimas, – atitinkamos kelios suvestinės teisės akto redakcijos) Teisės aktų registre paskelbiama (paskelbiamos) ne vėliau kaip per tris darbo dienas po to, kai paskelbtas teisės aktas, kuriuo yra keičiamas ar papildomas šis teisės aktas. Teisės aktų registro tvarkytojas atsako už tinkamą suvestinės teisės akto redakcijos parengimą ir paskelbimą.
+7. Suvestinė teisės akto redakcija, o kai viename teisės akte numatytas skirtingas tam tikrų keičiamo teisės akto nuostatų įsigaliojimas – atitinkamos kelios suvestinės teisės akto redakcijos Teisės aktų registre paskelbiama (paskelbiamos) ne vėliau kaip per 5 darbo dienas nuo teisės akto, kuriuo keičiamas ar papildomas teisės aktas ir kuris įsigalioja iš karto jį paskelbus, paskelbimo dienos arba ne vėliau kaip per 10 darbo dienų nuo teisės akto, kuriuo keičiamas ar papildomas teisės aktas ir kuriame numatyta jo paties įsigaliojimo atidėjimo data, paskelbimo dienos, tačiau ne vėliau kaip per 5 darbo dienas nuo šio teisės akto, kuriuo keičiamas ar papildomas teisės aktas, arba atskirų jo nuostatų įsigaliojimo dienos. Teisės aktų registro tvarkytojas atsako už tinkamą suvestinės teisės akto redakcijos parengimą ir paskelbimą. Suvestinė teisės akto redakcija nerengiama, kai tai padaryti techniškai neįmanoma, nes teisės aktas parengtas nesilaikant teisingumo ministro tvirtinamų teisės aktų projektų rengimo rekomendacijų. Apie tokius atvejus pranešama teisės aktą pateikusiam Teisės aktų registro duomenų teikėjui ir pažymima Teisės aktų registre prie paskelbto teisės akto.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1042](../../pakeitimai/2026/XV-1042.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11115
 
 8. Teisės aktų registre turi būti nuorodos į Teisės aktų informacinėje sistemoje paskelbtus teisės akto pakeitimo ar pripažinimo netekusiu galios projektus.
 
@@ -539,7 +541,9 @@ Straipsnio dalies pakeitimai:
 
 1. Siekiant informuoti visuomenę apie šio įstatymo 6 straipsnio 2 dalies 1–18 punktuose nurodytų teisės aktų priėmimą, jų turinį ir galiojimą trečiųjų asmenų atžvilgiu, teisės aktai registruojami ir, įskaitant juose esančius asmens duomenis, oficialiai skelbiami Teisės aktų registre nuolat, išskyrus šio straipsnio 7 dalyje ir kituose įstatymuose nustatytus atvejus.
 
-2. Teisės aktų nustatytus įgaliojimus turinčio subjekto pasirašytas teisės aktas, kuris yra Teisės aktų registro objektas, ne vėliau kaip kitą darbo dieną po pasirašymo įregistruojamas ir paskelbiamas Teisės aktų registre, išskyrus šio įstatymo 6 straipsnio 2 dalies 7 punkte nurodytus Teisės aktų registro objektus.
+2. Teisės aktų nustatytus įgaliojimus turinčio subjekto pasirašytas teisės aktas, kuris yra Teisės aktų registro objektas, išskyrus šio įstatymo 6 straipsnio 2 dalies 7 punkte nurodytus Teisės aktų registro objektus, ne vėliau kaip kitą darbo dieną po pasirašymo privalo būti pateiktas Teisės aktų registrui. Šiame registre jis įregistruojamas ir paskelbiamas ne vėliau kaip per 2 darbo dienas, o pateiktas šio įstatymo 6 straipsnio 2 dalies 16 punkte nurodytas Teisės aktų registro objektas – ne vėliau kaip per 5 darbo dienas nuo pateikimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1042](../../pakeitimai/2026/XV-1042.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11115
 
 3. Teisės akto įregistravimas ir paskelbimas Teisės aktų registre laikomas oficialiu teisės akto paskelbimu. Šio įstatymo 20 straipsnio 12 dalyje numatytų teisės aktų ir jais patvirtintų teritorijų planavimo dokumentų įregistravimas ir paskelbimas Lietuvos Respublikos teritorijų planavimo dokumentų registre laikomas oficialiu jų paskelbimu.
 
@@ -899,3 +903,8 @@ Lietuvos Respublikos teisėkūros pagrindų įstatymo Nr. XI-2220 1, 5-3, 6, 10 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3109](../../pakeitimai/2024/XIV-3109.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20357
 Lietuvos Respublikos teisėkūros pagrindų įstatymo Nr. XI-2220 5, 6 ir 19 straipsnių pakeitimo įstatymas
+
+20.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1042](../../pakeitimai/2026/XV-1042.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11115
+Lietuvos Respublikos teisėkūros pagrindų įstatymo Nr. XI-2220 2, 5, 6, 14, 15, 17, 18, 19, 20, 21, 22, 24-3, 24-4, 24-5, 24-6 ir 26 straipsnių pakeitimo įstatymas
