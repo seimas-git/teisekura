@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2024-06-26, i. k. 2024-11584
+
 LIETUVOS RESPUBLIKOS
 APSAUGOTŲ DUOMENŲ PAKARTOTINIO NAUDOJIMO, DUOMENŲ TARPININKAVIMO IR DUOMENŲ ALTRUIZMO VEIKLOS PRIEŽIŪROS
 ĮSTATYMAS
@@ -384,7 +386,9 @@ f) tokį patį Reglamento (ES) 2022/868 ir (ar) šio įstatymo pažeidimą padar
 
 1. Kompetentingos institucijos sprendimas dėl sankcijos skyrimo turi būti įvykdytas ne vėliau kaip per 3 mėnesius nuo dienos, kurią jis buvo įteiktas asmeniui, kuriam sankcija paskirta. Apskundus kompetentingos institucijos sprendimą dėl sankcijos skyrimo, jis turi būti įvykdytas ne vėliau kaip per 3 mėnesius nuo teismo sprendimo įsiteisėjimo dienos. Sankcija turi būti sumokėta į valstybės biudžetą.
 
-2. Kompetentingos institucijos sprendimas dėl sankcijos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka. Jis gali būti pateiktas vykdyti ne vėliau kaip per 3 metus nuo jo priėmimo dienos.
+2. Kompetentingos institucijos sprendimas dėl sankcijos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-896](../../pakeitimai/2026/XV-896.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08226
 
 VI SKYRIUS
 ŽALOS ATLYGINIMAS
@@ -440,3 +444,10 @@ priedas
 2022 m. gegužės 30 d. Europos Parlamento ir Tarybos reglamentas (ES) 2022/868 dėl Europos duomenų valdymo, kuriuo iš dalies keičiamas Reglamentas (ES) 2018/1724 (Duomenų valdymo aktas).
 
 _____________________
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-896](../../pakeitimai/2026/XV-896.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08226
+Lietuvos Respublikos apsaugotų duomenų pakartotinio naudojimo, duomenų tarpininkavimo ir duomenų altruizmo veiklos priežiūros įstatymo Nr. XIV-2758 26 straipsnio pakeitimo įstatymas
