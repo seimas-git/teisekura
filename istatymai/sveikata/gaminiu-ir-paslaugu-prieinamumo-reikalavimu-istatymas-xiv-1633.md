@@ -668,7 +668,9 @@ Straipsnio punkto pakeitimai:
 
 1. Rinkos priežiūros institucijos nutarimu paskirtos baudos į valstybės biudžetą sumokamos ne vėliau kaip per vieną mėnesį nuo tos dienos, kurią šio įstatymo pažeidėjas gavo rinkos priežiūros institucijos nutarimą dėl baudos paskyrimo.
 
-2. Rinkos priežiūros institucijos nutarimas yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka. Rinkos priežiūros institucijos nutarimas gali būti pateikiamas vykdyti ne vėliau kaip per 3 metus nuo jo priėmimo dienos. Šis terminas pratęsiamas tokiam laikui, kokiam teismo sprendimu buvo sustabdytas rinkos priežiūros institucijos nutarimo skirti baudą vykdymas.
+2. Rinkos priežiūros institucijos nutarimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-907](../../pakeitimai/2026/XV-907.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08239
 
 VIII SKYRIUS
 BAIGIAMOSIOS NUOSTATOS
@@ -1045,3 +1047,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-760](../../pakeitimai/2026/XV-760.md), 2026-03-10, paskelbta TAR 2026-03-13, i. k. 2026-04023
 Lietuvos Respublikos gaminių ir paslaugų prieinamumo reikalavimų įstatymo Nr. XIV-1633 1, 2, 3, 6, 7, 14, 16, 17, 18, 19, 20, 26, 29 straipsnių ir 1 priedo pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-907](../../pakeitimai/2026/XV-907.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08239
+Lietuvos Respublikos gaminių ir paslaugų prieinamumo reikalavimų įstatymo Nr. XIV-1633 28 straipsnio pakeitimo įstatymas
