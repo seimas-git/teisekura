@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 1999, Nr. 30-856, i. k. 0991010ISTAIII-1099
 
-TAR pastaba. Baudų, skiriamų už Lietuvos Respublikos konkurencijos įstatymo pažeidimus, kai, vadovaujantis Konkurencijos įstatymo 29 straipsnio 1 dalimi, baigus tyrimą pareiškėjui, pažeidimu įtariamam subjektui, Konkurencijos tarybos sprendimu ir kitiems suinteresuotiems ūkio subjektams ar viešojo administravimo subjektams raštu pateikiamos tyrimo išvados nuo šio įstatymo įsigaliojimo dienos, dydis nustatomas pagal šio įstatymo nuostatas. Baudų, skiriamų už Konkurencijos įstatymo pažeidimus, kai, vadovaujantis Konkurencijos įstatymo 29 straipsnio 1 dalimi, baigus tyrimą pareiškėjui, pažeidimu įtariamam subjektui, Konkurencijos tarybos sprendimu ir kitiems suinteresuotiems ūkio subjektams ar viešojo administravimo subjektams raštu pateikiamos tyrimo išvados iki šio įstatymo įsigaliojimo dienos, dydis nustatomas pagal teisės normas, galiojusias iki šio įstatymo įsigaliojimo dienos.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XV-736](../../pakeitimai/2026/XV-736.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00069
-Lietuvos Respublikos konkurencijos įstatymo Nr. VIII-1099 37 straipsnio pakeitimo įstatymas
-
 Nauja redakcija nuo 2017-02-01:
 [Nr. XIII-193](../../pakeitimai/2017/XIII-193.md), 2017-01-12, paskelbta TAR 2017-01-18, i. k. 2017-01075
 
@@ -1025,10 +1020,11 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-3142](../../pakeitimai/2020/XIII-3142.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15130
 
-3. Skundo dėl Konkurencijos tarybos nutarimo, kuriuo ūkio subjektui ar viešojo administravimo subjektui paskirta bauda, padavimas sustabdo pusės paskirtosios baudos ir atitinkamos palūkanų dalies priverstinį išieškojimą iki teismo sprendimo įsiteisėjimo dienos.
+3. Skundo dėl Konkurencijos tarybos nutarimo, kuriuo ūkio subjektui ar viešojo administravimo subjektui paskirta bauda, padavimas sustabdo pusės paskirtosios baudos ir atitinkamos palūkanų dalies priverstinį išieškojimą iki teismo sprendimo įsiteisėjimo dienos. Likusios baudos dalies mokėjimo vykdymas nėra stabdomas, išskyrus šio įstatymo 39 straipsnio 7 dalyje nustatytą atvejį.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2219](../../pakeitimai/2019/XIII-2219.md), 2019-06-13, paskelbta TAR 2019-06-25, i. k. 2019-10161
 [Nr. XV-216](../../pakeitimai/2025/XV-216.md), 2025-05-15, paskelbta TAR 2025-05-22, i. k. 2025-09087
+[Nr. XV-899](../../pakeitimai/2026/XV-899.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08229
 
 34 straipsnis. Teismo sprendimas
 
@@ -1303,23 +1299,29 @@ Papildyta straipsniu:
 
 1. Ūkio subjektas ar viešojo administravimo subjektas Konkurencijos tarybos paskirtą baudą privalo sumokėti į valstybės biudžetą ne vėliau kaip per tris mėnesius nuo nutarimo paskelbimo Konkurencijos tarybos interneto svetainėje dienos.
 
-2. Ūkio subjektui ar viešojo administravimo subjektui nesumokėjus baudos per šio straipsnio 1 dalyje nustatytą terminą, skaičiuojamos Civilinio kodekso 6.210 straipsnio 2 dalyje nustatyto dydžio palūkanos. Palūkanos pradedamos skaičiuoti nuo kitos dienos po to, kai sueina šio straipsnio 1 dalyje nustatytas terminas. Palūkanos yra skaičiuojamos kiekvieną dieną ir baigiamos skaičiuoti tą dieną, kai bauda sumokama į valstybės biudžetą, bet ne ilgiau kaip 180 dienų. Palūkanos neskaičiuojamos šio straipsnio 4 dalyje nustatytu baudos ar jos dalies mokėjimo atidėjimo laikotarpiu ir šio straipsnio 7 dalyje nustatytu atveju, kai Konkurencijos taryba priima sprendimą nesikreipti į antstolį dėl baudos priverstinio išieškojimo.
+2. Ūkio subjektui ar viešojo administravimo subjektui nesumokėjus baudos per šio straipsnio 1 dalyje nustatytą terminą, skaičiuojamos Civilinio kodekso 6.210 straipsnio 2 dalyje nustatyto dydžio palūkanos. Palūkanos pradedamos skaičiuoti nuo kitos dienos po to, kai sueina šio straipsnio 1 dalyje nustatytas terminas. Palūkanos yra skaičiuojamos kiekvieną dieną ir baigiamos skaičiuoti tą dieną, kai bauda sumokama į valstybės biudžetą, bet ne ilgiau kaip 180 dienų. Palūkanos neskaičiuojamos šio įstatymo 33 straipsnio 3 dalyje nustatytu atveju už pusę paskirtosios baudos iki teismo sprendimo įsiteisėjimo dienos, taip pat iki šio straipsnio 4 dalyje nustatyta tvarka pratęsto baudos ar jos dalies mokėjimo termino pabaigos ir šio straipsnio 7 dalyje nustatytu atveju.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2219](../../pakeitimai/2019/XIII-2219.md), 2019-06-13, paskelbta TAR 2019-06-25, i. k. 2019-10161
+[Nr. XV-899](../../pakeitimai/2026/XV-899.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08229
 
 3. Jeigu ūkio subjektas ar viešojo administravimo subjektas sumoka baudą, o įsiteisėjusiu teismo sprendimu ūkio subjektui ar viešojo administravimo subjektui Konkurencijos tarybos paskirta bauda sumažinama arba panaikinama, permokėta piniginė suma įskaitoma arba grąžinama ūkio subjektui ar viešojo administravimo subjektui mutatis mutandis vadovaujantis Lietuvos Respublikos mokesčių administravimo įstatymo nustatyta mokesčių permokų įskaitymo arba grąžinimo tvarka.
 
-4. Jeigu yra motyvuotas ūkio subjekto ar viešojo administravimo subjekto prašymas, Konkurencijos taryba turi teisę baudos ar jos dalies mokėjimą atidėti iki šešių mėnesių, jeigu sumokėti baudos laiku ūkio subjektas ar viešojo administravimo subjektas negali dėl objektyvių priežasčių.
+4. Jeigu yra motyvuotas ūkio subjekto ar viešojo administravimo subjekto prašymas, Konkurencijos taryba turi teisę baudos ar jos dalies mokėjimo terminą pratęsti iki šešių mėnesių, jeigu sumokėti baudos laiku motyvuotą prašymą pateikęs ūkio subjektas ar viešojo administravimo subjektas negali dėl objektyvių priežasčių. Prašymo pateikimo tvarką nustato Konkurencijos taryba.
+Straipsnio dalies pakeitimai:
+[Nr. XV-899](../../pakeitimai/2026/XV-899.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08229
 
 5. Ūkio subjektas ar viešojo administravimo subjektas privalo įvykdyti jam pagal šio įstatymo 35 straipsnio 1 dalį skirtus Konkurencijos tarybos nutarime numatytus įpareigojimus nustatytomis sąlygomis ir terminais. Motyvuotu ūkio subjekto ar viešojo administravimo subjekto prašymu Konkurencijos taryba turi teisę įpareigojimų įvykdymo terminą atidėti iki dvigubai ilgesnio termino, negu buvo numatytas nutarime, jeigu įvykdyti nustatytų įpareigojimų laiku ūkio subjektas ar viešojo administravimo subjektas negali dėl objektyvių priežasčių.
 
-6. Ūkio subjekto ar viešojo administravimo subjekto nesumokėta bauda ir palūkanos išieškomi į valstybės biudžetą. Konkurencijos tarybos sprendimas dėl priverstinio baudos ir palūkanų išieškojimo yra vykdomasis dokumentas, pateikiamas vykdyti antstoliui Civilinio proceso kodekso nustatyta tvarka ne vėliau kaip per vienus metus nuo Konkurencijos tarybos nutarimo, kuriuo ūkio subjektui ar viešojo administravimo subjektui skirta bauda, priėmimo dienos. Šis terminas pratęsiamas bylinėjimosi teisme laikotarpiui, jeigu baudos ir palūkanų priverstinis išieškojimas buvo sustabdytas, vadovaujantis šio straipsnio 7 dalimi, arba teismui laikinai sustabdžius Konkurencijos tarybos nutarimo vykdymą.
+6. Ūkio subjekto ar viešojo administravimo subjekto bauda ir palūkanos sumokamos į valstybės biudžetą. Konkurencijos tarybos nutarimas skirti baudą yra vykdomasis dokumentas, vykdomas Mokesčių administravimo įstatymo ir Civilinio proceso kodekso nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2219](../../pakeitimai/2019/XIII-2219.md), 2019-06-13, paskelbta TAR 2019-06-25, i. k. 2019-10161
+[Nr. XV-899](../../pakeitimai/2026/XV-899.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08229
 
-7. Konkurencijos taryba priima sprendimą nesikreipti į antstolį dėl priverstinio baudos išieškojimo bylinėjimosi teisme laikotarpiu, kai Konkurencijos tarybos nutarimas, kuriuo paskirta bauda, apskundžiamas teismui ir ūkio ar viešojo administravimo subjektas pateikia Konkurencijos tarybai finansų įstaigos suteikiamą finansinę garantiją ir (arba) draudimo įmonės laidavimo draudimą, kurie padengtų paskirtos baudos sumą.
+7. Konkurencijos taryba priima sprendimą sustabdyti priverstinį baudos išieškojimą bylinėjimosi teisme laikotarpiu, kai Konkurencijos tarybos nutarimas, kuriuo paskirta bauda, apskundžiamas teismui ir ūkio ar viešojo administravimo subjektas pateikia Konkurencijos tarybai finansų įstaigos suteikiamą finansinę garantiją ir (arba) draudimo įmonės laidavimo draudimą, kurie padengtų pusės paskirtos baudos dydžio sumą. Įsiteisėjus teismo sprendimui ūkio subjektas ar viešojo administravimo subjektas privalo sumokėti visą paskirtą baudą per 3 darbo dienas nuo Konkurencijos tarybos kreipimosi gavimo dienos. Ūkio subjektui ar viešojo administravimo subjektui per nustatytą terminą nesumokėjus paskirtos baudos, Konkurencijos taryba kreipiasi į finansų įstaigą, suteikusią finansinę garantiją ir (arba) draudimo įmonės laidavimo draudimą, kuriais buvo įsipareigota padengti ūkio subjektui ar viešojo administravimo subjektui pusės paskirtosios baudos dydžio sumą.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2219](../../pakeitimai/2019/XIII-2219.md), 2019-06-13, paskelbta TAR 2019-06-25, i. k. 2019-10161
+Straipsnio dalies pakeitimai:
+[Nr. XV-899](../../pakeitimai/2026/XV-899.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08229
 
 8. Jeigu viešojo administravimo subjektas per Konkurencijos tarybos nustatytą arba šio straipsnio 5 dalies pagrindu pratęstą terminą neįvykdo šio įstatymo 35 straipsnio 1 dalies 4 punkte nurodyto įpareigojimo, Konkurencijos taryba turi teisę per 20 dienų nuo įpareigojimo įvykdymo termino pabaigos Administracinių bylų teisenos įstatymo nustatyta tvarka kreiptis į pirmosios instancijos administracinį teismą prašydama panaikinti šio įstatymo 4 straipsniui prieštaraujantį viešojo administravimo subjekto teisės aktą ar kitokį sprendimą ar pažeidimą pašalinti kitu būdu.
 Straipsnio dalies pakeitimai:
@@ -1407,7 +1409,9 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-279](../../pakeitimai/2021/XIV-279.md), 2021-04-29, paskelbta TAR 2021-05-04, i. k. 2021-09681
 [Nr. XV-773](../../pakeitimai/2026/XV-773.md), 2026-03-19, paskelbta TAR 2026-03-25, i. k. 2026-04633
 
-7. Konkurencijos taryba, nustačiusi, kad nevykdomas įsiteisėjęs teismo sprendimas, kuriuo paskirtos šio įstatymo 40 straipsnio 1 dalyje nustatytos sankcijos, pateikia teismo sprendimą vykdyti antstoliui Civilinio proceso kodekso nustatyta tvarka.
+7. Konkurencijos taryba, nustačiusi, kad nevykdomas įsiteisėjęs teismo sprendimas, kuriuo paskirtos šio įstatymo 40 straipsnio 1 dalyje nustatytos sankcijos, kuriomis apribojamos asmenų teisės eiti viešojo ir (arba) privataus juridinio asmens vadovo pareigas ar būti kolegialaus organo nariu, pateikia teismo sprendimą vykdyti antstoliui Civilinio proceso kodekso nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-899](../../pakeitimai/2026/XV-899.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08229
 
 42 straipsnis. Administracinė atsakomybė
 
@@ -1933,3 +1937,8 @@ Lietuvos Respublikos konkurencijos įstatymo Nr. VIII-1099 3, 41 ir 55 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-736](../../pakeitimai/2026/XV-736.md), 2025-12-23, paskelbta TAR 2026-01-06, i. k. 2026-00069
 Lietuvos Respublikos konkurencijos įstatymo Nr. VIII-1099 37 straipsnio pakeitimo įstatymas
+
+28.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-899](../../pakeitimai/2026/XV-899.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08229
+Lietuvos Respublikos konkurencijos įstatymo Nr. VIII-1099 33, 39 ir 41 straipsnių pakeitimo įstatymas
