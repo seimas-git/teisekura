@@ -1138,10 +1138,11 @@ Straipsnio pakeitimai:
 
 34 straipsnis. Ekonominių sankcijų už šio Įstatymo pažeidimus taikymas
 
-1. Už šio Įstatymo pažeidimus baudas įmonėms, Europos juridiniams asmenims ir jų filialams, užsienio juridinių asmenų atstovybėms Lietuvos Respublikoje pagal savo kompetenciją turi teisę skirti Narkotikų, tabako ir alkoholio kontrolės departamentas, Valstybinė maisto ir veterinarijos tarnyba, Valstybinė mokesčių inspekcija, institucija, žemės ūkio ministro pagal Lietuvos Respublikos žemės ūkio, maisto ūkio ir kaimo plėtros įstatymą įgaliota administruoti žemės ūkio produktų eksporto ir importo licencijų sistemą ir žemės ūkio produktų importo tarifines kvotas, skirstomas pagal licencijas, savivaldybių administracijos ir policija.
+1. Ekonominės sankcijos yra ekonominė piniginė sankcija (toliau – bauda) ir ekonominė nepiniginė sankcija (licencijos ar leidimo sustabdymas arba panaikinimas). Už šio Įstatymo pažeidimus ekonomines sankcijas įmonėms, Europos juridiniams asmenims ir jų filialams, užsienio juridinių asmenų atstovybėms Lietuvos Respublikoje pagal savo kompetenciją turi teisę skirti Narkotikų, tabako ir alkoholio kontrolės departamentas, Valstybinė maisto ir veterinarijos tarnyba, Valstybinė mokesčių inspekcija, institucija, žemės ūkio ministro pagal Lietuvos Respublikos žemės ūkio, maisto ūkio ir kaimo plėtros įstatymą įgaliota administruoti žemės ūkio produktų eksporto ir importo licencijų sistemą ir žemės ūkio produktų importo tarifines kvotas, skirstomas pagal licencijas, savivaldybių administracijos ir policija.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2104](../../pakeitimai/2022/XIV-1575.md), 2023-06-29, paskelbta TAR 2023-07-05, i. k. 2023-13997
 [Nr. XIV-2621](../../pakeitimai/2024/XIV-2621.md), 2024-05-09, paskelbta TAR 2024-05-15, i. k. 2024-08915
+[Nr. XV-895](../../pakeitimai/2026/XV-895.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08225
 
 2. Už alkoholio produktų, neatitinkančių Lietuvos Respublikoje galiojančių saugos ar kokybės reikalavimų, gaminimą ir pardavimą, žemės ūkio kilmės etilo alkoholio importą, alkoholio produktų gaminimą, laikymą, gabenimą ir pardavimą neturint šiai veiklai atitinkamos licencijos, šio Įstatymo 17 straipsnio 1 dalies 2, 3, 7, 10 punktuose (jeigu tai neužtraukia baudžiamosios atsakomybės), šios dalies 4, 5, 6, 8, 9, 11 punktuose, 2 dalies 2, 3, 6, 8 punktuose (jeigu tai neužtraukia baudžiamosios atsakomybės), šios dalies 4, 5, 7, 9 punktuose, 5–11, 13 ir 15 dalyse nustatytų reikalavimų nesilaikymą, taip pat už savivaldybių tarybų nustatytų prekybos alkoholiniais gėrimais švenčių ir masinių renginių dienomis ribojimų ar draudimų pažeidimą įmonės, Europos juridiniai asmenys ir jų filialai, užsienio juridinių asmenų atstovybės Lietuvos Respublikoje baudžiami nuo dviejų šimtų aštuoniasdešimt devynių eurų iki keturiolikos tūkstančių keturių šimtų aštuoniasdešimt vieno euro bauda.
 Straipsnio dalies pakeitimai:
@@ -1459,7 +1460,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2104](../../pakeitimai/2022/XIV-1575.md), 2023-06-29, paskelbta TAR 2023-07-05, i. k. 2023-13997
 
-2. Nesumokėtas baudas išieško antstoliai vykdydami pateiktus šio Įstatymo 39 straipsnyje nurodytus institucijų nutarimus Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka. Nutarimai gali būti pateikiami vykdyti ne vėliau kaip per 3 metus nuo jų priėmimo dienos.
+2. Nutarimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-895](../../pakeitimai/2026/XV-895.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08225
 
 41 straipsnis. Nutarimų (sprendimų) dėl ekonominių sankcijų taikymo apskundimas
 
@@ -1900,3 +1903,8 @@ Lietuvos Respublikos alkoholio kontrolės įstatymo Nr. I-857 2, 10, 12, 17, 22,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-276](../../pakeitimai/2025/XV-276.md), 2025-06-12, paskelbta TAR 2025-06-20, i. k. 2025-11222
 Lietuvos Respublikos alkoholio kontrolės įstatymo Nr. I-857 2, 10-1, 12, 17 straipsnių pakeitimo įstatymas
+
+31.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-895](../../pakeitimai/2026/XV-895.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08225
+Lietuvos Respublikos alkoholio kontrolės įstatymo Nr. I-857 34 ir 40 straipsnių pakeitimo įstatymas
