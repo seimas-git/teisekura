@@ -401,7 +401,9 @@ c) kai tiekėjui vėluojama sumokėti daugiau kaip 60 dienų nuo nustatyto mokė
 
 10. Motyvuotu šio įstatymo pažeidėjo prašymu Konkurencijos taryba turi teisę baudos ar jos dalies sumokėjimą atidėti iki šešių mėnesių, jeigu šio įstatymo pažeidėjas sumokėti baudos laiku negali dėl objektyvių priežasčių.
 
-11. Konkurencijos tarybos nutarimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka.
+11. Konkurencijos tarybos nutarimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-900](../../pakeitimai/2026/XV-900.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08230
 
 Straipsnio pakeitimai:
 [Nr. XIV-410](../../pakeitimai/2021/XIV-410.md), 2021-06-17, paskelbta TAR 2021-07-02, i. k. 2021-15164
