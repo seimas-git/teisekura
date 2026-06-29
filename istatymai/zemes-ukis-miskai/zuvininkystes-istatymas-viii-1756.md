@@ -1698,7 +1698,9 @@ XI SKYRIUS
 
 1. Šio įstatymo nustatyta tvarka paskirtos baudos į valstybės biudžetą turi būti sumokamos ne vėliau kaip per 40 kalendorinių dienų nuo nutarimo skirti baudą įteikimo ūkio subjektui dienos, o jeigu toks nutarimas apskundžiamas ir teismas skundo nepatenkina, – ne vėliau kaip per 40 kalendorinių dienų nuo teismo sprendimo nuorašo įteikimo ūkio subjektui dienos.
 
-2. Nesumokėtos baudos išieškomos Lietuvos Respublikos civilinio proceso kodekso ir Lietuvos Respublikos mokesčių administravimo įstatymo nustatyta tvarka.
+2. Nutarimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-890](../../pakeitimai/2026/XV-890.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08220
 
 75 straipsnis. Taškų skyrimas ūkio subjektams
 
@@ -1934,3 +1936,8 @@ Lietuvos Respublikos žuvininkystės įstatymo Nr. VIII-1756 14-3 straipsnio pak
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-274](../../pakeitimai/2025/XV-274.md), 2025-06-12, paskelbta TAR 2025-06-20, i. k. 2025-11219
 Lietuvos Respublikos žuvininkystės įstatymo Nr. VIII-1756 pakeitimo įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-890](../../pakeitimai/2026/XV-890.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08220
+Lietuvos Respublikos žuvininkystės įstatymo Nr. VIII-1756 74 straipsnio pakeitimo įstatymas
