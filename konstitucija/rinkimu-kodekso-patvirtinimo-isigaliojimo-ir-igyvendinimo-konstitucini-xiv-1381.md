@@ -3752,7 +3752,9 @@ Papildyta straipsniu:
 
 2. Vyriausiosios rinkimų komisijos sprendimas dėl administracinės priemonės skyrimo turi būti įvykdomas per sprendime nurodytą terminą, kuris negali būti ilgesnis kaip 7 dienos nuo pranešimo apie šį sprendimą gavimo dienos, išskyrus atvejus, kai Vyriausioji rinkimų komisija nustato ilgesnį terminą, kuris yra objektyviai būtinas, o šį sprendimą apskundus – per 7 dienas nuo teismo sprendimo įsiteisėjimo dienos.
 
-3. Vyriausiosios rinkimų komisijos sprendimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Civilinio proceso kodekse nustatyta tvarka. Sprendimas dėl baudos skyrimo gali būti pateikiamas vykdyti ne vėliau kaip per penkerius metus nuo jo priėmimo dienos.
+3. Vyriausiosios rinkimų komisijos sprendimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Civilinio proceso kodekse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-453](../pakeitimai/2025/XV-453.md), 2025-10-07, paskelbta TAR 2025-10-08, i. k. 2025-16924
 
 Papildyta straipsniu:
 [Nr. XV-453](../pakeitimai/2025/XV-453.md), 2025-10-07, paskelbta TAR 2025-10-08, i. k. 2025-16924
