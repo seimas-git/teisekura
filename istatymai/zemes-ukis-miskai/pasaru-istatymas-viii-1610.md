@@ -418,7 +418,9 @@ Tarnyba už šio įstatymo ir kitų pašarų tvarkymą reglamentuojančių teis�
 
 1. Paskirtos baudos, nustatytos šio įstatymo 15 straipsnyje, į valstybės biudžetą sumokamos ne vėliau kaip per vieną mėnesį nuo dienos, kurią pažeidėjas gavo nutarimą dėl baudos už pašarų saugos pažeidimus skyrimo. Įvertinusi atsakomybėn traukiamo pašarų ūkio subjekto finansinę padėtį ir kitas reikšmingas aplinkybes, jo rašytiniu prašymu Tarnyba, kai pašarų ūkio subjektas pateikia finansinę padėtį ar kitas reikšmingas aplinkybes pagrindžiančius įrodymus, priimdama nutarimą dėl baudos už pašarų saugos pažeidimus skyrimo ir atsižvelgdama į gautą rašytinį prašymą dėl baudos mokėjimo dalimis ir skiriamos baudos dydį, gali leisti paskirtą baudą sumokėti dalimis per nustatytą ne ilgesnį kaip dvejų metų laikotarpį. Po nutarimo dėl baudos už pašarų saugos pažeidimus skyrimo priėmimo paskirtos baudos mokėjimo tvarkos klausimai sprendžiami Lietuvos Respublikos mokesčių administravimo įstatymo nustatyta tvarka.
 
-2. Tarnybos nutarimas dėl baudos už pašarų saugos reikalavimų pažeidimus skyrimo yra vykdomasis dokumentas, kuris vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka. Nutarimas dėl baudos už pašarų saugos reikalavimų pažeidimus skyrimo gali būti perduotas vykdyti ne vėliau kaip per trejus metus nuo jo priėmimo dienos.
+2. Tarnybos nutarimas dėl baudos už pašarų saugos reikalavimų pažeidimus skyrimo yra vykdomasis dokumentas, vykdomas Mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-885](../../pakeitimai/2026/XV-885.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08212
 
 21 straipsnis. Atsakomybė už nesąžiningą pašarų ūkio subjekto veiklą
 
