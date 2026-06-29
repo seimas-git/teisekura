@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 1994, Nr. 94-1833, i. k. 0941010ISTA000I-657
 
-TAR pastaba. 2025-06-12 įstatymo Nr. XV-268 nuostatos netaikomos iki 2026 m. birželio 18 d. sudarytoms nuotolinėms finansinių paslaugų sutartims. Iki 2026 m. birželio 18 d. pradėtos, bet nebaigtos vykdyti nuotolinių finansinių paslaugų sutarčių sudarymo procedūros bei pradėtos, bet nebaigtos vykdyti poveikio priemonių taikymo ir privalomų nurodymų davimo procedūros baigiamos vadovaujantis iki 2026 m. birželio 18 d. galiojusio teisinio reguliavimo nuostatomis.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XV-268](../../pakeitimai/2025/XV-268.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11116
-Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 1, 2, 40 straipsnių, aštuntojo skirsnio ir priedo pakeitimo įstatymas
-
 Nauja įstatymo redakcija nuo 2007-03-01:
 [Nr. X-1014](../../pakeitimai/2007/X-1014.md), 2007-01-12, Žin., 2007, Nr. 12-488 (2007-01-30)
 
@@ -1687,14 +1682,18 @@ Valstybinė vartotojų teisių apsaugos tarnyba, konstatavusi, kad pardavėjas, 
 Įstatymas papildytas straipsniu:
 [Nr. XI-1620](../../pakeitimai/2011/X-1014--2011-10-27.md), 2011-10-13, Žin., 2011, Nr. 129-6109 (2011-10-27)
 
-49 straipsnis. Nutarimo apskundimas
+48 straipsnis. Nutarimo vykdymas
 
-1. Pardavėjas, paslaugų teikėjas, pareiškėjas, nesutinkantys su Valstybinės vartotojų teisių apsaugos tarnybos nutarimu, turi teisę per 30 kalendorinių dienų nuo nutarimo priėmimo dienos apskųsti jį teismui Administracinių bylų teisenos įstatymo nustatyta tvarka.
+1. Valstybinės vartotojų teisių apsaugos tarnybos nutarimas yra vykdomasis dokumentas.
 
-2. Kreipimasis į teismą sustabdo Valstybinės vartotojų teisių apsaugos tarnybos nutarimo dėl baudos skyrimo vykdymą.
+2. Valstybinės vartotojų teisių apsaugos tarnybos nutarimas dėl baudos skyrimo vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Civilinio proceso kodekse nustatyta tvarka.
 
-Įstatymas papildytas straipsniu:
-[Nr. XI-1620](../../pakeitimai/2011/X-1014--2011-10-27.md), 2011-10-13, Žin., 2011, Nr. 129-6109 (2011-10-27)
+3. Valstybinės vartotojų teisių apsaugos tarnybos nutarimas įpareigoti pardavėją, paslaugų teikėją, pažeidusius vartotojų teises, nutraukti neteisėtus veiksmus priverstinai vykdomas Civilinio proceso kodekse nustatyta tvarka, jeigu nutarime nurodytas asmuo neįvykdo šio nutarimo savanoriškai per 14 kalendorinių dienų nuo nutarimo įteikimo jam dienos, išskyrus atvejus, kai nutarime nustatytas ilgesnis jo įvykdymo terminas.
+
+4. Valstybinės vartotojų teisių apsaugos tarnybos nutarimas įpareigoti pardavėją, paslaugų teikėją, pažeidusius vartotojų teises, nutraukti neteisėtus veiksmus gali būti pateikiamas vykdyti antstoliui ne vėliau kaip per 180 kalendorinių dienų nuo nutarimo priėmimo arba, nutarimą apskundus teismui, nuo teismo sprendimo įsiteisėjimo dienos, jeigu nutarimas nebuvo panaikintas.
+
+Straipsnio pakeitimai:
+[Nr. XV-921](../../pakeitimai/2026/XV-921.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08255
 
 491 straipsnis. Privalomi nurodymai interneto prieigos paslaugų teikėjams
 
@@ -2024,3 +2023,8 @@ Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 2, 12, 22 i
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-268](../../pakeitimai/2025/XV-268.md), 2025-06-12, paskelbta TAR 2025-06-19, i. k. 2025-11116
 Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 1, 2, 40 straipsnių, aštuntojo skirsnio ir priedo pakeitimo įstatymas
+
+32.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-921](../../pakeitimai/2026/XV-921.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08255
+Lietuvos Respublikos vartotojų teisių apsaugos įstatymo Nr. I-657 48 straipsnio pakeitimo įstatymas
