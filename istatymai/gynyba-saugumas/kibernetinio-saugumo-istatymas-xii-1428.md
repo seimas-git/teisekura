@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: TAR 2014-12-23, i. k. 2014-20553
 
-TAR pastaba. Saugos įgaliotiniai, kuriems iki įstatymo  Nr. XIV-2902 įsigaliojimo buvo taikomos Kibernetinio saugumo įstatymo 22 straipsnio nuostatos dėl saugos įgaliotinio skyrimo ir atitikties reikalavimams, toliau pareigas vykdo  Kibernetinio saugumo įstatymo 15 straipsnyje nustatyta tvarka. Šioje dalyje nurodytiems saugos įgaliotiniams  Kibernetinio saugumo įstatymo 15 straipsnio 5 dalies 3 punkte nurodyti reikalavimai netaikomi pirmus 2 metus nuo įstatymo Nr. XIV-2902 įsigaliojimo dienos (2024-10-18).
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XIV-2902](../../pakeitimai/2024/XIV-2902.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13535
-Lietuvos Respublikos kibernetinio saugumo įstatymo Nr. XII-1428 pakeitimo įstatymas
-
 Nauja redakcija nuo 2024-10-18:
 [Nr. XIV-2902](../../pakeitimai/2024/XIV-2902.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13535
 
@@ -875,7 +870,9 @@ PATIKRINIMAI IR VYKDYMO UŽTIKRINIMO PRIEMONĖS
 
 12. Nacionalinio kibernetinio saugumo centro sprendimas dėl baudos skyrimo turi būti įvykdytas ne vėliau kaip per 3 mėnesius nuo dienos, kurią jis buvo įteiktas subjektui, kuriam bauda paskirta. Apskundus Nacionalinio kibernetinio saugumo centro sprendimą dėl baudos skyrimo, jis turi būti įvykdytas ne vėliau kaip per 3 mėnesius nuo teismo sprendimo, kuriuo baudos skyrimas pripažįstamas pagrįstu, įsiteisėjimo dienos. Bauda turi būti sumokėta į valstybės biudžetą.
 
-13. Nacionalinio kibernetinio saugumo centro sprendimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Civilinio proceso kodekso nustatyta tvarka. Jis gali būti pateiktas vykdyti ne vėliau kaip per 3 metus nuo priėmimo dienos.
+13. Nacionalinio kibernetinio saugumo centro sprendimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Civilinio proceso kodekse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-894](../../pakeitimai/2026/XV-894.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08224
 
 32 straipsnis. Teisės užsiimti dalimi esminio subjekto vykdomos veiklos ar visa jo vykdoma veikla arba teisės teikti paslaugas laikinas sustabdymas
 
@@ -1451,3 +1448,8 @@ Lietuvos Respublikos kibernetinio saugumo įstatymo Nr. XII-1428 1, 2, 5, 6, 8, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2902](../../pakeitimai/2024/XIV-2902.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13535
 Lietuvos Respublikos kibernetinio saugumo įstatymo Nr. XII-1428 pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-894](../../pakeitimai/2026/XV-894.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08224
+Lietuvos Respublikos kibernetinio saugumo įstatymo Nr. XII-1428 31 straipsnio pakeitimo įstatymas
