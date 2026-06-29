@@ -517,7 +517,9 @@ Straipsnio dalies pakeitimai:
 
 1. Tarnybos nutarimas dėl baudos skyrimo įvykdomas sumokant baudą į valstybės biudžetą. Tarnybos nutarimas dėl baudos skyrimo turi būti įvykdytas ne vėliau kaip per vieną mėnesį nuo dienos, kurią komercinės veiklos subjektui jis buvo įteiktas.
 
-2. Tarnybos nutarimas yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka. Tarnybos nutarimas gali būti pateikiamas vykdyti ne vėliau kaip per trejus metus nuo jo priėmimo dienos. Šis terminas pratęsiamas tiek, kokiam laikui teismo sprendimu buvo sustabdytas Tarnybos nutarimo skirti baudą vykdymas.
+2. Tarnybos nutarimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-905](../../pakeitimai/2026/XV-905.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08237
 
 Straipsnio pakeitimai:
 [Nr. XII-628](../../pakeitimai/2013/XII-628.md), 2013-12-03, Žin., 2013, Nr. 128-6519 (2013-12-14), i. k. 1131010ISTA0XII-628
@@ -588,3 +590,8 @@ Lietuvos Respublikos nesąžiningos komercinės veiklos vartotojams draudimo įs
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-887](../../pakeitimai/2021/XIV-887.md), 2021-12-23, paskelbta TAR 2022-01-04, i. k. 2022-00068
 Lietuvos Respublikos nesąžiningos komercinės veiklos vartotojams draudimo įstatymo Nr. X-1409 2, 5, 6, 7, 13, 14, 16, 20, 21, 23 straipsnių ir priedo pakeitimo ir Įstatymo papildymo 12-1 straipsniu įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-905](../../pakeitimai/2026/XV-905.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08237
+Lietuvos Respublikos nesąžiningos komercinės veiklos vartotojams draudimo įstatymo Nr. X-1409 22 straipsnio pakeitimo įstatymas
