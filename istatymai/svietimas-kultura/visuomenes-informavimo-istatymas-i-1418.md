@@ -376,11 +376,12 @@ Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-1904](../../pakeitimai/2023/XIV-1904.md), 2023-04-25, paskelbta TAR 2023-04-27, i. k. 2023-08106
 [Nr. XIV-3029](../../pakeitimai/2024/XIV-3029.md), 2024-10-15, paskelbta TAR 2024-10-24, i. k. 2024-18428
 
-88. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžiamos Lietuvos Respublikos alkoholio kontrolės įstatyme, Lietuvos Respublikos azartinių lošimų įstatyme, Elektroninių ryšių įstatyme, Lietuvos Respublikos farmacijos įstatyme, Lietuvos Respublikos informacinės visuomenės paslaugų įstatyme, Lietuvos Respublikos kibernetinio saugumo įstatyme, Lietuvos Respublikos kino įstatyme, Lietuvos Respublikos konkurencijos įstatyme,  Lietuvos Respublikos labdaros ir paramos įstatyme, Lietuvos Respublikos loterijų įstatyme, Lietuvos Respublikos nepilnamečių apsaugos nuo neigiamo viešosios informacijos poveikio įstatyme, Lietuvos Respublikos politinių organizacijų įstatyme, Lietuvos Respublikos reklamos įstatyme, Lietuvos Respublikos rinkimų kodekse, Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kontrolės įstatyme, Teisės gauti informaciją ir duomenų pakartotinio naudojimo įstatyme, Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme, Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatyme, Lietuvos Respublikos valstybės pareigūnų darbo užmokesčio įstatyme, Lietuvos Respublikos viešojo administravimo įstatyme, Lietuvos Respublikos viešųjų ir privačių interesų derinimo įstatyme, kituose įstatymuose ir Reglamente (ES) 2021/784.
+88. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos alkoholio kontrolės įstatyme, Lietuvos Respublikos azartinių lošimų įstatyme, Elektroninių ryšių įstatyme, Lietuvos Respublikos farmacijos įstatyme, Lietuvos Respublikos informacinės visuomenės paslaugų įstatyme, Lietuvos Respublikos kibernetinio saugumo įstatyme, Lietuvos Respublikos kino įstatyme, Lietuvos Respublikos konkurencijos įstatyme, Lietuvos Respublikos labdaros ir paramos įstatyme, Lietuvos Respublikos loterijų įstatyme, Lietuvos Respublikos mokesčių administravimo įstatyme, Lietuvos Respublikos nepilnamečių apsaugos nuo neigiamo viešosios informacijos poveikio įstatyme, Lietuvos Respublikos politinių organizacijų įstatyme, Lietuvos Respublikos reklamos įstatyme, Lietuvos Respublikos rinkimų kodekse, Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kontrolės įstatyme, Teisės gauti informaciją ir duomenų pakartotinio naudojimo įstatyme, Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme, Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatyme, Lietuvos Respublikos valstybės pareigūnų darbo užmokesčio įstatyme, Lietuvos Respublikos viešojo administravimo įstatyme, Lietuvos Respublikos viešųjų ir privačių interesų derinimo įstatyme, kituose įstatymuose ir Reglamente (ES) 2021/784.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-240](../../pakeitimai/2021/XIV-240.md), 2021-04-15, paskelbta TAR 2021-04-28, i. k. 2021-08842
 [Nr. XIV-1904](../../pakeitimai/2023/XIV-1904.md), 2023-04-25, paskelbta TAR 2023-04-27, i. k. 2023-08106
 [Nr. XIV-1989](../../pakeitimai/2022/XIV-1609.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11560
+[Nr. XV-893](../../pakeitimai/2026/XV-893.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08223
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-3029](../../pakeitimai/2024/XIV-3029.md), 2024-10-15, paskelbta TAR 2024-10-24, i. k. 2024-18428
 
@@ -659,9 +660,14 @@ Straipsnio dalies pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XI-1046](../../pakeitimai/2010/XI-1046.md), 2010-09-30, Žin., 2010, Nr. 123-6260 (2010-10-18)
 
-191 straipsnis. Ekonominės sankcijos
+191 straipsnis. Ekonominės piniginės sankcijos
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-893](../../pakeitimai/2026/XV-893.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08223
 
-1. Elektroninės informacijos prieglobos paslaugų teikėjams gali būti skiriamos ekonominės sankcijos už šiuos pažeidimus:
+1. Elektroninės informacijos prieglobos paslaugų teikėjams gali būti skiriamos ekonominės piniginės sankcijos už šiuos pažeidimus:
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-893](../../pakeitimai/2026/XV-893.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08223
 
 1) Reglamento (ES) 2021/784 3 straipsnio 3 dalyje nurodytų reikalavimų nevykdymą;
 
@@ -681,9 +687,12 @@ Straipsnio pakeitimai:
 
 1) iki 3 procentų elektroninės informacijos prieglobos paslaugų teikėjo praėjusių finansinių metų bendros apyvartos dydžio baudą;
 
-2) iki 4 procentų elektroninės informacijos prieglobos paslaugų teikėjo praėjusių finansinių metų bendros apyvartos dydžio baudą Reglamento (ES) 2021/784 18 straipsnio 3 dalyje nurodytais atvejais, kai šio straipsnio 1 dalies 1 punkte nurodytas pažeidimas yra padaromas du ir daugiau kartų per metus nuo ekonominės sankcijos už jį paskyrimo;
+2) iki 4 procentų elektroninės informacijos prieglobos paslaugų teikėjo praėjusių finansinių metų bendros apyvartos dydžio baudą Reglamento (ES) 2021/784 18 straipsnio 3 dalyje nurodytais atvejais, kai šio straipsnio 1 dalies 1 punkte nurodytas pažeidimas yra padaromas du ar daugiau kartų per metus nuo ekonominės piniginės sankcijos už jį paskyrimo;
 
-3) jeigu šios dalies 1 punkte nurodyta elektroninės informacijos prieglobos paslaugų teikėjo bendra apyvarta yra mažesnė negu 86 900 eurų, skiriama bauda iki 2 900 eurų, o Reglamento (ES) 2021/784 18 straipsnio 3 dalyje nurodytais atvejais, kai šio straipsnio 1 dalies 1 punkte nurodytas pažeidimas yra padaromas du ir daugiau kartų per metus nuo ekonominės sankcijos už jį paskyrimo, – iki 5 800 eurų.
+3) jeigu šios dalies 1 punkte nurodyta elektroninės informacijos prieglobos paslaugų teikėjo bendra apyvarta yra mažesnė negu 86 900 eurų, skiriama bauda iki 2 900 eurų, o Reglamento (ES) 2021/784 18 straipsnio 3 dalyje nurodytais atvejais, kai šio straipsnio 1 dalies 1 punkte nurodytas pažeidimas yra padaromas du ar daugiau kartų per metus nuo ekonominės piniginės sankcijos už jį paskyrimo, – iki 5 800 eurų.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-893](../../pakeitimai/2026/XV-893.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08223
 
 3. Ryšių reguliavimo tarnyba už šio straipsnio 1 dalies 6 ir 7 punktuose nurodytus pažeidimus gali skirti šias baudas:
 
@@ -698,32 +707,32 @@ Straipsnio pakeitimai:
 Papildyta straipsniu:
 [Nr. XIV-1904](../../pakeitimai/2023/XIV-1904.md), 2023-04-25, paskelbta TAR 2023-04-27, i. k. 2023-08106
 
-192 straipsnis. Ekonominių sankcijų skyrimas, nutarimo vykdymas ir apskundimas
+192 straipsnis. Ekonominių piniginių sankcijų skyrimas, nutarimo vykdymas ir apskundimas
 
 1. Policija arba Ryšių reguliavimo tarnyba, išnagrinėjusios šio įstatymo 191 straipsnio 1 dalyje nurodytus pažeidimus, turi teisę:
 
-1) skirti šio įstatymo 191 straipsnio 2, 3 ir 4 dalyse nurodytas ekonomines sankcijas;
+1) skirti šio įstatymo 191 straipsnio 2, 3 ir 4 dalyse nurodytas ekonomines pinigines sankcijas;
 
-2) nutraukti pažeidimo nagrinėjimą, kai nenustato šio įstatymo 191 straipsnio 1 dalyje numatytų pažeidimų požymių, taip pat kai paaiškėja, kad asmuo, dėl kurio pradėtas pažeidimo tyrimas, miręs (fizinio asmens atveju) arba išregistruotas iš Juridinių asmenų registro (juridinio asmens atveju), ar suėjus ekonominės sankcijos skyrimo terminui.
+2) nutraukti pažeidimo nagrinėjimą, kai nenustato šio įstatymo 191 straipsnio 1 dalyje numatytų pažeidimų požymių, taip pat kai paaiškėja, kad asmuo, dėl kurio pradėtas pažeidimo tyrimas, miręs (fizinio asmens atveju) arba išregistruotas iš Juridinių asmenų registro (juridinio asmens atveju), ar kai sueina ekonominės piniginės sankcijos skyrimo terminas.
 
-2. Išnagrinėjus pažeidimą, priimamas nutarimas dėl ekonominės sankcijos skyrimo (neskyrimo) (toliau – nutarimas), kuriame turi būti nurodytas nutarimą priėmusios institucijos pavadinimas, pažeidimo nagrinėjimo data ir vieta, duomenys apie pažeidėją, pažeidimo faktinės aplinkybės, pažeidėjo kaltės įrodymai, kuriais grindžiamas nutarimas, šio įstatymo straipsnis, nustatantis atsakomybę už pažeidimą, pažeidėjo paaiškinimai ir jų įvertinimas, priimtas sprendimas, jo apskundimo tvarka.
+2. Išnagrinėjus pažeidimą, priimamas nutarimas dėl ekonominės piniginės sankcijos skyrimo (neskyrimo) (toliau – nutarimas), kuriame turi būti nurodytas nutarimą priėmusios institucijos pavadinimas, pažeidimo nagrinėjimo data ir vieta, duomenys apie pažeidėją, pažeidimo faktinės aplinkybės, pažeidėjo kaltės įrodymai, kuriais grindžiamas nutarimas, šio įstatymo straipsnis, kuriame nustatoma atsakomybė už pažeidimą, pažeidėjo paaiškinimai ir jų įvertinimas, priimtas sprendimas, jo apskundimo tvarka.
 
-3. Pažeidimas turi būti išnagrinėtas ir ekonominė sankcija paskirta ne vėliau kaip per 3 mėnesius nuo pažeidimo nustatymo dienos.
+3. Pažeidimas turi būti išnagrinėtas ir ekonominė piniginė sankcija paskirta ne vėliau kaip per 3 mėnesius nuo pažeidimo nustatymo dienos.
 
 4. Policijos ar Ryšių reguliavimo tarnybos nutarimai, nurodyti šio straipsnio 1 dalyje, per 2 darbo dienas nuo jų priėmimo dienos elektroninių ryšių priemonėmis išsiunčiami elektroninės informacijos prieglobos paslaugų teikėjams, dėl kurių šie nutarimai priimti.
 
-5. Elektroninės informacijos prieglobos paslaugų teikėjas privalo įvykdyti policijos ar Ryšių reguliavimo tarnybos paskirtą ekonominę sankciją ir (ar) sumokėti paskirtą baudą į valstybės biudžetą ne vėliau kaip per 30 kalendorinių dienų nuo nutarimo išsiuntimo dienos.
+5. Elektroninės informacijos prieglobos paslaugų teikėjas privalo įvykdyti policijos ar Ryšių reguliavimo tarnybos paskirtą ekonominę piniginę sankciją ir (ar) sumokėti paskirtą baudą į valstybės biudžetą ne vėliau kaip per 30 kalendorinių dienų nuo nutarimo išsiuntimo dienos.
 
-6. Policijos ar Ryšių reguliavimo tarnybos nutarimas dėl ekonominės sankcijos skyrimo yra vykdomasis dokumentas. Jeigu jis neįvykdomas per nustatytą terminą, nutarimas pateikiamas vykdyti antstoliams Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka. Nutarimas antstoliams turi būti pateikiamas vykdyti ne vėliau kaip per 6 mėnesius nuo šio straipsnio 5 dalyje nurodyto termino įvykdyti paskirtą ekonominę sankciją suėjimo dienos, išskyrus šio straipsnio 7 dalyje nurodytą atvejį.
+6. Policijos ar Ryšių reguliavimo tarnybos nutarimas dėl ekonominės piniginės sankcijos skyrimo yra vykdomasis dokumentas, vykdomas Mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
 
 7. Elektroninės informacijos prieglobos paslaugų teikėjai turi teisę per vieną mėnesį nuo nutarimo gavimo dienos apskųsti nutarimą Administracinių bylų teisenos įstatymo nustatyta tvarka.
 
-8. Kreipimasis į teismą sustabdo šio įstatymo 191 straipsnyje nurodyto nutarimo dėl ekonominės sankcijos skyrimo vykdymą.
+8. Kreipimasis į teismą sustabdo šio įstatymo 191 straipsnyje nurodyto nutarimo dėl ekonominės piniginės sankcijos skyrimo vykdymą.
 
-9. Pažeidimų nagrinėjimo ir ekonominių sankcijų skyrimo tvarkos aprašą, pagal kurį pažeidimus nagrinėja ir ekonomines sankcijas skiria policija, tvirtina Lietuvos policijos generalinis komisaras. Pažeidimų nagrinėjimo ir ekonominių sankcijų skyrimo tvarkos aprašą, pagal kurį pažeidimus nagrinėja ir ekonomines sankcijas skiria Ryšių reguliavimo tarnyba, tvirtina Ryšių reguliavimo tarnybos taryba.
+9. Pažeidimų nagrinėjimo ir ekonominių piniginių sankcijų skyrimo tvarkos aprašą, pagal kurį pažeidimus nagrinėja ir ekonomines pinigines sankcijas skiria policija, tvirtina Lietuvos policijos generalinis komisaras. Pažeidimų nagrinėjimo ir ekonominių piniginių sankcijų skyrimo tvarkos aprašą, pagal kurį pažeidimus nagrinėja ir ekonomines pinigines sankcijas skiria Ryšių reguliavimo tarnyba, tvirtina Ryšių reguliavimo tarnybos taryba.
 
-Papildyta straipsniu:
-[Nr. XIV-1904](../../pakeitimai/2023/XIV-1904.md), 2023-04-25, paskelbta TAR 2023-04-27, i. k. 2023-08106
+Straipsnio pakeitimai:
+[Nr. XV-893](../../pakeitimai/2026/XV-893.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08223
 
 20 straipsnis. Pareiga skelbti perspėjimo pranešimus
 
@@ -2223,7 +2232,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1609](../../pakeitimai/2022/XIV-1609.md), 2022-11-24, paskelbta TAR 2022-12-09, i. k. 2022-25207
 
-19. Radijo ir (ar) televizijos programų transliuotojas, retransliuotojas, kitas asmuo, teikiantis Lietuvos Respublikos vartotojams televizijos programų ir (ar) atskirų programų platinimo internete paslaugas, užsakomųjų audiovizualinės žiniasklaidos paslaugų teikėjas Komisijos paskirtą baudą privalo sumokėti į valstybės biudžetą ne vėliau kaip per 3 mėnesius nuo baudos paskyrimo dienos. Jeigu radijo ir (ar) televizijos programų transliuotojas, retransliuotojas, kitas asmuo, teikiantis Lietuvos Respublikos vartotojams televizijos programų ir (ar) atskirų programų platinimo internete paslaugas, užsakomųjų audiovizualinės žiniasklaidos paslaugų teikėjas sumoka baudą, o įsiteisėjusiu teismo sprendimu paskirta bauda sumažinama arba panaikinama, permokėta piniginė suma įskaitoma arba grąžinama radijo ir (ar) televizijos programų transliuotojui, retransliuotojui, kitam asmeniui, teikiančiam Lietuvos Respublikos vartotojams televizijos programų ir (ar) atskirų programų platinimo internete paslaugas, užsakomųjų audiovizualinės žiniasklaidos paslaugų teikėjui mutatis mutandis vadovaujantis Mokesčių administravimo įstatymo nustatyta mokesčių permokų įskaitymo arba grąžinimo tvarka. Jeigu radijo ir (ar) televizijos programų transliuotojas, retransliuotojas, kitas asmuo, teikiantis Lietuvos Respublikos vartotojams televizijos programų ir (ar) atskirų programų platinimo internete paslaugas, užsakomųjų audiovizualinės žiniasklaidos paslaugų teikėjas nesumoka baudos per šioje dalyje nustatytą terminą, skaičiuojamos Civilinio kodekso 6.210 straipsnio 1 dalyje nustatyto dydžio palūkanos. Palūkanos pradedamos skaičiuoti nuo kitos dienos po to, kai sueina šioje dalyje nustatytas terminas. Palūkanos yra skaičiuojamos kiekvieną dieną ir baigiamos skaičiuoti tą dieną, kai bauda sumokama į valstybės biudžetą, bet ne ilgiau kaip 180 dienų.
+19. Radijo ir (ar) televizijos programų transliuotojas, retransliuotojas, kitas asmuo, teikiantis Lietuvos Respublikos vartotojams televizijos programų ir (ar) atskirų programų platinimo internete paslaugas, užsakomųjų audiovizualinės žiniasklaidos paslaugų teikėjas Komisijos paskirtą baudą privalo sumokėti į valstybės biudžetą ne vėliau kaip per 3 mėnesius nuo baudos paskyrimo dienos. Jeigu radijo ir (ar) televizijos programų transliuotojas, retransliuotojas, kitas asmuo, teikiantis Lietuvos Respublikos vartotojams televizijos programų ir (ar) atskirų programų platinimo internete paslaugas, užsakomųjų audiovizualinės žiniasklaidos paslaugų teikėjas sumoka baudą, o įsiteisėjusiu teismo sprendimu paskirta bauda sumažinama arba panaikinama, permokėta piniginė suma įskaitoma arba grąžinama radijo ir (ar) televizijos programų transliuotojui, retransliuotojui, kitam asmeniui, teikiančiam Lietuvos Respublikos vartotojams televizijos programų ir (ar) atskirų programų platinimo internete paslaugas, užsakomųjų audiovizualinės žiniasklaidos paslaugų teikėjui mutatis mutandis vadovaujantis Mokesčių administravimo įstatymo nustatyta mokesčių permokų įskaitymo arba grąžinimo tvarka. Jeigu radijo ir (ar) televizijos programų transliuotojas, retransliuotojas, kitas asmuo, teikiantis Lietuvos Respublikos vartotojams televizijos programų ir (ar) atskirų programų platinimo internete paslaugas, užsakomųjų audiovizualinės žiniasklaidos paslaugų teikėjas nesumoka baudos per šioje dalyje nustatytą terminą, skaičiuojamos Civilinio kodekso 6.210 straipsnio 1 dalyje nustatyto dydžio palūkanos. Palūkanos pradedamos skaičiuoti nuo kitos dienos po to, kai sueina šioje dalyje nustatytas terminas. Palūkanos yra skaičiuojamos kiekvieną dieną ir baigiamos skaičiuoti tą dieną, kai bauda sumokama į valstybės biudžetą, bet ne ilgiau kaip 180 dienų. Komisijos sprendimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Mokesčių administravimo įstatyme ir Civilinio proceso kodekse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-893](../../pakeitimai/2026/XV-893.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08223
 
 20. Šio straipsnio 4 ir 5 dalyse numatytais atvejais kreipdamasi į pirmosios instancijos administracinį teismą, Komisija pateikia teismui objektyviais duomenimis (faktais) ir teisės aktų normomis pagrįstą prašymą dėl nelicencijuojamos transliavimo, retransliavimo, televizijos programų ir (ar) atskirų programų platinimo internete, užsakomųjų audiovizualinės žiniasklaidos paslaugų, dalijimosi vaizdo medžiaga platformos paslaugų teikimo veiklos laikino sustabdymo ar neteisėtos transliavimo, retransliavimo, televizijos programų ar atskirų programų platinimo internete, užsakomųjų audiovizualinės žiniasklaidos paslaugų, dalijimosi vaizdo medžiaga platformos paslaugų teikimo veiklos nutraukimo ir pateikia prašymo laikinai sustabdyti nelicencijuojamą ar nutraukti neteisėtą transliavimo, retransliavimo, televizijos programų ar atskirų programų platinimo internete, užsakomųjų audiovizualinės žiniasklaidos paslaugų, dalijimosi vaizdo medžiaga platformos paslaugų teikimo veiklą faktinį ir juridinį pagrindą patvirtinančių dokumentų kopijas ir kitą būtiną medžiagą. Teismas turi priimti sprendimą laikinai sustabdyti nelicencijuojamą ar nutraukti neteisėtą transliavimo, retransliavimo, televizijos programų ir (ar) atskirų programų platinimo internete, užsakomųjų audiovizualinės žiniasklaidos paslaugų, dalijimosi vaizdo medžiaga platformos paslaugų teikimo veiklą arba atmesti prašymą ne vėliau kaip per 30 dienų nuo prašymo priėmimo dienos. Teismo sprendimas dėl Komisijos prašymo laikinai sustabdyti nelicencijuojamą ar nutraukti neteisėtą transliavimo, retransliavimo, televizijos programų ir (ar) atskirų programų platinimo internete, užsakomųjų audiovizualinės žiniasklaidos paslaugų, dalijimosi vaizdo medžiaga platformos paslaugų teikimo veiklą per 14 dienų nuo jo paskelbimo gali būti apeliacine tvarka skundžiamas Lietuvos vyriausiajam administraciniam teismui. Lietuvos vyriausiasis administracinis teismas apeliacinį skundą turi išnagrinėti ne vėliau kaip per 30 dienų nuo jo priėmimo dienos.
 Straipsnio dalies pakeitimai:
