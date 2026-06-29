@@ -671,7 +671,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1183](../../pakeitimai/2022/XIV-1183.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15165
 
-14. Agentūros sprendimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka.
+14. Agentūros sprendimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-889](../../pakeitimai/2026/XV-889.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08218
 
 ŠEŠTASIS SKYRIUS
 BENDRADARBIAVIMAS SU KONKURENCIJOS TARYBA, KITOMIS LIETUVOS RESPUBLIKOS VALSTYBĖS INSTITUCIJOMIS IR ĮSTAIGOMIS, EUROPOS KOMISIJA BEI KITŲ EUROPOS SĄJUNGOS VALSTYBIŲ NARIŲ PRIEŽIŪROS INSTITUCIJOMIS, ATASKAITŲ PASKELBIMAS IR TEIKIMAS
@@ -744,3 +746,8 @@ Lietuvos Respublikos nesąžiningos prekybos praktikos žemės ūkio ir maisto p
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2919](../../pakeitimai/2024/XIV-2919.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13513
 Lietuvos Respublikos nesąžiningos prekybos praktikos žemės ūkio ir maisto produktų tiekimo grandinėje draudimo įstatymo Nr. XIV-409 1, 2, 4, 5, 12, 13, 14, 16, 18, 20, 21 ir 23 straipsnių pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-889](../../pakeitimai/2026/XV-889.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08218
+Lietuvos Respublikos nesąžiningos prekybos praktikos žemės ūkio ir maisto produktų tiekimo grandinėje draudimo įstatymo Nr. XIV-409 21 straipsnio pakeitimo įstatymas
