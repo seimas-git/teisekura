@@ -1044,7 +1044,9 @@ Straipsnio dalies pakeitimai:
 
 10. Tarybos ar Tarnybos sprendimas dėl baudos skyrimo per 30 kalendorinių dienų nuo sprendimo priėmimo dienos gali būti skundžiamas teismui Administracinių bylų teisenos įstatymo nustatyta tvarka. Jeigu Tarybos ar Tarnybos sprendimas įstatymų nustatyta tvarka nebuvo apskųstas teismui, jis įsigalioja po 30 kalendorinių dienų nuo jo priėmimo dienos.
 
-11. Tarybos ar Tarnybos sprendimas, kuriuo skiriama bauda, yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka. Tarybos ar Tarnybos sprendimo dėl baudos skyrimo apskundimas nesustabdo šio sprendimo vykdymo, jeigu teismas nenusprendžia kitaip.
+11. Tarybos ar Tarnybos sprendimas, kuriuo skiriama bauda, yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatymo ir Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka. Tarybos ar Tarnybos sprendimo dėl baudos skyrimo apskundimas nesustabdo šio sprendimo vykdymo, jeigu teismas nenusprendžia kitaip.
+Straipsnio dalies pakeitimai:
+[Nr. XV-906](../../pakeitimai/2026/XV-906.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08238
 
 12. Tarybos ar Tarnybos sprendimo, kuriuo skiriama bauda, nuorašas asmeniui išsiunčiamas ne vėliau kaip per 3 darbo dienas nuo šio sprendimo priėmimo dienos. Tarybos ar Tarnybos sprendimai, kuriais skiriama bauda, skelbiami viešai, interneto svetainėje, Tarybos ir Tarnybos nustatyta tvarka, nepažeidžiant asmens duomenų apsaugos, valstybės, tarnybos, komercinės, banko, profesinės ir kitų įstatymų saugomų paslapčių apsaugos reikalavimų, taip pat fizinio asmens teisės į privataus gyvenimo neliečiamumą. Sprendimai skelbiami 5 metus nuo jų paskelbimo dienos.
 Straipsnio dalies pakeitimai:
@@ -1153,7 +1155,9 @@ Papildyta straipsniu:
 
 1. LTSA sprendimu paskirtos baudos į valstybės biudžetą sumokamos ne vėliau kaip per 30 kalendorinių dienų nuo sprendimo įsigaliojimo dienos, o apskundus sprendimą – ne vėliau kaip per 30 kalendorinių dienų nuo teismo sprendimo, kuriuo skundas atmestas, įsiteisėjimo dienos.
 
-2. LTSA sprendimas, kuriuo skiriama bauda, yra vykdomasis dokumentas, vykdomas Civilinio proceso kodekso nustatyta tvarka. LTSA sprendimas pateikiamas vykdyti ne vėliau kaip per 3 metus nuo jo priėmimo dienos. Šis terminas pratęsiamas tokiam laikui, kokiam teismo sprendimu buvo sustabdytas LTSA sprendimo skirti baudą vykdymas.
+2. LTSA sprendimas, kuriuo skiriama bauda, yra vykdomasis dokumentas, vykdomas Mokesčių administravimo įstatymo ir Civilinio proceso kodekso nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-906](../../pakeitimai/2026/XV-906.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08238
 
 3. Lėšos, gaunamos už Reglamento (ES) 2023/2405 pažeidimus, skiriamos moksliniams tyrimams ir tvarių aviacinių degalų gamybos ir panaudojimo arba mechanizmų, leidžiančių sumažinti tvarių aviacinių degalų ir tradicinių aviacinių degalų kainų skirtumus, kūrimo ir kompetencijų ugdymo inovacijų projektams remti.
 
@@ -1310,3 +1314,8 @@ Lietuvos Respublikos alternatyviųjų degalų įstatymo Nr. XIV-196 2, 3, 9, 12,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-935](../../pakeitimai/2026/XV-935.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08545
 Lietuvos Respublikos alternatyviųjų degalų įstatymo Nr. XIV-196 16 ir 20 straipsnių pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-906](../../pakeitimai/2026/XV-906.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08238
+Lietuvos Respublikos alternatyviųjų degalų įstatymo Nr. XIV-196 33 ir 33-6 straipsnių pakeitimo įstatymas
