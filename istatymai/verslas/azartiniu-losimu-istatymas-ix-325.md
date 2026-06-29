@@ -1786,7 +1786,9 @@ Straipsnio pakeitimai:
 
 2. Kai yra motyvuotas bendrovės prašymas, Priežiūros tarnybos sprendimu baudos ar jos dalies mokėjimas gali būti atidedamas iki 6 mėnesių.
 
-3. Priežiūros tarnybos direktoriaus sprendimas skirti baudą yra vykdomasis dokumentas. Jeigu sprendimas neįvykdomas, jis pateikiamas Valstybinei mokesčių inspekcijai įvykdyti Civilinio proceso kodekso nustatyta tvarka. Sprendimas gali būti pateikiamas vykdyti ne vėliau kaip per 3 metus nuo jo priėmimo dienos arba, jeigu Priežiūros tarnybos direktoriaus sprendimas buvo apskųstas, teismo sprendimo, kuriuo skundas nebuvo patenkintas, įsiteisėjimo dienos. Tuo atveju, kai baudos ar jos dalies sumokėjimas buvo atidėtas šio straipsnio 2 dalyje nustatyta tvarka, Priežiūros tarnybos direktoriaus sprendimas pateikiamas vykdyti per 3 metus nuo baudos ar jos dalies sumokėjimo atidėjimo termino pabaigos.
+3. Priežiūros tarnybos direktoriaus sprendimas skirti baudą yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-908](../../pakeitimai/2026/XV-908.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08241
 
 4. Kreipimasis į teismą nesustabdo sprendimo vykdymo, išskyrus šio straipsnio 1 dalyje nustatytus atvejus.
 
@@ -2019,3 +2021,8 @@ Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 2, 20-7 ir 29 stra
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3132](../../pakeitimai/2024/XIV-3132.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20371
 Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 2, 10, 10-3, 21 ir 29-2 straipsnių pakeitimo įstatymas
+
+23.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-908](../../pakeitimai/2026/XV-908.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08241
+Lietuvos Respublikos azartinių lošimų įstatymo Nr. IX-325 29-3 straipsnio pakeitimo įstatymas
