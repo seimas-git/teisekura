@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2019-01-21, i. k. 2019-00857
+
 LIETUVOS RESPUBLIKOS
 TRĘŠIAMŲJŲ PRODUKTŲ
 ĮSTATYMAS
@@ -257,7 +259,9 @@ ATSAKOMYBĖ UŽ ŠIO ĮSTATYMO IR (ARBA) REGLAMENTO (EB) NR. 2003/2003 PAŽEIDIM
 
 1. Įgaliotosios institucijos nutarimu paskirtos baudos į valstybės biudžetą sumokamos ne vėliau kaip per vieną mėnesį nuo tos dienos, kurią šio įstatymo pažeidėjas gavo įgaliotosios institucijos nutarimą dėl baudos paskyrimo.
 
-2. Įgaliotosios institucijos nutarimas yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka. Įgaliotosios institucijos nutarimas gali būti pateikiamas vykdyti ne vėliau kaip per trejus metus nuo jo priėmimo dienos. Šis terminas pratęsiamas tokiam laikui, kokiam teismo sprendimu buvo sustabdytas įgaliotosios institucijos nutarimo skirti baudą vykdymas.
+2. Įgaliotosios institucijos nutarimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka. Įgaliotosios institucijos nutarimas iš ekonominės veiklos vykdytojo išieškoti savo patirtas išlaidas vykdomas Civilinio proceso kodekse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-886](../../pakeitimai/2026/XV-886.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08213
 
 17 straipsnis. Baudos už šio įstatymo ir (arba) Reglamento (EB) Nr. 2003/2003 pažeidimus
 
@@ -308,3 +312,10 @@ BAIGIAMOSIOS NUOSTATOS
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 Respublikos Prezidentė                                                                                       Dalia Grybauskaitė
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-886](../../pakeitimai/2026/XV-886.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08213
+Lietuvos Respublikos tręšiamųjų produktų įstatymo Nr. XIII-1927 16 straipsnio pakeitimo įstatymas
