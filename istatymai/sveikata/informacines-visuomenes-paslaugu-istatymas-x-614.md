@@ -720,7 +720,9 @@ BAUDŲ SKYRIMAS IR SPRENDIMŲ DĖL JŲ SKYRIMO VYKDYMAS
 
 1. Kompetentingos institucijos sprendimas dėl baudos skyrimo turi būti įvykdytas ne vėliau kaip per 3 mėnesius nuo dienos, kurią pažeidimą įvykdęs tarpininkavimo paslaugų teikėjas gavo sprendimą dėl baudos paskyrimo.
 
-2. Kompetentingos institucijos sprendimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka. Jis gali būti pateiktas vykdyti ne vėliau kaip per 5 metus nuo jo priėmimo dienos.
+2. Kompetentingos institucijos sprendimas dėl baudos skyrimo yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-897](../../pakeitimai/2026/XV-897.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08227
 
 XII SKYRIUS
 BAIGIAMOSIOS NUOSTATOS
@@ -796,3 +798,8 @@ Lietuvos Respublikos informacinės visuomenės paslaugų įstatymo Nr. X-614 pak
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-106](../../pakeitimai/2025/XV-106.md), 2025-01-14, paskelbta TAR 2025-01-22, i. k. 2025-00716
 Lietuvos Respublikos informacinės visuomenės paslaugų įstatymo Nr. X-614 1, 2, 23 straipsnių ir priedo pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-897](../../pakeitimai/2026/XV-897.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08227
+Lietuvos Respublikos informacinės visuomenės paslaugų įstatymo Nr. X-614 44 straipsnio pakeitimo įstatymas
