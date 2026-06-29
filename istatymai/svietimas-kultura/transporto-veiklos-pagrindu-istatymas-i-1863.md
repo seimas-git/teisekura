@@ -567,9 +567,10 @@ Straipsnio pakeitimai:
 
 1. Bauda turi būti sumokėta į valstybės biudžetą ne vėliau kaip per 1 mėnesį nuo nutarimo išsiuntimo dienos.
 
-2. Šio Įstatymo reikalavimus pažeidusio vežėjo nesumokėtas baudas išieško antstoliai, vykdydami jiems pateiktus Valstybės sienos apsaugos tarnybos ar policijos įstaigos nutarimus Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka. Nutarimai antstoliams pateikiami vykdyti ne vėliau kaip per 20 darbo dienų nuo baudos sumokėjimo termino pabaigos.
+2. Nutarimas dėl baudos skyrimo šio Įstatymo reikalavimus pažeidusiems vežėjams yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2483](../../pakeitimai/2016/XII-2483.md), 2016-06-23, paskelbta TAR 2016-07-04, i. k. 2016-18452
+[Nr. XV-892](../../pakeitimai/2026/XV-892.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08222
 
 28 straipsnis. Nutarimų dėl baudų skyrimo apskundimas
 
@@ -815,3 +816,8 @@ Lietuvos Respublikos transporto veiklos pagrindų įstatymo Nr. I-1863 12 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-518](../../pakeitimai/2025/XV-518.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20136
 Lietuvos Respublikos transporto veiklos pagrindų įstatymo Nr. I-1863 2, 11, 13-1, 23 straipsnių ir 3 priedo pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-892](../../pakeitimai/2026/XV-892.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08222
+Lietuvos Respublikos transporto veiklos pagrindų įstatymo Nr. I-1863 27 straipsnio pakeitimo įstatymas
