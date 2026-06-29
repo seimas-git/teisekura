@@ -1787,7 +1787,9 @@ NURODYMAI IR POVEIKIO PRIEMONĖS
 
 2. Apskundus sprendimą dėl piniginės baudos, bauda sumokama ne vėliau kaip per 90 dienų nuo teismo sprendimo, kuriuo atmestas skundas, įsiteisėjimo dienos.
 
-3. Savanoriškai neįvykdytas Įstaigos sprendimas dėl piniginės baudos vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka.
+3. Įstaigos sprendimas dėl piniginės baudos yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos mokesčių administravimo įstatyme ir Lietuvos Respublikos civilinio proceso kodekse nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-910](../../pakeitimai/2026/XV-910.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08242
 
 4. Kai Įstaiga priima sprendimą skirti poveikio priemonę – draudimą eiti audito įmonių arba viešojo intereso įmonių vadovaujamas pareigas, Įstaigos įgaliotas asmuo pateikia Regionų administraciniam teismui prašymą dėl šio sprendimo sankcionavimo. Prašyme nurodomi asmenų, kuriems skirta poveikio priemonė, duomenys ir įtariamų pažeidimų pobūdis. Prie prašymo pridedami įrodymai, patvirtinantys įtariamus pažeidimus. Prašymas turi būti išnagrinėtas ir nutartis priimta ne vėliau kaip per 30 dienų nuo prašymo pateikimo momento. Jeigu Įstaiga nesutinka su Regionų administracinio teismo nutartimi atmesti prašymą, ji turi teisę per 7 dienas apskųsti nutartį Lietuvos vyriausiajam administraciniam teismui.
 
@@ -2244,3 +2246,8 @@ Lietuvos Respublikos finansinių ataskaitų audito įstatymo Nr. VIII-1227 pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-857](../../pakeitimai/2026/XV-857.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06966
 Lietuvos Respublikos finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatymo Nr. VIII-1227 29 straipsnio ir priedo pakeitimo ir Įstatymo papildymo 82-1 straipsniu įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-910](../../pakeitimai/2026/XV-910.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08242
+Lietuvos Respublikos finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatymo Nr. VIII-1227 79 straipsnio pakeitimo įstatymas
