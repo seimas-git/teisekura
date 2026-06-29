@@ -57,11 +57,12 @@ Straipsnio dalies pakeitimai:
 
 12. Papildomas pajus – centrinės kredito unijos nario įsigytas pajus, nesuteikiantis balso teisės centrinės kredito unijos visuotiniame narių susirinkime, tačiau suteikiantis teisę gauti dividendus.
 
-13. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos finansų įstaigų įstatyme, Lietuvos Respublikos finansinio tvarumo įstatyme, Lietuvos Respublikos finansinės apskaitos įstatyme, Lietuvos Respublikos kredito unijų įstatyme, Lietuvos Respublikos vertybinių popierių įstatyme, 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 575/2013 dėl prudencinių reikalavimų kredito įstaigoms ir investicinėms įmonėms ir kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012 (su visais pakeitimais), 2012 m. liepos 4 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 648/2012 dėl ne biržos išvestinių finansinių priemonių, pagrindinių sandorio šalių ir sandorių duomenų saugyklų (su visais pakeitimais) ir Reglamente (ES) 2022/2554.
+13. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos arba vartojamos 2012 m. liepos 4 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 648/2012 dėl ne biržos išvestinių finansinių priemonių, pagrindinių sandorio šalių ir sandorių duomenų saugyklų su visais pakeitimais, 2013 m. birželio 26 d. Europos Parlamento ir Tarybos reglamente (ES) Nr. 575/2013 dėl riziką ribojančių reikalavimų kredito įstaigoms, kuriuo iš dalies keičiamas Reglamentas (ES) Nr. 648/2012, su visais pakeitimais, Reglamente (ES) Nr. 2022/2554, Lietuvos Respublikos bankų įstatyme, Lietuvos Respublikos finansinės apskaitos įstatyme, Lietuvos Respublikos finansinio tvarumo įstatyme, Lietuvos Respublikos finansų įstaigų įstatyme, Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatyme, Lietuvos Respublikos kredito unijų įstatyme, Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatyme, Lietuvos Respublikos vertybinių popierių įstatyme.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2023](../../pakeitimai/2019/XIII-2023.md), 2019-03-26, paskelbta TAR 2019-04-03, i. k. 2019-05394
 [Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
 [Nr. XV-296](../../pakeitimai/2025/XV-296.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11965
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 3 straipsnis. Centrinės kredito unijos pavadinimas, teisinė forma, jos veiklą reglamentuojantys teisės aktai
 
@@ -140,7 +141,9 @@ Papildyta straipsnio punktu:
 
 3. Centrinė kredito unija ne vėliau kaip per 5 darbo dienas nuo savo narės kredito unijos patikrinimo ataskaitos sudarymo privalo šią ataskaitą pateikti priežiūros institucijai, taip pat nedelsdama raštu pranešti priežiūros institucijai apie nustatytą reikšmingą kredito unijos padarytą pažeidimą arba veiklos trūkumą, pagal šio straipsnio 2 dalies 5 punkto nuostatas duotą nurodymą ir jo įvykdymą, kitus veiksmus, kurių imtasi vadovaujantis šio straipsnio 2 dalies 5 punkto nuostatomis, ir bet kokią kitą informaciją, kuri galėtų būti reikšminga priežiūros institucijai atliekant savo funkcijas.
 
-4. Centrinė kredito unija privalo saugoti šio straipsnio 1 dalies 1–3 punktuose nustatytoms funkcijoms atlikti gautą informaciją. Tokios informacijos apsaugai mutatis mutandis taikomos Lietuvos Respublikos bankų įstatymo (toliau – Bankų įstatymas) 65 straipsnio nuostatos.
+4. Centrinė kredito unija privalo saugoti šio straipsnio 1 dalies 1–3 punktuose nustatytoms funkcijoms atlikti gautą informaciją. Tokios informacijos apsaugai mutatis mutandis taikomos Lietuvos Respublikos Lietuvos banko įstatymo 43 straipsnio nuostatos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 ANTRASIS SKIRSNIS
 CENTRINĖS KREDITO UNIJOS STEIGIMAS IR LICENCIJAVIMAS
@@ -240,6 +243,17 @@ Straipsnio dalies pakeitimai:
 2) centrinė kredito unija pasibaigia dėl reorganizavimo ar priimamas sprendimas ją likviduoti;
 
 3) centrinė kredito unija neįmoka pirmosios (avansinės) draudimo įmokos pagal Lietuvos Respublikos indėlių ir įsipareigojimų investuotojams draudimo įstatymą (toliau – Indėlių ir įsipareigojimų investuotojams draudimo įstatymas), jeigu ji privalo ją mokėti ar jeigu draudimas nutraukiamas visam laikui.
+
+4) centrinė kredito unija atitinka visas šias sąlygas:
+
+a) nustatyta, kad ji žlunga arba galėtų žlugti pagal Finansinio tvarumo įstatymo 42 straipsnio 2 dalies 1 punkte arba 2014 m. liepos 15 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 806/2014, kuriuo nustatomos kredito įstaigų ir tam tikrų investicinių įmonių pertvarkymo vienodos taisyklės ir vienoda procedūra, kiek tai susiję su bendru pertvarkymo mechanizmu ir Bendru pertvarkymo fondu, ir iš dalies keičiamas Reglamentas (ES) Nr. 1093/2010, su visais pakeitimais 18 straipsnio 1 dalies a punkte išdėstytas sąlygas;
+
+b) pertvarkymo institucijos argumentuota nuomone, centrinė kredito unija atitinka Finansinio tvarumo įstatymo 42 straipsnio 2 dalies 2 punkte arba Reglamento (ES) Nr. 806/2014 18 straipsnio 1 dalies b punkte išdėstytas sąlygas;
+
+c) pertvarkymo institucijos argumentuota nuomone, centrinė kredito unija neatitinka Finansinio tvarumo įstatymo 42 straipsnio 2 dalies 3 punkte arba Reglamento (ES) Nr. 806/2014 18 straipsnio 1 dalies c punkte išdėstytų sąlygų.
+
+Papildyta straipsnio punktu:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 2. Apie licencijos atšaukimą ar jos galiojimo sustabdymą pranešama centrinei kredito unijai ir paskelbiama priežiūros institucijos interneto svetainėje.
 Straipsnio dalies pakeitimai:
@@ -396,7 +410,9 @@ Straipsnio dalies pakeitimai:
 
 4) vertina stebėtojų tarybos, centrinės kredito unijos valdymo organų darbą, svarsto ir tvirtina valdybos pateiktas ataskaitas;
 
-5) renka ir atšaukia audito įmonę;
+5) renka ir atšaukia audito įmonę arba auditorių;
+Straipsnio punkto pakeitimai:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 6) nustato kredito unijų centrinės kredito unijos narių likvidumo palaikymo principus, stabilizacijos fondo valdymo ir mokumo užtikrinimo sistemos veikimo principus, papildomų reikalavimų kredito unijoms centrinės kredito unijos narėms nustatymo principus, centrinės kredito unijos vykdomo kredito unijų centrinės kredito unijos narių nuolatinio stebėjimo ir tikrinimo principus, centrinės kredito unijos finansinių paslaugų teikimo kredito unijų, kurios yra centrinės kredito unijos narės, nariams principus, kurių pagrindu centrinės kredito unijos valdyba nustato šio įstatymo 20 straipsnio 1 dalies 4–8 punktuose nurodytas taisykles ir reikalavimus;
 
@@ -462,9 +478,10 @@ Straipsnio dalies pakeitimai:
 
 7. Stebėtojų tarybos posėdis yra teisėtas, kai jame dalyvauja daugiau kaip pusė jos narių. Nutarimas laikomas priimtu, jeigu už jį balsavo daugiau dalyvaujančių posėdyje stebėtojų tarybos narių negu prieš. Stebėtojų tarybos nariai turi lygias teises. Balsavimo metu kiekvienas narys turi vieną balsą. Balsams pasiskirsčius po lygiai, lemia stebėtojų tarybos pirmininko balsas. Jeigu stebėtojų tarybos narys negali atvykti į posėdį, jis savo valią – už ar prieš balsuojamą nutarimą, su kurio projektu jis susipažinęs, gali pranešti raštu.
 
-8. Stebėtojų taryba turi teisę pasikviesti nepriklausomą auditorių patikrinti ir įvertinti centrinės kredito unijos finansinių ataskaitų ir finansinės apskaitos. Centrinės kredito unijos visuotinis narių susirinkimas gali nustatyti limitą lėšų, kurias galima skirti auditoriaus paslaugoms apmokėti.
+8. Stebėtojų taryba turi teisę pasikviesti nepriklausomą audito įmonę arba auditorių patikrinti ir įvertinti centrinės kredito unijos finansinių ataskaitų ir finansinės apskaitos. Centrinės kredito unijos visuotinis narių susirinkimas gali nustatyti lėšų, kurias galima skirti auditoriaus paslaugoms apmokėti, limitą.
 Straipsnio dalies pakeitimai:
 [Nr. XV-296](../../pakeitimai/2025/XV-296.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11965
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 9. Stebėtojų tarybos reikalavimu centrinės kredito unijos valdyba ir administracijos vadovai privalo pateikti tarybai dokumentus, susijusius su centrinės kredito unijos veikla, taip pat sudaryti sąlygas patikrinti centrinės kredito unijos veiklą.
 
@@ -552,10 +569,11 @@ Straipsnio dalies pakeitimai:
 Straipsnio punkto naikinimas:
 [Nr. XIII-1233](../../pakeitimai/2018/XIII-1233.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09841
 
-2. Centrinės kredito unijos vadovai turi būti nepriekaištingos reputacijos ir turėti kvalifikaciją ir patirties, leidžiančios tinkamai eiti pareigas. Centrinės kredito unijos vadovų kvalifikacija ir patirtis vertinamos atsižvelgiant į asmens išsilavinimo lygį ir pobūdį, kvalifikacijos tobulinimą, profesinės veiklos ar darbo patirties pobūdį ir trukmę bei į kitus veiksnius, kurie gali turėti įtakos asmens kvalifikacijai ir patirčiai. Centrinės kredito unijos vadovų reputacijos, kvalifikacijos ir patirties reikalavimai vertinami priežiūros institucijos priimtų teisės aktų nustatyta tvarka. Centrinės kredito unijos vadovais negali būti asmenys, nesutinkantys, kad priežiūros institucija įstatymų ir kitų teisės aktų nustatytais atvejais ir tvarka tvarkytų šiame įstatyme numatytiems leidimams, licencijoms ir sutikimams išduoti reikalingus duomenis apie juos, tarp jų asmens duomenis ir informaciją apie asmens teistumą, sveikatą. Centrinė kredito unija, siekdama patikrinti, ar centrinės kredito unijos vadovai yra nepriekaištingos reputacijos, turi teisę kreiptis į Įtariamųjų, kaltinamųjų ir nuteistųjų registrą ir asmens duomenų teisinę apsaugą reglamentuojančių teisės aktų nustatyta tvarka tvarkyti šių asmenų asmens duomenis, įskaitant duomenis apie asmens teistumą.
+2. Centrinės kredito unijos vadovai turi būti nepriekaištingos reputacijos, veikti sąžiningai, dorai, savarankiškai ir turėti kvalifikaciją ir patirtį, leidžiančią tinkamai eiti pareigas. Centrinės kredito unijos vadovų kvalifikacija ir patirtis vertinamos atsižvelgiant į asmens išsilavinimo lygį ir pobūdį, kvalifikacijos tobulinimą, profesinės veiklos ar darbo patirties pobūdį ir trukmę bei į kitus veiksnius, kurie gali turėti įtakos asmens kvalifikacijai ir patirčiai. Centrinės kredito unijos vadovų reputacija, kvalifikacija ir patirtis vertinami priežiūros institucijos teisės aktų nustatyta tvarka ir mutatis mutandis turi atitikti Bankų įstatymo 34 straipsnio 12 ir 13 dalyse, taip pat Europos bankininkystės institucijos gairėse, priimamose pagal Direktyvos 2013/36/ES 91 straipsnio 11 dalį, nustatytus kriterijus ir reikalavimus. Centrinės kredito unijos vadovais negali būti asmenys, nesutinkantys, kad priežiūros institucija įstatymų ir kitų teisės aktų nustatytais atvejais ir tvarka tvarkytų šiame įstatyme numatytiems leidimams, licencijoms ir sutikimams išduoti reikalingus duomenis apie juos, tarp jų asmens duomenis ir informaciją apie asmens teistumą, sveikatą. Centrinė kredito unija, siekdama patikrinti, ar centrinės kredito unijos vadovai yra nepriekaištingos reputacijos, turi teisę kreiptis į Įtariamųjų, kaltinamųjų ir nuteistųjų registro informacinės sistemos duomenų tvarkytoją ir asmens duomenų teisinę apsaugą reglamentuojančių teisės aktų nustatyta tvarka tvarkyti šių asmenų asmens duomenis, įskaitant duomenis apie asmens teistumą.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1233](../../pakeitimai/2018/XIII-1233.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09841
 [Nr. XIV-1694](../../pakeitimai/2022/XIV-1694.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27551
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 3. Vertinant centrinės kredito unijos vadovų reputaciją mutatis mutandis taikomos Bankų įstatymo 34 straipsnio 12 ir 13 dalių nuostatos.
 Straipsnio dalies pakeitimai:
@@ -585,21 +603,28 @@ Straipsnio punkto pakeitimai:
 
 9. Apie priimtą sprendimą panaikinti leidimą pranešama centrinei kredito unijai. Priežiūros institucijai priėmus sprendimą leidimą panaikinti, centrinė kredito unija priežiūros institucijos reikalavimu privalo įstatymų nustatyta tvarka nedelsdama atšaukti vadovą iš pareigų ir (ar) nutraukti su juo sudarytą sutartį.
 
-10. Centrinės kredito unijos užtikrina, kad jų darbuotojai, kurių funkcijos centrinėje kredito unijoje susijusios su finansinių paslaugų teikimu, iš sandorių kylančios rizikos vertinimu ir (ar) valdymu, centrinės kredito unijos prievolių pinigų plovimo ir teroristų finansavimo prevencijos srityje vykdymu ir (ar) kuriems jas atliekant būtina prieiga prie centrinės kredito unijos paslaptį sudarančios informacijos, yra nepriekaištingos reputacijos. Centrinės kredito unijos darbuotojas nėra nepriekaištingos reputacijos, jeigu atitinka šio straipsnio 11 dalyje nustatytas sąlygas. Centrinė kredito unija, siekdama patikrinti, ar jos darbuotojai yra nepriekaištingos reputacijos, turi teisę kreiptis į Įtariamųjų, kaltinamųjų ir nuteistųjų registrą ir asmens duomenų teisinę apsaugą reglamentuojančių teisės aktų nustatyta tvarka tvarkyti šių asmenų asmens duomenis, įskaitant duomenis apie asmens teistumą. Kiti centrinės kredito unijos darbuotojams keliami reikalavimai gali būti nustatyti priežiūros institucijos teisės aktuose.
+10. Centrinės kredito unijos užtikrina, kad jų darbuotojai, kurių funkcijos centrinėje kredito unijoje susijusios su finansinių paslaugų teikimu, iš sandorių kylančios rizikos vertinimu ir (ar) valdymu, centrinės kredito unijos prievolių pinigų plovimo ir teroristų finansavimo prevencijos srityje vykdymu ir (ar) kuriems jas atliekant būtina prieiga prie centrinės kredito unijos paslaptį sudarančios informacijos, yra nepriekaištingos reputacijos. Centrinės kredito unijos darbuotojas nėra nepriekaištingos reputacijos, jeigu atitinka šio straipsnio 11 dalyje nustatytas sąlygas. Centrinė kredito unija, siekdama patikrinti, ar jos darbuotojai yra nepriekaištingos reputacijos, turi teisę kreiptis į Įtariamųjų, kaltinamųjų ir nuteistųjų registro informacinės sistemos duomenų tvarkytoją ir asmens duomenų teisinę apsaugą reglamentuojančių teisės aktų nustatyta tvarka tvarkyti šių asmenų asmens duomenis, įskaitant duomenis apie asmens teistumą. Kiti centrinės kredito unijos darbuotojams keliami reikalavimai gali būti nustatyti priežiūros institucijos teisės aktuose.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1694](../../pakeitimai/2022/XIV-1694.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27551
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 11. Centrinės kredito unijos darbuotojas negali būti laikomas nepriekaištingos reputacijos, jeigu jis yra pripažintas kaltu dėl Lietuvos Respublikos baudžiamajame kodekse numatyto sunkaus, labai sunkaus nusikaltimo arba tyčinio nusikaltimo nuosavybei, turtinėms teisėms ir turtiniams interesams, ekonomikai ir verslo tvarkai, finansų sistemai, visuomenės saugumui, valstybės tarnybai ir viešiesiems interesams ar juos atitinkančių nusikalstamų veikų pagal kitų valstybių baudžiamuosius įstatymus padarymo ir nuo bausmės atlikimo, bausmės vykdymo atidėjimo ar atleidimo nuo bausmės atlikimo dienos nepraėjo 5 metai.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1694](../../pakeitimai/2022/XIV-1694.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27551
 
-12. Įtariamųjų, kaltinamųjų ir nuteistųjų registro valdytojas centrinei kredito unijai pateikia pažymą dėl Įtariamųjų, kaltinamųjų ir nuteistųjų registro duomenų apie šio straipsnio 1 ir 10 dalyse nurodytus asmenis.
+12. Įtariamųjų, kaltinamųjų ir nuteistųjų registro informacinės sistemos duomenų tvarkytojas centrinei kredito unijai pateikia pažymą dėl Įtariamųjų, kaltinamųjų ir nuteistųjų registro informacinės sistemos duomenų apie šio straipsnio 1 ir 10 dalyse nurodytus asmenis.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1694](../../pakeitimai/2022/XIV-1694.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27551
+Straipsnio dalies pakeitimai:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 13. Į šio straipsnio 2 ir 10 dalyse nurodytų centrinės kredito unijos vadovų ir darbuotojų pareigas asmenį skirianti ar paskyrusi centrinė kredito unija šio straipsnio 2 ar 10 dalyje nustatyta tvarka gautos informacijos apie asmenį negali perduoti tretiesiems asmenims, išskyrus Lietuvos Respublikos įstatymų nustatytus atvejus.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1694](../../pakeitimai/2022/XIV-1694.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27551
+
+14. Centrinės kredito unijos darbuotojams, atsakingiems už veiksmingą centrinės kredito unijos vidaus kontrolės funkcijų – rizikos valdymo, atitikties užtikrinimo ir vidaus audito – kasdienio vykdymo valdymą ir centrinės kredito unijos finansinių išteklių valdymą, finansų planavimą ir finansinę atskaitomybę (angl. key function holders), jeigu jie nėra valdymo organo nariai, mutatis mutandis taikomi šio straipsnio 2–9, 12 ir 13 dalyse nustatyti reikalavimai ir Europos bankininkystės institucijos gairių, priimamų pagal Direktyvos 2013/36/ES 91a straipsnio 8 dalį, nuostatos.
+Papildyta straipsnio dalimi:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 23 straipsnis. Centrinės kredito unijos veiklos vidaus kontrolė ir pranešimas apie pažeidimus
 
@@ -816,7 +841,9 @@ CENTRINĖS KREDITO UNIJOS VEIKLOS RIZIKA IR JOS APRIBOJIMAS, CENTRINĖS KREDITO 
 
 34 straipsnis. Centrinės kredito unijos veiklos riziką ribojantys reikalavimai ir kapitalo rezervai
 
-1. Centrinės kredito unijos veiklos riziką ribojantys reikalavimai nustatomi Reglamente (ES) Nr. 575/2013.
+1. Centrinės kredito unijos veiklos riziką ribojantys reikalavimai nustatomi Reglamente (ES) Nr. 575/2013 ir kituose susijusiuose Europos Sąjungos teisės aktuose, nustatančiuose riziką ribojančius reikalavimus kredito įstaigoms.
+Straipsnio dalies pakeitimai:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 2. Centrinė kredito unija apskaičiuoja ir sudaro šiuos kapitalo rezervus:
 
@@ -836,6 +863,15 @@ CENTRINĖS KREDITO UNIJOS VEIKLOS RIZIKA IR JOS APRIBOJIMAS, CENTRINĖS KREDITO 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
 
+341 straipsnis. Reikšmingos įstatinio kapitalo ir (arba) balsavimo teisių dalies įsigijimas, reikšmingas turto ir (arba) įsipareigojimų perleidimas
+
+1. Kai centrinė kredito unija ketina įsigyti reikšmingą finansų arba ne finansų sektoriaus subjekto įstatinio kapitalo ir (arba) balsavimo teisių dalį, ketinamam reikšmingos įstatinio kapitalo ir (arba) balsavimo teisių dalies įsigijimui mutatis mutandis taikomos Bankų įstatymo 562–564 straipsnių nuostatos.
+
+2. Kai centrinė kredito unija ketina įvykdyti reikšmingą turto ir (arba) įsipareigojimų perleidimą, šiam perleidimui mutatis mutandis taikomos Bankų įstatymo septintojo2 skirsnio nuostatos.
+
+Papildyta straipsniu:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
+
 35 straipsnis. Skolinimas
 
 1. Šio įstatymo 36, 37 ir 38 straipsniuose skolinimu laikomas sandorių, iš kurių kyla centrinės kredito unijos piniginis reikalavimas ar neatšaukiamas centrinės kredito unijos piniginis įsipareigojimas, sudarymas.
@@ -850,7 +886,9 @@ Straipsnio dalies pakeitimai:
 
 36 straipsnis. Vidinio skolinimo apribojimai
 
-1. Skolinimas centrinės kredito unijos vadovams ir su centrinės kredito unijos vadovais artimos giminystės, taip pat svainystės ryšiais susijusiems fiziniams asmenims negali viršyti centrinės kredito unijos stebėtojų tarybos nustatytų dydžių. Tokio skolinimo sąlygas ir tvarką nustato stebėtojų taryba.
+1. Skolinimas centrinės kredito unijos vadovams, jais artimos giminystės, svainystės ryšiais susijusiems, partnerystę sudariusiems fiziniams asmenims ir juridiniams asmenims, kurių kvalifikuotąją įstatinio kapitalo ir (arba) balsavimo teisių dalį turi centrinės kredito unijos vadovai, su jais artimos giminystės, svainystės ryšiais susiję, partnerystę sudarę asmenys arba kuriems šie asmenys gali daryti reikšmingą įtaką, arba kuriuose šie asmenys yra vyresnioji vadovybė ar vadovai, negali viršyti centrinės kredito unijos stebėtojų tarybos nustatytų dydžių. Tokio skolinimo sąlygas ir tvarką nustato stebėtojų taryba.
+Straipsnio dalies pakeitimai:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 2. Skolinimo sąlygos šio straipsnio 1 dalyje nurodytiems asmenims negali būti palankesnės negu kitiems centrinės kredito unijos klientams nustatytos skolinimo sąlygos.
 
@@ -931,9 +969,10 @@ Straipsnio dalies pakeitimai:
 
 4. Pasibaigus finansiniams metams, centrinė kredito unija privalo:
 
-1) ne vėliau kaip prieš 10 dienų iki eilinio visuotinio narių susirinkimo sudaryti sąlygas centrinės kredito unijos nariams ir priežiūros institucijai susipažinti su audito įmonės audituotu metinių finansinių ataskaitų rinkiniu, sprendimo dėl pelno paskirstymo projektu ir auditoriaus išvada;
+1) ne vėliau kaip prieš 10 dienų iki eilinio visuotinio narių susirinkimo dienos sudaryti sąlygas centrinės kredito unijos nariams ir priežiūros institucijai susipažinti su audito įmonės arba auditoriaus audituotu metinių finansinių ataskaitų rinkiniu, sprendimo dėl pelno paskirstymo projektu ir auditoriaus išvada;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-101](../../pakeitimai/2016/XIII-101.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29413
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 2) ne vėliau kaip per 4 mėnesius nuo finansinių metų pabaigos visuotinio narių susirinkimo sprendimu patvirtinti metinių finansinių ataskaitų rinkinį ir priimti sprendimą dėl pelno paskirstymo;
 
@@ -945,7 +984,9 @@ Straipsnio punkto pakeitimai:
 
 43 straipsnis. Auditas
 
-1. Audito įmonė turi atlikti centrinės kredito unijos ir centrinės kredito unijos finansinės grupės metinių finansinių ataskaitų rinkinių auditą ir tuo remdamasi pateikti auditoriaus išvadą dėl šių ataskaitų rinkinių ir audito ataskaitą. Audito ataskaitoje auditorius turi pateikti informaciją apie tai, ar centrinė kredito unija ir centrinės kredito unijos finansinė grupė:
+1. Audito įmonė arba auditorius turi atlikti centrinės kredito unijos ir centrinės kredito unijos finansinės grupės metinių finansinių ataskaitų rinkinių auditą ir tuo remdamasi (-asis) pateikti auditoriaus išvadą dėl šių ataskaitų rinkinių ir audito ataskaitą. Audito ataskaitoje auditorius turi pateikti informaciją apie tai, ar centrinė kredito unija ir centrinės kredito unijos finansinė grupė:
+Straipsnio dalies pakeitimai:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 1) tiksliai ir kvalifikuotai įvertino turtą;
 
@@ -963,9 +1004,10 @@ Straipsnio punkto pakeitimai:
 Straipsnio dalies naikinimas:
 [Nr. XIII-101](../../pakeitimai/2016/XIII-101.md), 2016-12-15, paskelbta TAR 2016-12-23, i. k. 2016-29413
 
-3. Centrinė kredito unija iki einamųjų finansinių metų pirmojo pusmečio pabaigos privalo su visuotinio narių susirinkimo išrinkta audito įmone sudaryti sutartį dėl metinių finansinių ataskaitų rinkinių audito.
+3. Centrinė kredito unija iki einamųjų finansinių metų pirmojo pusmečio pabaigos privalo su visuotinio narių susirinkimo išrinkta audito įmone arba auditoriumi sudaryti sutartį dėl metinių finansinių ataskaitų rinkinių audito.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1233](../../pakeitimai/2018/XIII-1233.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09841
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 44 straipsnis. Reikalavimai auditoriui ir audito įmonei, jų pareigos ir atsakomybė
 
@@ -1017,9 +1059,13 @@ Straipsnio naikinimas:
 
 1) jeigu centrinės kredito unijos organų priimti sprendimai kelia pavojų centrinės kredito unijos veiklos stabilumui ir patikimumui, įstatymų nustatyta tvarka kreiptis į teismą, kad jie, jeigu yra Civilinio kodekso nustatytų pagrindų, būtų pripažinti negaliojančiais;
 
-2) sudaryti sutartis su audito įmonėmis, turto vertintojais ar kitais tinkamą kvalifikaciją turinčiais asmenimis dėl centrinės kredito unijos patikrinimo, kad būtų nustatyta centrinės kredito unijos turto vertė, centrinės kredito unijos finansinė būklė, įvertintos prisiimtos rizikos ar patikrintos kitos centrinės kredito unijos veiklos sritys. Pagal sutartis su priežiūros institucija veikiantys šiame punkte nurodyti asmenys turi teises, nustatytas priežiūros institucijai šio įstatymo 51 straipsnio 1 dalyje, ir teises, nustatytas priežiūros institucijos tarnautojams Lietuvos banko įstatymo 421 straipsnio 5 dalies 1, 3, 11 ir 12 punktuose. Jeigu atlikus patikrinimą nustatoma, kad centrinė kredito unija priežiūros institucijai pateikė neteisingą informaciją, ar nustatomi kiti padaryti teisės aktų pažeidimai, priežiūros institucijos turėtas patikrinimo organizavimo išlaidas kompensuoja centrinė kredito unija;
+2) sudaryti sutartis su audito įmonėmis, auditoriumi, turto vertintojais ar kitais tinkamą kvalifikaciją turinčiais asmenimis dėl centrinės kredito unijos patikrinimo, kad būtų nustatyta centrinės kredito unijos turto vertė, centrinės kredito unijos finansinė būklė, įvertintos prisiimtos rizikos ar patikrintos kitos centrinės kredito unijos veiklos sritys. Pagal sutartis su priežiūros institucija veikiantys šiame punkte nurodyti asmenys turi teises, nustatytas priežiūros institucijai šio įstatymo 51 straipsnio 1 dalyje, ir teises, nustatytas priežiūros institucijos tarnautojams Lietuvos banko įstatymo 421 straipsnio 5 dalies 1, 3, 11 ir 12 punktuose. Jeigu atlikus patikrinimą nustatoma, kad centrinė kredito unija priežiūros institucijai pateikė neteisingą informaciją, ar nustatomi kiti padaryti teisės aktų pažeidimai, priežiūros institucijos turėtas patikrinimo organizavimo išlaidas kompensuoja centrinė kredito unija;
+Straipsnio punkto pakeitimai:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
-3) reikalauti, kad būtų pakeista centrinės kredito unijos finansinių ataskaitų rinkinių auditą atliekanti audito įmonė, jeigu ji ar auditorius neatitinka (nevykdo) įstatymų nustatytų reikalavimų;
+3) reikalauti, kad būtų pakeista centrinės kredito unijos finansinių ataskaitų rinkinių auditą atliekanti audito įmonė arba auditorius, jeigu audito įmonė ar auditorius neatitinka (nevykdo) įstatymų nustatytų reikalavimų;
+Straipsnio punkto pakeitimai:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 4) paskirti nuolatinį priežiūros institucijos atstovą centrinės kredito unijos veiklai prižiūrėti. Nuolatinis priežiūros institucijos atstovas mutatis mutandis turi teises, nustatytas priežiūros institucijai šio įstatymo 51 straipsnio 1 dalyje, ir teises, nustatytas priežiūros institucijos tarnautojams Lietuvos banko įstatymo 421 straipsnio 5 dalies 1, 3, 11 ir 12 punktuose. Nuolatinis priežiūros institucijos atstovas stebi banko veiklą ir teikia informaciją priežiūros institucijai.
 
@@ -1033,7 +1079,9 @@ Straipsnio naikinimas:
 
 4) tinkamai įvertinti paskolų vertės sumažėjimą ir suformuoti papildomus specialiuosius atidėjinius ar pagerinti turto valdymo tvarką;
 
-5) nevykdyti tam tikros veiklos, nesudaryti tam tikrų sandorių arba sumažinti tokios veiklos ar sandorių apimtis, įskaitant sandorius dėl centrinės kredito unijos veiklą papildančių paslaugų pirkimo, dėl kitų juridinių asmenų įstatinio kapitalo ir (arba) balsavimo teisių dalių ar nekilnojamojo turto įsigijimo ar sumažinti investicijas į veiklą, kuri kelia pernelyg didelę riziką centrinės kredito unijos patikimumui;
+5) nevykdyti tam tikros veiklos, be kita ko, susijusios su indėlių priėmimo ir kitomis operacijomis, nesudaryti tam tikrų sandorių arba sumažinti tokios veiklos ar sandorių apimtis, įskaitant sandorius dėl centrinės kredito unijos veiklą papildančių paslaugų pirkimo, dėl kitų juridinių asmenų įstatinio kapitalo ir (arba) balsavimo teisių dalių ar nekilnojamojo turto įsigijimo ar sumažinti investicijas į veiklą, kuri kelia pernelyg didelę riziką centrinės kredito unijos patikimumui;
+Straipsnio punkto pakeitimai:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 6) sumažinti su centrinės kredito unijos veikla, produktais ir sistemomis, įskaitant tretiesiems asmenims perduotą veiklą, susijusią riziką;
 Straipsnio punkto pakeitimai:
@@ -1072,6 +1120,14 @@ Straipsnio punkto pakeitimai:
 21) pateikti priežiūros institucijai reikalavimų laikymosi atkūrimo planą, parengtą pagal šio įstatymo ir Reglamento (ES) Nr. 575/2013 reikalavimus, ir nustatyti galutinį šio plano įgyvendinimo terminą, įskaitant to plano patobulinimus atsižvelgiant į jo taikymo sritį ir galutinį įgyvendinimo terminą.
 Papildyta straipsnio punktu:
 [Nr. XIV-765](../../pakeitimai/2021/XIV-765.md), 2021-12-14, paskelbta TAR 2021-12-23, i. k. 2021-26894
+
+22) reikalauti, kad centrinė kredito unija sumažintų riziką, kylančią trumpuoju, vidutinės trukmės ir ilguoju laikotarpiais dėl aplinkosaugos, socialinės ir valdymo rizikos veiksnių, įskaitant riziką, kylančią dėl korekcijos proceso ir pertvarkos tendencijų, kaip ši rizika apibrėžiama 2025 m. sausio 8 d. Europos bankininkystės institucijos Aplinkos, socialinės ir valdymo (ASV) rizikos valdymo gairėse (EBA/GL/2025/01), siekiant atitinkamų Europos Sąjungos, Europos Sąjungos valstybių narių ar užsienio valstybių teisinių ir riziką ribojančio reguliavimo tikslų, pritaikydama savo verslo strategijas, valdymą ir rizikos valdymą, dėl ko galėtų būti paprašyta priežiūros institucijos nustatyta tvarka patikslinti centrinės kredito unijos planuose nustatytus tikslus, priemones ir veiksmus, kad jie atitiktų priežiūros institucijos reikalavimus, keliamus aplinkosaugos, socialinei ir valdymo rizikai valdyti
+Papildyta straipsnio punktu:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
+
+23) reikalauti, kad centrinė kredito unija atliktų testavimą nepalankiausiomis sąlygomis (angl. stress-testing) arba atsparumo rizikai vertinimo scenarijų analizę (angl. scenario analysis), kaip jie apibrėžiami 2018 m. liepos 19 d. Europos bankininkystės institucijos Gairėse dėl įstaigų testavimo nepalankiausiomis sąlygomis, rizikai, kylančiai dėl kriptoturto pozicijų ir kriptoturto paslaugų teikimo, įvertinti.
+Papildyta straipsnio punktu:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 3. Šio straipsnio 2 dalyje nustatyti privalomi nurodymai gali būti duodami, kai yra bent vienas iš šių pagrindų:
 
@@ -1147,7 +1203,9 @@ Straipsnio naikinimas:
 
 2) Lietuvos Respublikoje įsteigtos finansų kontroliuojančiosios bendrovės;
 
-3) Lietuvos Respublikoje įsteigtos mišrią veiklą vykdančios finansų kontroliuojančiosios bendrovės;
+3) Lietuvos Respublikoje įsteigtos mišrios veiklos finansų kontroliuojančiosios įmonės;
+Straipsnio punkto pakeitimai:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 4) Lietuvos Respublikoje įsteigtos mišrią veiklą vykdančios kontroliuojančiosios bendrovės;
 
@@ -1194,9 +1252,15 @@ Straipsnio pakeitimai:
 
 1) viešai paskelbia apie šio įstatymo ir kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, pažeidimą ir jį padariusį asmenį;
 
-2) įspėja dėl šio įstatymo ir kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, pažeidimo ir nurodo per nustatytą terminą nutraukti teisės akto pažeidimą;
+2) įspėja dėl šio įstatymo ir kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, pažeidimo ir nurodo per nustatytą terminą nutraukti teisės akto pažeidimą ir nekartoti veiksmų, dėl kurių nustatomas teisės akto pažeidimas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 3) skiria šio įstatymo nustatytas baudas;
+
+31) skiria šio įstatymo nustatytas periodines baudas. Periodinių baudų taikymas neriboja priežiūros institucijos teisės už tą patį pažeidimą ir (arba) privalomų nurodymų nevykdymą skirti kitas poveikio priemones, nurodytas šio straipsnio 1 dalyje.
+Papildyta straipsnio punktu:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 4) laikinai nušalina centrinės kredito unijos stebėtojų tarybos narį (narius), valdybos narį (narius), centrinės kredito unijos administracijos vadovą (vadovus), vieną ar daugiau asmenų, priklausančių centrinės kredito unijos vyresniajai vadovybei, nuo pareigų arba nušalina centrinės kredito unijos stebėtojų tarybos narį (narius), valdybos narį (narius), centrinės kredito unijos administracijos vadovą (vadovus), vieną ar daugiau asmenų, priklausančių centrinės kredito unijos vyresniajai vadovybei, nuo pareigų ir reikalauja, kad jie būtų atšaukti iš pareigų ir (ar) su jais būtų nutraukta sutartis arba būtų panaikinti jų įgaliojimai;
 
@@ -1216,7 +1280,17 @@ Straipsnio punkto pakeitimai:
 
 11) paskelbia centrinės kredito unijos veiklos apribojimą (moratoriumą).
 
-2. Priežiūros institucija finansų kontroliuojančiosioms bendrovėms, mišrios veiklos finansų kontroliuojančiosioms bendrovėms ir (arba) jų vadovams už šio įstatymo nustatytų finansinės grupės jungtinės (konsoliduotos) priežiūros reikalavimų ir kitų finansinių grupių jungtinę (konsoliduotą) priežiūrą reglamentuojančių teisės aktų pažeidimą turi teisę taikyti šio straipsnio 1 dalies 1–4 punktuose nurodytas poveikio priemones.
+11. Poveikio priemonės turi būti veiksmingos, proporcingos ir atgrasančios
+Papildyta straipsnio dalimi:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
+
+12. Kai centrinei kredito unijai taikomos šio straipsnio 1 dalyje nurodytos poveikio priemonės, priežiūros institucija turi teisę už šio įstatymo, Reglamento (ES) Nr. 575/2013, jų įgyvendinamųjų teisės aktų, kitų susijusių Europos Sąjungos teisės aktų, nustatančių riziką ribojančius reikalavimus kredito įstaigoms, nuostatų pažeidimą ir (arba) priežiūros institucijos pagal tas nuostatas duotų privalomų nurodymų nevykdymą taikyti poveikio priemones centrinės kredito unijos valdymo organo nariams, vyresniajai vadovybei, darbuotojams, atsakingiems už veiksmingą centrinės kredito unijos vidaus kontrolės funkcijų – rizikos valdymo, atitikties užtikrinimo ir vidaus audito – kasdienio vykdymo valdymą ir centrinės kredito unijos finansinių išteklių valdymą, finansų planavimą ir finansinę atskaitomybę (angl. key function holders), kitiems darbuotojams, kurių profesinė veikla turi reikšmingą poveikį centrinės kredito unijos rizikos pobūdžiui, priežiūros institucijos įgyvendinamųjų teisės aktų nustatyta tvarka ir kitiems fiziniams asmenims, jeigu jie yra atsakingi už šioje dalyje nurodytų pažeidimų padarymą ir (arba) privalomų nurodymų nevykdymą.
+Papildyta straipsnio dalimi:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
+
+2. Priežiūros institucija finansų kontroliuojančiosioms bendrovėms, mišrios veiklos finansų kontroliuojančiosioms įmonėms už šio įstatymo nustatytų finansinės grupės jungtinės (konsoliduotos) priežiūros reikalavimų ir kitų finansinių grupių jungtinę (konsoliduotą) priežiūrą reglamentuojančių teisės aktų nuostatų pažeidimą ir (arba) priežiūros institucijos pagal tas nuostatas duotų privalomų nurodymų nevykdymą turi teisę taikyti šio straipsnio 1 dalies 1–4 punktuose nurodytas poveikio priemones. Kai finansų kontroliuojančiosioms bendrovėms, mišrios veiklos finansų kontroliuojančiosioms įmonėms taikomos šioje dalyje nurodytos poveikio priemonės, priežiūros institucija turi teisę už šioje dalyje nurodytus pažeidimus ir (arba) privalomų nurodymų nevykdymą taikyti poveikio priemones finansų kontroliuojančiosios bendrovės, mišrios veiklos finansų kontroliuojančiosios įmonės valdymo organo nariams, vyresniajai vadovybei, darbuotojams, atsakingiems už veiksmingą finansų kontroliuojančiosios bendrovės, mišrios veiklos finansų kontroliuojančiosios įmonės vidaus kontrolės funkcijų – rizikos valdymo, atitikties užtikrinimo ir vidaus audito – kasdienio vykdymo valdymą ir finansų kontroliuojančiosios bendrovės, mišrios veiklos finansų kontroliuojančiosios įmonės finansinių išteklių valdymą, finansų planavimą ir finansinę atskaitomybę (angl. key function holders), kitiems darbuotojams, kurių profesinė veikla turi reikšmingą poveikį finansų kontroliuojančiosios bendrovės, mišrios veiklos finansų kontroliuojančiosios įmonės rizikos pobūdžiui, priežiūros institucijos įgyvendinamųjų teisės aktų nustatyta tvarka ir kitiems fiziniams asmenims, jeigu jie yra atsakingi už šioje dalyje nurodytų pažeidimų padarymą ir (arba) privalomų nurodymų nevykdymą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 Straipsnio pakeitimai:
 [Nr. XIII-1233](../../pakeitimai/2018/XIII-1233.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09841
@@ -1228,6 +1302,10 @@ Straipsnio pakeitimai:
 1) verčiamasi indėlių ar kitų grąžintinų lėšų priėmimu iš neprofesionaliųjų rinkos dalyvių, taip pat teikiamos kitos finansinės paslaugos neturint tam šio įstatymo nustatyta tvarka suteiktos teisės arba jeigu tokia teisė apribota pagal šį įstatymą, arba atliekami kiti veiksmai ar veikla, kuriuos draudžia šis įstatymas;
 
 2) centrinė kredito unija licenciją, kitą šio įstatymo nustatytą leidimą gavo pateikusi klaidingą informaciją ar pasinaudodama kitomis neteisėtomis priemonėmis;
+
+21) nevykdomi arba netinkamai vykdomi priežiūros institucijos įgyvendinamųjų teisės aktų, reglamentuojančių centrinės kredito unijos atlygio politikos nuostatas, reikalavimai, įskaitant reikalavimus dėl lyčių atžvilgiu neutralios atlygio politikos;
+Papildyta straipsnio punktu:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 3) nevykdomi arba netinkamai vykdomi centrinei kredito unijai šiame įstatyme ir kituose teisės aktuose, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, nustatyti valdymo reikalavimai;
 
@@ -1247,6 +1325,22 @@ Straipsnio pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XV-296](../../pakeitimai/2025/XV-296.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11965
 
+92) kvalifikuotoji įstatinio kapitalo ir (arba) balsavimo teisių dalis įsigyjama iš anksto nepranešus priežiūros institucijai pagal mutatis mutandis taikomo Bankų įstatymo 24 straipsnio 1 dalį arba nepasibaigus mutatis mutandis taikomo Bankų įstatymo 25 straipsnio 4 dalyje nustatytam terminui, arba kai priežiūros institucija pareiškia prieštaravimą siūlomam įsigijimui
+Papildyta straipsnio punktu:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
+
+93) reikšminga įstatinio kapitalo ir (arba) balsavimo teisių dalis įsigyjama iš anksto nepranešus priežiūros institucijai pagal mutatis mutandis taikomo Bankų įstatymo 562 straipsnio 1 dalį arba nepasibaigus mutatis mutandis taikomo Bankų įstatymo 562 straipsnio 7 dalyje nustatytam terminui, arba kai priežiūros institucija motyvuotai prieštarauja reikšmingos įstatinio kapitalo ir (arba) balsavimo teisių dalies įsigijimui pagal mutatis mutandis taikomo Bankų įstatymo 563 straipsnio 3 dalį
+Papildyta straipsnio punktu:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
+
+94) reikšmingas turto ir (arba) įsipareigojimų perleidimas vykdomas iš anksto nepranešus priežiūros institucijai pagal mutatis mutandis taikomo Bankų įstatymo 566 straipsnio 1 dalį
+Papildyta straipsnio punktu:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
+
+95) jungimas ar skaidymas vykdomas nepranešus priežiūros institucijai pagal mutatis mutandis taikomo Bankų įstatymo 568 straipsnio 1 dalį arba kai priežiūros institucija motyvuotai prieštarauja jungimui ar skaidymui pagal mutatis mutandis taikomo Bankų įstatymo 569 straipsnio 4 dalį;
+Papildyta straipsnio punktu:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
+
 10) padaromi kiti įstatymų, kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, pažeidimai arba yra grėsmė, kad dėl centrinės kredito unijos veiklos arba finansinės būklės būtų pažeisti visuomenės ir (arba) klientų interesai.
 
 2. Priežiūros institucijos sprendimas taikyti poveikio priemonę gali būti priimtas, jeigu praėjo ne daugiau kaip 5 metai nuo pažeidimo padarymo (esant trunkamam pažeidimui, – nuo pažeidimo pabaigimo) dienos. Priežiūros institucijai pradėjus patikrinimą dėl galimo finansų rinką reglamentuojančio teisės akto pažeidimo ir apie tai raštu pranešus asmeniui, kuris įtariamas pažeidimo padarymu, nuo tokio pranešimo įteikimo dienos šioje dalyje nustatytas senaties terminas nutraukiamas, tačiau ir tokiu atveju priežiūros institucijos sprendimas taikyti poveikio priemonę negali būti priimtas, jeigu praėjo daugiau kaip 10 metų nuo pažeidimo padarymo (esant trunkamam pažeidimui, – nuo pažeidimo pabaigimo) dienos.
@@ -1264,24 +1358,63 @@ Straipsnio pakeitimai:
 
 1. Priežiūros institucija skiria baudas:
 
-1) juridiniams asmenims - iki 10 procentų bendrųjų metinių pajamų;
+1) juridiniams asmenims – iki 10 procentų bendrųjų metinių pajamų, apskaičiuojamų pagal šio straipsnio 5 ir 7 dalis;
 
-2) juridinio asmens vadovams ir kitiems fiziniams asmenims - iki 5 milijonų eurų.
+2) juridinio asmens vadovams ir kitiems fiziniams asmenims – iki 5 milijonų eurų.
 
-2. Juridinio asmens bendrosios metinės pajamos, pagal kurias nustatomas skiriamos baudos dydis, nustatomos pagal paskutinių sudarytų (pasirašytų) metinių finansinių ataskaitų duomenis. Jeigu juridinis asmuo priklauso patronuojančiajai įmonei, bendrosios metinės pajamos, pagal kurias nustatomas skiriamos baudos dydis, yra pajamos, nurodytos pagrindinės patronuojančiosios įmonės paskutinėse sudarytose (pasirašytose) metinėse konsoliduotosiose finansinėse ataskaitose.
+2. Priežiūros institucija skiria periodines baudas:
 
-3. Jeigu dėl šio įstatymo 55 straipsnio 1 dalyje išvardytų pažeidimų buvo neteisėtai gauta pajamų, kitokios turtinės naudos, išvengta nuostolių ar padaryta žalos ir tokių pajamų, kitokios turtinės naudos, išvengtų nuostolių ar padarytos žalos dydis, jeigu jį įmanoma nustatyti, viršijo šio straipsnio 1, 4 arba 5 dalyje nurodytą baudos dydį, priežiūros institucija turi teisę skirti baudą iki dvigubo neteisėtai gautų pajamų, kitokios turtinės naudos, išvengtų nuostolių ar padarytos žalos dydžio.
+1) juridiniams asmenims – iki 5 procentų vidutinių dienos pajamų, apskaičiuojamų pagal šio straipsnio 6 dalį. Šias baudas juridinis asmuo, jeigu pažeidimas tęsiamas, privalo mokėti už kiekvieną pažeidimo dieną, jeigu priežiūros institucijos nenustatyta kitaip pagal šio straipsnio 4 dalį, kol pareiga vėl bus vykdoma, tačiau ne ilgiau negu šio straipsnio 3 dalyje nustatytu laikotarpiu;
 
-4. Tais atvejais, kai sunku ar neįmanoma nustatyti juridinio asmens bendrųjų metinių pajamų, priežiūros institucija vietoj šio straipsnio 1 dalies 1 punkte nurodytos baudos skiria juridiniam asmeniui baudą iki 5 milijonų eurų.
+2) fiziniams asmenims – iki 50 000 eurų. Šias baudas fizinis asmuo, jeigu pažeidimas tęsiamas, privalo mokėti už kiekvieną pažeidimo dieną, jeigu priežiūros institucijos nenustatyta kitaip pagal šio straipsnio 4 dalį, kol pareiga vėl bus vykdoma, tačiau ne ilgiau negu šio straipsnio 3 dalyje nustatytu laikotarpiu.
 
-5. Kai juridinio asmens bendrosios metinės pajamos yra mažesnės negu vienas milijonas eurų, priežiūros institucija vietoj šio straipsnio 1 dalies 1 punkte nurodytos baudos skiria juridiniam asmeniui iki 100 000 eurų baudą.
+3. Priežiūros institucija turi teisę skirti periodinę baudą ne ilgesniam kaip 6 mėnesių laikotarpiui nuo priežiūros institucijos sprendime, kuriuo reikalaujama nutraukti pažeidimą ir skiriama periodinė bauda, nustatytos dienos.
 
-6. Šio įstatymo 55 straipsnio 1 dalies 5 punkte nurodytais atvejais priežiūros institucija už kiekvieną privalomo nurodymo nevykdymo ar netinkamo vykdymo dieną skiria baudą iki vieno procento bendrųjų metinių pajamų, o tais atvejais, kai sunku ar neįmanoma nustatyti bendrųjų metinių pajamų, – iki 1 500 eurų.
+4. Priežiūros institucija turi teisę taikyti periodines baudas už kiekvieną savaitę arba mėnesį. Tuo atveju didžiausia periodinių baudų, taikytinų už atitinkamą savaitės (-ių) ar  mėnesio (-ių) laikotarpį, kai daromas pažeidimas, suma negali viršyti didžiausios periodinių baudų, kurios būtų taikomos už kiekvieną dieną atitinkamu laikotarpiu, sumos.
 
-7. Baudos apskaičiuojamos vadovaujantis Lietuvos banko įstatymo 433 straipsnyje nustatyta tvarka.
+5. Juridinio asmens bendrosios metinės pajamos, pagal kurias nustatomas skiriamos baudos dydis, yra toliau nurodytų punktų, nustatytų pagal Reglamento (ES) 2024/3117 I priedą, dydžių suma:
+
+1) palūkanų pajamų;
+
+2) palūkanų išlaidų;
+
+3) išlaidų akciniam kapitalui, apmokamam pagal pareikalavimą;
+
+4) dividendų pajamų;
+
+5) mokesčių ir komisinių pajamų;
+
+6) mokesčių ir komisinių išlaidų;
+
+7) pelno arba nuostolių dėl prekybai laikomo finansinio turto ir įsipareigojimų grynosios sumos;
+
+8) pelno arba nuostolių dėl finansinio turto ir įsipareigojimų, priskiriamų prie vertinamų tikrąja verte, kurios pokyčiai pripažįstami pelno (nuostolių) ataskaitoje, grynosios sumos;
+
+9) pelno arba nuostolių dėl apsidraudimo apskaitos grynosios sumos;
+
+10) valiutų keitimo kursų skirtumo (pelno arba nuostolių) grynosios sumos;
+
+11) kitos veiklos pajamų;
+
+12) kitos veiklos išlaidų.
+
+6. Juridinio asmens vidutinės dienos pajamos yra šio straipsnio 5 dalyje nurodyta bendrųjų metinių pajamų suma, padalyta iš 365.
+
+7. Juridinio asmens bendrosios metinės pajamos, pagal kurias nustatomas skiriamos baudos dydis, nustatomos pagal paskutinių sudarytų (pasirašytų) metinių finansinių ataskaitų duomenis, pagal kuriuos šis rodiklis yra didesnis už nulį. Jeigu juridiniam asmeniui netaikomas Reglamentas (ES) 2024/3117, atitinkamos bendrosios metinės pajamos, pagal kurias nustatomas skiriamos baudos dydis, yra bendrosios metinės pajamos pagal šiam juridiniam asmeniui taikomus apskaitos reikalavimus. Jeigu juridinis asmuo yra patronuojančioji įmonė arba priklauso patronuojančiajai įmonei, bendrosios metinės pajamos, pagal kurias nustatomas skiriamos baudos dydis, yra pajamos, nurodytos pagrindinės patronuojančiosios įmonės paskutinėse sudarytose (pasirašytose) metinėse konsoliduotosiose finansinėse ataskaitose.
+
+8. Jeigu dėl šio įstatymo 55 straipsnio 1 dalyje išvardytų pažeidimų buvo neteisėtai gauta pajamų, kitokios turtinės naudos, išvengta nuostolių ar padaryta žalos ir tokių pajamų, kitokios turtinės naudos, išvengtų nuostolių ar padarytos žalos dydis, jeigu jį įmanoma nustatyti, viršijo šio straipsnio 1, 9 arba 10 dalyje nurodytą baudos dydį, priežiūros institucija turi teisę skirti baudą iki dvigubo neteisėtai gautų pajamų, kitokios turtinės naudos, išvengtų nuostolių ar padarytos žalos dydžio.
+
+9. Tais atvejais, kai sunku ar neįmanoma nustatyti juridinio asmens bendrųjų metinių pajamų, priežiūros institucija vietoj šio straipsnio 1 dalies 1 punkte nurodytos baudos skiria juridiniam asmeniui baudą iki 5 milijonų eurų.
+
+10. Kai juridinio asmens bendrosios metinės pajamos yra mažesnės negu vienas milijonas eurų, priežiūros institucija vietoj šio straipsnio 1 dalies 1 punkte nurodytos baudos skiria juridiniam asmeniui iki 100 000 eurų baudą.
+
+11. Tais atvejais, kai sunku ar neįmanoma nustatyti bendrųjų metinių pajamų, priežiūros institucija vietoj šio straipsnio 2 dalies 1 punkte nurodytos periodinės baudos sumos skiria juridiniam asmeniui periodinę baudą iki 1 500 eurų.
+
+12. Baudos apskaičiuojamos vadovaujantis Lietuvos banko įstatymo 433 straipsnyje nustatyta tvarka.
 
 Straipsnio pakeitimai:
 [Nr. XIII-1233](../../pakeitimai/2018/XIII-1233.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09841
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 57 straipsnis. Centrinės kredito unijos stebėtojų tarybos nario (narių), valdybos nario (narių), centrinės kredito unijos administracijos vadovo (vadovų) ar asmenų, priklausančių centrinės kredito unijos vyresniajai vadovybei, nušalinimas nuo pareigų
 
@@ -1331,17 +1464,13 @@ Straipsnio dalies pakeitimai:
 
 3. Jeigu reorganizuojant centrinę kredito uniją įsteigiama nauja centrinė kredito unija, ji šio įstatymo nustatyta tvarka turi gauti licenciją. Tokiu atveju prašymas išduoti licenciją ir licencijai išduoti reikalingi dokumentai bei duomenys priežiūros institucijai pateikiami kartu su prašymu išduoti leidimą reorganizuoti centrinę kredito uniją. Kartu su sprendimu dėl leidimo reorganizuoti centrinę kredito uniją išdavimo priimamas sprendimas dėl licencijos išdavimo.
 
-4. Reorganizavime dalyvaujanti ir reorganizuojama centrinė kredito unija šio įstatymo nustatytais atvejais privalo gauti priežiūros institucijos sutikimą reorganizuoti ir priežiūros institucijos leidimą reorganizuoti centrinę kredito uniją.
-
-63 straipsnis. Sutikimas reorganizuoti centrinę kredito uniją
-
-1. Jeigu centrinė kredito unija bus reorganizuojama jungimo būdu, apie numatomą reorganizavimą privaloma informuoti priežiūros instituciją ir gauti jos sutikimą reorganizuoti.
-
-2. Norėdamos gauti sutikimą reorganizuoti, reorganizavime dalyvaujanti ar reorganizuojama finansų įstaiga ir centrinė kredito unija priežiūros institucijai pateikia prašymą ir priežiūros institucijos teisės aktų nustatytus dokumentus. Sutikimą reorganizuoti išduoda priežiūros institucija šio įstatymo ir priežiūros institucijos teisės aktų nustatyta tvarka. Sprendimas išduoti sutikimą priimamas atsižvelgiant į priežiūros institucijos teisės aktų nustatytus sisteminės rizikos lygio vertinimo kriterijus.
-
-3. Priežiūros institucija priima sprendimą dėl sutikimo išdavimo per 3 mėnesius nuo prašymo išduoti sutikimą gavimo dienos.
+4. Reorganizavime dalyvaujanti ir reorganizuojama centrinė kredito unija privalo gauti priežiūros institucijos leidimą reorganizuoti centrinę kredito uniją.
 Straipsnio dalies pakeitimai:
-[Nr. XIV-1694](../../pakeitimai/2022/XIV-1694.md), 2022-12-20, paskelbta TAR 2022-12-30, i. k. 2022-27551
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
+
+63 straipsnis. Neteko galios nuo 2026-06-30
+Straipsnio naikinimas:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 64 straipsnis. Leidimas reorganizuoti centrinę kredito uniją
 
@@ -1361,13 +1490,17 @@ Straipsnio dalies pakeitimai:
 
 5) dokumentus ir duomenis, patvirtinančius, kad reorganizavimo metu steigiama ar po reorganizavimo tęsianti veiklą centrinė kredito unija atitinka reikalavimus, nustatytus licencijai gauti.
 
-4. Priežiūros institucija privalo išnagrinėti pateiktus dokumentus ir priimti sprendimą dėl leidimo reorganizuoti centrinę kredito uniją išdavimo ne vėliau kaip per 3 mėnesius nuo prašymo gavimo dienos.
+4. Leidimo reorganizuoti centrinę kredito uniją išdavimui mutatis mutandis taikomos Bankų įstatymo septintojo3 skirsnio nuostatos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 5. Priežiūros institucija atsisako išduoti leidimą reorganizuoti centrinę kredito uniją, jeigu:
 
 1) pateikti dokumentai neatitinka įstatymų ir priežiūros institucijos teisės aktų nustatytų reikalavimų, pateikti ne visi teisės aktų nustatyti ar papildomai pareikalauti duomenys arba šie duomenys yra neteisingi;
 
-2) yra šio įstatymo 8 straipsnio 11 dalyje nustatyti pagrindai.
+2) vykdant ar įvykdžius reorganizavimą būtų pažeisti kiti, negu vertinama pagal Bankų įstatymo septintojo3 skirsnio nuostatas, saugiai ir patikimai centrinių kredito unijų veiklai užtikrinti skirtų teisės aktų reikalavimai.
+Straipsnio punkto pakeitimai:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 6. Apie priimtą sprendimą išduoti leidimą reorganizuoti centrinę kredito uniją ar jo neišduoti priežiūros institucija raštu praneša Juridinių asmenų registrui.
 
@@ -1560,7 +1693,9 @@ priedas
 Punkto pakeitimai:
 [Nr. XIV-2887](../../pakeitimai/2024/XIV-2713.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13496
 
-2. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos direktyva 2013/36/ES dėl galimybės verstis kredito įstaigų veikla ir dėl riziką ribojančios kredito įstaigų ir investicinių įmonių priežiūros, kuria iš dalies keičiama Direktyva 2002/87/EB ir panaikinamos direktyvos 2006/48/EB bei 2006/49/EB, su paskutiniais pakeitimais, padarytais 2019 m. gegužės 20 d. Europos Parlamento ir Tarybos direktyva (ES) 2019/878.
+2. 2013 m. birželio 26 d. Europos Parlamento ir Tarybos direktyva 2013/36/ES dėl galimybės verstis kredito įstaigų veikla ir dėl riziką ribojančios kredito įstaigų priežiūros, kuria iš dalies keičiama Direktyva 2002/87/EB ir panaikinamos direktyvos 2006/48/EB bei 2006/49/EB, su paskutiniais pakeitimais, padarytais 2024 m. gegužės 31 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/1619.
+Punkto pakeitimai:
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
 
 3. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/49/ES dėl indėlių garantijų sistemų.
 
@@ -1774,3 +1909,8 @@ Lietuvos Respublikos centrinių kredito unijų įstatymo Nr. VIII-1682 4 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-296](../../pakeitimai/2025/XV-296.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11965
 Lietuvos Respublikos centrinių kredito unijų įstatymo Nr. VIII-1682 2, 19, 21, 41, 44, 51, 55 straipsnių ir priedo pakeitimo įstatymas
+
+25.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-939](../../pakeitimai/2026/XV-939.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08786
+Lietuvos Respublikos centrinių kredito unijų įstatymo Nr. VIII-1682 2, 5, 9, 17, 19, 22, 34, 36, 42, 43, 49, 51, 54, 55, 56, 62, 64 straipsnių ir priedo pakeitimo, Įstatymo papildymo 34-1 straipsniu ir 63 straipsnio pripažinimo netekusiu galios įstatymas
