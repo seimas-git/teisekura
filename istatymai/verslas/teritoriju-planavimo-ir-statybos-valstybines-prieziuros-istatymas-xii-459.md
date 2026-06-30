@@ -823,9 +823,13 @@ Straipsnio punkto naikinimas:
 
 4) nenaikinami (negadinami) geodeziniai punktai;
 
-5) žemės savininkai ir kiti naudotojai ėmėsi būtinų priemonių, skirtų sunaikintiems ar sugadintiems riboženkliams atkurti.
+5) Neteko galios nuo 2026-07-01
+Straipsnio punkto naikinimas:
+[Nr. XV-1070](../../pakeitimai/2026/XV-1070.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11237
 
-4. Planiniai žemės naudojimo patikrinimai atliekami pagal visus tikrinamam objektui taikytinus šio straipsnio 3 dalies 1–5 punktus. Neplaninių žemės naudojimų patikrinimų mastas priklauso nuo su šio įstatymo 23 straipsnio 2 dalyje nurodytu patikrinimo pagrindu susijusių pažeidimų.
+4. Planiniai žemės naudojimo patikrinimai atliekami pagal visus tikrinamam objektui taikytinus šio straipsnio 3 dalies 1–4 punktus. Neplaninių žemės naudojimo patikrinimų mastas priklauso nuo su šio įstatymo 23 straipsnio 2 dalyje nurodytu patikrinimo pagrindu susijusių pažeidimų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1070](../../pakeitimai/2026/XV-1070.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11237
 
 5. Žemės naudojimo valstybinės priežiūros pareigūnai, atlikdami tikrinamo objekto žemės naudojimo patikrinimą ir pastebėję gretimame ir (ar) kitame žemės sklype ir valstybinės žemės plote galimų žemės naudojimo tvarkos pažeidimų, Inspekcijos vadovo nustatyta tvarka atlieka neplaninį šio žemės sklypo ir valstybinės žemės ploto žemės naudojimo patikrinimą, jeigu jį galima atlikti nepatenkant į šį sklypą ir valstybinės žemės plotą. Šiuo atveju šio straipsnio 2 dalis netaikoma, o tikrinamo žemės sklypo ir valstybinės žemės ploto savininkas, valdytojas ar naudotojas apie atlikto žemės naudojimo patikrinimo rezultatus informuojamas Inspekcijos vadovo nustatyta tvarka ir terminais. Kai nėra galimybės atlikti žemės naudojimo patikrinimo nepatenkant į tikrinamą žemės sklypą ir valstybinės žemės plotą, kuriame pastebėta galimų žemės naudojimo tvarkos pažeidimų, valstybinės priežiūros pareigūnai apie pastebėtus galimus žemės naudojimo pažeidimus Inspekcijos vadovo nustatyta tvarka informuoja Inspekcijos įgaliotą pareigūną, kad šis Inspekcijos vadovo nustatyta tvarka pavestų imtis veiksmų, nurodytų šio straipsnio 2 dalyje.
 
@@ -833,7 +837,9 @@ Straipsnio punkto naikinimas:
 
 7. Žemės naudojimo patikrinimo rezultatai įforminami Inspekcijos vadovo nustatytos formos patikrinimo aktu.
 
-8. Žemės naudojimo planinio ir neplaninio patikrinimų metu, atlikus šio straipsnio 3 dalies 1–5 punktuose nurodytus patikrinimus ir nustačius žemės naudojimo tvarkos pažeidimų, Inspekcija atlieka šiuos veiksmus:
+8. Planinio ar neplaninio žemės naudojimo patikrinimų metu, atlikus šio straipsnio 3 dalies 1–4 punktuose nurodytus patikrinimus ir nustačius žemės naudojimo tvarkos pažeidimų, Inspekcija atlieka šiuos veiksmus:
+Straipsnio dalies pakeitimai:
+[Nr. XV-1070](../../pakeitimai/2026/XV-1070.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11237
 
 1) įstatymuose nustatytais atvejais ir tvarka vykdo administracinių nusižengimų teiseną;
 
@@ -1116,3 +1122,8 @@ Lietuvos Respublikos teritorijų planavimo, statybos ir žemės naudojimo valsty
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2524](../../pakeitimai/2023/XIV-2414.md), 2024-03-28, paskelbta TAR 2024-04-03, i. k. 2024-06311
 Lietuvos Respublikos teritorijų planavimo, statybos ir žemės naudojimo valstybinės priežiūros įstatymo Nr. XII-459 7, 10, 11, 13, 14, 17, 18, 24, 31 straipsnių pakeitimo, Įstatymo papildymo 10-1, 34-1 straipsniais ir 8 straipsnio pripažinimo netekusiu galios įstatymo Nr. XIV-2414 13 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1070](../../pakeitimai/2026/XV-1070.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11237
+Lietuvos Respublikos teritorijų planavimo, statybos ir žemės naudojimo valstybinės priežiūros įstatymo Nr. XII-459 10, 11, 14, 17, 18 ir 24 straipsnių pakeitimo įstatymas
