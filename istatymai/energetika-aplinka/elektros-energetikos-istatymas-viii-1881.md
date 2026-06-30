@@ -568,7 +568,11 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
 
-20) atlieka kitas Lietuvos Respublikos įstatymų ir kitų teisės aktų nustatytas funkcijas.
+20) Europos Sąjungos Tarybai priėmus įgyvendinimo sprendimą dėl elektros energijos kainų krizės pagal Direktyvos (ES) 2019/944 66a straipsnį, pateikia prašymą perdavimo sistemos operatoriui pasiūlyti piko mažinimo produktų įsigijimą;
+Papildyta straipsnio punktu:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
+
+21) atlieka kitas Lietuvos Respublikos įstatymų ir kitų teisės aktų nustatytas funkcijas.
 Straipsnio punkto pakeitimai:
 [Nr. XV-167](../../pakeitimai/2020/XIII-2900.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07427
 Straipsnio punkto numeracijos pakeitimas:
@@ -576,6 +580,7 @@ Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-3020](../../pakeitimai/2020/XIII-2900.md), 2020-06-04, paskelbta TAR 2020-06-17, i. k. 2020-13237
 [Nr. XIII-3139](../../pakeitimai/2020/XIII-2900.md), 2020-06-25, paskelbta TAR 2020-07-03, i. k. 2020-15000
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 8 straipsnis. Neteko galios nuo 2019-07-01
 Straipsnio naikinimas:
@@ -798,6 +803,10 @@ Papildyta straipsnio punktu:
 [Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
 514) tvirtina kompensavimo dėl elektros energijos paklausos telkimo aktyvavimo tvarkos aprašą;
+Papildyta straipsnio punktu:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
+
+515) tvirtina perdavimo sistemos operatoriaus parengtą piko mažinimo produktų įsigijimo tvarkos aprašą.
 Papildyta straipsnio punktu:
 [Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 
@@ -2263,7 +2272,11 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
 
-38) vykdyti kitas šiame įstatyme, kituose Lietuvos Respublikos įstatymuose, Reglamente (ES) 2019/943 ir tinklo kodeksuose ir gairėse, kituose Europos Sąjungos reglamentuose, reglamentuojančiuose elektros energetikos sektorių, ir jų įgyvendinamuosiuose teisės aktuose nustatytas perdavimo sistemos operatoriaus pareigas.
+38) rengti ir teikti Tarybai tvirtinti piko mažinimo produktų įsigijimo tvarkos aprašą;
+Papildyta straipsnio punktu:
+[Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
+
+39) vykdyti kitas šiame įstatyme, kituose Lietuvos Respublikos įstatymuose, Reglamente (ES) 2019/943 ir tinklo kodeksuose ir gairėse, kituose Europos Sąjungos reglamentuose, reglamentuojančiuose elektros energetikos sektorių, ir jų įgyvendinamuosiuose teisės aktuose nustatytas perdavimo sistemos operatoriaus pareigas.
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XV-331](../../pakeitimai/2020/XIII-2900.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11991
 [Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
