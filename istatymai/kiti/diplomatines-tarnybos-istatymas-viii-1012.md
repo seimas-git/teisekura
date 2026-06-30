@@ -376,9 +376,10 @@ Straipsnio punkto pakeitimai:
 
 3. Į diplomato pareigas negali būti priimtas asmuo:
 
-1) jeigu iš Lietuvos Respublikos korupcijos prevencijos įstatymo nustatytais atvejais ir tvarka pateiktos informacijos, iš Viešojo sektoriaus darbuotojų registro gautos informacijos apie asmenis, atleistus iš valstybės tarnautojo pareigų už šiurkštų tarnybinį nusižengimą ar su kuriais diplomato tarnybos sutartis ar terminuota tarnybos sutartis buvo nutraukta dėl šių priežasčių, ar pripažintus padariusiais tarnybinį nusižengimą, už kurį jiems turėtų būti skirta tarnybinė nuobauda – atleidimas iš pareigų ar diplomato tarnybos sutarties ar terminuotos diplomato tarnybos sutarties nutraukimas, iš asmens, siekiančio tapti diplomatu, užpildytos deklaracijos ar kitų duomenų, gautų šio įstatymo 6 straipsnio 4 dalyje nustatyta tvarka, paaiškėja, kad jis neatitinka nepriekaištingos reputacijos reikalavimų;
+1) jeigu iš Lietuvos Respublikos korupcijos prevencijos įstatymo nustatytais atvejais ir tvarka pateiktos informacijos, iš Viešojo sektoriaus darbuotojų registro informacinės sistemos gautos informacijos apie asmenis, atleistus iš valstybės tarnautojo pareigų už šiurkštų tarnybinį nusižengimą ar su kuriais diplomato tarnybos sutartis ar terminuota tarnybos sutartis buvo nutraukta dėl šių priežasčių, ar pripažintus padariusiais tarnybinį nusižengimą, už kurį jiems turėtų būti skirta tarnybinė nuobauda – atleidimas iš pareigų ar diplomato tarnybos sutarties ar terminuotos diplomato tarnybos sutarties nutraukimas, iš asmens, siekiančio tapti diplomatu, užpildytos deklaracijos ar kitų duomenų, gautų šio įstatymo 6 straipsnio 4 dalyje nustatyta tvarka, paaiškėja, kad jis neatitinka nepriekaištingos reputacijos reikalavimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2303](../../pakeitimai/2023/XIV-2303.md), 2023-12-05, paskelbta TAR 2023-12-14, i. k. 2023-24169
+[Nr. XV-1017](../../pakeitimai/2026/XV-1017.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11098
 
 2) kurio teisę eiti valstybės tarnautojo pareigas yra atėmęs teismas;
 
@@ -1309,9 +1310,10 @@ Papildyta straipsniu:
 
 1. Tarnybinė nuobauda turi būti paskirta ne vėliau kaip per vieną mėnesį nuo tarnybinio nusižengimo paaiškėjimo dienos, neįskaitant laiko, kurį diplomatas nebuvo darbe dėl laikinojo nedarbingumo, buvo komandiruotėje arba atostogavo, buvo nušalintas nuo pareigų, taip pat laiko, per kurį Administracinių bylų teisenos įstatymo nustatyta tvarka turi būti išnagrinėtas skundas dėl profesinės sąjungos atstovaujamojo ir (arba) valdymo organo nesutikimo dėl tarnybinės nuobaudos skyrimo diplomatui, o vykstant baudžiamajam procesui arba Seimo kontrolieriui atliekant tyrimą, taip pat atliekant tarnybinį ar kitą kompetentingos institucijos patikrinimą, – ne vėliau kaip per 2 mėnesius nuo baudžiamosios bylos nutraukimo arba teismo nuosprendžio įsiteisėjimo dienos, Seimo kontrolieriaus pažymos surašymo, tarnybinio ar kito kompetentingos institucijos patikrinimo užbaigimo, ikiteisminio tyrimo pabaigos dienos. Į šioje dalyje nustatytą 2 mėnesių tarnybinės nuobaudos skyrimo terminą neįskaitomas laikas, kurį diplomatas nebuvo darbe dėl laikinojo nedarbingumo, buvo komandiruotėje, atostogavo arba buvo nušalintas nuo pareigų, taip pat laikas, per kurį Administracinių bylų teisenos įstatymo nustatyta tvarka turi būti išnagrinėtas skundas dėl profesinės sąjungos atstovaujamojo ir (arba) valdymo organo nesutikimo dėl tarnybinės nuobaudos skyrimo diplomatui. Tarnybinio nusižengimo tyrimas pradedamas užsienio reikalų ministro sprendimu arba gavus oficialią informaciją apie galimą diplomato tarnybinį nusižengimą. Jeigu įsiteisėjusiame teismo sprendime konstatuota, kad Užsienio reikalų ministerija pažeidė įstatymus ar kitus teisės aktus, Užsienio reikalų ministerijoje turi būti pradėtas diplomatų, dėl kurių galimos kaltės buvo padaryti įsiteisėjusiame teismo sprendime konstatuoti įstatymų ar kitų teisės aktų pažeidimai, tarnybinio nusižengimo tyrimas. Tarnybinė nuobauda neskiriama, jeigu nuo nusižengimo padarymo dienos praėjo 6 mėnesiai, išskyrus atvejus, kai tarnybinis nusižengimas nustatomas atliekant auditą, inventorizaciją arba kai Seimo kontrolierius atlieka tyrimą, taip pat kai atliekamas tarnybinis ar kitas kompetentingos institucijos patikrinimas, tiriamas tarnybinis nusižengimas šio straipsnio 2 dalyje numatytais atvejais, atliekamas ikiteisminis tyrimas arba kai yra pažeidžiamos Viešųjų ir privačių interesų derinimo įstatymo nuostatos arba įsiteisėja teismo sprendimas, kuriame konstatuota, kad Užsienio reikalų ministerija pažeidė įstatymus ar kitus teisės aktus. Šiais atvejais tarnybinė nuobauda skiriama ne vėliau kaip per 3 metus nuo nusižengimo padarymo dienos.
 
-2. Tarnybinio nusižengimo tyrimas, gavus oficialią informaciją apie galimą diplomato tarnybinį nusižengimą, pradedamas, o pradėtas tarnybinio nusižengimo tyrimas tęsiamas ir atitinkamas sprendimas dėl tarnybinio nusižengimo padarymo pripažinimo ir tarnybinės nuobaudos skyrimo priimamas taip pat kai su diplomatu, dėl kurio galimo tarnybinio nusižengimo gauta oficiali informacija arba dėl kurio pradėtas tarnybinio nusižengimo tyrimas, nutraukiama diplomato tarnybos sutartis arba terminuota diplomato tarnybos sutartis (netenkama diplomato statuso). Šis sprendimas Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka perduodamas Viešojo sektoriaus darbuotojų registrui ir asmeniui, ėjusiam diplomato pareigas.
+2. Tarnybinio nusižengimo tyrimas, gavus oficialią informaciją apie galimą diplomato tarnybinį nusižengimą, pradedamas, o pradėtas tarnybinio nusižengimo tyrimas tęsiamas ir atitinkamas sprendimas dėl tarnybinio nusižengimo padarymo pripažinimo ir tarnybinės nuobaudos skyrimo priimamas taip pat kai su diplomatu, dėl kurio galimo tarnybinio nusižengimo gauta oficiali informacija arba dėl kurio pradėtas tarnybinio nusižengimo tyrimas, nutraukiama diplomato tarnybos sutartis arba terminuota diplomato tarnybos sutartis (netenkama diplomato statuso). Šis sprendimas Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka perduodamas Viešojo sektoriaus darbuotojų registro informacinei sistemai ir asmeniui, ėjusiam diplomato pareigas.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2303](../../pakeitimai/2023/XIV-2303.md), 2023-12-05, paskelbta TAR 2023-12-14, i. k. 2023-24169
+[Nr. XV-1017](../../pakeitimai/2026/XV-1017.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11098
 
 3. Už vieną tarnybinį nusižengimą galima skirti tik vieną tarnybinę nuobaudą.
 
@@ -1695,11 +1697,12 @@ Straipsnio punkto pakeitimai:
 
 12) po diplomato tarnybinės veiklos vertinimo priimamas sprendimas nutraukti diplomato tarnybos sutartį arba terminuotą diplomato tarnybos sutartį.
 
-13) iš Korupcijos prevencijos įstatymo nustatytais atvejais ir tvarka pateiktos informacijos, iš Viešojo sektoriaus darbuotojų registro gautos informacijos apie asmenis, atleistus iš valstybės tarnautojo pareigų už šiurkštų tarnybinį nusižengimą ar su kuriais diplomato tarnybos sutartis ar terminuota tarnybos sutartis buvo nutraukta dėl šių priežasčių, ar pripažintus padariusiais tarnybinį nusižengimą, už kurį jiems turėtų būti skirta tarnybinė nuobauda – atleidimas iš pareigų ar diplomato tarnybos sutarties ar terminuotos diplomato tarnybos sutarties nutraukimas, ar kitų duomenų, gautų šio įstatymo 6 straipsnio 4 dalyje nustatyta tvarka, paaiškėja, kad diplomatas neatitinka nepriekaištingos reputacijos reikalavimų;
+13) iš Korupcijos prevencijos įstatymo nustatytais atvejais ir tvarka pateiktos informacijos, iš Viešojo sektoriaus darbuotojų registro informacinės sistemos gautos informacijos apie asmenis, kurie buvo atleisti iš valstybės tarnautojo pareigų už šiurkštų tarnybinį nusižengimą ar su kuriais diplomato tarnybos sutartis ar terminuota tarnybos sutartis buvo nutraukta dėl šių priežasčių, ar pripažintus padariusiais tarnybinį nusižengimą, už kurį jiems turėtų būti skirta tarnybinė nuobauda – atleidimas iš pareigų ar diplomato tarnybos sutarties ar terminuotos diplomato tarnybos sutarties nutraukimas, ar kitų duomenų, gautų šio įstatymo 6 straipsnio 4 dalyje nustatyta tvarka, paaiškėja, kad diplomatas neatitinka nepriekaištingos reputacijos reikalavimų;
 Papildyta straipsnio punktu:
 [Nr. XIV-2303](../../pakeitimai/2023/XIV-2303.md), 2023-12-05, paskelbta TAR 2023-12-14, i. k. 2023-24169
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2303](../../pakeitimai/2023/XIV-2303.md), 2023-12-05, paskelbta TAR 2023-12-14, i. k. 2023-24169
+[Nr. XV-1017](../../pakeitimai/2026/XV-1017.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11098
 
 14) diplomato tarnybos sutarties šalims ar terminuotos diplomato tarnybos sutarties šalims susitarus dėl sutarties nutraukimo šio straipsnio 8 dalyje nustatyta tvarka;
 Papildyta straipsnio punktu:
@@ -2133,3 +2136,8 @@ Lietuvos Respublikos diplomatinės tarnybos įstatymo Nr. VIII-1012 3, 17, 37, 4
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-666](../../pakeitimai/2025/XV-666.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22539
 Lietuvos Respublikos diplomatinės tarnybos įstatymo Nr. VIII-1012 89 straipsnio pakeitimo įstatymas
+
+18.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1017](../../pakeitimai/2026/XV-1017.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11098
+Lietuvos Respublikos diplomatinės tarnybos įstatymo Nr. VIII-1012 23, 72 ir 92 straipsnių pakeitimo įstatymas
