@@ -75,7 +75,9 @@ BENDROSIOS NUOSTATOS
 Papildyta straipsnio dalimi:
 [Nr. XIV-2422](../../pakeitimai/2023/XIV-2422.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25643
 
-14. Elektroninių ryšių infrastruktūrai įrengti ir (arba) bendrai naudoti tinkama fizinė infrastruktūra (toliau – tinkamos paskirties fizinė infrastruktūra) – dujų, elektros energijos, įskaitant viešąjį apšvietimą, šildymo, vandens, įskaitant nuotekų tvarkymo infrastruktūrą ir drenažo sistemas, gamybos, paskirstymo, perdavimo, tiekimo ar tvarkymo infrastruktūra, geležinkelių, kelių, uostų, oro uostų infrastruktūra ir kita fizinė infrastruktūra (vamzdynai, kabelių kanalai, kolektoriai, šuliniai, atraminės konstrukcijos, įskaitant bokštus, stiebai, statiniai, statinių įvadai, statinių inžinerinės sistemos ir kita), kuri tinka elektroninių ryšių infrastruktūrai įrengti ir (arba) bendrai naudoti su viešųjų elektroninių ryšių tinklų teikėju.
+14. Neteko galios nuo 2026-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-815](../../pakeitimai/2026/XV-815.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06393
 
 15. Elektroninių ryšių ištekliai – radijo dažniai, radijo dažnių kanalai (toliau kartu – radijo dažniai (kanalai), ryšio numeriai ir kiti elektroninių ryšių tinklų identifikatoriai, įskaitant radijo šaukinius, orbitiniai ištekliai, įskaitant padėtį geostacionarioje orbitoje, taip pat kiti identifikatoriai, reikalingi elektroninių ryšių veiklai vykdyti, elektroninių ryšių tinklams arba radijo ryšio įrenginiams ar galiniams įrenginiams naudoti, elektroninių ryšių paslaugoms teikti.
 
@@ -103,9 +105,13 @@ Papildyta straipsnio dalimi:
 
 27. Informacinės visuomenės paslauga – elektroninėmis priemonėmis ir per atstumą individualiu paslaugų gavėjo prašymu paprastai už atlygį teikiama paslauga.
 
-28. Infrastruktūros naudotojas – viešųjų elektroninių ryšių tinklų teikėjas, kuris yra sudaręs su infrastruktūros valdytoju sutartį dėl bendro elektroninių ryšių infrastruktūros ir (arba) tinkamos paskirties fizinės infrastruktūros įrengimo ir (arba) naudojimo ar kuris pareiškia norą tokią sutartį sudaryti.
+28. Neteko galios nuo 2026-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-815](../../pakeitimai/2026/XV-815.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06393
 
-29. Infrastruktūros valdytojas – asmuo, valdantis elektroninių ryšių infrastruktūrą ir (arba) tinkamos paskirties fizinę infrastruktūrą arba ketinantis vykdyti šios infrastruktūros įrengimo darbus.
+29. Infrastruktūros valdytojas – asmuo, valdantis elektroninių ryšių infrastruktūrą ir (arba) bendrąją fizinę infrastruktūrą arba ketinantis vykdyti šios infrastruktūros įrengimo darbus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-815](../../pakeitimai/2026/XV-815.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06393
 
 30. Interaktyviosios skaitmeninės televizijos įranga – įrenginių, skirtų prijungti prie televizoriaus, rinkinys ar integruota skaitmeninės televizijos įranga, galintys priimti interaktyviosios skaitmeninės televizijos paslaugas.
 
@@ -227,7 +233,9 @@ Papildyta straipsnio dalimi:
 
 77. Taikomųjų programų sąsaja – taikomųjų programų, kurias pateikia transliuotojai (retransliuotojai) ar paslaugų teikėjai, programinės įrangos sąsajos ir ištekliai skaitmeninės televizijos ir radijo paslaugoms teikti skirtoje interaktyviosios skaitmeninės televizijos įrangoje.
 
-78. Universaliosios elektroninių ryšių paslaugos (toliau – universaliosios paslaugos) – minimalus skaičius nustatytos kokybės elektroninių ryšių paslaugų, kurios už prieinamą kainą turi būti teikiamos Lietuvos Respublikos teritorijoje visiems tokias paslaugas pageidaujantiems gauti viešųjų elektroninių ryšių paslaugų vartotojams.
+78. Universaliosios elektroninių ryšių paslaugos (toliau – universaliosios paslaugos) – minimalus skaičius nustatytos kokybės elektroninių ryšių paslaugų, kurios už prieinamą kainą turi būti teikiamos visoje Lietuvos Respublikos teritorijoje visiems tokias paslaugas pageidaujantiems gauti viešųjų elektroninių ryšių paslaugų vartotojams.
+Straipsnio dalies pakeitimai:
+[Nr. XV-815](../../pakeitimai/2026/XV-815.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06393
 
 79. Ūkio subjektas – fizinis ar juridinis asmuo ar fiziniai ir (arba) juridiniai asmenys, kuriuos sieja kontrolės, kaip ji apibrėžta Lietuvos Respublikos konkurencijos įstatyme, santykiai, kurie verčiasi elektroninių ryšių veikla Lietuvos Respublikoje arba kurių veiksmai daro įtaką ar ketinimai, jeigu jie būtų įgyvendinti, galėtų daryti įtaką elektroninių ryšių veiklai Lietuvos Respublikoje.
 
@@ -279,11 +287,16 @@ Straipsnio dalies naikinimas:
 
 101. Žalingieji radijo trukdžiai – radijo trukdžiai, keliantys grėsmę radijo navigacinių tarnybų ar bet kurių kitų saugumo tarnybų funkcionavimui ar labai bloginantys, trukdantys ar nuolat pertraukiantys teisėtai veikiantį radijo ryšį.
 
-102. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatyme, Lietuvos Respublikos asmens su negalia teisių apsaugos pagrindų įstatyme, Lietuvos Respublikos gynybos ir saugumo pramonės įstatyme, Lietuvos Respublikos investicijų įstatyme, Lietuvos Respublikos kelių įstatyme, Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme, Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme, Lietuvos Respublikos mokslo ir studijų įstatyme ir 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamente (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrajame duomenų apsaugos reglamente).
+102. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatyme, Lietuvos Respublikos asmens su negalia teisių apsaugos pagrindų įstatyme, Lietuvos Respublikos gynybos ir saugumo pramonės įstatyme, Lietuvos Respublikos investicijų įstatyme, Lietuvos Respublikos jūros aplinkos apsaugos įstatyme, Lietuvos Respublikos kelių įstatyme, Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme, Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatyme, Lietuvos Respublikos mokslo ir studijų įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos teritorijos administracinių vienetų ir jų ribų įstatyme, Lietuvos Respublikos teritorijų planavimo įstatyme, Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatyme, ir 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamente (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrajame duomenų apsaugos reglamente), Reglamente (ES) 2024/1309.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2202](../../pakeitimai/2023/XIV-1586.md), 2023-10-26, paskelbta TAR 2023-11-07, i. k. 2023-21642
 [Nr. XIV-2422](../../pakeitimai/2023/XIV-2422.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25643
 [Nr. XV-477](../../pakeitimai/2025/XV-477.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17631
+[Nr. XV-815](../../pakeitimai/2026/XV-815.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06393
+
+103. Reglamento (ES) 2024/1309 2 straipsnio pirmojoje pastraipoje nurodyta sąvoka „itin didelio pralaidumo tinklas“ atitinka šio  straipsnio 37 dalyje apibrėžtą sąvoką „labai pralaidus elektroninių ryšių tinklas“. Reglamento (ES) 2024/1309 2 straipsnio 4 punkte apibrėžta sąvoka „fizinė infrastruktūra“ atitinka šiame įstatyme vartojamą sąvoką „bendroji fizinė infrastruktūra“.
+Papildyta straipsnio dalimi:
+[Nr. XV-815](../../pakeitimai/2026/XV-815.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06393
 
 II SKYRIUS
 VALSTYBĖS POLITIKOS ELEKTRONINIŲ RYŠIŲ SRITYJE FORMAVIMO IR ELEKTRONINIŲ RYŠIŲ VEIKLOS REGULIAVIMO SISTEMA
@@ -472,7 +485,17 @@ Straipsnio punkto pakeitimai:
 
 14) rengia ir tvirtina informacijos, kuria prisidedama prie rinkos atvirumo ir konkurencingumo, skelbimo taisykles, įskaitant skelbiamos informacijos mastą, atsižvelgdama į teisės normas, reglamentuojančias konfidencialios informacijos, įskaitant valstybės, tarnybos, komercines paslaptis ar informaciją apie fizinio asmens privatų gyvenimą, apsaugą;
 
-15) šio įstatymo ir kitų įstatymų, Vyriausybės nutarimų, Europos Sąjungos teisės aktų ir jų įgyvendinamųjų teisės aktų pagrindu priima teisės aktus, atlieka kitas šio ir kitų įstatymų, Vyriausybės nutarimų, Europos Sąjungos teisės aktų ir jų įgyvendinamųjų teisės aktų, Ryšių reguliavimo tarnybos nuostatų nustatytas funkcijas.
+15) atlieka Reglamento (ES) 2024/1309 12 straipsnio 3 dalyje nurodyto bendrojo skaitmeninės prieigos punkto funkciją;
+Papildyta straipsnio punktu:
+[Nr. XV-815](../../pakeitimai/2026/XV-815.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06393
+
+16) vykdo Reglamente (ES) 2024/1309 nurodytas nacionalinės ginčų sprendimo įstaigos funkcijas;
+Papildyta straipsnio punktu:
+[Nr. XV-815](../../pakeitimai/2026/XV-815.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06393
+
+17) šio įstatymo ir kitų įstatymų, Vyriausybės nutarimų, Europos Sąjungos teisės aktų ir jų įgyvendinamųjų teisės aktų pagrindu priima teisės aktus, atlieka kitas šio ir kitų įstatymų, Vyriausybės nutarimų, Europos Sąjungos teisės aktų ir jų įgyvendinamųjų teisės aktų, Ryšių reguliavimo tarnybos nuostatų nustatytas funkcijas.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-815](../../pakeitimai/2026/XV-815.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06393
 
 2. Taryba:
 
@@ -581,7 +604,9 @@ Ryšių reguliavimo tarnyba turi teisę:
 
 5. Lietuvos Respublikos muitinė pagal kompetenciją bendradarbiauja su Ryšių reguliavimo tarnyba, šiai atliekant funkcijas, susijusias su radijo ryšio įrenginių ir galinių įrenginių bei aparatūros ir įrenginių teikimu į rinką, keičiasi susijusia informacija.
 
-6. Susisiekimo ministerija ir Ryšių reguliavimo tarnyba bendradarbiauja su Lietuvos standartizacijos departamentu ir Lietuvos Respublikos standartizacijos įstatymo nustatyta tvarka dalyvauja standartizacijos, susijusios su elektroninių ryšių tinklų, elektroninių ryšių paslaugų, susijusių priemonių ir susijusių paslaugų teikimu, įskaitant radijo ir (arba) televizijos programų transliavimą, taip pat su techninėmis sąsajomis ir (arba) tinklų funkcionavimu, galinių įrenginių, įskaitant radijo ir televizijos programų priėmimo įrangą, sąveika, procese, keičiasi su standartizacija susijusia informacija.
+6. Susisiekimo ministerija ir Ryšių reguliavimo tarnyba bendradarbiauja su nacionaline standartizacijos institucija ir Lietuvos Respublikos standartizacijos įstatymo nustatyta tvarka dalyvauja standartizacijos, susijusios su elektroninių ryšių tinklų, elektroninių ryšių paslaugų, susijusių priemonių ir susijusių paslaugų teikimu, įskaitant radijo ir (arba) televizijos programų transliavimą, taip pat su techninėmis sąsajomis ir (arba) tinklų funkcionavimu, galinių įrenginių, įskaitant radijo ir televizijos programų priėmimo įrangą, sąveika, procese, keičiasi su standartizacija susijusia informacija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-815](../../pakeitimai/2026/XV-815.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06393
 
 7. Lietuvos Respublikos sveikatos apsaugos ministerija, nustatydama higienos normas, susijusias su elektromagnetinio spinduliavimo normomis, konsultuojasi su Ryšių reguliavimo tarnyba. Sveikatos apsaugos ministerija keičiasi su Ryšių reguliavimo tarnyba informacija apie higienos normas, susijusias su elektromagnetinio spinduliavimo normomis. Nacionalinis visuomenės sveikatos centras prie Sveikatos apsaugos ministerijos, atlikdamas savo funkcijas, susijusias su elektromagnetinio spinduliavimo normų priežiūra, konsultuojasi su Ryšių reguliavimo tarnyba, taip pat su šia institucija keičiasi susijusia informacija.
 
@@ -1098,7 +1123,9 @@ Elektroninių ryšių tinklų, kurie naudojami skaitmeninės televizijos paslaug
 
 4. Ryšių reguliavimo tarnyba turi teisę šio straipsnio 1 dalyje nurodytose srityse nustatyti savarankiškus techninius reikalavimus.
 
-5. Lietuvos standartizacijos departamentas Standartizacijos įstatymo nustatyta tvarka ir sąlygomis užtikrina, kad tarptautiniai ir Europos standartai, susiję su elektroninių ryšių tinklų, elektroninių ryšių paslaugų, susijusių priemonių ir susijusių paslaugų teikimu, įskaitant radijo ir (arba) televizijos programų transliavimą, taip pat su techninėmis sąsajomis ir (arba) tinklų funkcionavimu, galinių įrenginių, įskaitant radijo ir televizijos programų priėmimo įrangą, sąveika, būtų perimti kaip Lietuvos standartai.
+5. Nacionalinė standartizacijos institucija Standartizacijos įstatymo nustatyta tvarka ir sąlygomis užtikrina, kad tarptautiniai ir Europos standartai, susiję su elektroninių ryšių tinklų, elektroninių ryšių paslaugų, susijusių priemonių ir susijusių paslaugų teikimu, įskaitant radijo ir (arba) televizijos programų transliavimą, taip pat su techninėmis sąsajomis ir (arba) tinklų funkcionavimu, galinių įrenginių, įskaitant radijo ir televizijos programų priėmimo įrangą, sąveika, būtų perimti kaip Lietuvos standartai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-815](../../pakeitimai/2026/XV-815.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06393
 
 6. Taikomųjų programų sąsajų savininkai privalo sąžiningomis, protingumo kriterijus atitinkančiomis ir nediskriminacinėmis sąlygomis už tinkamą atlyginimą pateikti visą informaciją, kuri reikalinga, kad skaitmeninės televizijos paslaugų teikėjai galėtų teikti visas taikomųjų programų sąsajos palaikomas paslaugas visiškai funkcionalia forma, įskaitant skaitmeninės televizijos paslaugų teikimą neįgaliems galutiniams paslaugų gavėjams.
 
@@ -1106,7 +1133,9 @@ Elektroninių ryšių tinklų, kurie naudojami skaitmeninės televizijos paslaug
 
 34 straipsnis. Ginčų tarp ūkio subjektų nagrinėjimas ne teismo tvarka
 
-1. Ryšių reguliavimo tarnyba privaloma ne teismo tvarka nagrinėja ginčus tarp ūkio subjektų, teikiančių elektroninių ryšių tinklus ir (arba) elektroninių ryšių paslaugas, taip pat tarp ūkio subjektų, teikiančių elektroninių ryšių tinklus ir (arba) elektroninių ryšių paslaugas, ir susijusių priemonių teikėjų dėl šio įstatymo reglamentuotų visuomeninių santykių. Ginčams tarp infrastruktūros naudotojų ir infrastruktūros valdytojų dėl šio įstatymo 44 ir 45 straipsniuose reglamentuotų visuomeninių santykių nagrinėti taikomos šio straipsnio nuostatos. Nagrinėjant ginčą dėl šio įstatymo 44 ir 45 straipsniuose reglamentuotų visuomeninių santykių, tinkamos paskirties fizinės infrastruktūros įrengimo valstybinę priežiūrą atliekančios ir (arba) kitos kompetentingos institucijos privalo per Ryšių reguliavimo tarnybos nustatytą ne trumpesnį kaip 10 darbo dienų terminą nuo Ryšių reguliavimo tarnybos prašymo gavimo dienos pateikti išvadą dėl ginčo esmės (ieškovo prašymo, atsakovo paaiškinimų ir panašiai).
+1. Ryšių reguliavimo tarnyba privaloma ne teismo tvarka nagrinėja ginčus tarp ūkio subjektų, teikiančių elektroninių ryšių tinklus ir (arba) elektroninių ryšių paslaugas, taip pat tarp ūkio subjektų, teikiančių elektroninių ryšių tinklus ir (arba) elektroninių ryšių paslaugas, ir susijusių priemonių teikėjų dėl šio įstatymo reglamentuotų visuomeninių santykių, taip pat Reglamento (ES) 2024/1309 13 straipsnio 1 dalies a–d punktuose nurodytus ginčus (toliau – ginčai pagal Reglamentą (ES) 2024/1309). Ginčams pagal Reglamentą (ES) 2024/1309 nagrinėti šio straipsnio nuostatos taikomos tiek, kiek kitaip nenustatyta Reglamente (ES) 2024/1309. Nagrinėjant ginčus pagal Reglamentą (ES) 2024/1309, bendrosios fizinės infrastruktūros įrengimo valstybinę priežiūrą atliekančios ir (arba) kitos kompetentingos institucijos privalo per Ryšių reguliavimo tarnybos nustatytą ne trumpesnį kaip 10 darbo dienų terminą nuo Ryšių reguliavimo tarnybos prašymo gavimo dienos pateikti išvadą dėl ginčo esmės (ieškovo prašymo, atsakovo paaiškinimų).
+Straipsnio dalies pakeitimai:
+[Nr. XV-815](../../pakeitimai/2026/XV-815.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06393
 
 2. Tuo atveju, jeigu ginčas dėl šio įstatymo reglamentuotų visuomeninių santykių yra kilęs tarp ūkio subjektų, teikiančių elektroninių ryšių tinklus ir (arba) elektroninių ryšių paslaugas, ar tarp ūkio subjektų, teikiančių elektroninių ryšių tinklus ir (arba) elektroninių ryšių paslaugas, ir susijusių priemonių teikėjų, iš kurių bent vienas veikia Lietuvos Respublikoje, o kitas (kiti) kitose Europos Sąjungos valstybėse narėse, ir šis ginčas gali turėti įtakos valstybių narių tarpusavio prekybai, Ryšių reguliavimo tarnyba apie tai informuoja Europos elektroninių ryšių reguliuotojų instituciją ir prašo jos pateikti nuomonę dėl veiksmų, kurių turi būti imtasi ginčui išnagrinėti. Šioje dalyje nurodytas kreipimasis neužkerta kelio imtis šio straipsnio 11 dalyje nurodytų veiksmų, tačiau sprendimas dėl ginčo gali būti priimtas tik gavus Europos elektroninių ryšių reguliuotojų institucijos nuomonę.
 
@@ -1164,7 +1193,9 @@ Straipsnio dalies pakeitimai:
 
 2) šio straipsnio 2 dalyje nurodytų ginčų ne vėliau kaip per vieną mėnesį nuo Europos elektroninių ryšių reguliuotojų institucijos nuomonės pateikimo dienos ir kuo labiau į ją atsižvelgdama;
 
-3) ginčų, kilusių dėl šio įstatymo 44 straipsnyje reglamentuotų visuomeninių santykių ir 45 straipsnio 9 dalyje reglamentuotų visuomeninių santykių, kiek jie yra susiję su informacijos iš infrastruktūros valdytojų gavimu ir infrastruktūros apžiūra jos įrengimo vietoje, ir dėl statinio ir (arba) jo inžinerinių sistemų bendro naudojimo, ne vėliau kaip per 2 mėnesius nuo prašymo išnagrinėti ginčą priėmimo dienos; 2 mėnesių terminas Ryšių reguliavimo tarnybos motyvuotu sprendimu gali būti pratęstas, kai dėl išimtinių aplinkybių ginčui nagrinėti reikia ilgesnio laiko, tačiau ne daugiau kaip 2 kartus, kiekvieną kartą terminą pratęsiant ne ilgiau kaip 2 mėnesiams.
+3) ginčų pagal Reglamentą (ES) 2024/1309 per šiame reglamente nustatytus terminus.
+Straipsnio punkto pakeitimai:
+[Nr. XV-815](../../pakeitimai/2026/XV-815.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06393
 
 16. Ryšių reguliavimo tarnybos sprendimas įsiteisėja ir yra privalomas vykdyti pasibaigus terminui, nustatytam šio straipsnio 20 dalyje, per kurį ginčo šalys turi teisę kreiptis tiesiogiai į Vilniaus apygardos teismą ir prašyti nagrinėti jų ginčą iš esmės. Tuo atveju, kai pagal šio straipsnio 19 dalį yra paduodamas skundas dėl Ryšių reguliavimo tarnybos sprendimo dalies dėl šalies išlaidų, susijusių su ginčo nagrinėjimu, atlyginimo, Ryšių reguliavimo tarnybos sprendimas, išskyrus dalį dėl šalies išlaidų, susijusių su ginčo nagrinėjimu, atlyginimo, įsiteisėja ir yra privalomas vykdyti šioje dalyje nustatyta tvarka. Ryšių reguliavimo tarnybos procedūriniai sprendimai, priimti nagrinėjant ginčą, įsigalioja ir yra privalomi vykdyti nuo jų priėmimo dienos.
 
@@ -1180,7 +1211,9 @@ Straipsnio dalies pakeitimai:
 
 22. Ginčo nagrinėjimo procedūra Ryšių reguliavimo tarnyboje gali būti atnaujinta, mutatis mutandis vadovaujantis Civilinio proceso kodekso XVIII skyriuje nustatyta tvarka.
 
-23. Ryšių reguliavimo tarnyba nustato ginčų tarp ūkio subjektų nagrinėjimo Ryšių reguliavimo tarnyboje taisykles. Šiose taisyklėse nustatomi prašymų išnagrinėti ginčą formos, turinio ir pateikimo, įrodymų pateikimo ir rinkimo reikalavimai, detalizuojami laikinųjų apsaugos priemonių taikymo, panaikinimo ir pakeitimo pagrindai, sąlygos ir tvarka, taip pat nustatoma detali ginčų nagrinėjimo procedūra.
+23. Ryšių reguliavimo tarnyba nustato ginčų tarp ūkio subjektų ir ginčų pagal Reglamentą (ES) 2024/1309 nagrinėjimo Ryšių reguliavimo tarnyboje taisykles. Šiose taisyklėse nustatomi prašymų išnagrinėti ginčą formos, turinio ir pateikimo, įrodymų pateikimo ir rinkimo reikalavimai, detalizuojami laikinųjų apsaugos priemonių taikymo, panaikinimo ir pakeitimo pagrindai, sąlygos ir tvarka, taip pat nustatoma detali ginčų nagrinėjimo procedūra.
+Straipsnio dalies pakeitimai:
+[Nr. XV-815](../../pakeitimai/2026/XV-815.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06393
 
 24. Ginčų tarp ūkio subjektų nagrinėjimą padeda organizuoti ir Tarybai pasiūlymus dėl ginčų sprendimo teikia Tarybos pirmininko iš Ryšių reguliavimo tarnybos valstybės tarnautojų sudaryta komisija. Komisijos darbo tvarką nustato Taryba.
 Straipsnio dalies pakeitimai:
@@ -1409,6 +1442,19 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-2422](../../pakeitimai/2023/XIV-2422.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25643
 
+421 straipsnis. Elektroninių ryšių infrastruktūros įrengimas Lietuvos Respublikos teritorinėje jūroje ir (ar) išskirtinėje ekonominėje zonoje
+
+1. Elektroninių ryšių infrastruktūros įrengimo Lietuvos Respublikos teritorinėje jūroje ir (ar) išskirtinėje ekonominėje zonoje projektams taikomas Teritorijų planavimo įstatyme nustatytas valstybei svarbių projektų teritorijų planavimo teisinis reguliavimas, jeigu  planuojami įgyvendinti projektai atitinka šiuos reikalavimus ir sąlygas:
+
+1) Ryšių reguliavimo tarnyba, per 30 kalendorinių dienų nuo asmens, ketinančio įgyvendinti elektroninių ryšių infrastruktūros įrengimo Lietuvos Respublikos teritorinėje jūroje ir (ar) išskirtinėje ekonominėje zonoje projektą, kreipimosi gavimo dienos įvertinusi projektą, pateikia asmeniui ir Susisiekimo ministerijai išvadą, kad įgyvendintas projektas turės reikšmingą teigiamą poveikį šalies skaitmeniniam junglumui ir atitinka Ryšių reguliavimo tarnybos nustatytus reikalavimus viešųjų elektroninių ryšių paslaugų nepertraukiamam teikimui užtikrinti;
+
+2) elektroninių ryšių infrastruktūros jungtys planuojamos įrengti tik su Europos Sąjungos, Europos ekonominės erdvės ir (ar) Šiaurės Atlanto sutarties organizacijos valstybėmis narėmis.
+
+2. Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo 12 straipsnyje nustatyta tvarka įvertinus asmenų, ketinančių įgyvendinti šio straipsnio 1 dalyje nurodytus elektroninių ryšių infrastruktūros įrengimo Lietuvos Respublikos teritorinėje jūroje ir (ar) išskirtinėje ekonominėje zonoje projektus, atitiktį nacionalinio saugumo interesams, Susisiekimo ministerija, atsižvelgdama į Ryšių reguliavimo tarnybos pagal šio straipsnio 1 dalies 1 punktą pateiktą išvadą, turi teisę sudaryti sutartį dėl projekto įgyvendinimo. Sudarius šią sutartį, elektroninių ryšių infrastruktūros įrengimo Lietuvos Respublikos teritorinėje jūroje ir (ar) išskirtinėje ekonominėje zonoje projekto teritorijų planavimo dokumento planavimo organizatoriaus funkcijas vykdo Susisiekimo ministerija. Tokiam teritorijų planavimo dokumentui taikoma Teritorijų planavimo įstatyme nustatyta valstybei svarbių projektų teritorijų planavimo dokumentų rengimo, derinimo, keitimo, koregavimo, tikrinimo, tvirtinimo, galiojimo, viešinimo ir ginčų sprendimo tvarka.
+
+Papildyta straipsniu:
+[Nr. XV-815](../../pakeitimai/2026/XV-815.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06393
+
 43 straipsnis. Kelio elementų naudojimas viešųjų elektroninių ryšių tinklų elektroninių ryšių infrastruktūrai įrengti
 
 1. Asmenys, suderinę su valstybės ar savivaldybių institucijomis, valstybės ar savivaldybės valdomomis įmonėmis, turi teisę viešiesiems elektroninių ryšių tinklams tiesti ir šių tinklų elektroninių ryšių infrastruktūrai įrengti nemokamai naudotis valstybės ir savivaldybių kelių elementais, išskyrus ryšių bokštus.
@@ -1417,111 +1463,35 @@ Straipsnio dalies pakeitimai:
 
 2. Asmuo, baigęs elektroninių ryšių infrastruktūros įrengimo, rekonstrukcijos ar remonto darbus, teisės aktų nustatyta tvarka turi neatlygintinai sutvarkyti kelius ir (arba) jų elementus.
 
-44 straipsnis. Bendras elektroninių ryšių infrastruktūros ir (arba) tinkamos paskirties fizinės infrastruktūros įrengimas
+44 straipsnis. Elektroninių ryšių infrastruktūros ir (arba) bendrosios fizinės infrastruktūros  įrengimo koordinavimas
 
-1. Infrastruktūros valdytojai, kurie ketina vykdyti elektroninių ryšių infrastruktūros ir (arba) tinkamos paskirties fizinės infrastruktūros, skirtos gamybos, tiekimo, paskirstymo ir (arba) transporto paslaugoms teikti, įrengimo darbus, kurie visiškai ar iš dalies yra finansuojami valstybės, savivaldybės, Europos Sąjungos struktūrinių fondų lėšomis (toliau – įrengimo darbai), privalo ne vėliau kaip likus 2 mėnesiams iki kreipimosi į kompetentingas institucijas dėl reikalingų leidimų atlikti įrengimo darbus gavimo (jeigu tokių leidimų nereikia, iki įrengimo darbų pradžios) Topografijos ir inžinerinės infrastruktūros informacinėje sistemoje paskelbti informaciją apie numatomą įrengimo darbų pradžią ir galimybes infrastruktūros naudotojams įsirengti elektroninių ryšių infrastruktūrą infrastruktūros valdytojams vykdant įrengimo darbus (toliau – bendras infrastruktūrų įrengimas).
+1. Civilinės inžinerijos darbų, susijusių su elektroninių ryšių infrastruktūra ir bendrąja fizine infrastruktūra, koordinavimą reglamentuoja Reglamentas (ES) 2024/1309. Ryšių reguliavimo tarnyba savo tvirtinamose elektroninių ryšių infrastruktūros įrengimo ir naudojimo taisyklėse turi teisę nustatyti Reglamento  (ES) 2024/1309 nuostatų įgyvendinimo tvarką.
 
-2. Infrastruktūros valdytojai pagal šio straipsnio 1 dalį privalo paskelbti informaciją apie:
+2. Informacija apie planuojamą įrengti elektroninių ryšių infrastruktūrą ir bendrąją fizinę infrastruktūrą, nurodyta Reglamento (ES) 2024/1309 6 straipsnio 1 dalyje, Lietuvos Respublikos geodezijos ir kartografijos įstatymo nustatyta tvarka skelbiama Topografijos ir inžinerinės infrastruktūros informacinėje sistemoje.
 
-1) elektroninių ryšių infrastruktūros ir (arba) tinkamos paskirties fizinės infrastruktūros rūšį, jos elementus ir įrengimo vietą;
+3. Informacija apie elektroninių ryšių infrastruktūros įrengimo, statybos tvarką ir sąlygas bei priėjimo teises suteikiama, taip pat galimybė operatoriams teikti prašymus išduoti elektroninių ryšių infrastruktūros įrengimo ar statybos leidimus ir prašymus suteikti priėjimo teises, vadovaujantis Reglamento (ES) 2024/1309 7 straipsnyje nustatytais reikalavimais, sudaroma Topografijos, inžinerinės infrastruktūros, teritorijų planavimo ir statybos elektroninių vartų informacinėje sistemoje ir Valstybės informacinių išteklių sąveikumo platformoje.
 
-2) numatomas įrengimo darbų pradžios ir pabaigos datas;
+4. Aplinkos ministras, suderinęs su Ryšių reguliavimo tarnyba, nustato Reglamento (ES) 2024/1309 10 straipsnio 7 ir 8 dalyse nurodytas pastatų kategorijas ir rūšis, kurioms Reglamento (ES) 2024/1309 10 straipsnio 1, 2 ir 3 dalyse nustatyti reikalavimai netaikomi arba taikomi tik padarius tinkamas technines korekcijas, ir paskelbia šią informaciją bendrajame skaitmeninės prieigos punkte.
 
-3) kontaktinius duomenis.
+Straipsnio pakeitimai:
+[Nr. XV-815](../../pakeitimai/2026/XV-815.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06393
 
-3. Infrastruktūros naudotojas, pageidaujantis įsirengti elektroninių ryšių infrastruktūrą, Elektroninių ryšių infrastruktūros įrengimo ir naudojimo taisyklėse nustatyta tvarka ir sąlygomis nuo šio straipsnio 2 dalyje nurodytos informacijos paskelbimo Topografijos ir inžinerinės infrastruktūros informacinėje sistemoje dienos, ne vėliau kaip likus vienam mėnesiui iki infrastruktūros valdytojo kreipimosi į kompetentingas institucijas dėl reikalingų leidimų (jeigu tokių leidimų nereikia, iki įrengimo darbų pradžios), privalo pateikti infrastruktūros valdytojui prašymą bendrai įrengti infrastruktūras.
+45 straipsnis. Prieiga prie esamos bendrosios fizinės infrastruktūros
 
-4. Infrastruktūros valdytojai, ketinantys vykdyti įrengimo darbus, privalo proporcingomis, skaidriomis ir nediskriminacinėmis sąlygomis leisti infrastruktūros naudotojams įsirengti elektroninių ryšių infrastruktūrą, išskyrus atvejus, kai:
+1. Prieigos prie esamos bendrosios fizinės infrastruktūros suteikimo tvarką ir sąlygas reglamentuoja Reglamentas (ES) 2024/1309. Ryšių reguliavimo tarnyba savo tvirtinamose elektroninių ryšių infrastruktūros įrengimo ir naudojimo taisyklėse turi teisę nustatyti Reglamento  (ES) 2024/1309 nuostatų įgyvendinimo tvarką.
 
-1) dėl to atsirastų nepagrįstų papildomų sąnaudų, įskaitant sąnaudas dėl įrengimo darbų vėlavimo;
+2. Šviesolaidiniam ryšiui parengta fizinė pastato infrastruktūra ir pastato šviesolaidinio ryšio instaliacija, įrengta vadovaujantis Reglamento (ES) 2024/1309 10 straipsnio 3 dalimi, yra laikoma pastato savininkų bendrosios dalinės nuosavybės objektu – pastato bendrąja inžinerine sistema.
 
-2) tai trukdytų atlikti įrengimo darbus;
+3. Operatoriai, vadovaujantis Reglamento (ES) 2024/1309 4 straipsnyje nustatytais reikalavimais, turi teisę gauti informaciją apie esamą bendrąją fizinę infrastruktūrą, skelbiamą Topografijos ir inžinerinės infrastruktūros informacinėje sistemoje Geodezijos ir kartografijos įstatymo nustatyta tvarka.
 
-3) prašymas bendrai įrengti infrastruktūras pateiktas praleidus šio straipsnio 3 dalyje nustatytą terminą, tai yra pateiktas likus mažiau kaip vienam mėnesiui iki infrastruktūros valdytojo kreipimosi į kompetentingas institucijas dėl reikalingų leidimų (jeigu tokių leidimų nereikia, iki įrengimo darbų pradžios).
+4. Privačios nuosavybės teise valdomų pastatų, kurie pagal statinio paskirties duomenyse nurodytą statinio naudojimo tikslą skirti ūkinei komercinei veiklai vykdyti ir yra kaimo gyvenamosiose vietovėse ir kurie nepriklauso tinklo operatoriui ir nėra jo kontroliuojami, savininkai, gavę rašytinį operatoriaus prašymą, turi patenkinti pagrįstus prašymus dėl prieigos prie tų pastatų, įskaitant jų stogus, kad būtų galima įdiegti itin didelio pralaidumo tinklus ar susijusių priemonių elementus, jeigu yra įvykdytos Reglamento (ES) 2024/1309 3 straipsnio 3 dalies b ir c punktuose nurodytos sąlygos.
 
-5. Infrastruktūros valdytojas turi teisę Statybos įstatymo ir jo įgyvendinamųjų teisės aktų nustatyta tvarka kreiptis į kompetentingas institucijas dėl reikalingų leidimų atlikti įrengimo darbus gavimo (jeigu tokių leidimų nereikia, pradėti įrengimo darbus), jeigu:
+5. Ryšių reguliavimo tarnyba nustato Reglamento (ES) 2024/1309 4 straipsnio 7 dalyje įtvirtintų išimčių taikymo pagrindimą, kriterijus, sąlygas ir paskelbia šią informaciją Topografijos ir inžinerinės infrastruktūros informacinėje sistemoje.
 
-1) infrastruktūros valdytojas negavo prašymų bendrai įrengti infrastruktūras per šio straipsnio 3 dalyje nustatytą terminą;
+6. Reglamento (ES) 2024/1309 3 straipsnio 1, 4 ir 5 dalys netaikomos statiniams, nurodytiems šio įstatymo 461 straipsnio 5 dalies 1 ir 5 punktuose.
 
-2) pasibaigė šio straipsnio 3 dalyje nustatytas terminas ir infrastruktūros valdytojas yra sudaręs sutartį (sutartis) dėl bendro infrastruktūrų įrengimo su prašymą (prašymus) bendrai įrengti infrastruktūras padavusiu (padavusiais) infrastruktūros naudotoju (naudotojais);
-
-3) infrastruktūros valdytojas atsisakė patenkinti prašymą bendrai įrengti infrastruktūras ir infrastruktūros naudotojas per vieną mėnesį nuo atsisakymo gavimo dienos nesikreipė į Ryšių reguliavimo tarnybą, kad ši išnagrinėtų ginčą, o šio straipsnio 3 dalyje nustatytas terminas yra pasibaigęs;
-
-4) infrastruktūros valdytojas atsisakė patenkinti prašymą bendrai įrengti infrastruktūras ir yra įsigaliojęs Ryšių reguliavimo tarnybos sprendimas dėl ginčo, o šio straipsnio 3 dalyje nustatytas terminas yra pasibaigęs.
-
-6. Infrastruktūros valdytojas sutartį dėl bendro infrastruktūrų įrengimo su infrastruktūros naudotoju turi sudaryti arba raštu motyvuotai atsisakyti ją sudaryti ne vėliau kaip per vieną mėnesį nuo prašymo bendrai įrengti infrastruktūras gavimo dienos. Sutarties dėl bendro infrastruktūrų įrengimo sudarymas nesuteikia infrastruktūros naudotojui nuosavybės teisių į infrastruktūros valdytojo įrengiamą elektroninių ryšių infrastruktūrą ir (arba) tinkamos paskirties fizinę infrastruktūrą, išskyrus atvejus, kai sutartyje dėl bendro infrastruktūrų įrengimo numatyta kitaip.
-
-7. Derantis dėl sutarties dėl bendro infrastruktūrų įrengimo sudarymo, infrastruktūros naudotojas, pateikęs prašymą infrastruktūros valdytojui, turi teisę gauti iš jo šio straipsnio 9 dalyje nurodytą informaciją apie vykdomus arba ketinamus vykdyti įrengimo darbus, kai yra išduoti reikalingi leidimai vykdyti šiuos darbus arba kai dėl šių leidimų kreiptasi į kompetentingas institucijas, arba numatoma per artimiausius 6 mėnesius dėl jų gavimo kreiptis į kompetentingas institucijas (jeigu tokių leidimų nereikia, numatoma per artimiausius 6 mėnesius pradėti įrengimo darbus). Infrastruktūros valdytojas turi teisę kreiptis į Ryšių reguliavimo tarnybą, kad ji savo interneto svetainėje Elektroninių ryšių infrastruktūros įrengimo ir naudojimo taisyklėse nustatyta tvarka paskelbtų šio straipsnio 9 dalyje nurodytą informaciją apie šioje dalyje nurodytus įrengimo darbus.
-
-8. Infrastruktūros valdytojas šio straipsnio 7 dalyje nurodytą prašymą privalo išnagrinėti ir proporcingomis, nediskriminacinėmis, skaidriomis sąlygomis informaciją pateikti ar atsisakyti ją pateikti ne vėliau kaip per 14 kalendorinių dienų nuo prašymo gavimo dienos. Infrastruktūros valdytojas neturi teisės atsisakyti patenkinti šio straipsnio 7 dalyje nurodyto prašymo, išskyrus atvejus, kai:
-
-1) informacijos pateikimas sukeltų grėsmę elektroninių ryšių infrastruktūros ir (arba) tinkamos paskirties fizinės infrastruktūros saugumui, visuomenės saugumui ir (arba) sveikatai;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2905](../../pakeitimai/2023/XIV-2422.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13540
-
-2) infrastruktūros valdytojas prašomą pateikti informaciją jau yra paskelbęs;
-
-3) prašoma informacija yra paskelbta Ryšių reguliavimo tarnybos interneto svetainėje.
-
-9. Infrastruktūros valdytojas Elektroninių ryšių infrastruktūros įrengimo ir naudojimo taisyklėse nustatyta tvarka ir sąlygomis privalo pateikti informaciją infrastruktūros naudotojui, išskyrus šio straipsnio 8 dalyje nurodytus atvejus, apie:
-
-1) šio straipsnio 7 dalyje nurodytos elektroninių ryšių infrastruktūros ir (arba) tinkamos paskirties fizinės infrastruktūros rūšį, jos elementus ir įrengimo vietą;
-
-2) numatomas įrengimo darbų pradžios ir pabaigos datas;
-
-3) kontaktinius (asmens ar padalinio) duomenis.
-
-10. Jeigu tarp infrastruktūros valdytojo ir infrastruktūros naudotojo kyla ginčų dėl bendro infrastruktūrų įrengimo, sutarties dėl bendro infrastruktūrų įrengimo sudarymo ir (arba) šios sutarties sąlygų (įskaitant bet kuriuos su šia sutartimi susijusius reikalavimus), šio straipsnio 9 dalyje nurodytos informacijos nepateikimo arba netinkamo pateikimo, suinteresuota šalis turi teisę kreiptis į Ryšių reguliavimo tarnybą su prašymu išnagrinėti ginčą.
-
-11. Ryšių reguliavimo tarnyba bendro infrastruktūrų įrengimo tvarką ir sąlygas nustato Elektroninių ryšių infrastruktūros įrengimo ir naudojimo taisyklėse.
-
-12. Infrastruktūros naudotojai, gavę šio straipsnio 9 dalyje nurodytą informaciją, privalo užtikrinti informacijos konfidencialumą, išskyrus informaciją, kuri šiame įstatyme nustatyta tvarka, atvejais ir sąlygomis negali būti konfidenciali.
-
-45 straipsnis. Bendras elektroninių ryšių infrastruktūros ir (arba) tinkamos paskirties fizinės infrastruktūros naudojimas
-
-1. Infrastruktūros valdytojai turi teisę siūlyti infrastruktūros naudotojams bendrai naudotis jų valdoma esama elektroninių ryšių infrastruktūra ir (arba) tinkamos paskirties fizine infrastruktūra ir įsirengti elektroninių ryšių infrastruktūrą, paskelbdami savo interneto svetainėje ar kitais būdais padarydami viešai prieinama informaciją apie esamą elektroninių ryšių infrastruktūrą ir (arba) tinkamos paskirties fizinę infrastruktūrą (infrastruktūros rūšį, įrengimo vietą, maršrutą, užpildymą ir panašiai).
-
-2. Jeigu infrastruktūros naudotojas negali įgyvendinti teisės įrengti reikalingą elektroninių ryšių infrastruktūrą arba jeigu tokios teisės įgyvendinimo išlaidos yra neproporcingai didelės ir kai tai iš infrastruktūros valdytojo nereikalauja papildomų esminių darbų, infrastruktūros valdytojas privalo, laikydamasis nediskriminavimo ir skaidrumo principų, su infrastruktūros naudotoju sudaryti sutartį dėl bendro esamos elektroninių ryšių infrastruktūros ir (arba) tinkamos paskirties fizinės infrastruktūros naudojimo ir elektroninių ryšių infrastruktūros įrengimo (toliau – sutartis dėl bendro infrastruktūros naudojimo).
-
-3. Infrastruktūros valdytojas šio straipsnio 2 dalyje nustatytais atvejais ar motyvuodamas tuo, kad nėra infrastruktūros valdytojo valdomos elektroninių ryšių infrastruktūros ir (arba) tinkamos paskirties fizinės infrastruktūros valdymo teisėtumą patvirtinančių dokumentų (jų infrastruktūros valdytojas neturi, jie prarasti ir panašiai), negali atsisakyti sudaryti su infrastruktūros naudotoju sutarties dėl bendro infrastruktūros naudojimo, nebent egzistuoja bent vienas šioje dalyje nurodytas objektyvus, skaidrus ir proporcingas pagrindas:
-
-1) egzistuoja techniškai ir ekonomiškai pagrįstų naujos elektroninių ryšių infrastruktūros įrengimo alternatyvų ir infrastruktūros naudotojas gali įgyvendinti teisę įrengti reikalingą elektroninių ryšių infrastruktūrą, o tokios teisės įgyvendinimo išlaidos nėra neproporcingai didelės;
-
-2) sutarties dėl bendro infrastruktūros naudojimo sudarymas ir (arba) jos vykdymas pažeistų teisės aktų, reglamentuojančių elektroninių ryšių infrastruktūros ir (arba) tinkamos paskirties fizinės infrastruktūros įrengimą ir (arba) naudojimą, reikalavimus;
-
-3) sutarties dėl bendro infrastruktūros naudojimo sudarymas ir (arba) jos vykdymas sukeltų grėsmę viešųjų elektroninių ryšių tinklų saugumui, visuomenės saugumui ir (arba) sveikatai;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2905](../../pakeitimai/2023/XIV-2422.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13540
-
-4) elektroninių ryšių infrastruktūroje ir (arba) tinkamos paskirties fizinėje infrastruktūroje nėra pakankamai vietos infrastruktūros naudotojo elektroninių ryšių infrastruktūrai įrengti ir nėra galimybės pakeisti seną ir nenaudojamą elektroninių ryšių infrastruktūrą ir (arba) tinkamos paskirties fizinę infrastruktūrą ar ją išmontuoti, kad atsirastų pakankamai vietos infrastruktūros naudotojo elektroninių ryšių infrastruktūrai įrengti. Infrastruktūros naudotojo kabeliams nutiesti reikalingas infrastruktūros valdytojo, valdančio elektroninių ryšių infrastruktūrą, vamzdžio vidinis skersmuo apskaičiuojamas šio straipsnio 7 dalyje nurodytų taisyklių nustatyta tvarka ir sąlygomis;
-
-5) infrastruktūros valdytojo patvirtintuose elektroninių ryšių infrastruktūros ir (arba) tinkamos paskirties fizinės infrastruktūros plėtros projektuose numatyta per artimiausius 24 mėnesius vykdyti elektroninių ryšių infrastruktūros ir (arba) tinkamos paskirties fizinės infrastruktūros plėtrą, o bendras esamos elektroninių ryšių infrastruktūros ir (arba) tinkamos paskirties fizinės infrastruktūros naudojimas ir (arba) infrastruktūros naudotojo įrengta elektroninių ryšių infrastruktūra trukdys įgyvendinti šiuos projektus;
-
-6) elektroninių ryšių infrastruktūros įrengimas sukeltų nepriimtinus esamos elektroninių ryšių infrastruktūros ir (arba) tinkamos paskirties fizinės infrastruktūros arba bendrai naudojantis šia elektroninių ryšių infrastruktūra ir (arba) tinkamos paskirties fizine infrastruktūra anksčiau įrengtos elektroninių ryšių infrastruktūros veikimo trukdžius;
-
-7) esama elektroninių ryšių infrastruktūra ir (arba) tinkamos paskirties fizinė infrastruktūra, kuria pageidaujama bendrai naudotis, nėra tinkama infrastruktūros naudotojo nurodytiems bendro esamos elektroninių ryšių infrastruktūros ir (arba) tinkamos paskirties fizinės infrastruktūros naudojimo tikslams įgyvendinti.
-
-4. Bendro konkrečios esamos elektroninių ryšių infrastruktūros ir (arba) tinkamos paskirties fizinės infrastruktūros naudojimo tvarka ir sąlygos, taip pat elektroninių ryšių infrastruktūros įrengimo tvarka ir sąlygos nustatomos sutartyje dėl bendro infrastruktūros naudojimo laikantis šio straipsnio 7 dalyje nurodytų taisyklių. Infrastruktūros valdytojas negali reikalauti pakeisti ar nutraukti pagal šio straipsnio 2 dalį sudarytos sutarties dėl bendro infrastruktūros naudojimo, jeigu yra vykdomi sutartyje dėl bendro infrastruktūros naudojimo nustatyti įpareigojimai.
-
-5. Infrastruktūros naudotojas šalių susitarimu moka infrastruktūros valdytojui užmokestį už naudojimąsi elektroninių ryšių infrastruktūra ir (arba) tinkamos paskirties fizine infrastruktūra. Ryšių reguliavimo tarnyba, nagrinėdama tarp infrastruktūros naudotojo ir infrastruktūros valdytojo kilusį ginčą, turi teisę nustatyti užmokesčio už naudojimąsi elektroninių ryšių infrastruktūra ir (arba) tinkamos paskirties fizine infrastruktūra dydį. Infrastruktūros valdytojas turi teisę, turėdamas ekonominį pagrindimą, peržiūrėti užmokesčio dydį ne dažniau kaip vieną kartą per metus. Apie numatomus užmokesčio dydžio pakeitimus infrastruktūros valdytojas privalo informuoti infrastruktūros naudotoją ir pateikti jam pakeisto užmokesčio dydžio ekonominį pagrindimą ne vėliau kaip prieš 3 mėnesius iki užmokesčio dydžio pakeitimo įsigaliojimo dienos. Tokiu atveju infrastruktūros naudotojas įgyja teisę vienašališkai nutraukti sutartį dėl bendro infrastruktūros naudojimo iki naujo užmokesčio dydžio įsigaliojimo dienos.
-
-6. Jeigu tarp infrastruktūros valdytojo ir infrastruktūros naudotojo kyla ginčų dėl sutarties dėl bendro infrastruktūros naudojimo sudarymo ir (arba) šios sutarties sąlygų (įskaitant bet kuriuos su šia sutartimi susijusius reikalavimus), teisės apžiūrėti vietoje konkrečią infrastruktūros valdytojo valdomą esamą elektroninių ryšių infrastruktūrą ir (arba) tinkamos paskirties fizinę infrastruktūrą, suinteresuota šalis turi teisę kreiptis į Ryšių reguliavimo tarnybą su prašymu išnagrinėti ginčą. Ryšių reguliavimo tarnyba suinteresuotos šalies pateiktą prašymą įpareigoti leisti jai bendrai naudotis elektroninių ryšių infrastruktūra ir (arba) tinkamos paskirties fizine infrastruktūra skelbia savo interneto svetainėje ne vėliau kaip per 5 darbo dienas nuo prašymo išnagrinėti ginčą priėmimo dienos, kad visi suinteresuoti asmenys galėtų pareikšti savo nuomonę per Ryšių reguliavimo tarnybos nustatytą, ne trumpesnį kaip 30 kalendorinių dienų nuo prašymo paskelbimo dienos terminą.
-
-7. Ryšių reguliavimo tarnyba bendro elektroninių ryšių infrastruktūros ir (arba) tinkamos paskirties fizinės infrastruktūros naudojimo tvarką ir sąlygas nustato Elektroninių ryšių infrastruktūros įrengimo ir naudojimo taisyklėse.
-
-8. Infrastruktūros naudotojai turi teisę proporcingomis, nediskriminacinėmis ir skaidriomis sąlygomis elektroniniu būdu gauti valstybės ar savivaldybių institucijų, įstaigų ir įmonių elektroniniu būdu valdomą ir (arba) tvarkomą informaciją apie esamą elektroninių ryšių infrastruktūrą ir (arba) tinkamos paskirties fizinę infrastruktūrą (infrastruktūros rūšį, įrengimo vietą, maršrutą, užpildymą ir kitą informaciją) Lietuvos Respublikos geodezijos ir kartografijos įstatymo nustatyta tvarka.
-
-9. Tuo atveju, kai infrastruktūros naudotojams reikalinga informacija valstybės ar savivaldybių institucijų, įstaigų ir įmonių yra valdoma ir (arba) tvarkoma ne elektroniniu būdu, infrastruktūros naudotojai šią informaciją turi teisę proporcingomis, nediskriminacinėmis ir skaidriomis sąlygomis gauti šio straipsnio 10 dalyje nustatyta tvarka, taip pat Elektroninių ryšių infrastruktūros įrengimo ir naudojimo taisyklėse nustatyta tvarka ir sąlygomis iš infrastruktūros valdytojų. Infrastruktūros naudotojai turi teisę apžiūrėti esamą elektroninių ryšių infrastruktūrą ir (arba) tinkamos paskirties fizinę infrastruktūrą vietoje Elektroninių ryšių infrastruktūros įrengimo ir naudojimo taisyklėse nustatyta tvarka ir sąlygomis.
-
-10. Valstybės ar savivaldybių institucijos, įstaigos ir įmonės, valdančios ir (arba) tvarkančios informaciją apie esamą elektroninių ryšių infrastruktūrą ir (arba) tinkamos paskirties fizinę infrastruktūrą, privalo infrastruktūros naudotojų prašymu pateikti jiems ne elektroniniu būdu valdomą ir (arba) tvarkomą informaciją apie esamą elektroninių ryšių infrastruktūrą ir (arba) tinkamos paskirties fizinę infrastruktūrą (infrastruktūros rūšį, įrengimo vietą, maršrutą, užpildymą ir kitą informaciją).
-
-11. Šio straipsnio 9 ir 10 dalys netaikomos informacijai, kurios pateikimas galėtų sukelti ar sukels grėsmę nacionaliniam saugumui, elektroninių ryšių infrastruktūros ir (arba) tinkamos paskirties fizinės infrastruktūros saugumui, visuomenės saugumui ir (arba) sveikatai. Atsisakymas infrastruktūros naudotojui pateikti šio straipsnio 9 ir (arba) 10 dalyse nurodytą informaciją turi būti motyvuotas ir pagrįstas.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2905](../../pakeitimai/2023/XIV-2422.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13540
-
-12. Infrastruktūros naudotojai, gavę šio straipsnio 9 ir (arba) 10 dalyse nurodytą informaciją, privalo užtikrinti informacijos konfidencialumą, išskyrus informaciją, kuri šiame įstatyme nustatyta tvarka, atvejais ir sąlygomis negali būti konfidenciali.
-
-13. Šio straipsnio nuostatos didelę įtaką atitinkamoje rinkoje turintiems ūkio subjektams taikomos tiek, kiek prieigos prie elektroninių ryšių infrastruktūros ir (arba) tinkamos paskirties fizinės infrastruktūros teikimo nereglamentuoja didelę įtaką atitinkamoje rinkoje turintiems ūkio subjektams nustatyti įpareigojimai ir jų vykdymo sąlygas nustatančios Ryšių reguliavimo tarnybos tvirtinamos taisyklės, tvarkos ir (arba) sąlygų aprašai.
+Straipsnio pakeitimai:
+[Nr. XV-815](../../pakeitimai/2026/XV-815.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06393
 
 46 straipsnis. Servituto įrengti elektroninių ryšių infrastruktūrą nustatymas teismo sprendimu
 Pakeistas straipsnio pavadinimas:
@@ -1607,7 +1577,9 @@ Papildyta straipsniu:
 
 3. Valstybės ir savivaldybių institucijos, Statybos įstatymo nustatyta tvarka ir sąlygomis išduodančios statybą leidžiančius dokumentus arba vertinančios statinio projektų sprendinių atitiktį nustatytiems reikalavimams, turi teisę nustatyti reikalavimą gauti leidimą įrengti mažos aprėpties belaidžio prisijungimo taškus tik pagrįstais atvejais ir tik architektūrinės, istorinės ar gamtinės vertės statiniuose ar vietose, saugomuose pagal įstatymus ir kitus teisės aktus, arba kai būtina užtikrinti viešąjį saugumą. Šioje dalyje nurodytu atveju valstybės ir savivaldybių institucijos turi užtikrinti, kad per bendrą informacinį punktą būtų galima gauti visą informaciją, susijusią su sąlygomis ir procedūromis, taikytinomis suteikiant atitinkamus leidimus. Šioje dalyje nurodytas leidimas turi būti išduotas arba motyvuotai atsisakyta jį išduoti ne vėliau kaip per 4 mėnesius nuo prašymo išduoti leidimą ir visos jam išnagrinėti reikalingos informacijos gavimo dienos. Šį terminą valstybės ir savivaldybių institucijos turi teisę motyvuotai pratęsti ne ilgiau kaip vienam mėnesiui. Bet koks atsisakymas išduoti šioje dalyje nurodytą leidimą turi būti pagrįstas objektyviais, skaidriais, nediskriminaciniais ir proporcingais kriterijais. Už šioje dalyje nurodyto leidimo išdavimą gali būti imama valstybės rinkliava.
 
-4. Operatoriai, suderinę su valstybės ar savivaldybių institucijomis, valstybės ar savivaldybių įmonėmis turi teisę naudotis šių institucijų valdoma, naudojama ir (arba) disponuojama fizine infrastruktūra, įskaitant gatvių apšvietimo stulpus, kelio ženklus, šviesoforus, informacinius stendus, autobusų stoteles ir kitą fizinę infrastruktūrą, kuri techniškai yra tinkama įrengti mažos aprėpties belaidžio prisijungimo taškus ir (arba) kurios reikia siekiant tokius taškus prijungti prie pagrindinio viešojo elektroninių ryšių tinklo. Valstybės ir savivaldybių institucijos turi tenkinti visus pagrįstus šioje dalyje nurodytus prašymus taikydamos sąžiningas, pagrįstas, skaidrias ir nediskriminacines sąlygas, kurios skelbiamos pagal šio įstatymo 45 straipsnio 8 dalį. Užmokesčiai už naudojimąsi šioje dalyje nurodyta fizine infrastruktūra turi būti pagrįsti sąnaudomis.
+4. Operatoriai, suderinę su valstybės ar savivaldybių institucijomis, valstybės ar savivaldybių įmonėmis, turi teisę naudotis šių institucijų valdoma, naudojama ir (arba) disponuojama fizine infrastruktūra, įskaitant gatvių apšvietimo stulpus, kelio ženklus, šviesoforus, informacinius stendus, autobusų stoteles ir kitą fizinę infrastruktūrą, kuri techniškai yra tinkama įrengti mažos aprėpties belaidžio prisijungimo taškus ir (arba) kurios reikia siekiant tokius taškus prijungti prie pagrindinio viešojo elektroninių ryšių tinklo. Valstybės ir savivaldybių institucijos turi tenkinti visus pagrįstus šioje dalyje nurodytus prašymus taikydamos sąžiningas, pagrįstas, skaidrias ir nediskriminacines sąlygas, kurios skelbiamos pagal šio įstatymo 45 straipsnio 3 dalį. Užmokesčiai už naudojimąsi šioje dalyje nurodyta fizine infrastruktūra turi būti pagrįsti sąnaudomis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-815](../../pakeitimai/2026/XV-815.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06393
 
 5. Mažos aprėpties belaidžio prisijungimo taškuose naudojami radijo ryšio įrenginiai turi atitikti šio įstatymo 52 straipsnyje nurodytame Radijo ryšio įrenginių techniniame reglamente nustatytus esminius reikalavimus.
 
@@ -2314,7 +2286,9 @@ Straipsnio punkto pakeitimai:
 
 83 straipsnis. Įstatymo laikymosi priežiūros procedūra
 
-1. Ryšių reguliavimo tarnyba, nustačiusi, kad ūkio subjektas nesilaiko vertimosi elektroninių ryšių veikla sąlygas nustatančių teisės aktų ar elektroninių ryšių išteklių naudojimo sąlygų arba nevykdo įpareigojimų, nustatytų ūkio subjektui kaip turinčiam didelę įtaką atitinkamoje rinkoje, arba nevykdo įpareigojimų užtikrinti universaliųjų paslaugų prieinamumą ir teikti šio įstatymo 37 straipsnio 1 dalyje nurodytas universaliąsias paslaugas ir (arba) įpareigojimo teikti įperkamas šio įstatymo 37 straipsnio 1 dalyje nurodytas universaliąsias paslaugas, arba nevykdo įpareigojimų, nustatytų pagal šio įstatymo 23 straipsnį, nevykdo Ryšių reguliavimo tarnybos reikalavimų, duotų šiame įstatyme nustatytais atvejais, nesilaiko Radijo ryšio įrenginių techninio reglamento, Elektromagnetinio suderinamumo techninio reglamento, arba nepateikia informacijos šiame įstatyme nustatyta tvarka ir sąlygomis, arba pateikia neteisingą ar Ryšių reguliavimo tarnybos prašomos pateikti informacijos detalumo lygio ir (arba) formos neatitinkančią informaciją, tyčia arba dėl neatsargumo pateikia neteisingą ar neišsamią šio įstatymo 47 straipsnio 5 ar 6 dalyje nurodytą informaciją, arba, kai pagal Nacionalinį ryšio numeracijos planą ryšio numeriai gali būti naudojami kitose Europos Sąjungos valstybėse narėse, gavusi įrodymų iš kitos Europos Sąjungos nacionalinės reguliavimo arba kitos kompetentingos institucijos, kad ryšio numeriai atitinkamoje Europos Sąjungos valstybėje narėje naudojami pažeidžiant tos Europos Sąjungos valstybės narės vartotojų teisių apsaugą ir (arba) ryšio numerių naudojimą reglamentuojančių teisės aktų reikalavimus, raštu praneša ūkio subjektui apie nustatytus pažeidimus ir suteikia jam galimybę pareikšti savo nuomonę per ne trumpesnį kaip 14 kalendorinių dienų terminą nuo pranešimo gavimo dienos.
+1. Ryšių reguliavimo tarnyba, nustačiusi, kad ūkio subjektas nesilaiko vertimosi elektroninių ryšių veikla sąlygas nustatančių teisės aktų ar elektroninių ryšių išteklių naudojimo sąlygų arba nevykdo įpareigojimų, nustatytų ūkio subjektui kaip turinčiam didelę įtaką atitinkamoje rinkoje, arba nevykdo įpareigojimų užtikrinti universaliųjų paslaugų prieinamumą ir teikti šio įstatymo 37 straipsnio 1 dalyje nurodytas universaliąsias paslaugas ir (arba) įpareigojimo teikti įperkamas šio įstatymo 37 straipsnio 1 dalyje nurodytas universaliąsias paslaugas, arba nevykdo įpareigojimų, nustatytų pagal šio įstatymo 23 straipsnį, nevykdo Ryšių reguliavimo tarnybos reikalavimų, duotų šiame įstatyme nustatytais atvejais, nesilaiko Radijo ryšio įrenginių techninio reglamento, Elektromagnetinio suderinamumo techninio reglamento, Reglamento (ES) 2024/1309 arba nepateikia informacijos šiame įstatyme nustatyta tvarka ir sąlygomis, arba pateikia neteisingą ar Ryšių reguliavimo tarnybos prašomos pateikti informacijos detalumo lygio ir (arba) formos neatitinkančią informaciją, tyčia arba dėl neatsargumo pateikia neteisingą ar neišsamią šio įstatymo 47 straipsnio 5 ar 6 dalyje nurodytą informaciją, arba, kai pagal Nacionalinį ryšio numeracijos planą ryšio numeriai gali būti naudojami kitose Europos Sąjungos valstybėse narėse, gavusi įrodymų iš kitos Europos Sąjungos nacionalinės reguliavimo arba kitos kompetentingos institucijos, kad ryšio numeriai atitinkamoje Europos Sąjungos valstybėje narėje naudojami pažeidžiant tos Europos Sąjungos valstybės narės vartotojų teisių apsaugą ir (arba) ryšio numerių naudojimą reglamentuojančių teisės aktų reikalavimus, raštu praneša ūkio subjektui apie nustatytus pažeidimus ir suteikia jam galimybę pareikšti savo nuomonę per ne trumpesnį kaip 14 kalendorinių dienų terminą nuo pranešimo gavimo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-815](../../pakeitimai/2026/XV-815.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06393
 
 2. Ryšių reguliavimo tarnyba turi teisę reikalauti, kad šio straipsnio 1 dalyje nurodytas pažeidimas būtų nutrauktas nedelsiant ar per Ryšių reguliavimo tarnybos nustatytą ne ilgesnį kaip vieno mėnesio terminą.
 
@@ -2450,7 +2424,9 @@ Straipsnio pakeitimai:
 
 90 straipsnis. Ekonominės sankcijos
 
-1. Ūkio subjektui, kuris nesilaiko vertimosi elektroninių ryšių veikla sąlygas nustatančių teisės aktų ar elektroninių ryšių išteklių naudojimo sąlygų arba nevykdo įpareigojimų, nustatytų kaip ūkio subjektui, turinčiam didelę įtaką atitinkamoje rinkoje, arba nevykdo įpareigojimų užtikrinti universaliųjų paslaugų prieinamumą ir teikti šio įstatymo 37 straipsnio 1 dalyje nurodytas universaliąsias paslaugas ir (arba) įpareigojimo teikti įperkamas šio įstatymo 37 straipsnio 1 dalyje nurodytas universaliąsias paslaugas, arba nevykdo įpareigojimų, nustatytų pagal šio įstatymo 23 straipsnį, nesilaiko Radijo ryšio įrenginių techninio reglamento, Elektromagnetinio suderinamumo techninio reglamento arba, kai ryšio numeriai naudojami kitose Europos Sąjungos valstybėse narėse, nesilaiko atitinkamos Europos Sąjungos valstybės narės, kurioje ryšio numeriai yra naudojami, vartotojų teisių apsaugą ir (arba) ryšio numerių naudojimą reglamentuojančių teisės aktų reikalavimų, Ryšių reguliavimo tarnyba skiria iki 3 procentų bendrųjų metinių pajamų iš veiklos, susijusios su elektroniniais ryšiais, dydžio ekonominę piniginę sankciją, o jeigu tokios veiklos mastą apskaičiuoti sunku arba neįmanoma, – iki 86 900 eurų.
+1. Ūkio subjektui, kuris nesilaiko vertimosi elektroninių ryšių veikla sąlygas nustatančių teisės aktų ar elektroninių ryšių išteklių naudojimo sąlygų arba nevykdo įpareigojimų, nustatytų jam kaip ūkio subjektui, turinčiam didelę įtaką atitinkamoje rinkoje, arba nevykdo įpareigojimų užtikrinti universaliųjų paslaugų prieinamumą ir teikti šio įstatymo 37 straipsnio 1 dalyje nurodytas universaliąsias paslaugas ir (arba) įpareigojimo teikti įperkamas šio įstatymo 37 straipsnio 1 dalyje nurodytas universaliąsias paslaugas, arba nevykdo įpareigojimų, nustatytų pagal šio įstatymo 23 straipsnį, nesilaiko Radijo ryšio įrenginių techninio reglamento, Elektromagnetinio suderinamumo techninio reglamento, Reglamento (ES) 2024/1309 arba, kai ryšio numeriai naudojami kitose Europos Sąjungos valstybėse narėse, nesilaiko atitinkamos Europos Sąjungos valstybės narės, kurioje ryšio numeriai yra naudojami, vartotojų teisių apsaugą ir (arba) ryšio numerių naudojimą reglamentuojančių teisės aktų reikalavimų, Ryšių reguliavimo tarnyba skiria iki 3 procentų bendrųjų metinių pajamų iš veiklos, susijusios su elektroniniais ryšiais, dydžio baudą, o jeigu tokios veiklos mastą apskaičiuoti sunku arba neįmanoma, – iki 86 900 eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-815](../../pakeitimai/2026/XV-815.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06393
 
 2. Ūkio subjektui, per metus nuo ekonominės piniginės sankcijos paskyrimo padariusiam pakartotinį šio straipsnio 1 dalyje nurodytą pažeidimą, Ryšių reguliavimo tarnyba skiria ekonominę piniginę sankciją iki 5 procentų bendrųjų metinių pajamų iš veiklos, susijusios su elektroniniais ryšiais, o jeigu tokios veiklos mastą apskaičiuoti sunku arba neįmanoma, – iki 144 800 eurų.
 
@@ -2798,7 +2774,9 @@ Punkto naikinimas:
 
 10. 2014 m. balandžio 16 d. Europos Parlamento ir Tarybos direktyva 2014/53/ES dėl valstybių narių įstatymų, susijusių su radijo įrenginių tiekimu rinkai, suderinimo, kuria panaikinama Direktyva 1999/5/EB.
 
-11. 2014 m. gegužės 15 d. Europos Parlamento ir Tarybos direktyva 2014/61/ES dėl priemonių sparčiojo elektroninių ryšių tinklų diegimo sąnaudoms mažinti.
+11. Neteko galios nuo 2026-07-01
+Punkto naikinimas:
+[Nr. XV-815](../../pakeitimai/2026/XV-815.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06393
 
 12. 2015 m. lapkričio 25 d. Europos Parlamento ir Tarybos reglamentas (ES) 2015/2120, kuriuo nustatomos priemonės, susijusios su atvira interneto prieiga ir mažmeninėmis reguliuojamų ryšio paslaugų ES viduje kainomis, ir kuriuo iš dalies keičiama Direktyva 2002/22/EB ir Reglamentas (ES) Nr. 531/2012, su paskutiniais pakeitimais, padarytais 2018 m. gruodžio 11 d. Europos Parlamento ir Tarybos reglamentu (ES) 2018/1971.
 
@@ -2815,6 +2793,10 @@ Punkto pakeitimai:
 17. 2022 m. balandžio 6 d. Europos Parlamento ir Tarybos reglamentas (ES) 2022/612 dėl tarptinklinio ryšio per viešuosius judriojo ryšio tinklus Europos Sąjungoje (nauja redakcija).
 Papildyta straipsnio dalimi:
 [Nr. XIV-2202](../../pakeitimai/2023/XIV-1586.md), 2023-10-26, paskelbta TAR 2023-11-07, i. k. 2023-21642
+
+18. 2024 m. balandžio 29 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/1309 dėl priemonių gigabitinių elektroninių ryšių tinklų diegimo sąnaudoms mažinti, kuriuo iš dalies keičiamas Reglamentas (ES) 2015/2120 ir panaikinama Direktyva 2014/61/ES (Gigabitinės infrastruktūros aktas).
+Papildyta punktu:
+[Nr. XV-815](../../pakeitimai/2026/XV-815.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06393
 
 Pakeitimai:
 1.
