@@ -64,7 +64,9 @@ IŠMOKOS, JŲ SKYRIMAS IR MOKĖJIMAS
 
 2. Kai vaikas gauna dalį teismo sprendimu arba teismo patvirtinta vaiko išlaikymo sutartimi nustatyto vaiko išlaikymo lėšų, išmokų administratorius skiria ir moka teismo sprendimu arba teismo patvirtinta vaiko išlaikymo sutartimi nustatytos ir skolininko mokamos sumos skirtumą.
 
-3. Šio straipsnio 1 ir 2 dalyse nustatytais atvejais išmoka vienam vaikui per mėnesį negali būti didesnė negu 1,8 bazinės socialinės išmokos dydžio, galiojusio mėnesį, už kurį mokama išmoka.
+3. Šio straipsnio 1 ir 2 dalyse nustatytais atvejais išmoka vienam vaikui per mėnesį negali būti didesnė negu 2,5 bazinės socialinės išmokos dydžio, galiojusio mėnesį, už kurį mokama išmoka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-646](../../pakeitimai/2025/XV-646.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21477
 
 7 straipsnis. Teisė į išmokas
 
