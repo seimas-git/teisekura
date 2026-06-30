@@ -36,7 +36,9 @@ Straipsnio punkto pakeitimai:
 
 4) civilinės būklės aktų įregistravimą;
 
-5) dokumentų dėl civilinės būklės aktų įrašų pakeitimo, ištaisymo, papildymo, atkūrimo ar anuliavimo ir dėl užsienio valstybėse įregistruotų ar patvirtintų civilinės būklės aktų įtraukimo į apskaitą priėmimą ir perdavimą;
+5) dokumentų dėl civilinės būklės aktų įrašų pakeitimo, ištaisymo, papildymo, atkūrimo ar anuliavimo ir dėl užsienio valstybėse įregistruotų ar patvirtintų civilinės būklės aktų įtraukimo į apskaitą priėmimą ir perdavimą, išskyrus mirties įregistravimą užsienio valstybėje patvirtinančių dokumentų įtraukimo į apskaitą Lietuvos Respublikoje priėmimą ir perdavimą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-832](../../pakeitimai/2026/XV-832.md), 2026-04-21, paskelbta TAR 2026-04-28, i. k. 2026-06947
 
 6) civilinės būklės aktų įrašus liudijančių išrašų išdavimą;
 
@@ -52,7 +54,9 @@ Straipsnio punkto pakeitimai:
 
 12) pinigų pasinaudojant Užsienio reikalų ministerijos ar konsulinių įstaigų sąskaitomis pervedimą, jei to reikia konsulinei pagalbai suteikti ir nukentėjusiam asmeniui dėl svarbių priežasčių negalima pervesti pinigų kitais būdais;
 
-13) pinigų, brangenybių, vertybinių popierių ir dokumentų saugojimą;
+13) Neteko galios nuo 2026-07-01
+Straipsnio punkto naikinimas:
+[Nr. XV-832](../../pakeitimai/2026/XV-832.md), 2026-04-21, paskelbta TAR 2026-04-28, i. k. 2026-06947
 
 14) dokumentų dėl leidimo įvežti (išvežti) ginklą gavimo priėmimą ir perdavimą;
 
@@ -107,9 +111,10 @@ Straipsnio pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2931](../../pakeitimai/2024/XIV-2931.md), 2024-07-16, paskelbta TAR 2024-07-24, i. k. 2024-13518
 
-2) Europos Sąjungos laikinojo kelionės dokumento išdavimą ir grįžimo į Lietuvos Respubliką atvejais būtinus konsulinius veiksmus (dokumentų legalizavimą, konsulinių pažymų išdavimą, civilinės būklės aktų įregistravimą ir civilinės būklės aktų įrašus liudijančių išrašų išdavimą, atliekamus notarinius veiksmus, dokumentų pareikalavimą iš Lietuvos Respublikos ar buvimo valstybių institucijų, pinigų pasinaudojant Užsienio reikalų ministerijos ar konsulinių įstaigų sąskaitomis pervedimą) asmenims, kurie dėl svarbių priežasčių (nelaimingo atsitikimo, ligos, nukentėjimo nuo nusikalstamos veikos) negali sumokėti konsulinio mokesčio, – pateikus šių svarbių priežasčių buvimo faktą patvirtinantį dokumentą ar Lietuvos Respublikos institucijos prašymu;
+2) Europos Sąjungos laikinojo kelionės dokumento išdavimą ir grįžimo į Lietuvos Respubliką atvejais būtinus konsulinius veiksmus (dokumentų legalizavimą, konsulinių pažymų išdavimą, civilinės būklės aktų įregistravimą ir civilinės būklės aktų įrašus liudijančių išrašų išdavimą, atliekamus notarinius veiksmus, dokumentų pareikalavimą iš Lietuvos Respublikos ar buvimo valstybių institucijų, pinigų pasinaudojant Užsienio reikalų ministerijos ar konsulinių įstaigų sąskaitomis pervedimą) asmenims, kurie dėl svarbių priežasčių (nelaimingo atsitikimo, ligos, nukentėjimo nuo nusikalstamos veikos) negali sumokėti konsulinio mokesčio, – pateikus šių svarbių priežasčių buvimo faktą patvirtinantį dokumentą arba Lietuvos Respublikos institucijos ar užsienio valstybės institucijos prašymu;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2931](../../pakeitimai/2024/XIV-2931.md), 2024-07-16, paskelbta TAR 2024-07-24, i. k. 2024-13518
+[Nr. XV-832](../../pakeitimai/2026/XV-832.md), 2026-04-21, paskelbta TAR 2026-04-28, i. k. 2026-06947
 
 3) Europos Sąjungos laikinojo kelionės dokumento išdavimą ir kitus konsulinius veiksmus (dokumentų legalizavimą, konsulinių pažymų išdavimą, civilinės būklės aktų įregistravimą), būtinus užsienio valstybėje be tėvų globos likusiems vaikams, kuriems buvo išduotas Lietuvos Respublikos pilietybę patvirtinantis dokumentas arba kurių tėvai (ar vienas iš tėvų) yra Lietuvos Respublikos piliečiai, parvežti į Lietuvos Respubliką;
 Straipsnio punkto pakeitimai:
@@ -158,8 +163,9 @@ TAR pastaba. 6 straipsnio 1 dalies 13 punktas  įsigalioja 2020-06-05.
 
 1. Konsulinis mokestis sumokamas iki konsulinio veiksmo atlikimo.
 
-2. Asmenys, registruodamiesi ir rezervuodami priėmimo laiką konsulinės įstaigos elektroninėje registracijos sistemoje, sumoka Vyriausybės nustatytą konsulinio mokesčio dalį arba visą konsulinį mokestį (kai už konsulinio veiksmo atlikimą yra numatytas minimalus konsulinis mokestis). Jei asmuo į konsulinę įstaigą neatvyksta rezervuotu laiku, sumokėtas konsulinis mokestis arba jo dalis negrąžinami.
-TAR pastaba. 7 straipsnio 2 dalis įsigalioja 2021 m. sausio 1 d.
+2. Neteko galios nuo 2026-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-832](../../pakeitimai/2026/XV-832.md), 2026-04-21, paskelbta TAR 2026-04-28, i. k. 2026-06947
 
 3. Konsulinio mokesčio mokėjimo tvarką nustato Vyriausybė.
 
@@ -297,3 +303,8 @@ Lietuvos Respublikos konsulinio mokesčio įstatymo Nr. I-509 3, 5 ir 6 straipsn
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2931](../../pakeitimai/2024/XIV-2931.md), 2024-07-16, paskelbta TAR 2024-07-24, i. k. 2024-13518
 Lietuvos Respublikos konsulinio mokesčio įstatymo Nr. I-509 3, 6 straipsnių ir priedo pakeitimo įstatymas
+
+7.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-832](../../pakeitimai/2026/XV-832.md), 2026-04-21, paskelbta TAR 2026-04-28, i. k. 2026-06947
+Lietuvos Respublikos konsulinio mokesčio įstatymo Nr. I-509 3, 6 ir 7 straipsnių pakeitimo įstatymas
