@@ -59,7 +59,9 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-2134](../../pakeitimai/2019/XIII-1743.md), 2019-05-28, paskelbta TAR 2019-05-31, i. k. 2019-08731
 
-9. Teisės aktų registras – pagrindinis valstybės registras, kuriame registruojami šiame įstatyme nurodyti registro objektai, teisės aktų nustatyta tvarka renkami, kaupiami, apdorojami, sisteminami, saugomi ir teikiami registro duomenys, atliekami kiti teisės aktuose nustatyti registro duomenų tvarkymo veiksmai.
+9. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos peticijų konstituciniame įstatyme, Lietuvos Respublikos teritorijų planavimo įstatyme, Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme ir Lietuvos Respublikos viešojo administravimo įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1042](../../pakeitimai/2026/XV-1042.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11115
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-2134](../../pakeitimai/2019/XIII-1743.md), 2019-05-28, paskelbta TAR 2019-05-31, i. k. 2019-08731
 
@@ -109,38 +111,39 @@ Straipsnio punkto pakeitimai:
 
 1. Teisėkūros atvirumui, skaidrumui, koncentruotumui užtikrinti naudojama Teisės aktų informacinė sistema.
 
-2. Teisės aktų informacinėje sistemoje tvarkoma ir skelbiama:
+2. Teisės aktų informacinėje sistemoje tvarkomi ir skelbiami rinkiniai duomenų apie:
 
-1) teisėkūros iniciatyvos;
+1) teisėkūros iniciatyvas;
 
-2) teisės aktų projektai;
+2) konsultavimąsi su visuomene dėl teisėkūros iniciatyvų (įskaitant konsultavimosi laiką, būdą ir rezultatus);
 
-3) teisės aktų projektų lydimieji dokumentai (teisės akto projekto lyginamasis variantas, aiškinamasis raštas, numatomo teisinio reguliavimo poveikio vertinimo išvada, jeigu šio vertinimo rezultatai nėra nurodyti aiškinamajame rašte, atlikto teisės akto projektui parengti reikalingo tyrimo ir kitų tyrimų, kuriais remtasi rengiant teisės akto projektą, išvados, kiti teisės aktuose nustatyti kartu su teisės akto projektu privalomi parengti ir pateikti teisės aktą priimančiam subjektui dokumentai);
+3) teisės aktų projektus;
 
-4) informacija apie konsultavimąsi su visuomene, įskaitant konsultavimosi laiką, būdą, rezultatus;
+4) konsultavimąsi su visuomene dėl teisės akto projekto (įskaitant konsultavimosi laiką, būdą ir rezultatus);
 
-5) informacija, susijusi su galiojančio teisinio reguliavimo poveikio ex post vertinimu, ir šio vertinimo ataskaita;
+5) teisės aktų projektų lydimuosius dokumentus (teisės akto projekto lyginamasis variantas, aiškinamasis raštas, kiti teisės aktuose nustatyti kartu su teisės akto projektu privalomi parengti ir pateikti teisės aktą priimančiam subjektui dokumentai);
 
-6) numatomo teisinio reguliavimo koncepcijos;
+6) kitus su teisėkūra susijusius valstybės ir savivaldybių institucijų, įstaigų ar kitų subjektų dokumentus ir informaciją, kurių skelbimą Teisės aktų informacinėje sistemoje nustato teisės aktai;
 
-7) kiti su teisės aktų projektais susiję įstaigų ar kitų subjektų dokumentai, kuriais teisės aktų projektai teikiami išvadoms gauti, kuriais teikiamos išvados dėl teisės aktų projektų, kuriuose įvertinamos pastabos ir pasiūlymai dėl teisės aktų projektų arba kuriais įforminami pasitarimų, skirtų nesutarimams dėl teisės akto projekto ir dėl pareikštų pastabų ir pasiūlymų spręsti, rezultatai, taip pat su teisėkūra susiję įstaigų ar kitų subjektų dokumentai ir informacija, kurių skelbimą Teisės aktų informacinėje sistemoje nustato teisės aktai.
+7) galiojančio teisinio reguliavimo poveikio ex post vertinimą (įskaitant šio vertinimo ataskaitas).
 
-3. Jeigu pirminis teisės akto projekto rengėjas yra lobistas, apie tai paskelbiama Teisės aktų informacinėje sistemoje. Kai lobistas yra juridinis asmuo, nurodoma juridinio asmens pavadinimas, buveinė ir to juridinio asmens darbuotojo, kuris vykdo lobistinę veiklą, vardas ir pavardė; kai lobistas yra fizinis asmuo, nurodoma jo vardas ir pavardė, taip pat lobistinės veiklos užsakovo, kurio interesais lobistas rengė teisės akto projektą ir daro įtaką teisės akto projekto rengimui, vardas, pavardė (jeigu lobistinės veiklos užsakovas yra fizinis asmuo) arba juridinio asmens pavadinimas ir buveinė (jeigu lobistinės veiklos užsakovas yra juridinis asmuo).
+3. Detalūs šio straipsnio 2 dalyje nurodytus duomenų rinkinius sudarantys duomenys (toliau – Teisės aktų informacinės sistemos duomenys) nurodomi Teisės aktų informacinės sistemos nuostatuose.
 
-4. Teisės aktų informacinėje sistemoje sudaroma galimybė visiems asmenims paskelbti pasiūlymus dėl šioje sistemoje paskelbtų teisėkūros iniciatyvų ir teisės aktų projektų, taip pat dėl galiojančio teisinio reguliavimo, kurio poveikio ex post vertinimas atliekamas.
+4. Jeigu teisės akto projektą parengė ar jo rengimą inicijavo lobistas, apie tai paskelbiama Teisės aktų informacinėje sistemoje. Kai lobistas yra juridinis asmuo, nurodoma juridinio asmens pavadinimas ir to juridinio asmens darbuotojo, dalyvio ar valdymo organo nario, kuris vykdo lobistinę veiklą, vardas ir pavardė; kai lobistas yra fizinis asmuo, nurodoma jo vardas ir pavardė, taip pat lobistinės veiklos užsakovo, kurio interesais lobistas rengė teisės akto projektą, inicijavo jo rengimą ir daro įtaką teisės akto projekto rengimui, vardas, pavardė (jeigu lobistinės veiklos užsakovas yra fizinis asmuo) arba juridinio asmens pavadinimas (jeigu lobistinės veiklos užsakovas yra juridinis asmuo).
 
-5. Teisės aktų informacinės sistemos valdytoja ir tvarkytoja yra Lietuvos Respublikos Seimo kanceliarija. Ji yra ir Teisės aktų informacinėje sistemoje tvarkomų asmens duomenų valdytoja, išskyrus šio straipsnio 6 dalyje nurodytą atvejį. Seimo kanceliarija tvarko tokius duomenis, kokius pateikia šio straipsnio 2 dalyje nurodytus teisės aktų projektus ir kitus dokumentus bei informaciją teikiantys subjektai (toliau – Teisės aktų informacinės sistemos duomenų teikėjai). Teisės aktų informacinės sistemos tvarkytojas, taip pat Teisės aktų informacinėje sistemoje tvarkomų asmens duomenų, išskyrus šio straipsnio 6 dalyje nurodytą atvejį, tvarkytojai yra Teisės aktų informacinės sistemos duomenų teikėjai. Jų teisės ir pareigos apibrėžiamos Teisės aktų informacinės sistemos nuostatuose ir kituose teisės aktuose, reglamentuojančiuose informacinių sistemų veiklą.
+5. Teisės aktų informacinėje sistemoje sudaroma galimybė visiems asmenims paskelbti pasiūlymus dėl šioje sistemoje paskelbtų teisėkūros iniciatyvų ir teisės aktų projektų, taip pat dėl galiojančio teisinio reguliavimo, kurio poveikio ex post vertinimas atliekamas.
 
-6. Tvarkydami šio straipsnio 2 dalyje nurodytuose teisės aktų projektuose ir kituose dokumentuose bei informacijoje esančius asmens duomenis, Seimo kanceliarija ir kiti Teisės aktų informacinės sistemos duomenų teikėjai yra bendri duomenų valdytojai. Jie yra atsakingi už 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamente (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrajame duomenų apsaugos reglamente) nustatytų pareigų laikymąsi, kiek tai susiję su asmens duomenų tvarkymu, kurį jie turi atlikti pagal šį įstatymą. Seimo kanceliarija atsako už jai pateiktuose šio straipsnio 2 dalyje nurodytuose teisės aktų projektuose ir kituose dokumentuose bei informacijoje esančių asmens duomenų skelbimą ir saugojimą, o kiti Teisės aktų informacinės sistemos duomenų teikėjai – už šių asmens duomenų tikslumą, vertinimą, ar šie asmens duomenys turi būti skelbiami, ir pateikimą Teisės aktų informacinei sistemai. Kitos Reglamente (ES) 2016/679 įtvirtintos duomenų valdytojų pareigos įgyvendinamos Seimo kanceliarijai ir kitiems Teisės aktų informacinės sistemos duomenų teikėjams bendradarbiaujant. Bendrų duomenų valdytojų funkcijos ir santykiai duomenų subjektų atžvilgiu apibrėžiami Teisės aktų informacinės sistemos nuostatuose.
+6. Teisės aktų informacinės sistemos valdytoja ir duomenų, išskyrus šio straipsnio 7 dalyje nurodytus duomenis, valdytoja yra Lietuvos Respublikos Seimo kanceliarija. Teisės aktų informacinės sistemos duomenis teikiantys ir tvarkantys subjektai atsako už teikiamų duomenų tikslumą ir vertinimą, ar šie duomenys gali ir turi būti skelbiami. Teisės aktų informacinėje sistemoje skelbiami tokie duomenys, kokius pateikia šios informacinės sistemos duomenis teikiantys ir tvarkantys subjektai. Seimo kanceliarija užtikrina organizacines, technines ir programines priemones šiems duomenims Teisės aktų informacinėje sistemoje tvarkyti ir skelbti.
 
-7. Siekiant užtikrinti šio įstatymo 3 straipsnio 2 dalies 4 punkte įtvirtinto atvirumo ir skaidrumo principo įgyvendinimą, šiame įstatyme nustatyti Teisės aktų informacinėje sistemoje tvarkomi duomenys yra vieši. Šio straipsnio 2 dalyje nurodyti teisės aktų projektai ir kiti dokumentai bei informacija Teisės aktų informacinės sistemos nuostatų nustatyta tvarka šioje informacinėje sistemoje skelbiami nuasmeninti Valstybinei duomenų apsaugos inspekcijai ar teismui nustačius, kad juose esančių asmens duomenų skelbimas neatitinka Reglamento (ES) 2016/679, šio įstatymo ir (ar) kitų įstatymų reikalavimų.
+7. Seimo kanceliarija kartu su Teisės aktų informacinės sistemos duomenis teikiančiais ir tvarkančiais subjektais yra ir bendri šios informacinės sistemos duomenis sudarančių asmens duomenų valdytojai, atsakingi už 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamente (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrajame duomenų apsaugos reglamente) nustatytų pareigų laikymąsi, kiek tai susiję su asmens duomenų tvarkymu. Teisės aktų informacinės sistemos duomenis teikiantys ir tvarkantys subjektai atsako už šios informacinės sistemos duomenis sudarančių asmens duomenų tikslumą ir vertinimą, ar šie duomenys gali ir turi būti skelbiami, o kartu su Seimo kanceliarija – už tinkamą jų tvarkymą Teisės aktų informacinėje sistemoje. Bendrų asmens duomenų valdytojų pareigos, funkcijos ir atsakomybė duomenų subjektų atžvilgiu apibrėžiamos Teisės aktų informacinės sistemos nuostatuose ir papildomai gali būti nustatomos bendrų asmens duomenų valdytojų tarpusavio susitarimuose. Šios ir kitos Reglamente (ES) 2016/679 nustatytos bendrų asmens duomenų valdytojų pareigos įgyvendinamos jiems bendradarbiaujant.
 
-8. Šiame įstatyme nustatytų Teisės aktų informacinės sistemos duomenų tvarkymą reglamentuoja Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymas, šis įstatymas, Teisės aktų informacinės sistemos valdytojo priimti teisės aktai. Teisės aktų informacinės sistemos naudojimo teisėkūrai tvarką, suderinęs su Teisės aktų informacinės sistemos valdytoju, Lietuvos banku ir Lietuvos savivaldybių asociacija, nustato teisingumo ministras. Teisės aktų informacinėje sistemoje asmens duomenys tvarkomi vadovaujantis Reglamentu (ES) 2016/679, Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymu ir kitais teisės aktais, reglamentuojančiais asmens duomenų apsaugą.
+8. Siekiant užtikrinti šio įstatymo 3 straipsnio 2 dalies 4 punkte nustatyto atvirumo ir skaidrumo principo įgyvendinimą, šiame įstatyme nurodytus duomenų rinkinius sudarantys Teisės aktų informacinėje sistemoje tvarkomi duomenys yra vieši. Valstybinei duomenų apsaugos inspekcijai ar teismui nustačius, kad Teisės aktų informacinės sistemos duomenis sudarančių asmens duomenų skelbimas neatitinka Reglamento (ES) 2016/679, šio įstatymo ir (ar) kitų įstatymų reikalavimų, Teisės aktų informacinės sistemos nuostatų nustatyta tvarka šios informacinės sistemos duomenys skelbiami nuasmeninti.
 
-9. Teisės aktų informacine sistema teisėkūrai naudojasi ir įgaliotos atlikti viešąjį administravimą valstybės ar savivaldybės įmonės, viešosios įstaigos, kurių savininkė ar dalininkė yra valstybė ar savivaldybė, asociacijos.
+9. Viešojo administravimo subjektai, kuriems suteikti įgaliojimai vykdyti administracinį reglamentavimą, teisėkūrai privalo naudotis Teisės aktų informacine sistema.
 
 Straipsnio pakeitimai:
 [Nr. XIV-3109](../../pakeitimai/2024/XIV-3109.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20357
+[Nr. XV-1042](../../pakeitimai/2026/XV-1042.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11115
 
 51 straipsnis. Asmens įrašymas į asmenų, darančių įtaką teisėkūrai, sąrašą, asmens teisės ir pareigos, asmens išbraukimas iš asmenų, darančių įtaką teisėkūrai, sąrašo
 
@@ -243,9 +246,9 @@ Papildyta straipsniu:
 
 6 straipsnis. Teisės aktų registras
 
-1. Teisės aktų registras skirtas šio straipsnio 2 dalyje nurodytų Teisės aktų registro objektų registravimui, skelbimui, apskaitai, sisteminimui ir informacijos teikimui.
+1. Teisės aktų registro informacinė sistema skirta šio straipsnio 2 dalyje nurodytiems Teisės aktų registro objektams registruoti, skelbti ir jų duomenims tvarkyti.
 
-2. Teisės aktų registro objektai yra:
+2. Teisės aktų registro informacinėje sistemoje registruojami šie Teisės aktų registro objektai:
 
 1) Konstitucija;
 
@@ -259,10 +262,7 @@ Papildyta straipsniu:
 
 6) kiti Seimo priimti teisės aktai;
 
-7) Lietuvos Respublikos tarptautinės sutartys, išskyrus Europos Sąjungos ir Lietuvos Respublikos, kaip Europos Sąjungos valstybės narės, atstovaujančių vienai tarptautinės sutarties šaliai, tarptautines sutartis, kurios lietuvių kalba skelbiamos Europos Sąjungos oficialiajame leidinyje, Lietuvos Respublikos ar Lietuvos Respublikos Vyriausybės vardu sudaromi susitarimai, kurie nėra tarptautinės sutartys ir kuriuos skelbti Teisės aktų registre privaloma pagal teisės aktus, ir Lietuvos Respublikos užsienio reikalų ministerijos teikiami pranešimai dėl visų Lietuvos Respublikos tarptautinių sutarčių įsigaliojimo, galiojimo, pakeitimo, laikino taikymo, sustabdymo, nutraukimo, prieštaravimo sutarties pakeitimui ar išlygoms;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1411](../../pakeitimai/2014/XII-1411.md), 2014-12-11, paskelbta TAR 2014-12-22, i. k. 2014-20435
-[Nr. XIV-2830](../../pakeitimai/2024/XIV-2634.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12628
+7) Lietuvos Respublikos tarptautinės sutartys, išskyrus Europos Sąjungos ir Lietuvos Respublikos, kaip Europos Sąjungos valstybės narės, atstovaujančių vienai tarptautinės sutarties šaliai, tarptautines sutartis, kurios lietuvių kalba skelbiamos Europos Sąjungos oficialiajame leidinyje, Lietuvos Respublikos ar Lietuvos Respublikos Vyriausybės vardu sudaromi susitarimai, kurie nėra tarptautinės sutartys ir kuriuos skelbti Teisės aktų registro informacinėje sistemoje privaloma pagal teisės aktus, ir Lietuvos Respublikos užsienio reikalų ministerijos teikiami pranešimai dėl visų Lietuvos Respublikos tarptautinių sutarčių įsigaliojimo, galiojimo, pakeitimo, laikino taikymo, sustabdymo, nutraukimo, prieštaravimo sutarties pakeitimui ar išlygoms;
 
 8) Respublikos Prezidento dekretai ir potvarkiai;
 
@@ -280,66 +280,28 @@ Straipsnio punkto pakeitimai:
 
 15) Lietuvos banko norminiai teisės aktai;
 
-16) savivaldybių institucijų norminiai teisės aktai, savivaldybių privatizavimo komisijų sprendimai, taip pat savivaldybių institucijų priimami teisės taikymo aktai, kuriuos skelbti Teisės aktų registre privaloma pagal teisės aktus;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2634](../../pakeitimai/2024/XIV-2634.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09670
+16) savivaldybės institucijų norminiai teisės aktai, savivaldybės privatizavimo komisijos sprendimai, taip pat savivaldybės institucijų priimti teisės taikymo aktai, kuriuos skelbti Teisės aktų registro informacinėje sistemoje privaloma pagal teisės aktus;
 
-17) įgaliotų atlikti viešąjį administravimą asociacijų, valstybės ar savivaldybės įmonių, viešųjų įstaigų, bendrovių, kurių savininkė ar dalininkė yra valstybė ar savivaldybė, valdymo organų ir regionų plėtros tarybų kolegijų priimti norminiai teisės aktai. Kitų asociacijų, valstybės ar savivaldybės įmonių, viešųjų įstaigų, kurių savininkė ar dalininkė yra valstybė ar savivaldybė, valdymo organų priimti teisės aktai Teisės aktų registro objektais yra tik tais atvejais, kai šiuos teisės aktus skelbti Teisės aktų registre privaloma pagal teisės aktus;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-3045](../../pakeitimai/2020/XIII-3045.md), 2020-06-11, paskelbta TAR 2020-06-25, i. k. 2020-13961
-[Nr. XIV-2830](../../pakeitimai/2024/XIV-2634.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12628
+17) įgaliotų atlikti viešąjį administravimą asociacijų, valstybės ar savivaldybės įmonių, viešųjų įstaigų, bendrovių, kurių savininkė ar dalininkė yra valstybė ar savivaldybė, valdymo organų ir regionų plėtros tarybų kolegijų priimti norminiai teisės aktai. Kitų asociacijų, valstybės ar savivaldybės įmonių, viešųjų įstaigų, kurių savininkė ar dalininkė yra valstybė ar savivaldybė, valdymo organų priimti teisės aktai Teisės aktų registro objektais yra tik tais atvejais, kai šiuos teisės aktus skelbti Teisės aktų registro informacinėje sistemoje privaloma pagal teisės aktus;
 
-18) ministrų, Vyriausybės įstaigų, kitų valstybės ir savivaldybių institucijų ir įstaigų vadovų ir kolegialių institucijų, taip pat Lietuvos banko valdybos ar valdybos pirmininko, teisės aktų nustatyta tvarka įgaliotų atlikti viešąjį administravimą asociacijų, valstybės ar savivaldybės įmonių, viešųjų įstaigų, kurių savininkė ar dalininkė yra valstybė ar savivaldybė, valdymo organų ir regionų plėtros tarybų kolegijų priimti teisės taikymo aktai, kuriuos skelbti Teisės aktų registre privaloma pagal teisės aktus;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-3045](../../pakeitimai/2020/XIII-3045.md), 2020-06-11, paskelbta TAR 2020-06-25, i. k. 2020-13961
+18) ministrų, Vyriausybės įstaigų, kitų valstybės ir savivaldybių institucijų ir įstaigų vadovų ir kolegialių institucijų, taip pat Lietuvos banko valdybos ar valdybos pirmininko, teisės aktų nustatyta tvarka įgaliotų atlikti viešąjį administravimą asociacijų, valstybės ar savivaldybės įmonių, viešųjų įstaigų, kurių savininkė ar dalininkė yra valstybė ar savivaldybė, valdymo organų ir regionų plėtros tarybų kolegijų priimti teisės taikymo aktai, kuriuos skelbti Teisės aktų registro informacinėje sistemoje privaloma pagal teisės aktus;
 
 19) Konstitucinio Teismo nutarimai ir sprendimai dėl Konstitucinio Teismo nutarimo išaiškinimo, taip pat Konstitucinio Teismo pirmininko pranešimai dėl ginčijamo akto galiojimo sustabdymo ir dėl sustabdyto akto galiojimo atnaujinimo;
 
-20) Lietuvos Aukščiausiojo Teismo ir Lietuvos vyriausiojo administracinio teismo sprendimai, nutartys, nutarimai, taip pat įsiteisėję administracinių teismų sprendimai dėl norminių administracinių aktų teisėtumo, Lietuvos Respublikos pilietybės netekimo.
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2830](../../pakeitimai/2024/XIV-2634.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12628
+20) Lietuvos Aukščiausiojo Teismo ir Lietuvos vyriausiojo administracinio teismo sprendimai, nutartys, nutarimai, taip pat įsiteisėję Regionų administracinio teismo sprendimai dėl norminių administracinių aktų teisėtumo ir Lietuvos Respublikos pilietybės netekimo.
 
-3. Teisės aktų registre tvarkomi šie Teisės aktų registro objekto duomenys:
+3. Detalūs šio straipsnio 2 dalyje nurodytus registro objektus apibūdinančių duomenų rinkinius sudarantys duomenys (toliau – Teisės aktų registro duomenys) nurodomi Teisės aktų registro informacinės sistemos nuostatuose.
 
-1) identifikacinis kodas;
+4. Teisės aktų registro informacinės sistemos valdytoja ir duomenų, išskyrus šio straipsnio 5 dalyje nurodytus duomenis, valdytoja yra Seimo kanceliarija. Teisės aktų registro duomenis teikiantys subjektai atsako už teikiamų duomenų tikslumą ir vertinimą, ar šie duomenys gali ir turi būti skelbiami. Seimo kanceliarija į Teisės aktų registro informacinę sistemą įrašo, joje skelbia ir tvarko tokius duomenis, kokius pateikia šio registro duomenis teikiantys subjektai.
 
-2) teisės aktą priėmusio subjekto pavadinimas;
+5. Seimo kanceliarija kartu su Teisės aktų registro duomenis teikiančiais subjektais yra ir bendri Teisės aktų registro duomenis sudarančių asmens duomenų valdytojai, atsakingi už Reglamente (ES) 2016/679 nustatytų pareigų laikymąsi, kiek tai susiję su asmens duomenų tvarkymu. Teisės aktų registro duomenis teikiantys subjektai atsako už jų Teisės aktų registro informacinei sistemai teikiamų asmens duomenų tikslumą ir vertinimą, ar šie duomenys gali ir turi būti skelbiami, o Seimo kanceliarija – už jai pateiktų Teisės aktų registro duomenis sudarančių asmens duomenų tinkamą tvarkymą Teisės aktų registro informacinėje sistemoje. Bendrų asmens duomenų valdytojų pareigos, funkcijos ir atsakomybė duomenų subjektų atžvilgiu apibrėžiamos Teisės aktų registro informacinės sistemos nuostatuose ir papildomai gali būti nustatomos bendrų asmens duomenų valdytojų tarpusavio susitarimuose. Šios ir kitos Reglamente (ES) 2016/679 įtvirtintos bendrų asmens duomenų valdytojų pareigos įgyvendinamos jiems bendradarbiaujant.
 
-3) teisės akto rūšis;
+6. Suvestinė teisės akto redakcija, o kai viename teisės akte numatytas skirtingas tam tikrų keičiamo teisės akto nuostatų įsigaliojimas – atitinkamos kelios suvestinės teisės akto redakcijos Teisės aktų registro informacinėje sistemoje paskelbiama (paskelbiamos) ne vėliau kaip per 5 darbo dienas nuo teisės akto, kuriuo keičiamas ar papildomas teisės aktas ir kuris įsigalioja iš karto jį paskelbus, paskelbimo dienos arba ne vėliau kaip per 10 darbo dienų nuo teisės akto, kuriuo keičiamas ar papildomas teisės aktas ir kuriame numatyta jo paties įsigaliojimo atidėjimo data, paskelbimo dienos, tačiau ne vėliau kaip per 5 darbo dienas nuo šio teisės akto, kuriuo keičiamas ar papildomas teisės aktas, arba atskirų jo nuostatų įsigaliojimo dienos. Seimo kanceliarija, kaip Teisės aktų registro duomenų tvarkytoja, atsako už tinkamą suvestinės teisės akto redakcijos parengimą ir paskelbimą. Suvestinė teisės akto redakcija nerengiama, kai tai padaryti techniškai neįmanoma, nes teisės aktas parengtas nesilaikant teisingumo ministro tvirtinamų teisės aktų projektų rengimo rekomendacijų. Apie tokius atvejus pranešama teisės aktą pateikusiam Teisės aktų registro duomenų teikėjui ir pažymima Teisės aktų registro informacinėje sistemoje prie paskelbto teisės akto.
 
-4) teisės akto pavadinimas;
+7. Teisės aktų registro informacinėje sistemoje turi būti nuorodos į Teisės aktų informacinėje sistemoje paskelbtus teisės akto pakeitimo ar pripažinimo netekusiu galios projektus.
 
-5) teisės aktą priėmusio subjekto suteiktas numeris;
-
-6) chronologija (teisės akto priėmimo data, paskelbimo data, įsigaliojimo data, pakeitimo ar papildymo data, pripažinimo netekusiu galios data, galiojimo sustabdymo data, galiojimo terminas);
-
-7) teisės akto tekstas;
-
-8) suvestinės teisės akto redakcijos;
-
-9) informacija apie teisės akte nustatyto galiojančio teisinio reguliavimo poveikio ex post vertinimą.
-Papildyta straipsnio punktu:
-[Nr. XIII-2134](../../pakeitimai/2019/XIII-1743.md), 2019-05-28, paskelbta TAR 2019-05-31, i. k. 2019-08731
-
-4. Teisės aktų registro duomenys prieinami neatlygintinai. Tais atvejais, kai Teisės aktų registro duomenys teikiami Lietuvos Respublikos įstatymuose, kituose teisės aktuose nustatyta tvarka asmenims, turintiems teisę juos gauti ir turintiems tikslą teikti paslaugas tretiesiems asmenims, arba kai asmenys pageidauja gauti duomenis, kuriems parengti ir pateikti reikalingos papildomos sąnaudos, Teisės aktų registro tvarkytojas nustato atlyginimo už šias paslaugas dydį, atsižvelgdamas į teikiamų duomenų kiekį ir naudojamus informacinių technologijų sprendimus. Atlyginimo už teikiamas paslaugas dydis viešai skelbiamas Teisės aktų registro tvarkytojo interneto svetainėje.
-
-5. Teisės aktų registro valdytoja ir tvarkytoja yra Seimo kanceliarija. Ji yra ir Teisės aktų registre tvarkomų asmens duomenų valdytoja, išskyrus šio straipsnio 51 dalyje nurodytą atvejį. Seimo kanceliarija registruoja ir skelbia tokius dokumentus, kokius pateikia šio straipsnio 2 dalyje nurodytus teisės aktus ir kitus dokumentus registruoti ir skelbti teikiantys subjektai (toliau – Teisės aktų registro duomenų teikėjai).
-Straipsnio dalies pakeitimai:
-[Nr. XIV-3109](../../pakeitimai/2024/XIV-3109.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20357
-
-51. Tvarkydami šio straipsnio 2 dalyje nurodytuose teisės aktuose ir kituose dokumentuose teikiamus asmens duomenis, Seimo kanceliarija ir Teisės aktų registro duomenų teikėjai yra bendri duomenų valdytojai ir yra atsakingi už Reglamente (ES) 2016/679 nustatytų pareigų laikymąsi, kiek tai susiję su asmens duomenų tvarkymu, kurį jie turi atlikti pagal šį įstatymą. Seimo kanceliarija atsako už jai pateiktuose šio straipsnio 2 dalyje nurodytuose teisės aktų projektuose ir kituose dokumentuose bei informacijoje esančių asmens duomenų skelbimą ir saugojimą, o Teisės aktų registro duomenų teikėjai – už šių asmens duomenų tikslumą, vertinimą, ar šie asmens duomenys turi būti skelbiami, ir pateikimą Teisės aktų registrui. Kitos Reglamente (ES) 2016/679 įtvirtintos duomenų valdytojų pareigos įgyvendinamos Seimo kanceliarijai ir Teisės aktų registro duomenų teikėjams bendradarbiaujant. Bendrų duomenų valdytojų funkcijos ir santykiai duomenų subjektų atžvilgiu apibrėžiami Seimo nutarimu tvirtinamuose Teisės aktų registro nuostatuose.
-Papildyta straipsnio dalimi:
-[Nr. XIV-3109](../../pakeitimai/2024/XIV-3109.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20357
-
-6. Teisės aktų registro duomenys tvarkomi vadovaujantis šiuo įstatymu, Valstybės informacinių išteklių valdymo įstatymu, kitais įstatymais, Teisės aktų registro nuostatais ir kitais teisės aktais. Kiti įstatymai tvarkant Teisės aktų registro duomenis taikomi tiek, kiek to nenustato šis įstatymas. Teisės aktų registre esantys asmens duomenys tvarkomi vadovaujantis Reglamentu (ES) 2016/679, Asmens duomenų teisinės apsaugos įstatymu ir kitais teisės aktais, reglamentuojančiais asmens duomenų apsaugą.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-3109](../../pakeitimai/2024/XIV-3109.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20357
-
-7. Suvestinė teisės akto redakcija, o kai viename teisės akte numatytas skirtingas tam tikrų keičiamo teisės akto nuostatų įsigaliojimas – atitinkamos kelios suvestinės teisės akto redakcijos Teisės aktų registre paskelbiama (paskelbiamos) ne vėliau kaip per 5 darbo dienas nuo teisės akto, kuriuo keičiamas ar papildomas teisės aktas ir kuris įsigalioja iš karto jį paskelbus, paskelbimo dienos arba ne vėliau kaip per 10 darbo dienų nuo teisės akto, kuriuo keičiamas ar papildomas teisės aktas ir kuriame numatyta jo paties įsigaliojimo atidėjimo data, paskelbimo dienos, tačiau ne vėliau kaip per 5 darbo dienas nuo šio teisės akto, kuriuo keičiamas ar papildomas teisės aktas, arba atskirų jo nuostatų įsigaliojimo dienos. Teisės aktų registro tvarkytojas atsako už tinkamą suvestinės teisės akto redakcijos parengimą ir paskelbimą. Suvestinė teisės akto redakcija nerengiama, kai tai padaryti techniškai neįmanoma, nes teisės aktas parengtas nesilaikant teisingumo ministro tvirtinamų teisės aktų projektų rengimo rekomendacijų. Apie tokius atvejus pranešama teisės aktą pateikusiam Teisės aktų registro duomenų teikėjui ir pažymima Teisės aktų registre prie paskelbto teisės akto.
-Straipsnio dalies pakeitimai:
+Straipsnio pakeitimai:
 [Nr. XV-1042](../../pakeitimai/2026/XV-1042.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11115
-
-8. Teisės aktų registre turi būti nuorodos į Teisės aktų informacinėje sistemoje paskelbtus teisės akto pakeitimo ar pripažinimo netekusiu galios projektus.
 
 7 straipsnis. Konsultavimasis su visuomene
 
@@ -460,7 +422,9 @@ Straipsnio punkto pakeitimai:
 
 2. Kai keičiamas teisės akto straipsnis (straipsnio dalis) ar punktas, pateikiama keičiamo straipsnio (straipsnio dalies) ar punkto nauja redakcija. Kai teisės aktas pildomas nauju straipsniu (straipsnio dalimi) ar punktu, pateikiama naujo straipsnio (straipsnio dalies) ar punkto redakcija. Kai teisės akto straipsnis (straipsnio dalis) ar punktas pripažįstamas netekusiu galios, nurodomas tas straipsnis (straipsnio dalis) ar punktas.
 
-3. Kai keičiamame teisės akte keičiama daugiau kaip pusė jo straipsnių ar punktų, visas teisės aktas dėstomas nauja redakcija.
+3. Neteko galios nuo 2026-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-1042](../../pakeitimai/2026/XV-1042.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11115
 
 4. Vienu teisės aktu keičiamas tik vienas teisės aktas.
 
@@ -520,7 +484,9 @@ Papildyta straipsniu:
 
 6. Rengiant teisės akto projektą elektroniniu būdu dalyvaujantys fiziniai asmenys privalo nurodyti savo vardą ir pavardę, juridiniai asmenys – juridinio asmens pavadinimą.
 
-7. Elektroniniu būdu rengiant teisės akto, kuriuo keičiamas galiojančiame teisės akte nustatytas teisinis reguliavimas, projektą užtikrinama rengiamo teisės akto projekto sąsaja su tuo metu galiojančia suvestine teisės akto redakcija, kitais su rengiamu teisės akto projektu susijusiais Teisės aktų registro ir Teisės aktų informacinės sistemos duomenimis.
+7. Elektroniniu būdu rengiant teisės akto, kuriuo keičiamas galiojančiame teisės akte nustatytas teisinis reguliavimas, projektą užtikrinama rengiamo teisės akto projekto sąsaja su tuo metu galiojančia suvestine teisės akto redakcija, kitais su rengiamu teisės akto projektu susijusiais Teisės aktų registro informacinės sistemos ir Teisės aktų informacinės sistemos duomenimis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1042](../../pakeitimai/2026/XV-1042.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11115
 
 8. Teisės aktų projektų rengimo elektroniniu būdu tvarką nustato Teisės aktų informacinės sistemos valdytojas.
 
@@ -531,7 +497,9 @@ TEISĖS AKTŲ PRIĖMIMAS, PASIRAŠYMAS, REGISTRAVIMAS, SKELBIMAS IR ĮSIGALIOJIM
 
 1. Teisės aktus priima teisės aktų tam įgalioti subjektai.
 
-2. Priimtas teisės aktas negali būti taisomas, išskyrus po teisės akto priėmimo pastebėtas rašybos ir gramatines klaidas, nekeičiančias teisės akto turinio ir prasmės.
+2. Priimtas teisės aktas negali būti taisomas, išskyrus po teisės akto priėmimo pastebėtas rašybos, skyrybos, gramatikos, teisės akto struktūrinių dalių numeracijos ir kitas techninio ir (ar) redakcinio pobūdžio klaidas, nekeičiančias teisės akto turinio, prasmės ir tikrosios teisės aktą priėmusio subjekto valios, taip pat gali būti pridedami nepateikti ar pakeičiami pateikti netinkami teisės akto priedai, jei nekyla abejonių, kad tokie priedai yra teisės akto sudedamoji dalis ir atitinka tikrąją teisės aktą priėmusio subjekto valią. Jei priimtas teisės aktas paskelbtas Teisės aktų registro informacinėje sistemoje, sprendimą, ar numatomas teisės akto taisymas atitinka šioje dalyje nurodytus kriterijus, Teisės aktų registro informacinės sistemos nuostatų nustatyta tvarka priima Teisės aktų registro informacinės sistemos tvarkytojo sudaryta komisija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1042](../../pakeitimai/2026/XV-1042.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11115
 
 3. Priimtus teisės aktus pasirašo tam įgaliojimus turintys subjektai teisės aktų nustatyta tvarka. Priimti teisės aktai gali būti pasirašomi saugiu elektroniniu parašu.
 Straipsnio dalies pakeitimai:
@@ -539,83 +507,72 @@ Straipsnio dalies pakeitimai:
 
 19 straipsnis. Teisės aktų registravimas ir skelbimas
 
-1. Siekiant informuoti visuomenę apie šio įstatymo 6 straipsnio 2 dalies 1–18 punktuose nurodytų teisės aktų priėmimą, jų turinį ir galiojimą trečiųjų asmenų atžvilgiu, teisės aktai registruojami ir, įskaitant juose esančius asmens duomenis, oficialiai skelbiami Teisės aktų registre nuolat, išskyrus šio straipsnio 7 dalyje ir kituose įstatymuose nustatytus atvejus.
+1. Siekiant informuoti visuomenę apie šio įstatymo 6 straipsnio 2 dalies 1–18 punktuose nurodytų teisės aktų priėmimą, jų turinį ir galiojimą trečiųjų asmenų atžvilgiu, teisės aktai registruojami ir jų duomenys, įskaitant juose esančius asmens duomenis, Teisės aktų registro informacinėje sistemoje oficialiai skelbiami nuolat, išskyrus šio straipsnio 7 dalyje ir kituose įstatymuose nustatytus atvejus.
 
-2. Teisės aktų nustatytus įgaliojimus turinčio subjekto pasirašytas teisės aktas, kuris yra Teisės aktų registro objektas, išskyrus šio įstatymo 6 straipsnio 2 dalies 7 punkte nurodytus Teisės aktų registro objektus, ne vėliau kaip kitą darbo dieną po pasirašymo privalo būti pateiktas Teisės aktų registrui. Šiame registre jis įregistruojamas ir paskelbiamas ne vėliau kaip per 2 darbo dienas, o pateiktas šio įstatymo 6 straipsnio 2 dalies 16 punkte nurodytas Teisės aktų registro objektas – ne vėliau kaip per 5 darbo dienas nuo pateikimo dienos.
-Straipsnio dalies pakeitimai:
-[Nr. XV-1042](../../pakeitimai/2026/XV-1042.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11115
+2. Teisės aktų nustatytus įgaliojimus turinčio subjekto pasirašytas teisės aktas, kuris yra Teisės aktų registro objektas, išskyrus šio įstatymo 6 straipsnio 2 dalies 7 punkte nurodytus Teisės aktų registro objektus, ne vėliau kaip kitą darbo dieną po pasirašymo privalo būti pateiktas Teisės aktų registro informacinei sistemai. Šioje informacinėje sistemoje jis įregistruojamas ir paskelbiamas ne vėliau kaip per 2 darbo dienas, o pateiktas šio įstatymo 6 straipsnio 2 dalies 16 punkte nurodytas Teisės aktų registro objektas – ne vėliau kaip per 5 darbo dienas nuo pateikimo dienos.
 
-3. Teisės akto įregistravimas ir paskelbimas Teisės aktų registre laikomas oficialiu teisės akto paskelbimu. Šio įstatymo 20 straipsnio 12 dalyje numatytų teisės aktų ir jais patvirtintų teritorijų planavimo dokumentų įregistravimas ir paskelbimas Lietuvos Respublikos teritorijų planavimo dokumentų registre laikomas oficialiu jų paskelbimu.
+3. Teisės akto įregistravimas ir paskelbimas Teisės aktų registro informacinėje sistemoje laikomas oficialiu teisės akto paskelbimu. Teritorijų planavimo dokumentų paskelbimo tvarka nustatyta Teritorijų planavimo įstatyme.
 
-4. Pasirašytus teisės aktus saugo jį priėmęs subjektas šio subjekto nustatyta tvarka. Vieną atspausdintą elektroniniu parašu pasirašyto teisės akto egzempliorių saugo teisės aktą priėmęs subjektas šio subjekto nustatyta tvarka.
+4. Pasirašytus teisės aktus saugo jį priėmęs subjektas Lietuvos Respublikos dokumentų ir archyvų įstatymo nustatyta tvarka.
 
-5. Šio įstatymo 6 straipsnio 2 dalies 7 punkte nurodyti Teisės aktų registro objektai Teisės aktų registre skelbiami Lietuvos Respublikos užsienio reikalų ministerijos teikimu.
+5. Šio įstatymo 6 straipsnio 2 dalies 7 punkte nurodyti Teisės aktų registro objektai Teisės aktų registro informacinėje sistemoje skelbiami Lietuvos Respublikos užsienio reikalų ministerijos teikimu.
 
-6. Teisės aktą atsisakoma registruoti ir skelbti Teisės aktų registre, kai:
+6. Teisės aktą atsisakoma įregistruoti ir jo duomenis skelbti Teisės aktų registro informacinėje sistemoje, kai:
 
-1) teisės aktas nėra šio įstatymo 6 straipsnio 2 dalyje nurodytas Teisės aktų registro objektas;
+1) teisės aktas nėra šio įstatymo 6 straipsnio 2 dalyje nurodytas Teisės aktų registro informacinės sistemos objektas;
 
-2) teisės aktas negali būti paskelbtas dėl Teisės aktų registro nuostatuose nurodytų techninių priežasčių.
+2) teisės aktas negali būti paskelbtas dėl Teisės aktų registro informacinės sistemos nuostatuose nurodytų techninių priežasčių.
 
-7. Teisės aktai Teisės aktų registre skelbiami Teisės aktų registro nuostatų nustatyta tvarka nuasmeninti Valstybinei duomenų apsaugos inspekcijai ar teismui nustačius, kad juose esančių asmens duomenų skelbimas neatitinka Reglamento (ES) 2016/679, šio įstatymo ir (ar) kitų įstatymų reikalavimų.
+7. Siekiant užtikrinti šio įstatymo 3 straipsnio 2 dalies 4 punkte nustatyto atvirumo ir skaidrumo principo įgyvendinimą, šiame įstatyme nurodyti Teisės aktų registro informacinėje sistemoje tvarkomi duomenys yra vieši. Teisės aktų registro duomenys teikiami neatlygintinai. Valstybinei duomenų apsaugos inspekcijai ar teismui nustačius, kad Teisės aktų registro duomenis sudarančių asmens duomenų skelbimas neatitinka Reglamento (ES) 2016/679, šio įstatymo ir (ar) kitų įstatymų reikalavimų, Teisės aktų registro informacinės sistemos nuostatų nustatyta tvarka teisės aktai šioje informacinėje sistemoje skelbiami nuasmeninti.
 
 Straipsnio pakeitimai:
 [Nr. XIV-3109](../../pakeitimai/2024/XIV-3109.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20357
+[Nr. XV-1042](../../pakeitimai/2026/XV-1042.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11115
 
 20 straipsnis. Teisės aktų įsigaliojimas
 
-1. Norminis teisės aktas įsigalioja kitą dieną po oficialaus paskelbimo Teisės aktų registre, jeigu pačiame teisės akte nenumatyta vėlesnė įsigaliojimo data, išskyrus šio straipsnio 12 dalyje numatytus atvejus.
+1. Norminis teisės aktas įsigalioja kitą dieną po oficialaus paskelbimo Teisės aktų registro informacinėje sistemoje, jeigu pačiame teisės akte nenumatyta vėlesnė įsigaliojimo data, išskyrus šio straipsnio 9 dalyje numatytus atvejus.
 
-Straipsnio dalies pakeitimai:
-[Nr. XII-415](../../pakeitimai/2013/XII-415.md), 2013-06-27, Žin., 2013, Nr. 76-3832 (2013-07-16), i. k. 1131010ISTA0XII-415
+2. Konstitucijos keitimo įstatymas įsigalioja ne anksčiau kaip po 1 mėnesio nuo priėmimo.
 
-2. Konstitucijos keitimo įstatymas įsigalioja ne anksčiau kaip po vieno mėnesio nuo priėmimo.
+3. Lietuvos Respublikos mokesčių įstatymai, nustatantys naujus mokesčius, naujus mokesčio tarifus, mokesčio lengvatas, sankcijas už mokesčių įstatymų pažeidimus arba iš esmės pakeičiantys apmokestinimo tam tikru mokesčiu tvarką ar apmokestinimo teisinio reglamentavimo bei taikymo principus, įsigalioja ne anksčiau kaip po 6 mėnesių nuo oficialaus paskelbimo dienos. Ši nuostata netaikoma su atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymu susijusiems Lietuvos Respublikos mokesčių įstatymų pakeitimo (papildymo) įstatymams, jei šiais pakeitimais (papildymais) nėra sunkinama mokesčių mokėtojų padėtis, teisės aktams, kuriais Lietuvos nacionalinė teisė derinama su Europos Sąjungos teise, taip pat Lietuvos Respublikos mokesčių įstatymams, reikalingiems susidarius išskirtinėms aplinkybėms, kaip jos apibrėžiamos Lietuvos Respublikos Fiskalinės sutarties įgyvendinimo konstituciniame įstatyme.
 
-3. Lietuvos Respublikos mokesčių įstatymai, nustatantys naujus mokesčius, naujus mokesčio tarifus, mokesčio lengvatas, sankcijas už mokesčių įstatymų pažeidimus arba iš esmės pakeičiantys apmokestinimo tam tikru mokesčiu tvarką ar apmokestinimo teisinio reglamentavimo bei taikymo principus, įsigalioja ne anksčiau kaip po šešių mėnesių nuo oficialaus paskelbimo dienos. Ši nuostata netaikoma su atitinkamų metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymu susijusiems Lietuvos Respublikos mokesčių įstatymų pakeitimo (papildymo) įstatymams, jei šiais pakeitimais (papildymais) nėra sunkinama mokesčių mokėtojų padėtis, teisės aktams, kuriais Lietuvos nacionalinė teisė derinama su Europos Sąjungos teise, taip pat Lietuvos Respublikos mokesčių įstatymams, reikalingiems susidarius išskirtinėms aplinkybėms, kaip jos apibrėžtos Lietuvos Respublikos fiskalinės sutarties įgyvendinimo konstituciniame įstatyme.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3085](../../pakeitimai/2020/XIII-3085.md), 2020-06-23, paskelbta TAR 2020-06-29, i. k. 2020-14360
-[Nr. KT67-N6/2021](../../pakeitimai/2021/KT67-N6_2021.md), 2021-05-13, paskelbta TAR 2022-07-01, i. k. 2022-14281
-[Nr. XIV-1662](../../pakeitimai/2022/XIV-1662.md), 2022-12-13, paskelbta TAR 2022-12-22, i. k. 2022-26366
+4. Teisės aktai, keičiantys ar nustatantys naują ūkio subjektų veiklos ar jos priežiūros teisinį reguliavimą, paprastai įsigalioja gegužės 1 dieną arba lapkričio 1 dieną, tačiau visais atvejais ne anksčiau kaip po 3 mėnesių nuo jų oficialaus paskelbimo dienos. Ši nuostata netaikoma, kai teisinis reguliavimas nustatomas arba keičiamas pagal Europos Sąjungos teisės aktuose nustatytus įpareigojimus, Lietuvos Respublikos tarptautinių sutarčių reikalavimus, taip pat kai nustatomas ūkio subjektams palankesnis teisinis reguliavimas.
 
-4. Teisės aktai, keičiantys ar nustatantys naują ūkio subjektų veiklos ar jos priežiūros teisinį reguliavimą, paprastai įsigalioja gegužės 1 dieną arba lapkričio 1 dieną, tačiau visais atvejais ne anksčiau kaip po trijų mėnesių nuo jų oficialaus paskelbimo dienos. Ši nuostata netaikoma, kai teisinis reguliavimas nustatomas arba keičiamas pagal Europos Sąjungos teisės aktuose nustatytus įpareigojimus, Lietuvos Respublikos tarptautinių sutarčių reikalavimus, taip pat kai nustatomas ūkio subjektams palankesnis teisinis reguliavimas.
+5. Teisės taikymo aktas, kuris yra Teisės aktų registro objektas, įsigalioja nuo paskelbimo Teisės aktų registro informacinėje sistemoje momento, jeigu pačiame teisės taikymo akte nenumatyta vėlesnė įsigaliojimo data. Ši nuostata netaikoma Seimo nutarimams, kitiems šio straipsnio 1–4 dalyse nenurodytiems Seimo priimtiems teisės aktams, Vyriausybės sprendimams ir Vyriausybės rezoliucijoms.
 
-5. Teisės taikymo aktas, kuris yra Teisės aktų registro objektas, įsigalioja nuo paskelbimo Teisės aktų registre, jeigu pačiame teisės taikymo akte nenumatyta vėlesnė įsigaliojimo data.
+6. Seimo nutarimai, taip pat kiti šio straipsnio 1–4 dalyse nenurodyti Seimo priimti teisės aktai įsigalioja kitą dieną po jų oficialaus paskelbimo Teisės aktų registro informacinėje sistemoje dienos, jeigu pačiuose teisės aktuose nenustatyta kita įsigaliojimo tvarka.
 
-6. Seimo nutarimas dėl Konstitucijos 74 straipsnyje nurodytų asmenų pašalinimo iš pareigų ar Seimo nario mandato panaikinimo apkaltos proceso tvarka, taip pat Seimo nutarimas, kuriuo įforminamas apkaltos proceso nutraukimas asmeniui atsistatydinus, įsigalioja nuo oficialaus paskelbimo Teisės aktų registre ir (ar) visuomenės informavimo priemonėse.
+7. Vyriausybės sprendimai ir Vyriausybės rezoliucijos įsigalioja jų pasirašymo dieną.
 
-7. Neteko galios nuo 2021-01-01.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3243](../../pakeitimai/2020/XIII-3171.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15880
+8. Respublikos Prezidento dekretas dėl Respublikos Prezidento laikino pavadavimo įsigalioja nuo oficialaus paskelbimo Teisės aktų registro informacinėje sistemoje momento.
 
-8. Seimo nutarimas, kuriuo Seimo Pirmininkui pavedama laikinai eiti Respublikos Prezidento pareigas, įsigalioja nuo oficialaus paskelbimo Teisės aktų registre.
+9. Teritorijų planavimo dokumentų įsigaliojimo tvarka nustatyta Teritorijų planavimo įstatyme.
 
-9. Kiti šio straipsnio 1–8 dalyse nenurodyti Seimo priimti teisės aktai įsigalioja kitą dieną po jų oficialaus paskelbimo Teisės aktų registre, jeigu pačiuose teisės aktuose nenustatyta kita įsigaliojimo tvarka.
-
-10. Respublikos Prezidento dekretas dėl Respublikos Prezidento laikino pavadavimo įsigalioja nuo oficialaus paskelbimo Teisės aktų registre.
-
-11. Neteko galios nuo 2021-01-01.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-3243](../../pakeitimai/2020/XIII-3171.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15880
-
-12. Teisės aktų ir jais patvirtintų teritorijų planavimo dokumentų skelbimo ir įsigaliojimo tvarka nustatyta Lietuvos Respublikos teritorijų planavimo įstatyme.
-Papildyta straipsnio dalimi:
-[Nr. XII-415](../../pakeitimai/2013/XII-415.md), 2013-06-27, Žin., 2013, Nr. 76-3832 (2013-07-16), i. k. 1131010ISTA0XII-415
+Straipsnio pakeitimai:
+[Nr. XV-1042](../../pakeitimai/2026/XV-1042.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11115
 
 21 straipsnis. Konstitucinio Teismo aktų registravimas, oficialus paskelbimas ir įsigaliojimas. Konstitucinio Teismo pirmininko pranešimų registravimas ir oficialus paskelbimas
 
-1. Konstitucinio Teismo nutarimai ir sprendimai dėl Konstitucinio Teismo nutarimo išaiškinimo, taip pat Konstitucinio Teismo pirmininko pranešimai dėl ginčijamo akto galiojimo sustabdymo ir dėl sustabdyto akto galiojimo atnaujinimo registruojami ir oficialiai skelbiami Teisės aktų registre.
+1. Konstitucinio Teismo nutarimai ir sprendimai dėl Konstitucinio Teismo nutarimo išaiškinimo, taip pat Konstitucinio Teismo pirmininko pranešimai dėl ginčijamo akto galiojimo sustabdymo ir dėl sustabdyto akto galiojimo atnaujinimo registruojami ir oficialiai skelbiami Teisės aktų registro informacinėje sistemoje.
 
-2. Pasirašyti Konstitucinio Teismo nutarimai ir sprendimai dėl Konstitucinio Teismo nutarimo išaiškinimo ne vėliau kaip kitą darbo dieną perduodami Teisės aktų registro tvarkytojui. Šie Konstitucinio Teismo aktai Teisės aktų registre turi būti įregistruoti ir oficialiai paskelbti ne vėliau kaip kitą darbo dieną po jų perdavimo Teisės aktų registro tvarkytojui, jeigu pačiuose aktuose nenustatyta kita paskelbimo data.
+2. Pasirašyti Konstitucinio Teismo nutarimai ir sprendimai dėl Konstitucinio Teismo nutarimo išaiškinimo ne vėliau kaip kitą darbo dieną pateikiami Teisės aktų registro informacinei sistemai. Šie Konstitucinio Teismo aktai Teisės aktų registro informacinėje sistemoje turi būti įregistruoti ir oficialiai paskelbti ne vėliau kaip kitą darbo dieną po jų pateikimo Teisės aktų registro informacinei sistemai, jeigu pačiuose aktuose nenustatyta kita paskelbimo data.
 
-3. Konstitucinio Teismo pirmininko pranešimai dėl ginčijamo akto galiojimo sustabdymo ir dėl sustabdyto akto galiojimo atnaujinimo Teisės aktų registre turi būti įregistruoti ir oficialiai paskelbti jų perdavimo Teisės aktų registro tvarkytojui dieną.
+3. Konstitucinio Teismo pirmininko pranešimai dėl ginčijamo akto galiojimo sustabdymo ir dėl sustabdyto akto galiojimo atnaujinimo Teisės aktų registro informacinėje sistemoje turi būti įregistruoti ir oficialiai paskelbti jų pateikimo Teisės aktų registro informacinei sistemai dieną.
 
-4. Konstitucinio Teismo nutarimai ir sprendimai dėl Konstitucinio Teismo nutarimo išaiškinimo, taip pat Konstitucinio Teismo pirmininko pranešimai dėl ginčijamo akto galiojimo sustabdymo ir dėl sustabdyto akto galiojimo atnaujinimo įsigalioja jų oficialaus paskelbimo Teisės aktų registre dieną.
+4. Konstitucinio Teismo nutarimai ir sprendimai dėl Konstitucinio Teismo nutarimo išaiškinimo, taip pat Konstitucinio Teismo pirmininko pranešimai dėl ginčijamo akto galiojimo sustabdymo ir dėl sustabdyto akto galiojimo atnaujinimo įsigalioja jų oficialaus paskelbimo Teisės aktų registro informacinėje sistemoje dieną.
 
-22 straipsnis. Teismų sprendimų registravimas ir skelbimas Teisės aktų registre
+Straipsnio pakeitimai:
+[Nr. XV-1042](../../pakeitimai/2026/XV-1042.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11115
 
-1. Visi Lietuvos Aukščiausiojo Teismo ir Lietuvos vyriausiojo administracinio teismo sprendimai, nutartys, nutarimai, taip pat visi įsiteisėję administracinių teismų sprendimai dėl norminių administracinių aktų teisėtumo registruojami ir skelbiami Teisės aktų registre.
+22 straipsnis. Teismų sprendimų registravimas ir skelbimas Teisės aktų registro informacinėje sistemoje
 
-2. Už šio straipsnio 1 dalyje nurodytų teismų procesinių sprendimų perdavimą registruoti ir paskelbti Teisės aktų registre atsakinga Nacionalinė teismų administracija. Duomenis Teisės aktų registrui Nacionalinė teismų administracija teikia Teisėjų tarybos nustatyta tvarka, suderinta su Teisės aktų registro valdytoju.
+1. Visi Lietuvos Aukščiausiojo Teismo ir Lietuvos vyriausiojo administracinio teismo sprendimai, nutartys, nutarimai, taip pat visi įsiteisėję Regionų administracinio teismo sprendimai dėl norminių administracinių aktų teisėtumo ir Lietuvos Respublikos pilietybės netekimo registruojami ir skelbiami Teisės aktų registro informacinėje sistemoje.
+
+2. Už šio straipsnio 1 dalyje nurodytų teismų procesinių sprendimų perdavimą registruoti ir paskelbti Teisės aktų registro informacinėje sistemoje atsakinga Nacionalinė teismų administracija. Duomenis Teisės aktų registro informacinei sistemai Nacionalinė teismų administracija teikia Teisėjų tarybos nustatyta tvarka, suderinta su Teisės aktų registro informacinės sistemos valdytoju.
+
+Straipsnio pakeitimai:
+[Nr. XV-1042](../../pakeitimai/2026/XV-1042.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11115
 
 KETVIRTASIS SKIRSNIS
 GALIOJANČIO TEISINIO REGULIAVIMO POVEIKIO EX POST VERTINIMAS
@@ -672,7 +629,9 @@ GALIOJANČIO TEISINIO REGULIAVIMO POVEIKIO EX POST VERTINIMAS
 
 243 straipsnis. Galiojančio teisinio reguliavimo poveikio ex post vertinimo viešinimas
 
-1. Informacija apie teisės akte nustatyto galiojančio teisinio reguliavimo poveikio ex post vertinimą skelbiama Teisės aktų registre.
+1. Informacija apie teisės akte nustatyto galiojančio teisinio reguliavimo poveikio ex post vertinimą skelbiama Teisės aktų registro informacinėje sistemoje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1042](../../pakeitimai/2026/XV-1042.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11115
 
 2. Teisės aktų, kuriuose nustatyto galiojančio teisinio reguliavimo poveikio ex post vertinimas atliekamas ar planuojamas atlikti, sąrašas skelbiamas Teisės aktų informacinėje sistemoje ir šio įstatymo 241 straipsnio 3 dalyje nurodytos institucijos interneto svetainėje.
 
@@ -688,23 +647,31 @@ Teisėkūros ypatumai MOBILIZACIJOS, nepaprastOSIOS ir karo padėtiES METU
 
 1. Nepaprastosios ar karo padėties metu, kai nėra galimybės teisėkūrai naudoti Teisės aktų informacinės sistemos, įstatymų ir kitų teisės aktų projektai rengiami, šio įstatymo 5 straipsnio 2 dalyje nurodyta informacija ir dokumentai tvarkomi ir skelbiami kitomis prieinamomis priemonėmis ir būdais.
 
-2. Nepaprastosios ar karo padėties metu, kai nėra galimybių teisės aktus skelbti Teisės aktų registre, teisės aktai, išskyrus šio įstatymo 245 ir 246 straipsniuose nurodytuosius, ne vėliau kaip per tris kalendorines dienas po pasirašymo oficialiai paskelbiami visuomenės informavimo priemonėse ir įsigalioja mutatis mutandis šio įstatymo 20 straipsnyje nustatyta tvarka.
+2. Nepaprastosios ar karo padėties metu, kai nėra galimybių teisės aktus skelbti Teisės aktų registro informacinėje sistemoje, teisės aktai, išskyrus šio įstatymo 245 ir 246 straipsniuose nurodytuosius, ne vėliau kaip per 3 kalendorines dienas po pasirašymo oficialiai paskelbiami visuomenės informavimo priemonėse ir įsigalioja mutatis mutandis šio įstatymo 20 straipsnyje nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1042](../../pakeitimai/2026/XV-1042.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11115
 
 3. Lietuvos Respublikos mokesčių įstatymams, nustatantiems naujus mokesčius, naujus mokesčio tarifus, mokesčio lengvatas, sankcijas už mokesčių įstatymų pažeidimus arba iš esmės pakeičiantiems apmokestinimo tam tikru mokesčiu tvarką ar apmokestinimo teisinio reglamentavimo bei taikymo principus, ir teisės aktams, keičiantiems ar nustatantiems naują ūkio subjektų veiklos ar jos priežiūros teisinį reguliavimą, kai tas teisinis reguliavimas arba jo pakeitimai reikalingi nepaprastosios padėties įvedimo tikslams pasiekti ar valstybės gynybai, kitoms gyvybiškai svarbioms valstybės funkcijoms mobilizacijos ar karo padėties metu atlikti, šio įstatymo 20 straipsnio 3 ir 4 dalyse nustatyti reikalavimai dėl teisės aktų įsigaliojimo netaikomi.
 
 245 straipsnis. Seimo nutarimų dėl mobilizacijos ar demobilizacijos skelbimo, karo arba nepaprastosios padėties įvedimo ar atšaukimo, ginkluotųjų pajėgų panaudojimo, Respublikos Prezidento dekretų dėl mobilizacijos skelbimo, karo padėties įvedimo ar atšaukimo, nepaprastosios padėties įvedimo, gynybos nuo ginkluotos agresijos skelbimas ir įsigaliojimas
 
-1. Seimo nutarimas dėl mobilizacijos ar demobilizacijos skelbimo, karo arba nepaprastosios padėties įvedimo ar atšaukimo, ginkluotųjų pajėgų panaudojimo, Respublikos Prezidento dekretas dėl mobilizacijos skelbimo, karo padėties įvedimo ar atšaukimo, nepaprastosios padėties įvedimo, gynybos nuo ginkluotos agresijos nedelsiant registruojamas ir oficialiai skelbiamas Teisės aktų registre, išskyrus atvejus, kai juos skelbti Teisės aktų registre nėra galimybių, ir visuomenės informavimo priemonėse.
+1. Seimo nutarimas dėl mobilizacijos ar demobilizacijos skelbimo, karo arba nepaprastosios padėties įvedimo ar atšaukimo, ginkluotųjų pajėgų panaudojimo, Respublikos Prezidento dekretas dėl mobilizacijos skelbimo, karo padėties įvedimo ar atšaukimo, nepaprastosios padėties įvedimo, gynybos nuo ginkluotos agresijos nedelsiant įregistruojamas ir oficialiai skelbiamas Teisės aktų registro informacinėje sistemoje, išskyrus atvejus, kai juos skelbti šioje informacinėje sistemoje nėra galimybių, ir visuomenės informavimo priemonėse.
 
-2. Seimo nutarimas dėl mobilizacijos ar demobilizacijos skelbimo, karo arba nepaprastosios padėties įvedimo ar atšaukimo, ginkluotųjų pajėgų panaudojimo, Respublikos Prezidento dekretas dėl karo padėties atšaukimo, nepaprastosios padėties įvedimo įsigalioja nuo oficialaus paskelbimo Teisės aktų registre ir (ar) visuomenės informavimo priemonėse, priklausomai nuo to, kur paskelbta anksčiau.
+2. Seimo nutarimas dėl mobilizacijos ar demobilizacijos skelbimo, karo arba nepaprastosios padėties įvedimo ar atšaukimo, ginkluotųjų pajėgų panaudojimo, Respublikos Prezidento dekretas dėl karo padėties atšaukimo, nepaprastosios padėties įvedimo įsigalioja nuo oficialaus paskelbimo Teisės aktų registro informacinėje sistemoje ir (ar) visuomenės informavimo priemonėse, priklausomai nuo to, kur paskelbta anksčiau.
 
 3. Respublikos Prezidento dekretas dėl mobilizacijos skelbimo, karo padėties įvedimo, gynybos nuo ginkluotos agresijos įsigalioja nuo dekreto pasirašymo.
 
+Straipsnio pakeitimai:
+[Nr. XV-1042](../../pakeitimai/2026/XV-1042.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11115
+
 246 straipsnis. Konstitucinio Teismo aktų ir Konstitucinio Teismo pirmininko pranešimų paskelbimas ir įsigaliojimas, kitų teismų sprendimų skelbimas nepaprastosios ar karo padėties metu
 
-1. Nepaprastosios ar karo padėties metu, kai nėra galimybių Teisės aktų registre skelbti Konstitucinio Teismo nutarimų ir sprendimų dėl Konstitucinio Teismo nutarimo išaiškinimo, taip pat Konstitucinio Teismo pirmininko pranešimų dėl ginčijamo akto galiojimo sustabdymo ir dėl sustabdyto akto galiojimo atnaujinimo, šie Konstitucinio Teismo aktai ir Konstitucinio Teismo pirmininko pranešimai ne vėliau kaip per tris kalendorines dienas po pasirašymo oficialiai paskelbiami visuomenės informavimo priemonėse ir įsigalioja oficialaus paskelbimo dieną.
+1. Nepaprastosios ar karo padėties metu, kai nėra galimybių Teisės aktų registro informacinėje sistemoje skelbti Konstitucinio Teismo nutarimų ir sprendimų dėl Konstitucinio Teismo nutarimo išaiškinimo, taip pat Konstitucinio Teismo pirmininko pranešimų dėl ginčijamo akto galiojimo sustabdymo ir dėl sustabdyto akto galiojimo atnaujinimo, šie Konstitucinio Teismo aktai ir Konstitucinio Teismo pirmininko pranešimai ne vėliau kaip per 3 kalendorines dienas po pasirašymo oficialiai paskelbiami visuomenės informavimo priemonėse ir įsigalioja oficialaus paskelbimo dieną.
 
-2. Nepaprastosios ar karo padėties metu, kai nėra galimybių Teisės aktų registre skelbti Lietuvos Aukščiausiojo Teismo ir Lietuvos vyriausiojo administracinio teismo sprendimų, nutarčių, nutarimų, taip pat visų įsiteisėjusių administracinių teismų sprendimų dėl norminių administracinių aktų teisėtumo, šie sprendimai, nutartys ir nutarimai skelbiami visuomenės informavimo priemonėse.
+2. Nepaprastosios ar karo padėties metu, kai nėra galimybių Teisės aktų registro informacinėje sistemoje skelbti Lietuvos Aukščiausiojo Teismo ir Lietuvos vyriausiojo administracinio teismo sprendimų, nutarčių, nutarimų, taip pat visų įsiteisėjusių Regionų administracinio teismo sprendimų dėl norminių administracinių aktų teisėtumo, šie sprendimai, nutartys ir nutarimai skelbiami visuomenės informavimo priemonėse.
+
+Straipsnio pakeitimai:
+[Nr. XV-1042](../../pakeitimai/2026/XV-1042.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11115
 
 Papildyta skirsniu:
 [Nr. XIII-3243](../../pakeitimai/2020/XIII-3171.md), 2020-06-30, paskelbta TAR 2020-07-16, i. k. 2020-15880
@@ -730,7 +697,9 @@ Nr. XI-2314, 2012-11-06, Žin., 2012, Nr. 132-6642 (2012-11-15), i. k. 1121010IS
 
 1. Šis įstatymas, išskyrus 25 ir 28 straipsnius, įsigalioja 2014 m. sausio 1 d.
 
-2. Teisės aktų registre tvarkomi ir iki šio įstatymo įsigaliojimo Lietuvos Respublikos įstatymų ir kitų teisės aktų registre sukaupti teisės aktai.
+2. Teisės aktų registro informacinėje sistemoje tvarkomi ir iki šio įstatymo įsigaliojimo Lietuvos Respublikos įstatymų ir kitų teisės aktų registre tvarkyti teisės aktų duomenys.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1042](../../pakeitimai/2026/XV-1042.md), 2026-06-18, paskelbta TAR 2026-06-26, i. k. 2026-11115
 
 3. Teisės aktai, kurie buvo pateikti „Valstybės žinių“ redakcijai, bet nepaskelbti iki šio įstatymo įsigaliojimo, ne vėliau kaip kitą darbo dieną po šio įstatymo įsigaliojimo įregistruojami ir paskelbiami Teisės aktų registre.
 
