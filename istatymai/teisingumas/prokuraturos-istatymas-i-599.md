@@ -612,7 +612,9 @@ Straipsnio pakeitimai:
 
 5. Asmuo, nesutikdamas su Egzaminų komisijos sprendimu, gali jį apskųsti teismui Administracinių bylų teisenos įstatymo nustatyta tvarka.
 
-6. Asmenys į prokuroro pareigas atrenkami iš Karjeros registro (toliau – Registras), kuris tvarkomas generalinio prokuroro nustatyta tvarka. Prokuratūros interneto svetainėje skelbiami ketinančių dalyvauti atrankoje pretendentų į prokurorus sąrašai, kuriuose nurodomas kiekvieno pretendento vardas, pavardė ir einamos pareigos.
+6. Asmenys į prokuroro pareigas atrenkami generalinio prokuroro nustatyta tvarka. Prokuratūros interneto svetainėje skelbiami ketinančių dalyvauti atrankoje pretendentų į prokurorus sąrašai, kuriuose nurodomas kiekvieno pretendento vardas, pavardė ir einamos pareigos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1019](../../pakeitimai/2026/XV-1019.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11100
 
 7. Prokurorų atrankos komisija ar Vyriausiųjų prokurorų atrankos komisija (toliau abi komisijos vadinamos Atrankos komisija), įvertinusi kiekvieno pretendento dalykines, asmenines savybes ir organizacinius gebėjimus ir remdamasi generalinio prokuroro nustatytais vertinimo kriterijais, pateikia savo išvadas. Atrankos komisijos išvados, kuriose nurodomi duomenys apie atrankoje dalyvavusius pretendentus į prokurorus ir tinkamiausius kandidatus (vardai, pavardės ir einamos pareigos, tinkamiausių kandidatų vertinimo rezultatai ir motyvai), skelbiamos prokuratūros interneto svetainėje.
 
@@ -637,7 +639,9 @@ Straipsnio pakeitimai:
 
 1. Generalinė prokuratūra prašymus tarnauti prokuroru pateikusių asmenų ir prokurorų asmens duomenis tvarko 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamento (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrojo duomenų apsaugos reglamento) ir Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo nustatyta tvarka.
 
-2. Šio straipsnio 1 dalyje nurodytų asmenų asmens duomenys, sveikatos pažymos, prokuroro tarnybos vertinimo rezultatai, taip pat duomenys apie prokuroro paskyrimą į pareigas, priesaiką, atleidimą iš pareigų, perkėlimą, nušalinimą, tarnybines nuobaudas ir kiti duomenys tvarkomi Viešojo sektoriaus darbuotojų registre ir Generalinėje prokuratūroje saugomoje asmens byloje pagal generalinio prokuroro patvirtintas asmens bylų sudarymo ir tvarkymo taisykles.
+2. Šio straipsnio 1 dalyje nurodytų asmenų asmens duomenys, sveikatos pažymos, prokuroro tarnybos vertinimo rezultatai, taip pat duomenys apie prokuroro paskyrimą į pareigas, priesaiką, atleidimą iš pareigų, perkėlimą, nušalinimą, tarnybines nuobaudas ir kiti duomenys tvarkomi Viešojo sektoriaus darbuotojų registro informacinėje sistemoje ir Generalinėje prokuratūroje saugomoje asmens byloje pagal generalinio prokuroro patvirtintas asmens bylų sudarymo ir tvarkymo taisykles.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1019](../../pakeitimai/2026/XV-1019.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11100
 
 Straipsnio pakeitimai:
 [Nr. XIV-2321](../../pakeitimai/2023/XIV-1605.md), 2023-12-12, paskelbta TAR 2023-12-22, i. k. 2023-25078
@@ -806,11 +810,15 @@ Straipsnio pakeitimai:
 
 34 straipsnis. Prokurorų karjera
 
-1. Asmuo, pageidaujantis būti paskirtas į šio straipsnio 5, 6, 7 dalyse nurodytas pareigas, pateikia prašymą įrašyti jį į Registrą ir dalyvauja atrankoje į šias pareigas šio Įstatymo 26 straipsnyje nustatyta tvarka.
+1. Asmuo, pageidaujantis būti paskirtas į šio straipsnio 5, 6, 7 dalyse nurodytas pareigas, dalyvauja atrankoje į šias pareigas šio Įstatymo 26 straipsnyje nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1019](../../pakeitimai/2026/XV-1019.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11100
 
 2. Į vyriausiojo prokuroro (jo pavaduotojo) pareigas asmuo skiriamas penkeriems metams.
 
-3. Vyriausiasis prokuroras (jo pavaduotojas), pasibaigus penkerių metų jo paskyrimo į šias pareigas laikotarpiui, pageidaujantis vėl būti paskirtas į šias, kitas lygiavertes ar aukštesnes pareigas, įrašomas į Registrą ir dalyvauja atrankoje šio Įstatymo 26 straipsnyje nustatyta tvarka. Vyriausiasis prokuroras (jo pavaduotojas) negali eiti tų pačių pareigų toje pačioje prokuratūroje ilgiau kaip 10 metų iš eilės.
+3. Vyriausiasis prokuroras (jo pavaduotojas), pasibaigus penkerių metų jo paskyrimo į šias pareigas laikotarpiui, pageidaujantis vėl būti paskirtas į šias, kitas lygiavertes ar aukštesnes pareigas, dalyvauja atrankoje šio Įstatymo 26 straipsnyje nustatyta tvarka. Vyriausiasis prokuroras (jo pavaduotojas) negali eiti tų pačių pareigų toje pačioje prokuratūroje ilgiau kaip 10 metų iš eilės.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1019](../../pakeitimai/2026/XV-1019.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11100
 
 4. Pasibaigus skyrimo į pareigas laikotarpiui, prokuroras jo sutikimu be atrankos perkeliamas į prokuroro pareigas prokuratūroje, kurioje jis ėjo vyriausiojo prokuroro ar jo pavaduotojo pareigas, arba jo sutikimu – kitoje teritorinėje prokuratūroje. Šiuo pagrindu prokuroras negali būti paskirtas į vyriausiojo prokuroro ar jo pavaduotojo pareigas.
 
@@ -1929,3 +1937,8 @@ Lietuvos Respublikos prokuratūros įstatymo Nr. I-599 26 straipsnio pakeitimo �
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2321](../../pakeitimai/2023/XIV-1605.md), 2023-12-12, paskelbta TAR 2023-12-22, i. k. 2023-25078
 Lietuvos Respublikos prokuratūros įstatymo Nr. I-599 16-1, 20, 25, 27, 39, 40, 49, 50-1, 60 straipsnių ir 1 priedo pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1019](../../pakeitimai/2026/XV-1019.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11100
+Lietuvos Respublikos prokuratūros įstatymo Nr. I-599 26, 27 ir 34 straipsnių pakeitimo įstatymas
