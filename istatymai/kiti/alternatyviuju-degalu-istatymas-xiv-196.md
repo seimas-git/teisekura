@@ -414,7 +414,9 @@ Straipsnio dalies pakeitimai:
 
 12. Šio įstatymo 17 ir 18 straipsniuose nustatyta tvarka sugeneruojant DAEI apskaitos vienetus, kurie naudojami įgyvendinant šio straipsnio 1 ir 3 dalyse nustatytus įpareigojimus, taikomi šie energinės vertės daugikliai:
 
-1) biodegalų ir pažangiųjų biodegalų energinė vertė laikoma 2 kartus didesne, palyginti su pradine energine verte, jeigu jie yra pagaminti iš žaliavų, nurodytų energetikos ministro tvirtinamame žaliavų sąraše, kaip tai nustatyta šio įstatymo 21 straipsnio 2 dalyje. Jeigu pažangieji biodegalai buvo patiekti į aviacijos arba jūrų transporto sektorius, jų energinė vertė laikoma 2,4 karto didesne, palyginti su pradine energine verte;
+1) skystųjų biodegalų ir skystųjų pažangiųjų biodegalų energinė vertė laikoma 2 kartus didesne, palyginti su pradine energine verte, jeigu jie yra pagaminti iš žaliavų, nurodytų energetikos ministro tvirtinamame žaliavų sąraše, kaip tai nustatyta šio įstatymo 21 straipsnio 2 dalyje. Jeigu pažangieji biodegalai buvo patiekti į aviacijos arba jūrų transporto sektorius, jų energinė vertė laikoma 2,4 karto didesne, palyginti su pradine energine verte. Biodujų energinė vertė laikoma 3 kartus didesne, palyginti su pradine energine verte, jeigu jos yra pagamintos iš žaliavų, nurodytų energetikos ministro tvirtinamame žaliavų sąraše, kaip tai nustatyta šio įstatymo 21 straipsnio 2 dalyje;
+Straipsnio punkto pakeitimai:
+[Nr. XV-935](../../pakeitimai/2026/XV-935.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08545
 
 2) iš atsinaujinančių energijos išteklių pagaminto nebiologinės kilmės kuro energinė vertė yra laikoma 2 kartus didesne, palyginti su pradine energine verte, jeigu jis atitinka šio straipsnio 14 dalyje nustatytas sąlygas. Jeigu iš atsinaujinančių energijos išteklių pagamintas nebiologinės kilmės kuras buvo patiektas į aviacijos arba jūrų transporto sektorius, jo energinė vertė laikoma 3 kartus didesne, palyginti su pradine energine verte;
 
