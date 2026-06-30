@@ -82,7 +82,9 @@ BENDROSIOS NUOSTATOS
 
 30. Valstybė narė – Europos Sąjungos valstybė narė ar Europos ekonominės erdvės valstybė.
 
-31. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos 2003 m. gegužės 26 d. Europos Parlamento ir Tarybos reglamente (EB) Nr. 1059/2003 dėl bendro teritorinių statistinių vienetų klasifikatoriaus (NUTS) nustatymo su visais pakeitimais, Pasaulinės pašto sąjungos Pasaulinėje pašto konvencijoje, Pašto korespondencijos reglamente, Pašto siuntinių reglamente, Lietuvos Respublikos viešojo administravimo įstatyme, Lietuvos Respublikos visuomenės informavimo įstatyme, Lietuvos Respublikos teritorijos administracinių vienetų ir jų ribų įstatyme, Lietuvos Respublikos vartotojų teisių apsaugos įstatyme, Lietuvos Respublikos reklamos įstatyme ir Lietuvos Respublikos finansinių ataskaitų audito įstatyme.
+31. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos 2003 m. gegužės 26 d. Europos Parlamento ir Tarybos reglamente (EB) Nr. 1059/2003 dėl bendro teritorinių statistinių vienetų klasifikatoriaus (NUTS) nustatymo su visais pakeitimais, Pasaulinės pašto sąjungos Pasaulinėje pašto konvencijoje, Pašto korespondencijos reglamente, Pašto siuntinių reglamente, Lietuvos Respublikos viešojo administravimo įstatyme, Lietuvos Respublikos visuomenės informavimo įstatyme, Lietuvos Respublikos teritorijos administracinių vienetų ir jų ribų įstatyme, Lietuvos Respublikos vartotojų teisių apsaugos įstatyme, Lietuvos Respublikos reklamos įstatyme ir Lietuvos Respublikos finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1119](../../pakeitimai/2026/XV-1119.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11777
 
 II SKYRIUS
 PAŠTO SRITIES POLITIKOS FORMAVIMO IR PAŠTO PASLAUGOS TEIKIMO VEIKLOS REGULIAVIMO SISTEMA
@@ -501,7 +503,9 @@ PAŠTO PASLAUGOS TEIKIMAS
 
 6. Reguliavimo apskaitos ataskaitų patikros ir reguliavimo apskaitos sistemos patikros techninėse užduotyse turi būti nurodyti konkretūs Tarptautinės buhalterių federacijos Tarptautinių audito ir užtikrinimo standartų valdybos parengti ir patvirtinti tarptautiniai užtikrinimo užduočių, tarptautiniai peržiūros užduočių, tarptautiniai susijusių paslaugų standartai ir susiję atitinkamų patikrinimų atlikimo praktiniai nurodymai arba tarptautiniai audito standartai. Ryšių reguliavimo tarnyba, rengdama reguliavimo apskaitos ataskaitų patikros ir reguliavimo apskaitos sistemos patikros technines užduotis, konsultuojasi su auditorių savivaldos institucija.
 
-7. Reguliavimo apskaitos ataskaitų patikrą ir reguliavimo apskaitos sistemos patikrą gali atlikti tik auditorius ar audito įmonė, turintys teisę atlikti finansinių ataskaitų auditą Finansinių ataskaitų audito įstatymo nustatyta tvarka. Reguliavimo apskaitos ataskaitų patikros ir reguliavimo apskaitos sistemos patikros negali atlikti auditorius ar audito įmonė, rengę universaliosios pašto paslaugos teikėjui reguliavimo apskaitos ataskaitas ir (ar) reguliavimo apskaitos sistemą.
+7. Reguliavimo apskaitos ataskaitų patikrą ir reguliavimo apskaitos sistemos patikrą gali atlikti tik auditorius ar audito įmonė, turintys teisę atlikti finansinių ataskaitų auditą Finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatymo nustatyta tvarka. Reguliavimo apskaitos ataskaitų patikros ir reguliavimo apskaitos sistemos patikros negali atlikti auditorius ar audito įmonė, rengę universaliosios pašto paslaugos teikėjui reguliavimo apskaitos ataskaitas ir (ar) reguliavimo apskaitos sistemą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1119](../../pakeitimai/2026/XV-1119.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11777
 
 8. Ryšių reguliavimo tarnyba šio įstatymo 4 straipsnyje nustatytoms funkcijoms atlikti turi teisę gauti iš auditoriaus ar audito įmonės, atlikusių reguliavimo apskaitos ataskaitų patikrą ir (ar) reguliavimo apskaitos sistemos patikrą, paaiškinimus, susijusius su atlikta reguliavimo apskaitos ataskaitų patikra ir (ar) reguliavimo apskaitos sistemos patikra, paaiškinimus pagrindžiančius duomenis ir dokumentus.
 
@@ -748,3 +752,8 @@ Lietuvos Respublikos pašto įstatymo Nr. VIII-1141 pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-911](../../pakeitimai/2026/XV-911.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08243
 Lietuvos Respublikos pašto įstatymo Nr. VIII-1141 25, 26 ir 28 straipsnių pakeitimo įstatymas
+
+9.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1119](../../pakeitimai/2026/XV-1119.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11777
+Lietuvos Respublikos pašto įstatymo Nr. VIII-1141 2, 15, 18 straipsnių pakeitimo ir Įstatymo papildymo 15-1 straipsniu įstatymas
