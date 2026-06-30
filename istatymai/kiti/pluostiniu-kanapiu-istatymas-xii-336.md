@@ -133,101 +133,121 @@ Straipsnio dalies pakeitimai:
 Straipsnio pakeitimai:
 [Nr. XIV-1747](../../pakeitimai/2022/XIV-1747.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27566
 
-4 straipsnis. Pluoštinių kanapių produktų ir gaminių gamyba ir jų tiekimas rinkai
+4 straipsnis. Pluoštinių kanapių produktų ir (ar) gaminių gamyba, jų tiekimas rinkai bei eksporto sąlygos
 
-1. Gaminti ir tiekti rinkai galima tik iš šio įstatymo reglamentuojamų pluoštinių kanapių gautus ir pagamintus šio įstatymo reglamentuojamus pluoštinių kanapių produktus ir pluoštinių kanapių gaminius.
+1. Gaminti ir tiekti rinkai, įskaitant tiekimą į kitas Europos Sąjungos valstybes nares, Europos ekonominės erdvės valstybes (toliau – kitos Europos Sąjungos valstybės narės) bei eksportą į trečiąsias valstybes, galima tik iš šio įstatymo reglamentuojamų pluoštinių kanapių gautus ir pagamintus šio įstatymo reglamentuojamus pluoštinių kanapių produktus ir (ar) gaminius.
 
-11. Ant tiekiamų Lietuvos Respublikos rinkai pluoštinių kanapių gaminių pakuotės turi būti aiškiai nurodyta galutinė gaminio vartojimo paskirtis ir vartojimo būdas.
-Papildyta straipsnio dalimi:
-[Nr. XIV-1747](../../pakeitimai/2022/XIV-1747.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27566
-Straipsnio dalies pakeitimai:
-[Nr. XV-125](../../pakeitimai/2025/XV-125.md), 2025-03-13, paskelbta TAR 2025-03-20, i. k. 2025-04579
+2. Tiekiamos rinkai pluoštinių kanapių sėklos pakuotės etiketėje, jeigu sėkla tiekiama iš kitų Europos Sąjungos valstybių narių, turi būti nurodomas veislės pavadinimas.
 
-2. Tiekiamos rinkai pluoštinių kanapių sėklos pakuotės etiketėje, jeigu sėkla tiekiama iš kitų Europos Sąjungos valstybių narių, Europos ekonominės erdvės valstybių (toliau – kitos Europos Sąjungos valstybės narės), turi būti nurodomas veislės pavadinimas.
+3. Ant tiekiamų Lietuvos Respublikos rinkai pluoštinių kanapių gaminių pakuotės turi būti aiškiai nurodyta galutinė gaminio vartojimo paskirtis ir vartojimo būdas. Tiekiant pluoštinių kanapių produktus ir (ar) gaminius į kitas Europos Sąjungos valstybės nares ir (arba) eksportuojant pluoštinių kanapių produktus ir (ar) gaminius į trečiąsias valstybes, šių produktų ir (ar) gaminių ženklinimas turi atitikti konkrečios Europos Sąjungos valstybės narės arba trečiosios valstybės nacionalinius reikalavimus.
 
-3. Neteko galios nuo 2025-01-01
-Straipsnio dalies naikinimas:
-[Nr. XIV-3031](../../pakeitimai/2024/XIV-3031.md), 2024-10-15, paskelbta TAR 2024-10-23, i. k. 2024-18356
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1747](../../pakeitimai/2022/XIV-1747.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27566
+4. Pluoštinių kanapių gaminiai, be šiame įstatyme numatytų reikalavimų, taip pat turi atitikti konkrečius gaminius reglamentuojančiuose teisės aktuose nustatytus reikalavimus. Pluoštinių kanapių gaminiai, kuriems taikomas 2015 m. lapkričio 25 d. Europos Parlamento ir Tarybos reglamentas (ES) 2015/2283 dėl naujų maisto produktų, iš dalies keičiantis Europos Parlamento ir Tarybos reglamentą (ES) Nr. 1169/2011 ir panaikinantis Europos Parlamento ir Tarybos reglamentą (EB) Nr. 258/97 ir Komisijos reglamentą (EB) Nr. 1852/2001, su visais pakeitimais turi atitikti visus šiame reglamente nustatytus reikalavimus. Iš pluoštinių kanapių produktų gaunamiems pašarams ir pašarų priedams taikomi 2003 m. rugsėjo 22 d. Europos Parlamento ir Tarybos reglamento (EB) Nr. 1831/2003 dėl priedų, skirtų naudoti gyvūnų mityboje, su visais pakeitimais, 2005 m. sausio 12 d. Europos Parlamento ir Tarybos reglamento (EB) Nr. 183/2005, nustatančio pašarų higienos reikalavimus, su visais pakeitimais, 2009 m. liepos 13 d. Europos Parlamento ir Tarybos reglamento (EB) Nr. 767/2009 dėl pašarų tiekimo rinkai ir naudojimo, iš dalies keičiančio Reglamentą (EB) Nr. 1831/2003 ir panaikinančio direktyvas 79/373/EEB, 80/511/EEB, 82/471/EEB, 83/228/EB, 93/74/EEB, 93/113/EB, 96/25/EB bei sprendimą 2004/217/EB, su visais pakeitimais ir žemės ūkio ministro patvirtintų Pašarų privalomųjų saugos reikalavimų kontrolės įgyvendinimo taisyklių reikalavimai.
 
-4. Tiekiamuose Lietuvos Respublikos rinkai pluoštinių kanapių gaminiuose THC kiekis (delta-9-tetrahidrokanabinolio (Δ9-THC) ir delta-9-tetrahidrokanabinolio rūgšties (Δ9-THCA) suminis kiekis) neturi viršyti leidžiamos 0,2 procento ribos, o tiekiamuose Lietuvos Respublikos rinkai tolesnei pluoštinių kanapių gaminių gamybai skirtuose pluoštinių kanapių produktuose – 0,3 procento ribos. Į sveikatos apsaugos ministro ir žemės ūkio ministro tvirtinamą sąrašą įrašytuose konkrečiuose galutiniam vartojimui skirtų pluoštinių kanapių gaminiuose ar jų kategorijose gali būti nustatytas mažesnis didžiausias leidžiamas THC kiekis (toliau – Sąrašas). Į Sąrašą įrašytuose galutiniam vartojimui skirtuose pluoštinių kanapių gaminiuose didžiausias leidžiamas THC kiekis (delta-9-tetrahidrokanabinolio (Δ9-THC) ir delta-9-tetrahidrokanabinolio rūgšties (Δ9-THCA) suminis kiekis) nustatomas atsižvelgiant į keliamą riziką ir galimą kenksmingą poveikį žmogaus ar gyvūno sveikatai, neviršijant Europos maisto saugos tarnybos rekomenduojamo didžiausio leidžiamo THC kiekio. Kiekviena Lietuvos Respublikoje ar kitoje Europos Sąjungos valstybėje narėje pagaminta ir Lietuvos Respublikos rinkai tiekiama pluoštinių kanapių gaminių ir pluoštinių kanapių produktų partija turi turėti Nacionalinio maisto ir veterinarijos rizikos vertinimo instituto arba kitos akredituotos laboratorijos išduotą laboratorinių tyrimų protokolą su tyrimų rezultatų vertinimo išvada; laboratorinių tyrimų protokolu patvirtinama, kad pluoštinių kanapių gaminiuose ir pluoštinių kanapių produktuose THC kiekis (delta-9-tetrahidrokanabinolio (Δ9-THC) ir delta-9-tetrahidrokanabinolio rūgšties (Δ9-THCA) suminis kiekis) neviršija didžiausio leidžiamo THC kiekio. Laboratorinių tyrimų protokolo su tyrimų rezultatų vertinimo išvada dėl gaminių ir produktų, pagamintų iš pluoštinių kanapių sėklų ar pluošto, nereikalaujama.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1747](../../pakeitimai/2022/XIV-1747.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27566
-[Nr. XV-125](../../pakeitimai/2025/XV-125.md), 2025-03-13, paskelbta TAR 2025-03-20, i. k. 2025-04579
+5. Tiekiamuose Lietuvos Respublikos rinkai pluoštinių kanapių gaminiuose THC kiekis (delta-9-tetrahidrokanabinolio (Δ9-THC) ir delta-9-tetrahidrokanabinolio rūgšties (Δ9-THCA) suminis kiekis) neturi viršyti leidžiamos 0,2 procento ribos, o tiekiamuose Lietuvos Respublikos rinkai tolesnei pluoštinių kanapių gaminių gamybai skirtuose pluoštinių kanapių produktuose – 0,3 procento ribos.
 
-5. Pluoštinių kanapių gaminiai, kuriems taikomas 2015 m. lapkričio 25 d. Europos Parlamento ir Tarybos reglamentas (ES) 2015/2283 dėl naujų maisto produktų, iš dalies keičiantis Europos Parlamento ir Tarybos reglamentą (ES) Nr. 1169/2011 ir panaikinantis Europos Parlamento ir Tarybos reglamentą (EB) Nr. 258/97 ir Komisijos reglamentą (EB) Nr. 1852/2001, turi atitikti visus šiame reglamente numatytus reikalavimus.
+6. Tiekiant pluoštinių kanapių produktus ir (ar) gaminius į kitas Europos Sąjungos valstybės nares ir (arba) eksportuojant pluoštinių kanapių produktus ir (ar) gaminius į trečiąsias valstybes, didžiausias leidžiamas THC kiekis (delta-9-tetrahidrokanabinolio (Δ9-THC) ir delta-9-tetrahidrokanabinolio rūgšties (Δ9-THCA) suminis kiekis) šiuose produktuose ir (ar) gaminiuose neturi viršyti tam tikroje Europos Sąjungos valstybėje narėje arba trečiojoje valstybėje nustatyto didžiausio leidžiamo THC kiekio.
 
-6. Jeigu pluoštinių kanapių produktų ir (arba) gaminių gamybos proceso metu susidaro pluoštinių kanapių tarpiniai produktai ir (arba) naudojamos perdirbant žaliavines pluoštinių kanapių dalis ir sėklas susidarančios medžiagos, kuriuose THC kiekis (delta-9-tetrahidrokanabinolio (Δ9-THC) ir delta-9-tetrahidrokanabinolio rūgšties (Δ9-THCA) suminis kiekis) viršija leidžiamą 0,2 procento ribą, tokią gamybą vykdyti turi teisę tik Lietuvos Respublikoje įsteigti juridiniai asmenys ir užsienio valstybių juridinių asmenų ir kitų organizacijų padaliniai, įsteigti Lietuvos Respublikoje, gavę leidimą vykdyti pluoštinių kanapių produktų ir (arba) gaminių gamybos, kurios metu susidaro pluoštinių kanapių tarpiniai produktai ir (arba) naudojamos perdirbant žaliavines pluoštinių kanapių dalis ir sėklas susidarančios medžiagos, kuriuose THC kiekis (delta-9-tetrahidrokanabinolio (Δ9-THC) ir delta-9-tetrahidrokanabinolio rūgšties (Δ9-THCA) suminis kiekis) viršija leidžiamą 0,2 procento ribą, veiklą, (toliau – leidimas). Leidimą išduoda, atsisako išduoti, sustabdo ar panaikina jo galiojimą, panaikina galiojimo sustabdymą Lietuvos Respublikos Vyriausybės įgaliota institucija, vadovaudamasi Vyriausybės patvirtintomis Pluoštinių kanapių produktų ir (arba) gaminių gamybos veiklos taisyklėmis (toliau – Pluoštinių kanapių gaminių gamybos veiklos taisyklės). Už leidimų išdavimą ir šių leidimų tikslinimą imama valstybės rinkliava. Pluoštinių kanapių tarpiniai produktai ir (arba) perdirbant žaliavines pluoštinių kanapių dalis ir sėklas susidarančios medžiagos, kuriuose THC kiekis (delta-9-tetrahidrokanabinolio (Δ9-THC) ir delta-9-tetrahidrokanabinolio rūgšties (Δ9-THCA) suminis kiekis) viršija leidžiamą 0,2 procento ribą, turi būti įtraukiami į apskaitą ir naudojami pluoštinių kanapių produktui ir (arba) gaminiui, atitinkančiam šio įstatymo reikalavimus, gaminti arba tvarkomi kaip atliekos, įskaitant šalinimą, Lietuvos Respublikos atliekų tvarkymo įstatymo nustatyta tvarka. Leidimo turėtojai Vyriausybės įgaliotos institucijos nustatyta tvarka turi teikti informaciją Vyriausybės įgaliotai institucijai apie perdirbant žaliavines pluoštinių kanapių dalis ir sėklas susidarančių medžiagų, kuriose THC kiekis (delta-9-tetrahidrokanabinolio (Δ9-THC) ir delta-9-tetrahidrokanabinolio rūgšties (Δ9-THCA) suminis kiekis) viršija leidžiamą 0,2 procento ribą, apyvartą.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1747](../../pakeitimai/2022/XIV-1747.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27566
-[Nr. XV-125](../../pakeitimai/2025/XV-125.md), 2025-03-13, paskelbta TAR 2025-03-20, i. k. 2025-04579
+7. Į sveikatos apsaugos ministro ir žemės ūkio ministro tvirtinamą sąrašą įrašytuose konkrečiuose galutiniam vartojimui skirtuose pluoštinių kanapių gaminiuose ar jų kategorijose gali būti nustatytas mažesnis didžiausias leidžiamas THC kiekis (toliau – Sąrašas). Į Sąrašą įrašytuose galutiniam vartojimui skirtuose pluoštinių kanapių gaminiuose didžiausias leidžiamas THC kiekis (delta-9-tetrahidrokanabinolio (Δ9-THC) ir delta-9-tetrahidrokanabinolio rūgšties (Δ9-THCA) suminis kiekis) nustatomas atsižvelgiant į keliamą riziką ir galimą kenksmingą poveikį žmogaus ar gyvūno sveikatai, neviršijant Europos maisto saugos tarnybos rekomenduojamo didžiausio leidžiamo THC kiekio.
 
-7. Lietuvos Respublikoje įsteigti juridiniai asmenys ir užsienio valstybių juridinių asmenų ir kitų organizacijų padaliniai, įsteigti Lietuvoje (toliau – juridinis asmuo), norintys gauti leidimą vykdyti pluoštinių kanapių gaminių gamybos veiklą, turi būti nepriekaištingos reputacijos pagal šio įstatymo 6 straipsnio 1 dalyje numatytus reikalavimus, turėti patalpas, kuriose bus vykdoma pluoštinių kanapių gaminių gamybos veikla pagal leidimą, atitinkančias saugumo reikalavimus, nustatytus Pluoštinių kanapių gaminių gamybos veiklos taisyklėse, ir pateikti Vyriausybės įgaliotai institucijai prašymą išduoti leidimą ir dokumentus, kuriuose nurodoma:
+Straipsnio pakeitimai:
+[Nr. XV-1022](../../pakeitimai/2026/XV-1022.md), 2026-06-11, paskelbta TAR 2026-06-16, i. k. 2026-10398
 
-1) informacija apie gamybos vietos patalpas, pagrindžianti patalpų atitiktį Pluoštinių kanapių gaminių gamybos veiklos taisyklėse nustatytiems saugumo reikalavimams, naudojamą gamybos įrangą, gamybos technologinius procesus, pluoštinių kanapių gaminius, kuriuos planuojama gaminti;
+41 straipsnis. Laboratoriniai tyrimai, saugos ir kokybės kontrolė
+
+1. Kiekviena Lietuvos Respublikoje ar kitoje Europos Sąjungos valstybėje narėje pagaminta ir Lietuvos Respublikos rinkai, kitų Europos Sąjungos valstybių narių arba trečiųjų valstybių rinkoms tiekiama pluoštinių kanapių produktų ir (ar) gaminių partija turi turėti Nacionalinio maisto ir veterinarijos rizikos vertinimo instituto arba kitos akredituotos laboratorijos išduotą laboratorinių tyrimų protokolą su tyrimų rezultatų vertinimo išvada.
+
+2. Laboratorinių tyrimų protokolu patvirtinama, kad pluoštinių kanapių produktuose ir (ar) gaminiuose THC kiekis (delta-9-tetrahidrokanabinolio (Δ9-THC) ir delta-9-tetrahidrokanabinolio rūgšties (Δ9-THCA) suminis kiekis):
+
+1) neviršija didžiausio leidžiamo THC kiekio, kai pluoštinių kanapių produktai ir (ar) gaminiai tiekiami Lietuvos Respublikos rinkai pagal šio įstatymo 4 straipsnio 5 dalies reikalavimus;
+
+2) neviršija didžiausio leidžiamo THC kiekio, nustatyto kitose Europos Sąjungos valstybėse narėse arba trečiosiose valstybėse, kai pluoštinių kanapių produktai ir (ar) gaminiai tiekiami šių valstybių rinkoms šio įstatymo 4 straipsnio 6 dalyje nustatytu atveju.
+
+3. Laboratorinių tyrimų protokolo su tyrimų rezultatų vertinimo išvada dėl pluoštinių kanapių produktų ir (ar) gaminių, pagamintų iš pluoštinių kanapių sėklų ar pluošto, nereikalaujama.
+
+Papildyta straipsniu:
+[Nr. XV-1022](../../pakeitimai/2026/XV-1022.md), 2026-06-11, paskelbta TAR 2026-06-16, i. k. 2026-10398
+
+42 straipsnis. Leidimo išdavimas ir galiojimas
+
+1. Jeigu pluoštinių kanapių produktų ir (ar) gaminių gamybos proceso metu susidaro pluoštinių kanapių tarpiniai produktai ir (arba) naudojamos perdirbant žaliavines pluoštinių kanapių dalis ir sėklas susidarančios medžiagos, kuriuose THC kiekis (delta-9-tetrahidrokanabinolio (Δ9-THC) ir delta-9-tetrahidrokanabinolio rūgšties (Δ9-THCA) suminis kiekis) viršija leidžiamą 0,2 procento ribą, tokią gamybą vykdyti turi teisę tik Lietuvos Respublikoje įsteigti juridiniai asmenys ir užsienio valstybių juridinių asmenų ir kitų organizacijų padaliniai, įsteigti Lietuvos Respublikoje, (toliau – juridinis asmuo), gavę leidimą vykdyti pluoštinių kanapių produktų ir (ar) gaminių gamybos, kurios metu susidaro pluoštinių kanapių tarpiniai produktai ir (arba) naudojamos perdirbant žaliavines pluoštinių kanapių dalis ir sėklas susidarančios medžiagos, kuriuose THC kiekis (delta-9-tetrahidrokanabinolio (Δ9-THC) ir delta-9-tetrahidrokanabinolio rūgšties (Δ9-THCA) suminis kiekis) viršija leidžiamą 0,2 procento ribą, veiklą (toliau – leidimas).
+
+2. Leidimą išduoda, atsisako išduoti, sustabdo ar panaikina jo galiojimą, panaikina galiojimo sustabdymą Lietuvos Respublikos Vyriausybės įgaliota institucija, vadovaudamasi Vyriausybės patvirtintomis Pluoštinių kanapių produktų ir (ar) gaminių gamybos veiklos taisyklėmis (toliau – Pluoštinių kanapių gaminių gamybos veiklos taisyklės).
+
+3. Juridiniai asmenys, norintys gauti leidimą vykdyti pluoštinių kanapių produktų ir (ar) gaminių gamybos veiklą, turi būti nepriekaištingos reputacijos pagal šio įstatymo 6 straipsnio 1 dalyje nustatytus reikalavimus, turėti patalpas, kuriose bus vykdoma pluoštinių kanapių produktų ir (ar) gaminių gamybos veikla pagal leidimą ir kurios atitinka saugumo reikalavimus, nustatytus Pluoštinių kanapių gaminių gamybos veiklos taisyklėse, ir pateikti Vyriausybės įgaliotai institucijai prašymą išduoti leidimą ir dokumentus, kuriuose nurodoma:
+
+1) informacija apie gamybos vietos patalpas, pagrindžianti šių patalpų atitiktį Pluoštinių kanapių gaminių gamybos veiklos taisyklėse nustatytiems saugumo reikalavimams, naudojamą gamybos įrangą, gamybos technologinius procesus, pluoštinių kanapių produktus ir (ar) gaminius, kuriuos planuojama gaminti;
 
 2) informacija apie pluoštinių kanapių tarpinių produktų, kuriuose THC kiekis (delta-9-tetrahidrokanabinolio (Δ9-THC) ir delta-9-tetrahidrokanabinolio rūgšties (Δ9-THCA) suminis kiekis) viršija leidžiamą 0,2 procento ribą, apskaitos, naudojimo ir šalinimo tvarką;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-1747](../../pakeitimai/2022/XIV-1747.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27566
 
 3) informacija apie paskirtą asmenį, atsakingą už pluoštinių kanapių tarpinių produktų, kuriuose THC kiekis (delta-9-tetrahidrokanabinolio (Δ9-THC) ir delta-9-tetrahidrokanabinolio rūgšties (Δ9-THCA) suminis kiekis) viršija leidžiamą 0,2 procento ribą, apskaitą, naudojimą ir šalinimą.
-Straipsnio punkto pakeitimai:
-[Nr. XIV-1747](../../pakeitimai/2022/XIV-1747.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27566
 
-8. Prašymas išduoti leidimą, prie jo pridedami dokumentai gali būti pateikiami ir leidimai išduodami Lietuvos Respublikos teisės aktuose nustatytomis elektroninėmis priemonėmis.
+4. Prašymas išduoti leidimą, prie jo pridedami dokumentai gali būti pateikiami ir leidimai išduodami Lietuvos Respublikos teisės aktuose nustatytomis elektroninėmis priemonėmis.
 
-9. Vyriausybės įgaliota institucija, gavusi juridinio asmens prašymą ir nustačiusi, kad gautas prašymas išduoti leidimą nevisiškai ar netinkamai užpildytas arba pateikti ne visi dokumentai ir informacija, arba prašyme išduoti leidimą pateikti neteisingi duomenys, turi ne vėliau kaip per 3 darbo dienas nuo prašymo išduoti leidimą gavimo dienos apie tai pranešti prašymą išduoti leidimą pateikusiam juridiniam asmeniui ir nustatyti ne ilgesnį kaip 30 kalendorinių dienų nuo pranešimo apie tai gavimo dienos terminą, per kurį jis turi pašalinti nurodytus trūkumus. Terminas, per kurį prašymą išduoti leidimą pateikęs juridinis asmuo turi patikslinti ar papildyti pateiktus dokumentus, į sprendimo priėmimo laikotarpį neįskaitomas.
+5. Vyriausybės įgaliota institucija, gavusi juridinio asmens prašymą ir nustačiusi, kad gautas prašymas išduoti leidimą nevisiškai ar netinkamai užpildytas arba pateikti ne visi dokumentai ir informacija, arba prašyme išduoti leidimą pateikti neteisingi duomenys, turi ne vėliau kaip per 3 darbo dienas nuo prašymo išduoti leidimą gavimo dienos apie tai pranešti prašymą išduoti leidimą pateikusiam juridiniam asmeniui ir nustatyti ne ilgesnį kaip 30 kalendorinių dienų nuo pranešimo apie tai gavimo dienos terminą, per kurį jis turi pašalinti nurodytus trūkumus. Terminas, per kurį prašymą išduoti leidimą pateikęs juridinis asmuo turi patikslinti ar papildyti pateiktus dokumentus, į sprendimo priėmimo laikotarpį neįskaitomas.
 
-10. Vyriausybės įgaliota institucija, gavusi juridinio asmens prašymą ir nustačiusi, kad prašymas išduoti leidimą visiškai ir tinkamai užpildytas, patikrina, ar juridinis asmuo atitinka nepriekaištingos reputacijos reikalavimus, įvertina, ar gamybos vietos patalpos atitinka saugumo reikalavimus, nustatytus Pluoštinių kanapių gaminių gamybos veiklos taisyklėse, ir per 30 kalendorinių dienų nuo prašymo išduoti leidimą ir visų būtinų dokumentų ir informacijos gavimo dienos priima sprendimą išduoti leidimą arba pateikia motyvuotą atsisakymą išduoti leidimą. Jeigu per 30 kalendorinių dienų leidimas neišduodamas ir nepateikiamas motyvuotas atsisakymas išduoti leidimą, laikoma, kad leidimas išduotas.
+6. Vyriausybės įgaliota institucija, gavusi juridinio asmens prašymą ir nustačiusi, kad prašymas išduoti leidimą visiškai ir tinkamai užpildytas, patikrina, ar juridinis asmuo atitinka nepriekaištingos reputacijos reikalavimus, įvertina, ar gamybos vietos patalpos atitinka saugumo reikalavimus, nustatytus Pluoštinių kanapių gaminių gamybos veiklos taisyklėse, ir per 30 kalendorinių dienų nuo prašymo išduoti leidimą ir visų būtinų dokumentų ir informacijos gavimo dienos priima sprendimą išduoti leidimą arba pateikia motyvuotą atsisakymą išduoti leidimą. Jeigu per 30 kalendorinių dienų leidimas neišduodamas ir nepateikiamas motyvuotas atsisakymas išduoti leidimą, laikoma, kad leidimas išduotas.
 
-11. Leidimas neišduodamas, jeigu:
+7. Leidimas išduodamas neterminuotam laikotarpiui, tačiau Vyriausybės įgaliota institucija kiekvienais metais vertina, ar leidimo turėtojas užtikrina šiame įstatyme nustatytus reikalavimus.
+
+8. Už leidimų išdavimą ir šių leidimų tikslinimą imama valstybės rinkliava.
+
+9. Vyriausybės įgaliota institucija leidimus registruoja savo nustatyta tvarka patvirtintame elektroniniame žurnale, informacija apie leidimų išdavimą skelbiama Vyriausybės įgaliotos institucijos interneto svetainėje. Apie išduotus leidimus informuojamas Policijos departamentas.
+
+Papildyta straipsniu:
+[Nr. XV-1022](../../pakeitimai/2026/XV-1022.md), 2026-06-11, paskelbta TAR 2026-06-16, i. k. 2026-10398
+
+43 straipsnis. Atsisakymas išduoti leidimą ir leidimo galiojimo panaikinimas
+
+1. Leidimas neišduodamas, jeigu:
 
 1) juridinis asmuo nėra nepriekaištingos reputacijos;
 
 2) juridinis asmuo neturi gamybos vietos patalpų, atitinkančių Pluoštinių kanapių gaminių gamybos veiklos taisyklėse nustatytus saugumo reikalavimus;
 
-3) juridinis asmuo nepateikia visų būtinų dokumentų per šio straipsnio 9 dalyje nustatytą terminą ar nepašalina nurodytų trūkumų.
+3) juridinis asmuo nepateikia visų būtinų dokumentų per šio įstatymo 42 straipsnio 5 dalyje nustatytą terminą ar nepašalina nurodytų trūkumų.
 
-12. Leidimo turėtojai Pluoštinių kanapių gaminių gamybos veiklos taisyklėse nustatyta tvarka įspėjami apie galimą leidimų galiojimo sustabdymą, jeigu jie pažeidė šiame įstatyme nustatytus reikalavimus. Leidimo galiojimas sustabdomas, jeigu įspėjus apie galimą leidimo galiojimo sustabdymą, per nustatytą 10 darbo dienų laikotarpį nepašalinami pluoštinių kanapių gaminių gamybos veiklos pagal leidimą reikalavimų pažeidimai. Apie sprendimą sustabdyti leidimo galiojimą Vyriausybės įgaliota institucija per 3 darbo dienas nuo sprendimo priėmimo raštu informuoja leidimo turėtoją, nurodydama leidimo galiojimo sustabdymo motyvus. Sustabdžius leidimo galiojimą, leidimo turėtojas turi pašalinti nurodytus pažeidimus, dėl kurių sustabdytas leidimo galiojimas, ne vėliau kaip per mėnesį nuo leidimo galiojimo sustabdymo.
+2. Leidimo turėtojai Pluoštinių kanapių gaminių gamybos veiklos taisyklėse nustatyta tvarka įspėjami apie galimą leidimų galiojimo sustabdymą, jeigu jie pažeidžia šiame įstatyme nustatytus reikalavimus. Leidimo galiojimas sustabdomas, jeigu, įspėjus apie galimą leidimo galiojimo sustabdymą, per nustatytą 10 darbo dienų laikotarpį nepašalinami pluoštinių kanapių gaminių gamybos veiklos pagal leidimą reikalavimų pažeidimai. Apie sprendimą sustabdyti leidimo galiojimą Vyriausybės įgaliota institucija per 3 darbo dienas nuo sprendimo priėmimo dienos raštu informuoja leidimo turėtoją, nurodydama leidimo galiojimo sustabdymo motyvus. Sustabdžius leidimo galiojimą, leidimo turėtojas turi pašalinti nurodytus pažeidimus, dėl kurių sustabdytas leidimo galiojimas, ne vėliau kaip per mėnesį nuo leidimo galiojimo sustabdymo dienos.
 
-13. Leidimo galiojimas panaikinamas:
+3. Leidimo galiojimas panaikinamas:
 
 1) leidimo turėtojo prašymu;
 
-2) paaiškėjus duomenims, dėl kurių leidimo turėtojas nebūtų laikomas nepriekaištingos reputacijos;
+2) paaiškėjus duomenims, dėl kurių leidimo turėtojas negali būti laikomas nepriekaištingos reputacijos;
 
 3) kai paaiškėja, kad leidimui gauti buvo pateikti tikrovės neatitinkantys duomenys ar informacija arba buvo pasinaudota kitomis neteisėtomis priemonėmis, leidimo turėtojas nepašalina pluoštinių kanapių gaminių gamybos veiklos pagal leidimą reikalavimų pažeidimų, dėl kurių leidimo galiojimas buvo sustabdytas;
 
-4) leidimo turėtojui nutraukus veiklą arba jį likvidavus.
+4) leidimo turėtojui nutraukus veiklą arba jam pasibaigus.
 
-14. Leidimas išduodamas neterminuotam laikotarpiui, tačiau Vyriausybės įgaliota institucija kiekvienais metais vertina, ar leidimo turėtojas užtikrina šiame įstatyme nustatytus reikalavimus.
+4. Pasikeitus leidime nurodytai informacijai (išskyrus leidimo turėtojo juridinio asmens kodą), leidimo turėtojas ne vėliau kaip per 10 darbo dienų nuo duomenų pasikeitimo dienos turi pateikti Vyriausybės įgaliotai institucijai motyvuotą prašymą dėl leidimo patikslinimo. Vyriausybės įgaliota institucija, gavusi šį prašymą ir patikrinusi pateiktus juridinio asmens duomenis, sprendimą patikslinti leidimą priima per 5 darbo dienas nuo prašymo gavimo dienos. Apie šį sprendimą leidimo turėtojas informuojamas ne vėliau kaip per 3 darbo dienas nuo jo priėmimo dienos.
 
-15. Pasikeitus leidime nurodytai informacijai (išskyrus leidimo turėtojo juridinio asmens kodą), leidimo turėtojas ne vėliau kaip per 10 darbo dienų nuo duomenų pasikeitimo dienos turi pateikti Vyriausybės įgaliotai institucijai motyvuotą prašymą dėl leidimo patikslinimo. Vyriausybės įgaliota institucija, gavusi šį prašymą ir patikrinusi pateiktus juridinio asmens duomenis, sprendimą patikslinti leidimą priima per 5 darbo dienas nuo prašymo gavimo dienos. Apie šį sprendimą leidimo turėtojas informuojamas ne vėliau kaip per 3 darbo dienas nuo jo priėmimo dienos.
+Papildyta straipsniu:
+[Nr. XV-1022](../../pakeitimai/2026/XV-1022.md), 2026-06-11, paskelbta TAR 2026-06-16, i. k. 2026-10398
 
-16. Leidimo turėtojai privalo:
+44 straipsnis. Leidimo turėtojo pareigos, apskaita ir informacijos teikimas
+
+1. Leidimo turėtojai privalo:
 
 1) informuoti Vyriausybės įgaliotą instituciją apie pasikeitusius leidime nurodytus rekvizitus (išskyrus juridinio asmens kodą) ne vėliau kaip per 10 darbo dienų nuo šių duomenų pasikeitimo dienos;
 
-2) gaminti pluoštinių kanapių gaminius, laikydamiesi šiame įstatyme numatytų reikalavimų ir kitų teisės aktų reikalavimų, reglamentuojančių konkrečius pluoštinių kanapių gaminius;
+2) gaminti pluoštinių kanapių produktus ir (ar) gaminius, laikydamiesi šiame įstatyme nustatytų reikalavimų ir kitų teisės aktų, reglamentuojančių konkrečius pluoštinių kanapių produktus ir (ar) gaminius, reikalavimų;
 
 3) laikytis kitų šiame įstatyme ir kituose teisės aktuose nustatytų ir jiems taikomų reikalavimų.
 
-17. Vyriausybės įgaliota institucija leidimus registruoja jos nustatyta tvarka patvirtintame elektroniniame žurnale, informacija apie leidimų išdavimą skelbiama Vyriausybės įgaliotos institucijos interneto svetainėje. Apie išduotus leidimus informuojamas Policijos departamentas.
+2. Pluoštinių kanapių tarpiniai produktai ir (arba) perdirbant žaliavines pluoštinių kanapių dalis ir sėklas susidarančios medžiagos, kuriuose THC kiekis (delta-9-tetrahidrokanabinolio  (Δ9-THC) ir delta-9-tetrahidrokanabinolio rūgšties (Δ9-THCA) suminis kiekis) viršija leidžiamą 0,2 procento ribą, turi būti įtraukiami į apskaitą ir naudojami pluoštinių kanapių produktui ir (ar) gaminiui, atitinkančiam šio įstatymo reikalavimus, gaminti arba tvarkomi kaip atliekos, įskaitant šalinimą, Lietuvos Respublikos atliekų tvarkymo įstatymo nustatyta tvarka. Leidimo turėtojai Vyriausybės įgaliotos institucijos nustatyta tvarka turi teikti informaciją Vyriausybės įgaliotai institucijai apie perdirbant žaliavines pluoštinių kanapių dalis ir sėklas susidarančių medžiagų, kuriose THC kiekis (delta-9-tetrahidrokanabinolio (Δ9-THC) ir delta-9-tetrahidrokanabinolio rūgšties (Δ9-THCA) suminis kiekis) viršija leidžiamą 0,2 procento ribą, apyvartą.
 
-18. Pluoštinių kanapių gaminių gamybos veiklą vykdantys asmenys, pažeidę šio įstatymo ir kitų teisės aktų reikalavimus, atsako šio įstatymo ir kitų Lietuvos Respublikos įstatymų nustatyta tvarka.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1747](../../pakeitimai/2022/XIV-1747.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27566
+3. Lietuvos Respublikoje įsteigti juridiniai asmenys ir užsienio valstybių juridinių asmenų ir kitų organizacijų padaliniai, įsteigti Lietuvos Respublikoje, gaminantys pluoštinių kanapių produktus ir (ar) gaminius, įvežantys arba importuojantys, išvežantys arba eksportuojantys pluoštinių kanapių produktus ir (ar) gaminius, Vyriausybės įgaliotai institucijai jos nustatyta tvarka teikia informaciją apie pluoštinių kanapių produktų ir (ar) gaminių, išskyrus pluoštinių kanapių produktus ir (ar) gaminius, pagamintus iš pluoštinių kanapių sėklų ar pluošto, apyvartą.
 
-19. Pluoštinių kanapių produktų, pluoštinių kanapių gaminių gamybos, jų tiekimo rinkai ir THC kiekio (delta-9-tetrahidrokanabinolio (Δ9-THC) ir delta-9-tetrahidrokanabinolio rūgšties (Δ9-THCA) suminio kiekio) juose bei pluoštinių kanapių tarpiniuose produktuose priežiūrą vykdo Vyriausybės įgaliotos institucijos pagal kompetenciją.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1747](../../pakeitimai/2022/XIV-1747.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27566
+Papildyta straipsniu:
+[Nr. XV-1022](../../pakeitimai/2026/XV-1022.md), 2026-06-11, paskelbta TAR 2026-06-16, i. k. 2026-10398
 
-20. Pluoštinių kanapių gaminiai, be šiame įstatyme numatytų reikalavimų, taip pat turi atitikti konkrečius gaminius reglamentuojančiuose teisės aktuose nustatytus reikalavimus. Iš pluoštinių kanapių produktų gaunamiems pašarams ir pašarų priedams taikomi 2003 m. rugsėjo 22 d. Europos Parlamento ir Tarybos reglamento (EB) Nr. 1831/2003 dėl priedų, skirtų naudoti gyvūnų mityboje, su visais pakeitimais, 2005 m. sausio 12 d. Europos Parlamento ir Tarybos reglamento (EB) Nr. 183/2005, nustatančio pašarų higienos reikalavimus, su visais pakeitimais, 2009 m. liepos 13 d. Europos Parlamento ir Tarybos reglamento (EB) Nr. 767/2009 dėl pašarų tiekimo rinkai ir naudojimo, iš dalies keičiančio reglamentą (EB) Nr. 1831/2003 ir panaikinančio direktyvas 79/373/EEB, 80/511/EEB, 82/471/EEB, 83/228/EB, 93/74/EEB, 93/113/EB, 96/25/EB bei sprendimą 2004/217/EB, su visais pakeitimais ir žemės ūkio ministro patvirtintų Pašarų privalomųjų saugos reikalavimų kontrolės įgyvendinimo taisyklių reikalavimai.
+45 straipsnis. Kontrolė ir atsakomybė
 
-21. Lietuvos Respublikoje įsteigti juridiniai asmenys ir užsienio valstybių juridinių asmenų ir kitų organizacijų padaliniai, įsteigti Lietuvos Respublikoje, gaminantys pluoštinių kanapių gaminius arba produktus, įvežantys arba importuojantys, išvežantys arba eksportuojantys pluoštinių kanapių gaminius arba produktus, Vyriausybės įgaliotai institucijai jos nustatyta tvarka teikia informaciją apie pluoštinių kanapių gaminių ir produktų, išskyrus gaminius ir produktus, pagamintus iš pluoštinių kanapių sėklų ar pluošto, apyvartą.
-Papildyta straipsnio dalimi:
-[Nr. XV-125](../../pakeitimai/2025/XV-125.md), 2025-03-13, paskelbta TAR 2025-03-20, i. k. 2025-04579
+1. Pluoštinių kanapių produktų ir (ar) gaminių gamybos, jų tiekimo rinkai ir THC kiekio (delta-9-tetrahidrokanabinolio (Δ9-THC) ir delta-9-tetrahidrokanabinolio rūgšties (Δ9-THCA) suminio kiekio) juose bei pluoštinių kanapių tarpiniuose produktuose priežiūrą vykdo Vyriausybės įgaliotos institucijos pagal kompetenciją.
+
+2. Pluoštinių kanapių gaminių gamybos veiklą vykdantys juridiniai asmenys, pažeidę šio įstatymo ir kitų teisės aktų reikalavimus, atsako šio įstatymo ir kitų Lietuvos Respublikos įstatymų nustatyta tvarka.
+
+Papildyta straipsniu:
+[Nr. XV-1022](../../pakeitimai/2026/XV-1022.md), 2026-06-11, paskelbta TAR 2026-06-16, i. k. 2026-10398
 
 TREČIASIS SKIRSNIS
 IMPORTAS
@@ -372,7 +392,9 @@ Straipsnio dalies pakeitimai:
 
 4) licencijos turėtojas (fizinis asmuo) miršta;
 
-5) licencijos turėtojas (juridinis asmuo, kita organizacija ar šio juridinio asmens ar kitos organizacijos padalinys) nutraukia veiklą (yra likviduojami);
+5) licencijos turėtojas (juridinis asmuo, kita organizacija ar šio juridinio asmens ar kitos organizacijos padalinys) nutraukia veiklą arba jis pasibaigia;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1022](../../pakeitimai/2026/XV-1022.md), 2026-06-11, paskelbta TAR 2026-06-16, i. k. 2026-10398
 
 6) patvirtinamojo dokumento galiojimas dėl šio įstatymo 5 straipsnio 1 dalies 3 punkte nurodytų pluoštinių kanapių produktų panaikinamas.
 
@@ -420,7 +442,9 @@ Straipsnio dalies pakeitimai:
 
 6) patvirtintajam importuotojui (fiziniam asmeniui) mirus;
 
-7) patvirtintajam importuotojui (juridiniam asmeniui, kitai organizacijai ar šio juridinio asmens ar kitos organizacijos padaliniui) nutraukus veiklą (juos likvidavus).
+7) patvirtintajam importuotojui (juridiniam asmeniui, kitai organizacijai ar šio juridinio asmens ar kitos organizacijos padaliniui) nutraukus veiklą arba jam pasibaigus.
+Straipsnio punkto pakeitimai:
+[Nr. XV-1022](../../pakeitimai/2026/XV-1022.md), 2026-06-11, paskelbta TAR 2026-06-16, i. k. 2026-10398
 
 9. Patvirtinamasis dokumentas išduodamas neterminuotam laikotarpiui, tačiau Agentūra kiekvienais metais vertina, kaip patvirtintasis importuotojas laikosi šio straipsnio 2 dalyje nustatytų reikalavimų.
 
@@ -703,3 +727,8 @@ Lietuvos Respublikos pluoštinių kanapių įstatymo Nr. XII-336 2, 3, 4, 12, 13
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-887](../../pakeitimai/2026/XV-887.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08214
 Lietuvos Respublikos pluoštinių kanapių įstatymo Nr. XII-336 19 straipsnio pakeitimo įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1022](../../pakeitimai/2026/XV-1022.md), 2026-06-11, paskelbta TAR 2026-06-16, i. k. 2026-10398
+Lietuvos Respublikos pluoštinių kanapių įstatymo Nr. XII-336 4, 9 ir 10 straipsnių pakeitimo ir Įstatymo papildymo 4-1, 4-2, 4-3, 4-4, 4-5 straipsniais įstatymas
