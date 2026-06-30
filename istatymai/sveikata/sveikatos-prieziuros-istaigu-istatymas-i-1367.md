@@ -81,6 +81,10 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIV-1278](../../pakeitimai/2022/XIV-1278.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15195
 
+141. Nuotolinės asmens sveikatos priežiūros paslaugos – asmens sveikatos priežiūros paslaugos, naudojant nuotolinio ryšio priemones gydytojo ar kito asmens sveikatos priežiūros specialisto teikiamos pacientui, jiems esant skirtingose vietose tuo pačiu ar skirtingu laiku, įskaitant gydytojo ar kito asmens sveikatos priežiūros specialisto nuotolinio ryšio priemonėmis teikiamas konsultacijas pacientą gydančiam gydytojui ar kitam asmens sveikatos priežiūros specialistui, jiems esant skirtingose vietose tuo pačiu ar skirtingu laiku.
+Papildyta straipsnio dalimi:
+[Nr. XV-568](../../pakeitimai/2025/XV-568.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20383
+
 15. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos sveikatos sistemos įstatyme, Lietuvos Respublikos sveikatos draudimo įstatyme, Lietuvos Respublikos pacientų teisių ir žalos sveikatai atlyginimo įstatyme, Lietuvos Respublikos viešųjų įstaigų įstatyme, Lietuvos Respublikos biudžetinių įstaigų įstatyme.
 Papildyta straipsnio dalimi:
 [Nr. XII-2538](../../pakeitimai/2017/XII-2538.md), 2016-06-29, paskelbta TAR 2016-07-14, i. k. 2016-20556
@@ -178,9 +182,10 @@ Papildyta straipsnio punktu:
 
 5 straipsnis. Licencijavimas asmens sveikatos priežiūros veiklai
 
-1. Lietuvos Respublikoje įsteigtas juridinis asmuo ar užsienio valstybėje įsteigto juridinio asmens ar kitos organizacijos filialas, įsteigtas Lietuvos Respublikoje, (toliau – pareiškėjas) gali teikti asmens sveikatos priežiūros paslaugas tik gavęs licenciją asmens sveikatos priežiūros veiklai. Išduodamos licencijos asmens sveikatos priežiūros veiklai yra neterminuotos. Asmens sveikatos priežiūros įstaiga turi vieną licenciją asmens sveikatos priežiūros veiklai, kurioje nurodomos visos licencijuojamos asmens sveikatos priežiūros paslaugos, kurias ji šiame straipsnyje nustatyta tvarka įgijo teisę teikti. Šias paslaugas asmens sveikatos priežiūros įstaiga turi teisę teikti tik konkrečiais licencijoje asmens sveikatos priežiūros veiklai nurodytais adresais, išskyrus atvejus, kai pagal asmens sveikatos priežiūros paslaugų teikimo pobūdį ir paskirtį jos turi būti teikiamos ne tik sveikatos priežiūros įstaigoje ir tai numatyta atskirų paslaugų teikimą reglamentuojančiuose sveikatos apsaugos ministro įsakymuose.
+1. Lietuvos Respublikoje įsteigtas juridinis asmuo ar užsienio valstybėje įsteigto juridinio asmens ar kitos organizacijos filialas, įsteigtas Lietuvos Respublikoje, (toliau – pareiškėjas) gali teikti asmens sveikatos priežiūros paslaugas tik gavęs licenciją asmens sveikatos priežiūros veiklai. Išduodamos licencijos asmens sveikatos priežiūros veiklai yra neterminuotos. Asmens sveikatos priežiūros įstaiga turi vieną licenciją asmens sveikatos priežiūros veiklai, kurioje nurodomos visos licencijuojamos asmens sveikatos priežiūros paslaugos, kurias ji šiame straipsnyje nustatyta tvarka įgijo teisę teikti. Šias paslaugas asmens sveikatos priežiūros įstaiga turi teisę teikti tik konkrečiais licencijoje asmens sveikatos priežiūros veiklai nurodytais adresais, išskyrus atvejus, kai pagal asmens sveikatos priežiūros paslaugų teikimo pobūdį ir paskirtį jos gali būti teikiamos ne tik sveikatos priežiūros įstaigoje ir tai numatyta atskirų paslaugų teikimą reglamentuojančiuose sveikatos apsaugos ministro įsakymuose. Nuotolinės asmens sveikatos priežiūros paslaugos gali būti teikiamos tais atvejais, kai fizinis kontaktas tarp gydytojo ar kito asmens sveikatos priežiūros specialisto ir paciento dėl teikiamų asmens sveikatos priežiūros paslaugų pobūdžio nereikalingas. Nuotolinių asmens sveikatos priežiūros paslaugų teikimo reikalavimus nustato sveikatos apsaugos ministras. Nuotolinių asmens sveikatos priežiūros paslaugų teikimas organizuojamas asmens sveikatos priežiūros įstaigos vadovo nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2561](../../pakeitimai/2019/XIII-2378.md), 2019-11-28, paskelbta TAR 2019-12-10, i. k. 2019-19869
+[Nr. XV-568](../../pakeitimai/2025/XV-568.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20383
 
 2. Licencijas asmens sveikatos priežiūros veiklai išduoda, atsisako jas išduoti, licencijų asmens sveikatos priežiūros veiklai (ar jų dalies) galiojimą sustabdo, licencijų asmens sveikatos priežiūros veiklai (ar jų dalies) galiojimo sustabdymą panaikina, licencijų asmens sveikatos priežiūros veiklai (ar jų dalies) galiojimą panaikina, licencijas asmens sveikatos priežiūros veiklai patikslina, licencijų asmens sveikatos priežiūros veiklai sąlygų laikymosi priežiūrą vykdo Valstybinė akreditavimo sveikatos priežiūros veiklai tarnyba prie Sveikatos apsaugos ministerijos (toliau – Valstybinė akreditavimo sveikatos priežiūros veiklai tarnyba). Vykdydama šias funkcijas, Valstybinė akreditavimo sveikatos priežiūros veiklai tarnyba, siekdama užtikrinti asmens sveikatos priežiūros paslaugų tinkamumą ir pacientų saugą, turi teisę gauti iš pareiškėjų ir asmens sveikatos priežiūros įstaigų visą informaciją, įskaitant asmens duomenis (pareiškėjų ir asmens sveikatos priežiūros įstaigų darbuotojų, atstovų (fizinių asmenų) vardą ir pavardę, kontaktinius, kvalifikaciją ir atitinkamą asmens sveikatos priežiūros praktiką patvirtinančius duomenis), reikalingą atitikčiai šio straipsnio 4 dalyje nurodytų teisės aktų reikalavimams įvertinti.
 Straipsnio dalies pakeitimai:
@@ -2033,3 +2038,8 @@ Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 15 st
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-536](../../pakeitimai/2025/XV-536.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19768
 Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 36 straipsnio pakeitimo įstatymas
+
+48.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-568](../../pakeitimai/2025/XV-568.md), 2025-11-20, paskelbta TAR 2025-12-01, i. k. 2025-20383
+Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymo Nr. I-1367 2 ir 5 straipsnių pakeitimo įstatymas
