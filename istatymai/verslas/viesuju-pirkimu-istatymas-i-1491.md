@@ -3177,6 +3177,10 @@ Straipsnio pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1669](../../pakeitimai/2022/XIV-1392.md), 2022-12-13, paskelbta TAR 2022-12-29, i. k. 2022-27253
 
+21) vykdo teisės akto, reguliuojančio šio įstatymo 6 straipsnio 2 punkte nurodytus pirkimus, pažeidimų prevenciją, prižiūri, kaip laikomasi šio teisės akto nuostatų, įskaitant nuostatas, taikomas vykdant šių pirkimų sutartis;
+Papildyta straipsnio punktu:
+[Nr. XV-933](../../pakeitimai/2026/XV-933.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08541
+
 3) pagal savo kompetenciją nagrinėja administracinių nusižengimų bylas;
 
 4) teikia metodinę pagalbą, rengia rekomendacijas ir gaires šio įstatymo taikymo ir įgyvendinimo, taip pat pirkimų planavimo ir jų atlikimo klausimais, moko perkančiąsias organizacijas ir organizuoja jų mokymą, neatlygintinai konsultuoja perkančiąsias organizacijas ir tiekėjus šio įstatymo taikymo klausimais;
@@ -3188,6 +3192,10 @@ Papildyta straipsnio punktu:
 42) atlieka žinių patikrinimą pirkimų specialisto pažymėjimui gauti;
 Papildyta straipsnio punktu:
 [Nr. XIV-545](../../pakeitimai/2021/XIV-545.md), 2021-09-30, paskelbta TAR 2021-10-15, i. k. 2021-21632
+
+43) teikia metodinę pagalbą, neatlygintinai konsultuoja perkančiąsias organizacijas ir tiekėjus teisės akto, reguliuojančio šio įstatymo 6 straipsnio 2 punkte nurodytus pirkimus, taikymo klausimais;
+Papildyta straipsnio punktu:
+[Nr. XV-933](../../pakeitimai/2026/XV-933.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08541
 
 5) renka, kaupia ir analizuoja informaciją apie pirkimus, sudarytas pirkimų sutartis, preliminariąsias sutartis ir pirkimo sutarčių įvykdymo rezultatus, pirkimų ginčus, nustatytus pirkimų tvarkos pažeidimus ir pirkimų praktikoje pasitaikančias problemas. Šią informaciją, išskyrus konfidencialią informaciją, skelbia Viešųjų pirkimų tarnybos interneto svetainėje ir (arba) Centrinėje viešųjų pirkimų informacinėje sistemoje ir teikia Europos Komisijai, valstybės ir savivaldybių institucijoms ir įstaigoms;
 
@@ -4491,3 +4499,8 @@ Lietuvos Respublikos viešųjų pirkimų įstatymo Nr. I-1491 46 straipsnio pake
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-242](../../pakeitimai/2025/XV-242.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11011
 Lietuvos Respublikos viešųjų pirkimų įstatymo Nr. I-1491 7 priedo pakeitimo įstatymas
+
+34.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-933](../../pakeitimai/2026/XV-933.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08541
+Lietuvos Respublikos viešųjų pirkimų įstatymo Nr. I-1491 95 straipsnio pakeitimo įstatymas
