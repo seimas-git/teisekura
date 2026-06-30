@@ -31,7 +31,10 @@ BENDROSIOS NUOSTATOS
 
 1 straipsnis. Karinės jėgos naudojimo statuto paskirtis
 
-Karinės jėgos naudojimo statuto (toliau – Statutas) paskirtis – nustatyti bendruosius karinės jėgos naudojimo principus ir reikalavimus, karinės jėgos naudojimo, įgyvendinant Lietuvos kariuomenės uždavinius taikos metu, tvarką.
+Karinės jėgos naudojimo statuto (toliau – Statutas) paskirtis – nustatyti bendruosius karinės jėgos naudojimo principus ir reikalavimus, karinės jėgos naudojimo įgyvendinant Lietuvos kariuomenės uždavinius taikos metu tvarką, taip pat nustatyti žalos, atsiradusios taikos metu dėl karinės jėgos naudojimo, kompensavimo ir atlyginimo pagrindus ir tvarką.
+
+Straipsnio pakeitimai:
+[Nr. XV-1107](../../pakeitimai/2026/XV-1107.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11774
 
 2 straipsnis. Pagrindinės Statuto sąvokos
 
@@ -47,10 +50,11 @@ Straipsnio dalies pakeitimai:
 
 5. Svarbus karinis turtas – kovos veiksmų taisyklėse nurodytas Lietuvos kariuomenės valdomas ir (arba) naudojamas materialusis ir (arba) nematerialusis turtas, būtinas karinei operacijai sėkmingai įvykdyti arba karinio vieneto saugumui užtikrinti, kurio netekus karinis vienetas negalėtų vykdyti ir (arba) įvykdyti karinės operacijos arba kiltų grėsmė karinio vieneto ar asmenų saugumui.
 
-6. Kitos Statute vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos aviacijos įstatyme, Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatyme, Lietuvos Respublikos karo policijos įstatyme, Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos nacionalinio saugumo pagrindų įstatyme, Lietuvos Respublikos tarptautinių operacijų, pratybų ir kitų karinio bendradarbiavimo renginių įstatyme ir 2019 m. kovo 12 d. Komisijos deleguotajame reglamente (ES) 2019/945 dėl bepiločių orlaivių sistemų ir trečiųjų valstybių bepiločių orlaivių sistemų naudotojų su visais pakeitimais.
+6. Kitos Statute vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos aviacijos įstatyme, Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatyme, Lietuvos Respublikos karo policijos įstatyme, Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos nacionalinio saugumo pagrindų įstatyme, Lietuvos Respublikos tarptautinių operacijų, pratybų ir kitų karinio bendradarbiavimo renginių įstatyme ir 2019 m. kovo 12 d. Komisijos deleguotajame reglamente (ES) 2019/945 dėl bepiločių orlaivių sistemų ir trečiųjų valstybių bepiločių orlaivių sistemų naudotojų su visais pakeitimais.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1647](../../pakeitimai/2022/XIV-1647.md), 2022-12-08, paskelbta TAR 2022-12-23, i. k. 2022-26595
 [Nr. XV-434](../../pakeitimai/2025/XV-434.md), 2025-09-23, paskelbta TAR 2025-10-01, i. k. 2025-16545
+[Nr. XV-1107](../../pakeitimai/2026/XV-1107.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11774
 
 3 straipsnis. Statuto taikymas
 
@@ -60,7 +64,9 @@ Straipsnio dalies pakeitimai:
 
 3. Statutas netaikomas karinių mokymų ir pratybų metu. Ginklų, sprogmenų ir specialiųjų priemonių naudojimo karinių mokymų ir  pratybų tikslais tvarką nustato krašto apsaugos ministras ar jo įgaliotas asmuo.
 
-4. Statutas netaikomas tarptautinių operacijų metu. Tarptautinėse operacijose dalyvaujantys Lietuvos Respublikos kariniai vienetai ar kariai, kurių operacinis vadovavimas ir valdymas perduotas kitų valstybių, Jungtinių Tautų, Šiaurės Atlanto Sutarties Organizacijos ar Europos Sąjungos institucijoms (toliau – tarptautinės institucijos), karinę jėgą naudoja vadovaudamiesi tarptautinių institucijų patvirtintomis kovos veiksmų taisyklėmis. Krašto apsaugos ministras ar jo įgaliotas Lietuvos kariuomenės vadas, atsižvelgdami į tarptautinį operacijos mandatą, Lietuvos Respublikos prisiimtus įsipareigojimus pagal tarptautines sutartis, įvertinę tarptautinėse operacijose dalyvaujančių Lietuvos Respublikos karinių vienetų ar karių uždavinius ir tarptautinių institucijų patvirtintas kovos veiksmų taisykles, gali nustatyti karinės jėgos naudojimo išimtis ir (ar) apribojimus.
+4. Statutas netaikomas tarptautinių operacijų metu, išskyrus Statuto 18 straipsnyje nustatyta tvarka kompensuojant ar atlyginant Lietuvos Respublikos teritorijoje padarytą žalą. Tarptautinėse operacijose dalyvaujantys Lietuvos Respublikos kariniai vienetai ar kariai, kurių operacinis vadovavimas ir valdymas perduotas kitų valstybių, Jungtinių Tautų, Šiaurės Atlanto sutarties organizacijos ar Europos Sąjungos institucijoms (toliau – tarptautinės institucijos), karinę jėgą naudoja vadovaudamiesi tarptautinių institucijų patvirtintomis kovos veiksmų taisyklėmis. Krašto apsaugos ministras ar jo įgaliotas Lietuvos kariuomenės vadas, atsižvelgdami į tarptautinį operacijos mandatą, Lietuvos Respublikos prisiimtus įsipareigojimus pagal tarptautines sutartis, įvertinę tarptautinėse operacijose dalyvaujančių Lietuvos Respublikos karinių vienetų ar karių uždavinius ir tarptautinių institucijų patvirtintas kovos veiksmų taisykles, gali nustatyti karinės jėgos naudojimo išimtis ir (ar) apribojimus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1107](../../pakeitimai/2026/XV-1107.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11774
 
 II SKYRIUS
 KARINĖS JĖGOS NAUDOJIMO TVARKA
@@ -131,9 +137,11 @@ Karinė jėga Statuto nustatytais atvejais ir tvarka gali būti naudojama įgyve
 
 7) prieš transporto priemones, jeigu jų vairuotojai sudaro akivaizdų pavojų žmonių gyvybei ar sveikatai, arba sulaikant nusikalstamą veiką padariusį asmenį, kai jis bando pabėgti transporto priemone;
 
-8) prieš bepiločius orlaivius, jeigu jų skrydžiai vykdomi nesilaikant bepiločių orlaivių skrydžiams nustatytų sąlygų, apribojimų ar tvarkos.
+8) prieš bepiločius orlaivius arba kitus autonomiškai ar nuotoliniu būdu valdomus objektus, judančius oru, jeigu jų skrydžiai vykdomi nesilaikant bepiločių orlaivių skrydžiams nustatytų sąlygų, apribojimų ar tvarkos, taip pat jeigu jie kelia grėsmę krašto apsaugos sistemos institucijų veiklos saugumui.
 Papildyta straipsnio punktu:
 [Nr. XIII-1209](../../pakeitimai/2018/XIII-1209.md), 2018-05-31, paskelbta TAR 2018-06-11, i. k. 2018-09723
+Straipsnio punkto pakeitimai:
+[Nr. XV-1107](../../pakeitimai/2026/XV-1107.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11774
 
 2. Kariai, nekeldami grėsmės įstatymų saugomoms vertybėms, turi teisę iššauti iš individualiojo ginklo ar panaudoti specialiąsias priemones, kai būtina duoti pavojaus signalą, išsikviesti pagalbą arba įspėti apie galimą individualiojo ginklo panaudojimą.
 
@@ -161,11 +169,15 @@ Papildyta straipsnio punktu:
 
 2. Krašto apsaugos ministro ar jo įgalioto asmens sprendimu karinė jėga gali būti panaudota prieš orlaivį, įskridusį į draudžiamą zoną, kai jo skrydžio kryptis kelia realų pavojų svarbiems valstybinės reikšmės objektams, virš kurių skrydžiai yra draudžiami.
 
-21. Krašto apsaugos ministro ar jo įgalioto asmens sprendimu karinė jėga gali būti panaudota prieš bepiločius orlaivius draudžiamojoje ar ribojamojoje zonoje, jeigu jų skrydžiai vykdomi nesilaikant kariuomenės vado nustatytos tvarkos.
+21. Krašto apsaugos ministro ar jo įgalioto asmens sprendimu karinė jėga gali būti panaudota prieš bepiločius orlaivius arba kitus autonomiškai ar nuotoliniu būdu valdomus objektus, judančius oru draudžiamojoje ar ribojamojoje zonoje, jeigu jų skrydžiai vykdomi nesilaikant kariuomenės vado nustatytos tvarkos.
 Papildyta straipsnio dalimi:
 [Nr. XV-434](../../pakeitimai/2025/XV-434.md), 2025-09-23, paskelbta TAR 2025-10-01, i. k. 2025-16545
+Straipsnio dalies pakeitimai:
+[Nr. XV-1107](../../pakeitimai/2026/XV-1107.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11774
 
-3. Krašto apsaugos ministro ar jo įgalioto asmens sprendimu karinė jėga gali būti panaudota prieš orlaivį, kuris galbūt naudojamas kaip ginklas, siekiant padaryti žalą turtui ar asmenų gyvybei ir sveikatai.
+3. Krašto apsaugos ministro ar jo įgalioto asmens sprendimu karinė jėga gali būti panaudota prieš orlaivį arba kitą autonomiškai ar nuotoliniu būdu valdomą objektą, judantį oru, kai nustatyti faktiniai duomenys, rodantys, kad jis naudojamas kaip ginklas siekiant padaryti žalą asmenų gyvybei, sveikatai ar turtui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1107](../../pakeitimai/2026/XV-1107.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11774
 
 4. Priimant sprendimą dėl orlaivio nukreipimo, nutupdymo, orlaivio gaudymo ar karinės jėgos panaudojimo, iš kelių galimų veiksmų pagal aplinkybes turi būti pasirinktas toks, kuris kelia mažiausią pavojų orlaivyje esantiems asmenims arba visuomenei.
 
@@ -311,6 +323,25 @@ BAIGIAMOSIOS NUOSTATOS
 
 2. Apie karinės jėgos panaudojimo faktą ir padarinius kariai privalo nedelsdami pranešti tiesioginiam vadui, kuris informaciją krašto apsaugos ministro nustatyta tvarka pateikia kitoms institucijoms.
 
+18 straipsnis. Kompensacijos skyrimas ar žalos atlyginimas subjektams, patyrusiems žalą dėl Lietuvos kariuomenės arba kitų Šiaurės Atlanto sutarties organizacijos valstybių ginkluotųjų pajėgų ar jų narių veiksmų naudojant karinę jėgą
+
+1. Žala, padaryta fiziniam asmeniui, juridiniam asmeniui ar kitai organizacijai dėl Lietuvos kariuomenės arba kitų Šiaurės Atlanto sutarties organizacijos (toliau – NATO) valstybių ginkluotųjų pajėgų ar jų narių teisėtų veiksmų naudojant karinę jėgą Statuto nustatytais atvejais, kompensuojama Vyriausybės įgaliotos institucijos sprendimu, kompensuojant tiesioginius nuostolius, jeigu žala padaryta ne subjektui, kurio veiksmų keliamai grėsmei suvaldyti buvo panaudota karinė jėga. Atsižvelgiant į kompensacijos dydį ir valstybės finansines galimybes kompensacijos išmokėjimas gali būti išdėstytas per 10 metų. Vyriausybės įgaliota institucija, priėmusi sprendimą išmokėti kompensaciją, įgyja regreso teisę Lietuvos Respublikos civilinio kodekso nustatyta tvarka reikalauti sumokėtų sumų iš subjektų, dėl kurių veiksmų kilo būtinybė panaudoti karinę jėgą. Draudikui, išmokėjusiam draudimo išmoką, nepereina teisė reikalauti išmokėtų sumų iš Lietuvos kariuomenės arba kitų NATO valstybių ginkluotųjų pajėgų ar jų narių, kurių teisėtais veiksmais panaudojant karinę jėgą buvo padaryta žala.
+
+2. Šio straipsnio 1 dalyje nustatyta kompensacija neskiriama, jeigu fizinis asmuo, juridinis asmuo ar kita organizacija arba jų atstovas kreipiasi dėl kompensacijos praėjus daugiau kaip 3 metams nuo žalos atsiradimo dienos.
+
+3. Šio straipsnio 1 dalyje nurodytos žalos dydžio nustatymo ir kompensacijos skyrimo tvarką nustato Vyriausybė.
+
+4. Žala, padaryta fiziniam asmeniui, juridiniam asmeniui ar kitai organizacijai dėl Lietuvos kariuomenės arba NATO valstybių ginkluotųjų pajėgų ar jų narių neteisėtų veiksmų naudojant karinę jėgą, atlyginama Civilinio kodekso ir Lietuvos Respublikos tarptautinių sutarčių dėl karinių pajėgų statuso, kurių pagrindu atsiranda reikalavimas atlyginti žalą, nustatytais pagrindais ir sąlygomis. Sprendimą dėl šios žalos atlyginimo priima Vyriausybės įgaliota institucija Vyriausybės nustatyta šios žalos dydžio nustatymo ir atlyginimo tvarka.
+
+5. Žala, padaryta fiziniam asmeniui, juridiniam asmeniui ar kitai organizacijai dėl Lietuvos kariuomenės arba NATO valstybių ginkluotųjų pajėgų ar jų narių karinės jėgos naudojimo, atlyginama ar kompensacija skiriama iš Lietuvos Respublikos krašto apsaugos ministerijai šiam tikslui skirtų valstybės biudžeto asignavimų. Šių asignavimų nepakankant, gali būti naudojami papildomai šiam tikslui Krašto apsaugos ministerijai skirti valstybės biudžeto asignavimai.
+
+6. Vyriausybės įgaliota institucija, skyrusi šio straipsnio 1 dalyje nustatytą kompensaciją už kitų NATO valstybių ginkluotųjų pajėgų ar jų narių padarytą žalą, nereikalauja iš šių valstybių, jų ginkluotųjų pajėgų ar ginkluotųjų pajėgų narių šios žalos atlyginimo. Vyriausybės įgaliota institucija, atsižvelgdama į nacionalinio saugumo ir gynybos interesus, gali priimti sprendimą atsisakyti reikalavimo iš kitų NATO valstybių atlyginti kitais atvejais negu šio straipsnio 1 dalyje nustatytu atveju kompensuotą žalą, padarytą šių valstybių ginkluotųjų pajėgų ar jų narių.
+
+7. Fizinis asmuo, juridinis asmuo ar kita organizacija, nesutinkantys su sprendime nurodytu žalos, padarytos fiziniam asmeniui, juridiniam asmeniui ar kitai organizacijai dėl Lietuvos kariuomenės arba NATO valstybių ginkluotųjų pajėgų ar jų narių karinės jėgos naudojimo, atlyginimo ar kompensacijos dydžiu arba su sprendimu neskirti šios žalos atlyginimo ar kompensacijos, per 30 dienų nuo tos dienos, kai sužinojo ar turėjo sužinoti apie sprendimą, turi teisę Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka kreiptis į bendrosios kompetencijos teismą dėl žalos atlyginimo klausimo išnagrinėjimo iš esmės.
+
+Papildyta straipsniu:
+[Nr. XV-1107](../../pakeitimai/2026/XV-1107.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11774
+
 Pakeitimai:
 
 1.
@@ -357,3 +388,8 @@ Lietuvos Respublikos karinės jėgos naudojimo statuto 2 ir 13 straipsnių pakei
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-434](../../pakeitimai/2025/XV-434.md), 2025-09-23, paskelbta TAR 2025-10-01, i. k. 2025-16545
 Lietuvos Respublikos karinės jėgos naudojimo statuto 2 ir 10 straipsnių pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1107](../../pakeitimai/2026/XV-1107.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11774
+Lietuvos Respublikos karinės jėgos naudojimo statuto 1, 2, 3, 8, 10, 18 straipsnių pakeitimo ir Statuto papildymo 18 straipsniu įstatymas
