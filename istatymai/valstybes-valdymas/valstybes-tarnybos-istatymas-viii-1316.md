@@ -66,7 +66,12 @@ Straipsnio pakeitimai:
 
 13) Lietuvos Respublikos vadovybės apsaugos tarnybos pareigūnams;
 
-14) valstybės kontrolieriui, valstybės kontrolieriaus pavaduotojams ir kitiems Lietuvos Respublikos valstybės kontrolės darbuotojams.
+14) valstybės kontrolieriui, valstybės kontrolieriaus pavaduotojams ir kitiems Lietuvos Respublikos valstybės kontrolės darbuotojams;
+
+15) regionų plėtros tarybų administracijų direktoriams ir regionų plėtros tarybų administracijų darbuotojams.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-1016](../../pakeitimai/2026/XV-1016.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11097
 
 9. Valstybinės duomenų apsaugos inspekcijos vadovui netaikomi šio įstatymo 6 straipsnis, 9 straipsnio 1 ir 2 dalys, 13 straipsnio 4 dalis ir 5 dalis (tiek, kiek nustatyta galimybė būti paskirtam antrai kadencijai tik po pirmosios kadencijos veiklos tikslų ir pasiektų rezultatų įvertinimo), 18 straipsnis, 19 straipsnio 1 dalies 2 punktas, 21 straipsnis, 22 straipsnio 1 ir 2 dalys, 35 straipsnis, išskyrus 5 dalį. Valstybinės duomenų apsaugos inspekcijos vadovui tarnybinę atsakomybę reglamentuojantys šio įstatymo straipsniai taikomi tik tais atvejais, kai jis įtariamas padaręs šiurkštų tarnybinį nusižengimą. Valstybinės duomenų apsaugos inspekcijos vadovas atleidžiamas iš pareigų specialiajame įstatyme arba tiesiogiai taikomame Europos Sąjungos teisės akte nustatytais pagrindais.
 
@@ -232,9 +237,10 @@ PRIĖMIMAS Į VALSTYBĖS TARNAUTOJŲ PAREIGAS
 
 3. Į valstybės tarnautojo pareigas negali būti priimtas asmuo:
 
-1) jeigu iš Lietuvos Respublikos korupcijos prevencijos įstatymo nustatytais atvejais ir tvarka pateiktos informacijos, iš Viešojo sektoriaus darbuotojų registro gautos informacijos apie asmenis, atleistus iš valstybės tarnautojo pareigų už šiurkštų tarnybinį nusižengimą ar pripažintus padariusiais tarnybinį nusižengimą, už kurį jiems turėtų būti skirta tarnybinė nuobauda – atleidimas iš pareigų, iš asmens, siekiančio tapti valstybės tarnautoju, užpildytos deklaracijos ar kitų duomenų, gautų šio įstatymo 5 straipsnio 5 dalyje nustatyta tvarka, paaiškėja, kad jis neatitinka nepriekaištingos reputacijos reikalavimų;
+1) jeigu iš Lietuvos Respublikos korupcijos prevencijos įstatymo nustatytais atvejais ir tvarka pateiktos informacijos, iš Viešojo sektoriaus darbuotojų registro informacinės sistemos gautos informacijos apie asmenis, atleistus iš valstybės tarnautojo pareigų už šiurkštų tarnybinį nusižengimą ar pripažintus padariusiais tarnybinį nusižengimą, už kurį jiems turėtų būti skirta tarnybinė nuobauda – atleidimas iš pareigų, iš asmens, siekiančio tapti valstybės tarnautoju, užpildytos deklaracijos ar kitų duomenų, gautų šio įstatymo 5 straipsnio 5 dalyje nustatyta tvarka, paaiškėja, kad jis neatitinka nepriekaištingos reputacijos reikalavimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1985](../../pakeitimai/2023/XIV-1985.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11556
+[Nr. XV-1016](../../pakeitimai/2026/XV-1016.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11097
 
 2) kurio teisę eiti valstybės tarnautojo pareigas yra atėmęs teismas;
 
@@ -621,12 +627,13 @@ Valstybės tarnautojas ar valstybės tarnautojo pareigas ėjęs asmuo, dėl kuri
 
 2. Tarnybinio nusižengimo tyrimas, gavus oficialią informaciją apie galimą valstybės tarnautojo tarnybinį nusižengimą, pradedamas, o pradėtas tarnybinio nusižengimo tyrimas tęsiamas ir sprendimas dėl tarnybinio nusižengimo padarymo pripažinimo ir tarnybinės nuobaudos skyrimo priimamas taip pat:
 
-1) kai valstybės tarnautojas, dėl kurio galimo tarnybinio nusižengimo gauta oficiali informacija arba dėl kurio pradėtas tarnybinio nusižengimo tyrimas, perkeliamas į valstybės tarnautojo pareigas kitoje valstybės ar savivaldybės institucijoje ar įstaigoje. Šiuo atveju asmuo, pradėjęs tarnybinio nusižengimo tyrimą, motyvuotą išvadą apie tyrimo rezultatus, kurioje konstatuojama, kad valstybės tarnautojas padarė tarnybinį nusižengimą, ir siūloma jam skirti tarnybinę nuobaudą, Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka perduoda valstybės ar savivaldybės institucijos ar įstaigos, į kurią perkeltas valstybės tarnautojas, vadovui, Viešojo sektoriaus darbuotojų registrui ir valstybės tarnautojui, kuris pripažintas padariusiu tarnybinį nusižengimą. Sprendimą dėl tarnybinės nuobaudos skyrimo valstybės tarnautojui priima valstybės ar savivaldybės institucijos ar įstaigos, į kurią valstybės tarnautojas yra perkeltas, vadovas, atsižvelgdamas į šio straipsnio 1 dalyje nustatytus reikalavimus;
+1) kai valstybės tarnautojas, dėl kurio galimo tarnybinio nusižengimo gauta oficiali informacija arba dėl kurio pradėtas tarnybinio nusižengimo tyrimas, perkeliamas į valstybės tarnautojo pareigas kitoje valstybės ar savivaldybės institucijoje ar įstaigoje. Šiuo atveju asmuo, pradėjęs tarnybinio nusižengimo tyrimą, motyvuotą išvadą apie tyrimo rezultatus, kurioje konstatuojama, kad valstybės tarnautojas padarė tarnybinį nusižengimą, ir siūloma jam skirti tarnybinę nuobaudą, Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka perduoda valstybės ar savivaldybės institucijos ar įstaigos, į kurią perkeltas valstybės tarnautojas, vadovui, Viešojo sektoriaus darbuotojų registro informacinei sistemai ir valstybės tarnautojui, kuris pripažintas padariusiu tarnybinį nusižengimą. Sprendimą dėl tarnybinės nuobaudos skyrimo valstybės tarnautojui priima valstybės ar savivaldybės institucijos ar įstaigos, į kurią valstybės tarnautojas yra perkeltas, vadovas, atsižvelgdamas į šio straipsnio 1 dalyje nustatytus reikalavimus;
 
-2) kai valstybės tarnautojas, dėl kurio galimo tarnybinio nusižengimo gauta oficiali informacija arba dėl kurio pradėtas tarnybinio nusižengimo tyrimas, atleidžiamas iš valstybės tarnautojo pareigų. Sprendimą dėl asmens, ėjusio valstybės tarnautojo pareigas, pripažinimo padariusiu tarnybinį nusižengimą ir tarnybinės nuobaudos, kuri turėtų būti jam skirta, priima tarnybinio nusižengimo tyrimą pradėjęs asmuo, atsižvelgdamas į šio straipsnio 1 dalyje nustatytus reikalavimus. Šis sprendimas Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka perduodamas Viešojo sektoriaus darbuotojų registrui ir asmeniui, ėjusiam valstybės tarnautojo pareigas.
+2) kai valstybės tarnautojas, dėl kurio galimo tarnybinio nusižengimo gauta oficiali informacija arba dėl kurio pradėtas tarnybinio nusižengimo tyrimas, atleidžiamas iš valstybės tarnautojo pareigų. Sprendimą dėl asmens, ėjusio valstybės tarnautojo pareigas, pripažinimo padariusiu tarnybinį nusižengimą ir tarnybinės nuobaudos, kuri turėtų būti jam skirta, priima tarnybinio nusižengimo tyrimą pradėjęs asmuo, atsižvelgdamas į šio straipsnio 1 dalyje nustatytus reikalavimus. Šis sprendimas Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka perduodamas Viešojo sektoriaus darbuotojų registro informacinei sistemai ir asmeniui, ėjusiam valstybės tarnautojo pareigas.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1985](../../pakeitimai/2023/XIV-1985.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11556
+[Nr. XV-1016](../../pakeitimai/2026/XV-1016.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11097
 
 3. Už tą patį tarnybinį nusižengimą galima skirti tik vieną tarnybinę nuobaudą.
 
@@ -864,9 +871,10 @@ VALSTYBĖS TARNAUTOJŲ ATLEIDIMAS IŠ PAREIGŲ
 
 17) įsiteisėja teismo nuosprendis, kuriuo jam paskirta bausmė už sunkų ar labai sunkų nusikaltimą, nusikalstamą veiką valstybės tarnybai ir viešiesiems interesams ar korupcinio pobūdžio nusikalstamą veiką arba bausmė, dėl kurios jis negali eiti savo pareigų;
 
-18) iš Korupcijos prevencijos įstatymo nustatytais atvejais ir tvarka pateiktos informacijos, iš Viešojo sektoriaus darbuotojų registro gautos informacijos apie asmenis, atleistus iš valstybės tarnautojo pareigų už šiurkštų tarnybinį nusižengimą ar pripažintus padariusiais tarnybinį nusižengimą, už kurį jiems turėtų būti skirta tarnybinė nuobauda – atleidimas iš pareigų, iš kitų duomenų, gautų šio įstatymo 5 straipsnio 5 dalyje nustatyta tvarka, paaiškėja, kad valstybės tarnautojas neatitinka nepriekaištingos reputacijos reikalavimų;
+18) iš Korupcijos prevencijos įstatymo nustatytais atvejais ir tvarka pateiktos informacijos, iš Viešojo sektoriaus darbuotojų registro informacinės sistemos gautos informacijos apie asmenis, atleistus iš valstybės tarnautojo pareigų už šiurkštų tarnybinį nusižengimą ar pripažintus padariusiais tarnybinį nusižengimą, už kurį jiems turėtų būti skirta tarnybinė nuobauda – atleidimas iš pareigų, iš kitų duomenų, gautų šio įstatymo 5 straipsnio 5 dalyje nustatyta tvarka, paaiškėja, kad valstybės tarnautojas neatitinka nepriekaištingos reputacijos reikalavimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1985](../../pakeitimai/2023/XIV-1985.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11556
+[Nr. XV-1016](../../pakeitimai/2026/XV-1016.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11097
 
 19) sudaromas šalių susitarimas dėl įstaigos vadovo (išskyrus įstaigos vadovą, priimamą į pareigas politinio (asmeninio) pasitikėjimo pagrindu) ar karjeros valstybės tarnautojo atleidimo iš pareigų;
 
@@ -951,7 +959,9 @@ Straipsnio naikinimas:
 
 1. Į valstybės tarnautojo pareigas priimtam asmeniui išduodamas valstybės tarnautojo pažymėjimas, kurio formą ir išdavimo tvarką nustato vidaus reikalų ministras.
 
-2. Valstybės tarnautojo pažymėjimai išduodami vadovaujantis Viešojo sektoriaus darbuotojų registro duomenimis.
+2. Neteko galios nuo 2026-07-01
+Straipsnio dalies naikinimas:
+[Nr. XV-1016](../../pakeitimai/2026/XV-1016.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11097
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1985](../../pakeitimai/2023/XIV-1985.md), 2023-05-25, paskelbta TAR 2023-06-09, i. k. 2023-11556
 
@@ -1915,3 +1925,8 @@ Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 1 ir 2 priedų 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-980](../../pakeitimai/2026/XV-980.md), 2026-06-02, paskelbta TAR 2026-06-02, i. k. 2026-09720
 Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 1, 19, 20 straipsnių pakeitimo ir Įstatymo papildymo 3 priedu įstatymas
+
+53.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1016](../../pakeitimai/2026/XV-1016.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11097
+Lietuvos Respublikos valstybės tarnybos įstatymo Nr. VIII-1316 2, 9, 25, 35 ir 41 straipsnių pakeitimo įstatymas
