@@ -52,11 +52,9 @@ Nr. XV-657, 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22528
 
 4 straipsnis. Fondo valdytojas
 
-Fondo valdytojas Fondo nuostatuose nustatyta tvarka:
+1. Fondo valdytojas Fondo nuostatuose nustatyta tvarka:
 
-1) sudaro su fiziniais ir juridiniais asmenimis valstybinės reikšmės kelių atkūrimo (rekonstrukcijos, kapitalinio remonto, kelio taisymo (remonto)), pritaikymo valstybės gynybiniams pajėgumams ir civilinei saugai stiprinti, aplinkkelių tiesimo projektų (toliau – kelių projektas) ir jų įgyvendinimo sutartis ir pagal šias sutartis su šiais asmenimis atsiskaito;
-Straipsnio punkto pakeitimai:
-Nr. XV-657, 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22528
+1) sudaro su fiziniais ir juridiniais asmenimis valstybinės reikšmės kelių atkūrimo (rekonstrukcijos, kapitalinio remonto), pritaikymo valstybės gynybiniams pajėgumams ir civilinei saugai stiprinti, aplinkkelių tiesimo projektų (toliau – kelių projektas) ir jų įgyvendinimo sutartis ir pagal šias sutartis su šiais asmenimis atsiskaito;
 
 2) rengia Fondo lėšų sąmatos projektą ir teikia jį Lietuvos Respublikos susisiekimo ministerijai;
 
@@ -66,9 +64,12 @@ Nr. XV-657, 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22528
 
 5) gali imti paskolas, neviršydamas valdžios sektoriaus subjektui nustatyto tam tikrų metų skolinimosi limito, kuris nustatomas vadovaujantis Lietuvos Respublikos valstybės skolos įstatymo 3 straipsnio 16–18 dalimis, šio įstatymo 3 straipsnio 2 dalyje nurodytiems tikslams įgyvendinti;
 
-6) investuoja laikinai laisvas Fondo lėšas, kurias sudaro šio įstatymo 5 straipsnio 1 dalies 7 punkte nurodytos Fondo valdytojo pajamos;
+6) atlieka kitas šiame įstatyme ir jo įgyvendinamuosiuose teisės aktuose, taip pat Fondo nuostatuose nustatytas funkcijas.
 
-7) atlieka kitas šiame įstatyme ir jo įgyvendinamuosiuose teisės aktuose, taip pat Fondo nuostatuose nustatytas funkcijas.
+2. Fondo valdytojas finansų ministro nustatyta tvarka investuoja laikinai laisvas Fondo lėšas, kurias sudaro šio įstatymo 5 straipsnio 1 dalies 7 punkte nurodytos Fondo valdytojo pajamos.
+
+Straipsnio pakeitimai:
+[Nr. XV-1099](../../pakeitimai/2026/XV-1099.md), 2026-06-30, paskelbta TAR 2026-06-30, i. k. 2026-11345
 
 5 straipsnis. Fondo lėšos
 
@@ -168,3 +169,8 @@ Pakeitimai:
 Lietuvos Respublikos Seimas, Įstatymas
 Nr. XV-657, 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22528
 Lietuvos Respublikos valstybinio kelių fondo įstatymo Nr. XV-372 3, 4 ir 6 straipsnių pakeitimo įstatymas
+
+2.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1099](../../pakeitimai/2026/XV-1099.md), 2026-06-30, paskelbta TAR 2026-06-30, i. k. 2026-11345
+Lietuvos Respublikos valstybinio kelių fondo įstatymo Nr. XV-372 4 straipsnio pakeitimo įstatymas
