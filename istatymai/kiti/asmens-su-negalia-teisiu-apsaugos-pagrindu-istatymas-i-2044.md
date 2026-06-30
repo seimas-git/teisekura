@@ -229,9 +229,16 @@ PAGRINDINĖS ASMENS SU NEGALIA TEISĖS IR JŲ ĮGYVENDINIMAS
 3) teikia asmeniui su negalia Užimtumo įstatyme nustatytas darbo rinkos paslaugas ir užimtumo rėmimo priemones ir organizuoja asmeniui su negalia profesinę reabilitaciją;
 
 4) valstybės ir savivaldybės įstaigose, įmonėse, akcinėse bendrovėse, kurių akcininkė yra valstybė ar savivaldybė, viešosiose įstaigose, kurių steigėja ar dalininkė yra valstybė ar savivaldybė, kuriose valstybei ar savivaldybei nuosavybės teise priklausanti kapitalo dalis suteikia 1/2 ar daugiau balsų, darbuotojų su negalia skaičius nuo 2024 m. sausio 1 d. turi sudaryti ne mažiau kaip 5 procentus bendro darbuotojų skaičiaus, jeigu šiose organizacijose yra 25 ir daugiau darbuotojų. Šios nuostatos laikymosi kontrolę atlieka Valstybinio socialinio draudimo fondo valdyba prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos socialinės apsaugos ir darbo ministro nustatyta tvarka. Nesant tinkamos kvalifikacijos darbuotojo, organizacija kartu su Užimtumo tarnyba prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos organizuoja darbuotojo perkvalifikavimą ar parengimą, remdamosi Užimtumo įstatymu.
-TAR pastaba. 10 straipsnio 2 dalies 4 punktas galioja iki 2028 m. sausio 1 d.
+Straipsnio punkto pakeitimai:
+[Nr. XV-694](../../pakeitimai/2026/XV-587.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22987
 
-3. Už asmens su negalia užimtumo politikos formavimą atsako Socialinės apsaugos ir darbo ministerija.
+3. Privataus sektoriaus subjektams, kurių darbuotojų skaičius yra 25 ir daugiau, rekomenduojama taikyti šio straipsnio 2 dalies 4 punkte nustatytą darbuotojų su negalia skaičiaus kriterijų. Šios rekomendacijos įgyvendinimo stebėseną vykdo Valstybinio socialinio draudimo fondo valdyba prie Socialinės apsaugos ir darbo ministerijos socialinės apsaugos ir darbo ministro nustatyta tvarka.
+Papildyta straipsnio dalimi:
+[Nr. XV-695](../../pakeitimai/2025/XV-695.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22988
+
+4. Už asmens su negalia užimtumo politikos formavimą atsako Socialinės apsaugos ir darbo ministerija.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-695](../../pakeitimai/2025/XV-695.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22988
 
 11 straipsnis. Asmens su negalia teisė į savarankišką gyvenimą
 
