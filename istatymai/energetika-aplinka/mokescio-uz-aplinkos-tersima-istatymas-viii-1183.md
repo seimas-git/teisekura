@@ -182,7 +182,9 @@ Straipsnio dalies pakeitimai:
 
 8. Nuo mokesčio už aplinkos teršimą sąvartyne šalinamomis atliekomis atleidžiami sąvartynų operatoriai už:
 
-1) šalintas fosfogipso atliekas;
+1) Neteko galios nuo 2026-07-01
+Straipsnio punkto naikinimas:
+[Nr. XV-446](../../pakeitimai/2025/XV-446.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16799
 
 2) šalintas pavojingųjų atliekų sąvartyne po pavojingųjų atliekų deginimo susidariusias pavojingąsias atliekas (dugno ir lakiuosius pelenus);
 
