@@ -1074,6 +1074,7 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-2213](../../pakeitimai/2015/XII-2213.md), 2015-12-22, paskelbta TAR 2016-01-06, i. k. 2016-00366
 [Nr. XIII-889](../../pakeitimai/2017/XIII-889.md), 2017-12-14, paskelbta TAR 2017-12-27, i. k. 2017-21312
+[Nr. XIV-2180](../../pakeitimai/2023/XIV-485.md), 2023-09-26, paskelbta TAR 2023-10-03, i. k. 2023-19449
 [Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
 7. Aukštosios mokyklos veiklos vertinimas atliekamas Mokslo ir studijų įstatymo nustatyta tvarka.
@@ -1173,7 +1174,9 @@ Papildyta straipsniu:
 
 40 straipsnis. Materialinis švietimo aprūpinimas ir mokymosi krūvis
 
-1. Mokymosi aplinka mokykloje ir mokinių mokymosi krūvis turi atitikti higienos normas ir teisės aktų nustatytus mokinių saugos bei sveikatos reikalavimus ir laiduoti švietimo programų vykdymą.
+1. Mokyklos mokymosi aplinka ir ugdymo organizavimas joje turi atitikti higienos normas ir teisės aktų nustatytus mokinių saugos bei sveikatos reikalavimus ir laiduoti švietimo programų vykdymą. Mokinių, kurie mokosi pagal priešmokyklinio, bendrojo ugdymo ir formaliojo profesinio mokymo programas, mokymosi krūvį – per vieną dieną mokiniui tenkančią ugdomųjų veiklų apimtį – nustato švietimo, mokslo ir sporto ministras. Mokymosi krūvis išreiškiamas valandomis. Mokymosi krūvis turi atitikti mokinio amžiaus tarpsnį.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1014](../../pakeitimai/2026/XV-805.md), 2026-06-11, paskelbta TAR 2026-06-16, i. k. 2026-10397
 
 2. Ikimokyklinio ugdymo, priešmokyklinio ugdymo, bendrojo ugdymo programas teikiančios mokyklos materialioji aplinka kuriama vadovaujantis švietimo, mokslo ir sporto ministro tvirtinamais švietimo aprūpinimo standartais.
 Straipsnio dalies pakeitimai:
@@ -1313,7 +1316,9 @@ Straipsnio dalies pakeitimai:
 
 1) jos materialieji ištekliai atitinka švietimo, mokslo ir sporto ministro patvirtintus švietimo aprūpinimo standartus;
 
-2) jos mokymosi aplinka ir mokinių krūvis atitinka higienos normas ir teisės aktų nustatytus mokinių saugos bei sveikatos reikalavimus, laiduoja švietimo programų vykdymą, ugdymo fizinė ir informacinė aplinka pritaikyta mokiniams, turintiems specialiųjų ugdymosi poreikių;
+2) jos mokymosi aplinka ir ugdymo organizavimas joje atitinka higienos normas ir teisės aktų nustatytus mokinių saugos ir sveikatos reikalavimus, laiduoja švietimo programų vykdymą, ugdymo fizinė ir informacinė aplinka pritaikyta mokiniams, turintiems specialiųjų ugdymosi poreikių;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1014](../../pakeitimai/2026/XV-805.md), 2026-06-11, paskelbta TAR 2026-06-16, i. k. 2026-10397
 
 3) mokinių ugdymo(si) apskaitai ir kitai informacijai tvarkyti švietimo, mokslo ir sporto ministro nustatyta tvarka dienynai sudaromi elektroninių dienynų pagrindu;
 
@@ -1401,15 +1406,19 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIV-2180](../../pakeitimai/2023/XIV-485.md), 2023-09-26, paskelbta TAR 2023-10-03, i. k. 2023-19449
 
-16. Mokykla (išskyrus aukštąją mokyklą) ar kitas švietimo teikėjas mokinių priėmimą ir mokymą pradeda tik gavę licenciją ir (ar) rašytinį sutikimą, jeigu jie yra privalomi.
+16. Jeigu mokykla, atlikus jos veiklos išorinį vertinimą, bendradarbiaudama su mokyklos savininko teises ir pareigas įgyvendinančia institucija (dalyvių susirinkimu) ir gaudama iš jos pagalbą, neįgyvendino jai pateiktų mokyklos veiklos išorinio vertinimo rekomendacijų ir, atliekant pakartotinį jos veiklos išorinį vertinimą, ši veikla vėl įvertinama neigiamai, Vyriausybės nustatyta tvarka šioje mokykloje stabdomas bendrojo ugdymo programos ar jos dalies vykdymas.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2180](../../pakeitimai/2023/XIV-485.md), 2023-09-26, paskelbta TAR 2023-10-03, i. k. 2023-19449
+
+17. Mokykla (išskyrus aukštąją mokyklą) ar kitas švietimo teikėjas mokinių priėmimą ir mokymą pradeda tik gavę licenciją ir (ar) rašytinį sutikimą, jeigu jie yra privalomi.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-2180](../../pakeitimai/2023/XIV-485.md), 2023-09-26, paskelbta TAR 2023-10-03, i. k. 2023-19449
 
-17. Valstybinė ir savivaldybės formaliojo švietimo mokykla savininko teises ir pareigas įgyvendinančios institucijos (dalyvių susirinkimo), kitos formaliojo švietimo mokyklos – savininko (dalyvių susirinkimo) sprendimu gali vykdyti neformaliojo švietimo programas.
+18. Valstybinė ir savivaldybės formaliojo švietimo mokykla savininko teises ir pareigas įgyvendinančios institucijos (dalyvių susirinkimo), kitos formaliojo švietimo mokyklos – savininko (dalyvių susirinkimo) sprendimu gali vykdyti neformaliojo švietimo programas.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-2180](../../pakeitimai/2023/XIV-485.md), 2023-09-26, paskelbta TAR 2023-10-03, i. k. 2023-19449
 
-18. Mokykla gali:
+19. Mokykla gali:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-2180](../../pakeitimai/2023/XIV-485.md), 2023-09-26, paskelbta TAR 2023-10-03, i. k. 2023-19449
 
@@ -1429,7 +1438,11 @@ Straipsnio punkto pakeitimai:
 
 7) turėti kitų šio įstatymo nenustatytų teisių ir pareigų, jeigu jos neprieštarauja įstatymams;
 
-19. Mokykla privalo:
+9) įvertinus mokyklos tarybos siūlymus, nustatyti mokinių asmeninių mobiliųjų telefonų ir kitų galinių įrenginių naudojimo ikimokyklinio ugdymo ar bendrojo ugdymo mokykloje tvarką.
+Papildyta straipsnio punktu:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
+
+20. Mokykla privalo:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-2180](../../pakeitimai/2023/XIV-485.md), 2023-09-26, paskelbta TAR 2023-10-03, i. k. 2023-19449
 
@@ -1452,18 +1465,18 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2093](../../pakeitimai/2023/XIV-1726--2023-09-01.md), 2023-06-27, paskelbta TAR 2023-07-05, i. k. 2023-13990
 
-20. Mokyklos Vaiko gerovės komisijos paskirtis – rūpintis mokiniui saugia ir palankia ugdymo aplinka. Mokyklos Vaiko gerovės komisijos funkcijas, sudarymo ir jos darbo organizavimo tvarką nustato švietimo, mokslo ir sporto ministras.
+21. Mokyklos Vaiko gerovės komisijos paskirtis – rūpintis mokiniui saugia ir palankia ugdymo aplinka. Mokyklos Vaiko gerovės komisijos funkcijas, sudarymo ir jos darbo organizavimo tvarką nustato švietimo, mokslo ir sporto ministras.
 Straipsnio dalies pakeitimai:
 [Nr. XII-2685](../../pakeitimai/2016/XII-2536.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25852
 [Nr. XIV-1726](../../pakeitimai/2022/XIV-1726.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00140
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-2180](../../pakeitimai/2023/XIV-485.md), 2023-09-26, paskelbta TAR 2023-10-03, i. k. 2023-19449
 
-21. Mokykloje gali veikti mokinių ir jaunimo organizacijos, kurios skatina mokinių dorinį, tautinį, pilietinį sąmoningumą, patriotizmą, puoselėja kultūrinę ir socialinę brandą, padeda tenkinti jų saviugdos ir saviraiškos poreikius. Mokinių ir jaunimo organizacijos savo veiklą grindžia nustatyta tvarka įregistruotais įstatais, jų veikla neturi prieštarauti Lietuvos Respublikos Konstitucijai ir įstatymams.
+22. Mokykloje gali veikti mokinių ir jaunimo organizacijos, kurios skatina mokinių dorinį, tautinį, pilietinį sąmoningumą, patriotizmą, puoselėja kultūrinę ir socialinę brandą, padeda tenkinti jų saviugdos ir saviraiškos poreikius. Mokinių ir jaunimo organizacijos savo veiklą grindžia nustatyta tvarka įregistruotais įstatais, jų veikla neturi prieštarauti Lietuvos Respublikos Konstitucijai ir įstatymams.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-2180](../../pakeitimai/2023/XIV-485.md), 2023-09-26, paskelbta TAR 2023-10-03, i. k. 2023-19449
 
-22. Mokykloje veikiančioms mokinių ir jaunimo organizacijoms sudaromos palankios veiklos sąlygos. Šias organizacijas gali finansuoti ir kitais būdais jų veiklą skatinti valstybė, valstybinės ir savivaldybės mokyklos – savininko teises ir pareigas įgyvendinanti institucija (dalyvių susirinkimas), kitų mokyklų – savininkas (dalyvių susirinkimas) ar kiti fiziniai bei juridiniai asmenys.
+23. Mokykloje veikiančioms mokinių ir jaunimo organizacijoms sudaromos palankios veiklos sąlygos. Šias organizacijas gali finansuoti ir kitais būdais jų veiklą skatinti valstybė, valstybinės ir savivaldybės mokyklos – savininko teises ir pareigas įgyvendinanti institucija (dalyvių susirinkimas), kitų mokyklų – savininkas (dalyvių susirinkimas) ar kiti fiziniai bei juridiniai asmenys.
 
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-2180](../../pakeitimai/2023/XIV-485.md), 2023-09-26, paskelbta TAR 2023-10-03, i. k. 2023-19449
@@ -1541,7 +1554,9 @@ Papildyta straipsnio punktu:
 Straipsnio punkto pakeitimai:
 [Nr. XII-2685](../../pakeitimai/2016/XII-2536.md), 2016-10-18, paskelbta TAR 2016-10-28, i. k. 2016-25852
 
-7) mokytis savitarpio pagarba grįstoje, psichologiškai, dvasiškai ir fiziškai saugioje aplinkoje, turėti higienos reikalavimus atitinkančius mokymosi krūvį ir aplinką;
+7) mokytis savitarpio pagarba grįstoje, psichologiškai, dvasiškai ir fiziškai saugioje aplinkoje, turėti higienos reikalavimus atitinkančią mokymosi aplinką ir mokytis neviršijant švietimo, mokslo ir sporto ministro nustatyto mokymosi krūvio;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1014](../../pakeitimai/2026/XV-805.md), 2026-06-11, paskelbta TAR 2026-06-16, i. k. 2026-10397
 
 8) į nešališką mokymosi pasiekimų įvertinimą;
 
@@ -1968,7 +1983,15 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
 
-10) atlieka kitas šio įstatymo ir kitų teisės aktų nustatytas funkcijas.
+91) kartu su krašto apsaugos ministru tvirtina privalomo gynybos įgūdžių kurso programą ir jos įgyvendinimo tvarkos aprašą;
+Papildyta straipsnio punktu:
+[Nr. XV-1121](../../pakeitimai/2026/XV-1121.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11779
+
+10) kartu su sveikatos apsaugos ministru ir vidaus reikalų ministru nustato mokyklų (išskyrus aukštąsias mokyklas) reagavimo į mokinių narkotinių, psichotropinių ir kitų psichiką veikiančių medžiagų vartojimo, platinimo ir disponavimo jomis atvejus bei pagalbos teikimo mokiniams, jų tėvams (globėjams, rūpintojams) tvarką;
+Papildyta straipsnio punktu:
+[Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
+
+11) atlieka kitas šio įstatymo ir kitų teisės aktų nustatytas funkcijas.
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2096](../../pakeitimai/2023/XIV-1726--2023-09-01.md), 2023-06-27, paskelbta TAR 2023-07-05, i. k. 2023-13993
 [Nr. XV-842](../../pakeitimai/2026/XV-805.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06951
@@ -2308,7 +2331,9 @@ Straipsnio dalies pakeitimai:
 
 2) valstybinėms ar savivaldybių mokykloms, vykdančioms bendrojo ugdymo programas, kuriose mokinių skaičius neatitinka šio įstatymo 43 straipsnio 8 dalies 8 punkte nurodyto leidžiamo mažiausio mokinių skaičiaus mokykloje kriterijaus;
 
-3) mokyklų klasėms, kuriose ugdoma pagal bendrojo ugdymo programas ir kuriose šio įstatymo 43 straipsnio 15 dalyje nurodytais atvejais yra sustabdytas bendrojo ugdymo programos ar jos dalies vykdymas.
+3) mokyklų klasėms, kuriose ugdoma pagal bendrojo ugdymo programas ir kuriose šio įstatymo 43 straipsnio 15 ir 16 dalyse nurodytais atvejais yra sustabdytas bendrojo ugdymo programos ar jos dalies vykdymas.
+Straipsnio punkto pakeitimai:
+[Nr. XIV-2180](../../pakeitimai/2023/XIV-485.md), 2023-09-26, paskelbta TAR 2023-10-03, i. k. 2023-19449
 
 Papildyta straipsnio dalimi:
 [Nr. XIV-2180](../../pakeitimai/2023/XIV-485.md), 2023-09-26, paskelbta TAR 2023-10-03, i. k. 2023-19449
