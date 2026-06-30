@@ -355,9 +355,11 @@ Straipsnio dalies pakeitimai:
 
 1) tuo pačiu metu yra apdrausti privalomuoju sveikatos draudimu kaip kitos kategorijos asmenys ir jų privalomasis sveikatos draudimas galioja;
 
-2) buvo išvykę iš Lietuvos Respublikos ilgiau kaip 6 mėnesius ir nedeklaravo šio išvykimo Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo nustatyta tvarka, tačiau privalomojo sveikatos draudimo įmokas administruojančiai Valstybinio socialinio draudimo fondo administravimo įstaigai pateikia kompetentingų užsienio valstybių institucijų išduotus dokumentus ir (arba) duomenis, patvirtinančius, kad išvykimo laikotarpiu jie buvo apdrausti valstybiniu socialiniu draudimu kitoje šalyje arba buvo suimti ir (arba) nuteisti užsienyje, arba atliko arešto ar terminuoto laisvės atėmimo bausmę užsienyje, o Valstybinė ligonių kasa patvirtina, kad išvykimo laikotarpiu jie negavo asmens sveikatos priežiūros paslaugų, kompensuojamų Privalomojo sveikatos draudimo fondo biudžeto lėšomis.
+2) buvo išvykę iš Lietuvos Respublikos ilgiau kaip 6 mėnesius ir nedeklaravo šio išvykimo Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo nustatyta tvarka, tačiau privalomojo sveikatos draudimo įmokas administruojančiai Valstybinio socialinio draudimo fondo administravimo įstaigai pateikia kompetentingų užsienio valstybių institucijų išduotus dokumentus ir (arba) duomenis, patvirtinančius, kad išvykimo laikotarpiu jie buvo apdrausti valstybiniu socialiniu draudimu kitoje šalyje arba buvo suimti ir (arba) nuteisti užsienyje, arba atliko arešto ar terminuoto laisvės atėmimo bausmę užsienyje, arba kompetentingų Ukrainos institucijų išduotus dokumentus ir (arba) duomenis, patvirtinančius, kad asmuo išvykimo laikotarpiu teikė savanorišką pagalbą Ukrainai kovojant su karine agresija, o Valstybinė ligonių kasa patvirtina, kad išvykimo laikotarpiu jie negavo asmens sveikatos priežiūros paslaugų, kompensuojamų Privalomojo sveikatos draudimo fondo biudžeto lėšomis.
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2789](../../pakeitimai/2024/XIV-2789.md), 2024-06-25, paskelbta TAR 2024-07-08, i. k. 2024-12732
+TAR pastaba. Nuostata, numatanti, kad Sveikatos draudimo įstatymo 17 straipsnio 4, 5, 6, 8 ir 11 dalyse nurodytų asmenų privalomasis sveikatos draudimas įsigalioja tik sumokėjus visas nesumokėtas privalomojo sveikatos draudimo įmokas už atitinkamą laikotarpį, netaikoma asmenims, kurie buvo išvykę iš Lietuvos Respublikos ilgiau kaip 6 mėnesius ir nedeklaravo šio išvykimo Lietuvos Respublikos gyvenamosios vietos deklaravimo įstatymo nustatyta tvarka, tačiau privalomojo sveikatos draudimo įmokas administruojančiai Valstybinio socialinio draudimo fondo administravimo įstaigai pateikia kompetentingų Ukrainos institucijų išduotus dokumentus ir (arba) duomenis, patvirtinančius, kad asmuo išvykimo laikotarpiu teikė savanorišką pagalbą Ukrainai kovojant su karine agresija, taikoma iki karo Ukrainoje pabaigos Sveikatos draudimo įstatymo 8 straipsnio 2 dalies pirmajame sakinyje nurodytiems asmenims, kurie į Ukrainą išvyko 2022 m. vasario 24 d. ar vėliau.
+[Nr. XV-824](../../pakeitimai/2026/XV-824.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06395
 
 Straipsnio dalies pakeitimai:
 [Nr. XII-1733](../../pakeitimai/2015/XII-1643.md), 2015-05-21, paskelbta TAR 2015-05-27, i. k. 2015-08128
@@ -2078,3 +2080,8 @@ Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 9, 10 ir 26 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-956](../../pakeitimai/2026/XV-956.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08458
 Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 6 straipsnio ir priedo pakeitimo įstatymas
+
+63.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-824](../../pakeitimai/2026/XV-824.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06395
+Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 8 straipsnio pakeitimo įstatymas
