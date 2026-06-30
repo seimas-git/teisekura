@@ -569,9 +569,11 @@ Straipsnio pakeitimai:
 
 25 straipsnis. Žmogaus palaikų laidojimas kapavietėse, ekshumavimas ir perkėlimas
 
-1. Kapinėse kapavietės ir savivaldybės lėšomis įrengtos kolumbariumo nišos skiriamos neatlygintinai.
+1. Kapinėse kapavietės skiriamos neatlygintinai. Už savivaldybės biudžeto lėšomis įrengto kolumbariumo nišos skyrimą mokama savivaldybės tarybos nustatyto dydžio vienkartinė vietinė rinkliava.
+TAR pastaba. Įstatymo 25 straipsnio 1 dalies nuostatos taikomos po 2026 m. liepos 1 d. savivaldybės biudžeto lėšomis įrengtiems naujiems kolumbariumams.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1086](../../pakeitimai/2022/XIV-1086.md), 2022-05-12, paskelbta TAR 2022-05-27, i. k. 2022-11322
+[Nr. XV-803](../../pakeitimai/2026/XV-803.md), 2026-04-09, paskelbta TAR 2026-04-15, i. k. 2026-06073
 
 2. Laidoti žmogaus palaikus, išskyrus žmogaus vaisių (vaisius) iki 22-os nėštumo savaitės, galima ne anksčiau kaip po 24 valandų nuo to momento, kai buvo konstatuota mirtis, jeigu tuo neignoruojami mirusiojo ar jo artimųjų asmenų religiniai įsitikinimai.
 Straipsnio dalies pakeitimai:
@@ -904,3 +906,8 @@ Lietuvos Respublikos žmonių palaikų laidojimo įstatymo Nr. X-1404 21 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2754](../../pakeitimai/2024/XII-834--2024-06-21.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11258
 Lietuvos Respublikos žmonių palaikų laidojimo įstatymo Nr. X-1404 25 ir 29 straipsnių pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-803](../../pakeitimai/2026/XV-803.md), 2026-04-09, paskelbta TAR 2026-04-15, i. k. 2026-06073
+Lietuvos Respublikos žmonių palaikų laidojimo įstatymo Nr. X-1404 25 straipsnio pakeitimo įstatymas
