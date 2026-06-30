@@ -363,7 +363,9 @@ KETVIRTASIS SKIRSNIS
 
 1) žemės, esamų pastatų ar kitų nekilnojamųjų daiktų įsigijimui arba nuomai bet kokiomis finansinėmis priemonėmis ar teisių į šiuos daiktus įsigijimui. Tokius pirkimus perkantysis subjektas atlieka pagal savo nustatytą tvarką;
 
-2) radijo ir audiovizualinės žiniasklaidos programų transliavimo eteryje laiko ir jau parengtų programų, kai sutartis sudaroma su radijo programų transliuotoju ar visuomenės informavimo audiovizualinėmis priemonėmis paslaugos teikėju, pirkimams. Tokius pirkimus perkantysis subjektas atlieka pagal savo nustatytą tvarką;
+2) radijo ir audiovizualinės žiniasklaidos programų transliavimo eteryje laiko ir jau parengtų programų, kai sutartis sudaroma su radijo programų transliuotoju ar visuomenės informavimo audiovizualinėmis priemonėmis paslaugos teikėju, pirkimams. Šių pirkimų tvarką nustato Lietuvos Respublikos Vyriausybė;
+Straipsnio punkto pakeitimai:
+[Nr. XV-934](../../pakeitimai/2026/XV-934.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08542
 
 3) arbitražo ir taikinimo paslaugų pirkimams;
 
@@ -2769,6 +2771,10 @@ Papildyta straipsnio dalimi:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1672](../../pakeitimai/2022/XIV-1394.md), 2022-12-13, paskelbta TAR 2022-12-29, i. k. 2022-27262
 
+21) vykdo teisės akto, reguliuojančio šio įstatymo 16 straipsnio 2 punkte nurodytus pirkimus, pažeidimų prevenciją, prižiūri, kaip laikomasi šio teisės akto nuostatų, įskaitant nuostatas, taikomas vykdant šių pirkimų sutartis;
+Papildyta straipsnio punktu:
+[Nr. XV-934](../../pakeitimai/2026/XV-934.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08542
+
 3) nagrinėja administracinių nusižengimų bylas pagal kompetenciją;
 
 4) teikia metodinę pagalbą, rengia rekomendacijas ir gaires šio įstatymo taikymo ir įgyvendinimo, taip pat pirkimų planavimo ir jų atlikimo klausimais, moko perkančiuosius subjektus ir organizuoja jų mokymą, neatlygintinai konsultuoja perkančiuosius subjektus ir tiekėjus šio įstatymo taikymo klausimais;
@@ -2780,6 +2786,10 @@ Papildyta straipsnio punktu:
 42) atlieka žinių patikrinimą pirkimų specialisto pažymėjimui gauti;
 Papildyta straipsnio punktu:
 [Nr. XIV-546](../../pakeitimai/2021/XIV-546.md), 2021-09-30, paskelbta TAR 2021-10-15, i. k. 2021-21633
+
+43) teikia metodinę pagalbą, neatlygintinai konsultuoja perkančiuosius subjektus ir tiekėjus teisės akto, reguliuojančio šio įstatymo 16 straipsnio 2 punkte nurodytus pirkimus, taikymo klausimais;
+Papildyta straipsnio punktu:
+[Nr. XV-934](../../pakeitimai/2026/XV-934.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08542
 
 5) renka, kaupia ir analizuoja informaciją apie pirkimus, sudarytas pirkimų sutartis, preliminariąsias sutartis ir pirkimo sutarčių įvykdymo rezultatus, pirkimų ginčus, nustatytus pirkimų tvarkos pažeidimus ir pirkimų praktikoje pasitaikančias problemas. Šią informaciją, išskyrus konfidencialią, skelbia Viešųjų pirkimų tarnybos interneto svetainėje ir (arba) Centrinėje viešųjų pirkimų informacinėje sistemoje ir teikia Europos Komisijai, valstybės ir savivaldybių institucijoms ir įstaigoms;
 
@@ -3641,3 +3651,8 @@ Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-243](../../pakeitimai/2025/XV-243.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11012
 Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymo Nr. XIII-328 8 priedo pakeitimo įstatymas
+
+16.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-934](../../pakeitimai/2026/XV-934.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08542
+Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymo Nr. XIII-328 16 ir 101 straipsnių pakeitimo įstatymas
