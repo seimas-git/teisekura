@@ -78,16 +78,16 @@ Straipsnio naikinimas:
 Straipsnio punkto pakeitimai:
 [Nr. XV-662](../../pakeitimai/2025/XV-662.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22534
 
-10) Neteko galios nuo 2026-01-01
-Straipsnio punkto naikinimas:
-[Nr. XIV-1704](../../pakeitimai/2022/XIV-1704.md), 2022-12-20, paskelbta TAR 2022-12-29, i. k. 2022-27296
-
 Straipsnio dalies pakeitimai:
 [Nr. XV-373](../../pakeitimai/2025/XV-373.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12028
 
 4. Kelių naudotojo mokesčio lengvata (mažiausias tarifas) už naudojimąsi keliais taikoma pirminės žemės ūkio produkcijos (pieno, grūdų ir kt.), pašarų gamintojams (įskaitant ir pašarams gaminti skirtas žaliavas) už jų veiklai ir produkcijai realizuoti naudojamų transporto priemonių naudojimąsi mokamais keliais.
 Papildyta straipsnio dalimi:
 [Nr. XV-373](../../pakeitimai/2025/XV-373.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12028
+
+5. Vyriausybės įgaliotos institucijos, vykdančios trečiosiose šalyse įregistruotų transporto priemonių kontrolę, tikrina, ar Administracinių nusižengimų registro informacinėje sistemoje yra duomenų apie stacionariomis ar mobiliosiomis teisės pažeidimų fiksavimo sistemomis užfiksuotus su kelių naudotojo mokesčiu susijusius administracinius nusižengimus.
+Papildyta straipsnio dalimi:
+[Nr. XV-1097](../../pakeitimai/2026/XV-1096.md), 2026-06-30, paskelbta TAR 2026-06-30, i. k. 2026-11343
 
 6. Už naudojimąsi valstybinės reikšmės keliais važiuojant grynaisiais elektromobiliais ir vandenilio dujomis varomais automobiliais taikoma 75 procentų dydžio kelių naudotojo mokesčio lengvata.
 Papildyta straipsnio dalimi:
@@ -237,10 +237,11 @@ Straipsnio dalies pakeitimai:
 [Nr. XIV-1702](../../pakeitimai/2022/XIV-1702.md), 2022-12-20, paskelbta TAR 2022-12-29, i. k. 2022-27285
 [Nr. XV-111](../../pakeitimai/2025/XV-111.md), 2025-01-14, paskelbta TAR 2025-01-21, i. k. 2025-00692
 
-5. 3 metų Programos finansavimo lėšų naudojimo sąmatoje šio straipsnio 1 dalyje nustatytoms veikloms numatoma: 2025 metais – 62 procentai, nuo 2026 metų – 52,7 procento Programos finansavimo lėšų. Nuo 2027 metų 5 procentai Programos finansavimo lėšų, skiriamų šio straipsnio 1 dalyje numatytoms veikloms, Vyriausybės nustatyta tvarka paskirstomi atrinktiems valstybinės reikšmės rajoninių kelių, kuriuos savivaldybių institucijos sutinka perimti savivaldybių nuosavybėn su visais jiems priklausančiais statiniais, objektams finansuoti.
+5. 3 metų Programos finansavimo lėšų naudojimo sąmatoje šio straipsnio 1 dalyje nustatytoms veikloms numatoma: 2025 metais – 62 procentai, nuo 2026 metų – 52,7 procento Programos finansavimo lėšų. Nuo 2027 metų iki 5 procentų Programos finansavimo lėšų, skiriamų šio straipsnio 1 dalyje numatytoms veikloms, Vyriausybės nustatyta tvarka paskirstoma atrinktiems miestų ir miestelių teritorijose esančių valstybinės reikšmės rajoninių kelių, kuriuos savivaldybių institucijos sutinka perimti savivaldybių nuosavybėn su visais jiems priklausančiais statiniais, objektams finansuoti.
 Straipsnio dalies pakeitimai:
 [Nr. XV-111](../../pakeitimai/2025/XV-111.md), 2025-01-14, paskelbta TAR 2025-01-21, i. k. 2025-00692
 [Nr. XV-636](../../pakeitimai/2025/XV-634.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21470
+[Nr. XV-1097](../../pakeitimai/2026/XV-1096.md), 2026-06-30, paskelbta TAR 2026-06-30, i. k. 2026-11343
 
 6. 3 metų Programos finansavimo lėšų naudojimo sąmatoje šio straipsnio 2 dalyje nustatytoms veikloms, taip pat skoloms (jeigu jų yra) sumokėti ir išlaidoms kompensuoti, kai deklaruojamos patirtos ir apmokėtos išlaidos už praėjusiais finansiniais metais atliktus darbus ir suteiktas paslaugas, kurių vertė neviršijo praėjusiais finansiniais metais planuotų asignavimų, numatoma: 2025 metais – 38 procentai, nuo 2026 metų – 47,3 procento Programos finansavimo lėšų, iš jų iki 9 procentų lėšų Vyriausybės nustatyta tvarka paskirstoma atrinktiems valstybei svarbiems vietinės reikšmės kelių objektams finansuoti, likusi lėšų dalis, ne mažiau kaip 91 procentas, akcinės bendrovės „Via Lietuva“ paskirstoma taip:
 Straipsnio dalies pakeitimai:
@@ -282,6 +283,10 @@ Straipsnio punkto pakeitimai:
 7) Neringos mieste ir Klaipėdos miesto dalyje Smiltynėje gyvenamąją vietą deklaravusių asmenų ir jų transporto priemonių;
 
 8) darbo reikalais vykstančių miškų urėdijos, kuriai perduotas valdyti Kuršių nerijoje esantis valstybinės miško žemės sklypas, darbuotojų ir jos transporto priemonių.
+
+10. Už Programos finansavimo lėšomis vykdomų sutarčių įsipareigojimų nevykdymą gautos baudos ir delspinigiai naudojami šio straipsnio 1 arba 2 dalyje nurodytoms veikloms finansuoti.
+Papildyta straipsnio dalimi:
+[Nr. XV-1097](../../pakeitimai/2026/XV-1096.md), 2026-06-30, paskelbta TAR 2026-06-30, i. k. 2026-11343
 
 Straipsnio pakeitimai:
 [Nr. XIV-865](../../pakeitimai/2021/XIV-865.md), 2021-12-23, paskelbta TAR 2021-12-30, i. k. 2021-27771
@@ -751,3 +756,13 @@ Lietuvos Respublikos Kelių priežiūros ir plėtros programos finansavimo įsta
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-662](../../pakeitimai/2025/XV-662.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22534
 Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 6 ir 9 straipsnių pakeitimo įstatymas
+
+32.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1097](../../pakeitimai/2026/XV-1096.md), 2026-06-30, paskelbta TAR 2026-06-30, i. k. 2026-11343
+Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 6, 8, 9 straipsnių pakeitimo ir 2 priedo pripažinimo netekusiu galios įstatymas
+
+33.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1096](../../pakeitimai/2026/XV-1096.md), 2026-06-30, paskelbta TAR 2026-06-30, i. k. 2026-11342
+Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymo Nr. VIII-2032 2, 6, 9 straipsnių ir 2, 5 priedų pakeitimo ir Įstatymo papildymo 6-1 straipsniu įstatymo Nr. XIII-3420 2 straipsnio pakeitimo įstatymas
