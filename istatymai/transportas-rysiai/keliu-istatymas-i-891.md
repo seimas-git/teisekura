@@ -638,6 +638,10 @@ Straipsnio punkto pakeitimai:
 
 3) kelio savininkas ar valdytojas didžiagabaritės ir (ar) sunkiasvorės transporto priemonės savininko ar valdytojo lėšomis atlieka šios transporto priemonės maršruto apimamų kelių būklės tyrimą prieš šiai transporto priemonei važiuojant šiuo maršrutu ir (ar) juo pravažiavus ir nustato būklės pokytį. Kelių būklės tyrimas atliekamas vadovaujantis kompetentingų institucijų, atsakingų už kelių infrastruktūros reglamentavimą, priimtais teisės aktais. Kelių būklės tyrimą atlieka pagal Lietuvos standartą LST EN ISO/IEC 17025:2018 „Tyrimų, bandymų ir kalibravimo laboratorijų kompetencijai keliami bendrieji reikalavimai“ akredituotos laboratorijos.
 
+23. Vyriausybės įgaliotos institucijos keliuose ir pasienio kontrolės punktuose kontroliuoja, ar didžiagabaričių ir (ar) sunkiasvorių transporto priemonių valdytojai turi sutikimus naudotis valstybinės reikšmės keliais.
+Papildyta straipsnio dalimi:
+[Nr. XV-1098](../../pakeitimai/2026/XV-1098.md), 2026-06-30, paskelbta TAR 2026-06-30, i. k. 2026-11344
+
 Straipsnio pakeitimai:
 [Nr. XII-899](../../pakeitimai/2014/XII-899.md), 2014-05-15, paskelbta TAR 2014-05-27, i. k. 2014-05728
 [Nr. XIII-2241](../../pakeitimai/2019/XIII-2241.md), 2019-06-13, paskelbta TAR 2019-06-27, i. k. 2019-10365
@@ -1309,3 +1313,8 @@ Lietuvos Respublikos kelių įstatymo Nr. I-891 3, 4, 9 ir 20 straipsnių pakeit
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-834](../../pakeitimai/2026/XV-834.md), 2026-04-21, paskelbta TAR 2026-04-28, i. k. 2026-06949
 Lietuvos Respublikos kelių įstatymo Nr. I-891 4 ir 10 straipsnių pakeitimo įstatymas
+
+39.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1098](../../pakeitimai/2026/XV-1098.md), 2026-06-30, paskelbta TAR 2026-06-30, i. k. 2026-11344
+Lietuvos Respublikos kelių įstatymo Nr. I-891 20 straipsnio pakeitimo įstatymas
