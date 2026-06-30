@@ -273,7 +273,9 @@ e) už kitų nei šio punkto d papunktyje nurodytų neatsargių nusikalstamų ve
 
 1) Centrinė medicinos ekspertizės komisija patikrina šio asmens sveikatą ir pateikia išvadą dėl jo sveikatos būklės ir psichologinio tinkamumo vidaus tarnybai;
 
-2) ministro nustatyta tvarka asmuo tikrinamas valstybės informacinėse sistemose ir registruose (prireikus – ir kriminalinės žvalgybos subjektų informacinėse sistemose);
+2) ministro nustatyta tvarka asmuo tikrinamas informacinėse sistemose;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1020](../../pakeitimai/2026/XV-1020.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11101
 
 3) statutinės įstaigos prašymu Lietuvos Respublikos valstybės saugumo departamentas pateikia informaciją dėl Statuto 8 straipsnio 2 dalies 7 punkte ir 9 straipsnyje nurodytų aplinkybių buvimo;
 
@@ -2128,3 +2130,8 @@ Lietuvos Respublikos vidaus tarnybos statuto pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-689](../../pakeitimai/2025/XV-689.md), 2025-12-18, paskelbta TAR 2025-12-30, i. k. 2025-22979
 Lietuvos Respublikos vidaus tarnybos statuto 5, 6, 12, 28, 36, 47, 53, 57, 66, 70, 74, 78 ir 79 straipsnių ir priedo pakeitimo įstatymas
+
+28.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1020](../../pakeitimai/2026/XV-1020.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11101
+Lietuvos Respublikos vidaus tarnybos statuto 10 straipsnio pakeitimo įstatymas
