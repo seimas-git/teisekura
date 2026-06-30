@@ -183,7 +183,9 @@ Pakeistas straipsnio pavadinimas:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2932](../../pakeitimai/2024/XIV-2932.md), 2024-07-16, paskelbta TAR 2024-07-24, i. k. 2024-13519
 
-4. Kai asmens tapatybės kortelė ir (ar) pasas prarandami, tampa netinkami naudoti, pasibaigia jų galiojimo laikas ar užsienio valstybėje esantis pilietis neturi galiojančio kelionės dokumento, piliečio, pageidaujančio tęsti kelionę, prašymu Lietuvos Respublikos konsulinė įstaiga, vadovaudamasi Konsuliniu statutu, jeigu nėra šio įstatymo 6 straipsnio 9 dalyje nurodytų aplinkybių, gali išduoti laikiną kelionės dokumentą – laikiną pasą. Pilietis, atsiimdamas naują asmens tapatybės kortelę ir (ar) naują pasą, privalo grąžinti laikiną pasą Lietuvos Respublikos konsulinei įstaigai ar Migracijos departamentui.
+4. Kai užsienio valstybėje esantis pilietis, kuriam buvo išduota asmens tapatybės kortelė ar pasas ir kuris neturi galiojančio kelionės dokumento, pageidauja pradėti arba tęsti kelionę, jo prašymu Lietuvos Respublikos konsulinė įstaiga, vadovaudamasi Konsuliniu statutu, jeigu nėra šio įstatymo 6 straipsnio 9 dalyje nurodytų aplinkybių, gali išduoti laikiną pasą. Pilietis, atsiimdamas naują asmens tapatybės kortelę ir (ar) naują pasą, privalo grąžinti laikiną pasą Lietuvos Respublikos konsulinei įstaigai ar Migracijos departamentui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-831](../../pakeitimai/2026/XV-831.md), 2026-04-21, paskelbta TAR 2026-04-28, i. k. 2026-06946
 
 8 straipsnis. Asmens tapatybės kortelės ir paso negaliojimas
 
@@ -292,3 +294,8 @@ Lietuvos Respublikos asmens tapatybės kortelės ir paso įstatymo Nr. XII-1519 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-797](../../pakeitimai/2026/XV-797.md), 2026-04-09, paskelbta TAR 2026-04-16, i. k. 2026-06196
 Lietuvos Respublikos asmens tapatybės kortelės ir paso įstatymo Nr. XII-1519 4, 5 straipsnių ir priedo pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-831](../../pakeitimai/2026/XV-831.md), 2026-04-21, paskelbta TAR 2026-04-28, i. k. 2026-06946
+Lietuvos Respublikos asmens tapatybės kortelės ir paso įstatymo Nr. XII-1519 7 straipsnio pakeitimo įstatymas
