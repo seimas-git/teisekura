@@ -487,7 +487,9 @@ PAŠTO PASLAUGOS TEIKIMAS
 
 1. Universaliosios pašto paslaugos teikėjas privalo, vadovaudamasis Ryšių reguliavimo tarnybos nustatytais reguliavimo apskaitos ir reguliavimo apskaitos sistemos reikalavimais, parengti reguliavimo apskaitos sistemą ir jos aprašą, pateikti šį aprašą Ryšių reguliavimo tarnybai ir paskelbti jį savo interneto svetainėje.
 
-2. Universaliosios pašto paslaugos teikėjas privalo per 4 mėnesius nuo kiekvienų finansinių metų pabaigos:
+2. Universaliosios pašto paslaugos teikėjas privalo per 5 mėnesius nuo kiekvienų finansinių metų pabaigos:
+Straipsnio dalies pakeitimai:
+[Nr. XV-1119](../../pakeitimai/2026/XV-1119.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11777
 
 1) laikydamasis Ryšių reguliavimo tarnybos nustatytų reguliavimo apskaitos, reguliavimo apskaitos sistemos reikalavimų parengti reguliavimo apskaitos ataskaitas; reguliavimo apskaitos ataskaitose pateikiama informacija turi sudaryti galimybę Ryšių reguliavimo tarnybai įvertinti, ar universaliosios pašto paslaugos teikėjo finansiniais metais naudota reguliavimo apskaitos sistema atitinka teisės aktų reikalavimus;
 
