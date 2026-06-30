@@ -518,7 +518,9 @@ Straipsnio punkto pakeitimai:
 
 18) koordinuoja, kontroliuoja ir metodiškai vadovauja vietos mokesčių administratoriaus darbui bei periodiškai įvertina jo darbo rezultatus;
 
-19) valdo mokesčių mokėtojų registrą. Šią funkciją kaip centrinis mokesčių administratorius vykdo tik Valstybinė mokesčių inspekcija prie Finansų ministerijos;
+19) valdo Mokesčių mokėtojų registro informacinę sistemą. Šią funkciją kaip centrinis mokesčių administratorius vykdo tik Valstybinė mokesčių inspekcija prie Finansų ministerijos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
 
 20) nustato į biudžetą mokamų mokesčių apskaitos politiką ir tvarko į biudžetą mokamų mokesčių apskaitą;
 
@@ -542,7 +544,9 @@ Straipsnio pakeitimai:
 
 3) tvarko į biudžetą mokamų mokesčių apskaitą;
 
-4) registruoja mokesčių mokėtojus bei tvarko mokesčių mokėtojų registrą. Šią funkciją kaip vietos mokesčių administratorius atlieka tik teritorinės valstybinės mokesčių inspekcijos;
+4) registruoja mokesčių mokėtojus. Šią funkciją kaip vietos mokesčių administratorius atlieka tik teritorinės valstybinės mokesčių inspekcijos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
 
 5) įstatymų nustatyta tvarka paskirsto biudžetams mokesčių sumas;
 
@@ -678,12 +682,13 @@ Straipsnio punkto numeracijos pakeitimas:
 
 Mokesčių administratorius (jo pareigūnas), atlikdamas jam pavestas funkcijas, turi teisę:
 
-1) gauti iš asmenų, tarp jų iš kredito, mokėjimo ir elektroninių pinigų įstaigų, taip pat dėl Lietuvos Respublikos valstybės iždo įstatyme nurodytų įstaigų tvarkomų sąskaitų – iš valstybės iždo valdytojos Finansų ministerijos (toliau – valstybės iždo valdytojas), mokesčių administravimo ir kitoms teisės aktuose nustatytoms funkcijoms atlikti reikiamus duomenis ir dokumentų nuorašus, kompiuterinių laikmenų duomenis (kopijas) apie to arba kitų konkrečiai įvardytų asmenų, įskaitant naudos gavėjus, turtą, pajamas, išlaidas ir veiklą, naudotis savo ir kitų juridinių asmenų valdomų ar tvarkomų registrų, duomenų bazių informacija;
+1) gauti iš asmenų, tarp jų iš kredito, mokėjimo ir elektroninių pinigų įstaigų, mokesčių administravimo ir kitoms teisės aktuose nustatytoms funkcijoms atlikti reikiamus duomenis ir dokumentų nuorašus, kompiuterinių laikmenų duomenis (kopijas) apie to arba kitų konkrečiai įvardytų asmenų, įskaitant naudos gavėjus, turtą, pajamas, išlaidas ir veiklą, naudotis savo ir kitų juridinių asmenų valdomų ar tvarkomų registrų, registrų informacinių sistemų, valstybės informacinių sistemų ir kitų informacinių sistemų, duomenų bazių informacija;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1441](../../pakeitimai/2018/XIII-1155.md), 2018-06-30, paskelbta TAR 2018-07-11, i. k. 2018-11753
 [Nr. XIII-2586](../../pakeitimai/2019/XIII-2586.md), 2019-12-03, paskelbta TAR 2019-12-19, i. k. 2019-20554
 [Nr. XIV-1658](../../pakeitimai/2022/XIV-1658.md), 2022-12-13, paskelbta TAR 2022-12-22, i. k. 2022-26362
 [Nr. XV-616](../../pakeitimai/2025/XV-284.md), 2025-11-27, paskelbta TAR 2025-12-02, i. k. 2025-20537
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
 
 2) šio Įstatymo nustatyta tvarka patekti į mokesčių mokėtojo teritoriją, pastatus ir patalpas;
 
@@ -733,9 +738,11 @@ Straipsnio punkto naikinimas:
 Papildyta straipsnio punktu:
 [Nr. XIII-2104](../../pakeitimai/2019/XIII-2104.md), 2019-05-07, paskelbta TAR 2019-05-13, i. k. 2019-07640
 
-22) užkardydamas galimai neteisėtus asmenų veiksmus ir saugodamas valstybės finansų sistemą nuo galimos žalos, analizuodamas mokestines rizikas ir mokesčių mokėtojų elgseną, nustatydamas kontrolės prioritetus ir vykdydamas pridėtinės vertės mokesčio skirtumo grąžinimo kontrolę, atlikdamas mokestinį tyrimą ir (ar) mokestinį patikrinimą, vykdydamas susitarimo dėl mokesčio ir su juo susijusių sumų dydžio procedūrą, taip pat administruodamas jo kompetencijai priskirtinus mokesčius, gauti, atsižvelgiant į konkretų asmens duomenų gavimo poreikį, Įtariamųjų, kaltinamųjų ir nuteistųjų registro duomenis apie mokesčių mokėtojams (fiziniams ir juridiniams asmenims) pradėtus ikiteisminius tyrimus dėl galimo sukčiavimo, neteisėto praturtėjimo, nusikalstamų veikų ekonomikai ir verslo tvarkai, nusikalstamų veikų finansų sistemai, taip pat apie mokesčių mokėtojams (fiziniams ir juridiniams asmenims) priimtus ir įsiteisėjusius apkaltinamuosius nuosprendžius dėl šių nusikalstamų veikų;
+22) užkardydamas galimai neteisėtus asmenų veiksmus ir saugodamas valstybės finansų sistemą nuo galimos žalos, analizuodamas mokestines rizikas ir mokesčių mokėtojų elgseną, nustatydamas kontrolės prioritetus ir vykdydamas pridėtinės vertės mokesčio skirtumo grąžinimo kontrolę, atlikdamas mokestinį tyrimą ir (ar) mokestinį patikrinimą, vykdydamas susitarimo dėl mokesčio ir su juo susijusių sumų dydžio procedūrą, taip pat administruodamas jo kompetencijai priskirtinus mokesčius, gauti, atsižvelgiant į konkretų asmens duomenų gavimo poreikį, Įtariamųjų, kaltinamųjų ir nuteistųjų registro informacinės sistemos duomenis apie mokesčių mokėtojams (fiziniams ir juridiniams asmenims) pradėtus ikiteisminius tyrimus dėl galimo sukčiavimo, neteisėto praturtėjimo, nusikalstamų veikų ekonomikai ir verslo tvarkai, nusikalstamų veikų finansų sistemai, taip pat apie mokesčių mokėtojams (fiziniams ir juridiniams asmenims) priimtus ir įsiteisėjusius apkaltinamuosius nuosprendžius dėl šių nusikalstamų veikų;
 Papildyta straipsnio punktu:
 [Nr. XIV-1658](../../pakeitimai/2022/XIV-1658.md), 2022-12-13, paskelbta TAR 2022-12-22, i. k. 2022-26362
+Straipsnio punkto pakeitimai:
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
 
 23) naudotis kitomis mokesčių ir kitų įstatymų suteiktomis teisėmis.
 Straipsnio punkto numeracijos pakeitimas:
@@ -886,9 +893,13 @@ Pakeistas straipsnio pavadinimas:
 
 2. Paslaptyje nelaikoma tokia informacija:
 
-1) mokesčių mokėtojo identifikacinis numeris (išskyrus fizinio asmens kodą), taip pat atskiruose registruose ar informacinėse sistemose suteikti asmens, kuris yra mokesčių mokėtojas, identifikaciniai numeriai (išskyrus fizinio asmens kodą);
+1) mokesčių mokėtojo identifikacinis numeris (išskyrus fizinio asmens kodą), taip pat atskirose registrų informacinėse sistemose, valstybės informacinėse sistemose ar kitose informacinėse sistemose suteikti asmens, kuris yra mokesčių mokėtojas, identifikaciniai numeriai (išskyrus fizinio asmens kodą);
+Straipsnio punkto pakeitimai:
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
 
-2) įregistravimo į mokesčių mokėtojų registrą ir į kitus registrus ar informacines sistemas, kuriose suteikiami identifikaciniai numeriai, datos, taip pat išregistravimo datos;
+2) įregistravimo Mokesčių mokėtojų registro informacinėje sistemoje ir kitose registrų informacinėse sistemose, valstybės informacinėse sistemose ar kitose informacinėse sistemose, kuriose suteikiami identifikaciniai numeriai, datos, taip pat išregistravimo datos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
 
 3) mokesčių mokėtojo (išskyrus fizinį asmenį) sumokėtų (įskaitytų) mokesčių sumos. Mokesčių mokėtojo – fizinio asmens sumokėtų (įskaitytų) mokesčių sumos nelaikomos paslaptyje įstatymų nustatytais atvejais;
 
@@ -898,9 +909,13 @@ Pakeistas straipsnio pavadinimas:
 
 6) mokestinių prievolių vykdymo užtikrinimo, mokesčių teisės pažeidimų prevencijos, trečiųjų asmenų informavimo ir jų teisėtų interesų apsaugos užtikrinimo tikslais centrinio mokesčių administratoriaus interneto svetainėje centrinio mokesčių administratoriaus nustatyta tvarka skelbiami šie asmenų duomenys (fizinių asmenų atveju duomenys skelbiami atlikus paiešką pagal mokesčių mokėtojo identifikacinius duomenis, leidžiančius vienareikšmiškai identifikuoti asmenį):
 
-a) juridinių asmenų duomenys: juridinio asmens teisinė forma ir jo pavadinimas, juridinio asmens teisinis statusas ir šio teisinio statuso galiojimo pradžios data, juridinio asmens identifikacinis numeris, juridinio asmens interneto svetainės adresas (jeigu juridinis asmuo turi interneto svetainę). Šie juridinių asmenų duomenys gaunami iš Juridinių asmenų registro ir skelbiami tol, kol juridinis asmuo išregistruojamas iš Juridinių asmenų registro. Kai mokesčių mokėtojas yra investicinis fondas ar pensijų fondas, kuriam mokesčių įstatymuose nustatytos atitinkamos mokestinės prievolės, mutatis mutandis taikomos šio papunkčio nuostatos;
+a) juridinių asmenų duomenys: juridinio asmens teisinė forma ir jo pavadinimas, juridinio asmens teisinis statusas ir šio teisinio statuso įgijimo data, juridinio asmens kodas, juridinio asmens interneto svetainės adresas (jeigu juridinis asmuo turi interneto svetainę). Šie juridinių asmenų duomenys gaunami iš Juridinių asmenų registro informacinės sistemos arba mokesčių mokėtojų ir skelbiami tol, kol juridinis asmuo išregistruojamas iš Juridinių asmenų registro informacinės sistemos. Kai mokesčių mokėtojas yra investicinis fondas ar pensijų fondas, kuriam mokesčių įstatymuose nustatytos atitinkamos mokestinės prievolės, mutatis mutandis taikomos šio papunkčio nuostatos, reglamentuojančios duomenų skelbimą centrinio mokesčių administratoriaus interneto svetainėje;
+Papunkčio pakeitimai:
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
 
-b) informacija apie mokesčių mokėtoją – juridinį asmenį arba individualia veikla užsiimantį fizinį asmenį, kuris neatitinka minimalių patikimo mokesčių mokėtojo kriterijų: minimalių patikimo mokesčių mokėtojo kriterijų neatitinkančio juridinio asmens identifikacinis kodas, juridinio asmens pavadinimas, minimalių patikimo mokesčių mokėtojo kriterijų neatitinkančio individualia veikla užsiimančio fizinio asmens vardas ir pavardė, individualios veiklos vykdymo patvirtinimo dokumento numeris, informacija apie veiklos vykdymo teritoriją (vietą), laikotarpis, kuriuo mokesčių mokėtojas bus laikomas neatitinkančiu minimalių patikimo mokesčių mokėtojo kriterijų. Duomenų skelbimo laikotarpis – terminas, iki kada asmuo laikomas neatitinkančiu minimalių patikimo mokesčių mokėtojo kriterijų;
+b) informacija apie mokesčių mokėtoją – juridinį asmenį arba individualia veikla užsiimantį fizinį asmenį, kuris neatitinka minimalių patikimo mokesčių mokėtojo kriterijų: minimalių patikimo mokesčių mokėtojo kriterijų neatitinkančio juridinio asmens kodas, juridinio asmens pavadinimas, minimalių patikimo mokesčių mokėtojo kriterijų neatitinkančio individualia veikla užsiimančio fizinio asmens vardas ir pavardė, individualios veiklos vykdymo patvirtinimo dokumento numeris, informacija apie veiklos vykdymo teritoriją (vietą), laikotarpis, kuriuo mokesčių mokėtojas bus laikomas neatitinkančiu minimalių patikimo mokesčių mokėtojo kriterijų. Duomenų skelbimo laikotarpis – terminas, iki kada asmuo laikomas neatitinkančiu minimalių patikimo mokesčių mokėtojo kriterijų;
+Papunkčio pakeitimai:
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
 
 c) duomenys apie visus asmenis, kurie yra pridėtinės vertės mokesčio mokėtojai, fizinius asmenis, vykdančius individualią veiklą, ir ūkininkus, kuriems taikoma kompensacinio pridėtinės vertės mokesčio tarifo ūkininkams schema pagal Pridėtinės vertės mokesčio įstatymą (toliau – kompensacinio PVM tarifo schema): visais atvejais skelbiama informacija apie tai, kokiai mokesčių mokėtojų grupei priskiriamas konkretus mokesčių mokėtojas; informacija, ar mokesčių mokėtojas (fizinis ar juridinis asmuo) yra pasirinkęs taikyti smulkiojo verslo schemą Lietuvoje pagal Pridėtinės vertės mokesčio įstatymą, bei smulkiojo verslo schemos pradžios ir pabaigos data; jeigu pridėtinės vertės mokesčio mokėtojo statusą turi juridinis asmuo, papildomai skelbiamas juridinio asmens – pridėtinės vertės mokesčio mokėtojo kodas ir šio kodo galiojimo pradžios, pabaigos datos; jeigu pridėtinės vertės mokesčio mokėtojo statusą turi fizinis asmuo, papildomai skelbiami šie fizinio asmens duomenys: fizinio asmens, kuris yra pridėtinės vertės mokesčio mokėtojas, vardas ir pavardė, pridėtinės vertės mokesčio mokėtojo kodas ir šio kodo galiojimo pradžios, pabaigos datos; jeigu pridėtinės vertės mokesčio mokėtojas (fizinis ar juridinis asmuo) taiko specialų apmokestinimo momento nustatymą, papildomai skelbiamos specialaus apmokestinimo momento nustatymo pradžios, pabaigos datos; jeigu ūkininkui taikoma kompensacinio PVM tarifo schema, papildomai skelbiami šie duomenys: ūkininko, kuriam taikoma kompensacinio PVM tarifo schema, fizinio asmens vardas ir pavardė, ūkininko kodas, šio kodo galiojimo pradžios, pabaigos datos; jeigu vykdoma individuali veikla, papildomai skelbiami šie duomenys: fizinio asmens vardas, pavardė, individualios veiklos pažymos numeris, informacija apie individualios veiklos rūšį, o jeigu išduotas verslo liudijimas, papildomai skelbiami šie duomenys: verslo liudijimo galiojimo data, veiklos, kuria verčiamasi turint verslo liudijimą, kodas, verslo liudijimo numeris, veiklos, kuria verčiamasi turint verslo liudijimą, pavadinimas ir vykdymo teritorija. Šie duomenys skelbiami už einamuosius ir 3 praėjusius kalendorinius metus;
 Papunkčio pakeitimai:
@@ -988,7 +1003,9 @@ Mokesčių mokėtojas privalo:
 
 2) bendradarbiauti su mokesčių administratoriumi, vykdyti jo teisėtus nurodymus ir netrukdyti įgyvendinti įstatymų suteiktų teisių;
 
-3) teisės aktų nustatyta tvarka įsiregistruoti mokesčių mokėtoju, laiku pranešti apie pasikeitusius mokesčių mokėtojų registre esančius duomenis;
+3) teisės aktų nustatyta tvarka įsiregistruoti mokesčių mokėtoju, laiku pranešti apie pasikeitusius Mokesčių mokėtojų registro informacinėje sistemoje esančius duomenis;
+Straipsnio punkto pakeitimai:
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
 
 4) teisingai apskaičiuoti mokestį, vadovaudamasis mokesčių įstatymais;
 
@@ -1117,39 +1134,66 @@ Papildyta straipsniu:
 
 43 straipsnis. Mokesčių mokėtojų registras
 
-1. Mokesčių mokėtojų apskaitai tvarkyti bei mokesčių apskaičiavimo, sumokėjimo ir išskaičiavimo teisingumo kontrolei sudaromas bendras mokesčių mokėtojų registras.
+1. Mokesčių mokėtojų registro informacinėje sistemoje tvarkomi duomenų rinkiniai apie šio straipsnio 2 dalyje nurodytus asmenis, jų vykdomas veiklas, atstovus, apskaitą tvarkančius asmenis, apskaitos įrangą ar kitas apskaitos priemones, apdraustuosius asmenis, licencijas, ataskaitas, siunčiamus dokumentus, juridinių asmenų dalyvius, naudos gavėjus, mokestinę informaciją ir šio registro objektų registravimą. Duomenų rinkinius sudarantys duomenys, įskaitant asmens duomenis, nustatomi Mokesčių mokėtojų registro informacinės sistemos nuostatuose. Mokesčių mokėtojų registro informacinės sistemos nuostatuose nustatyti duomenys teikiami Mokesčių mokėtojų registro duomenų tvarkytojui neatlygintinai.
 
-2. Mokesčių administratorius (atitinkama registro tvarkymo įstaiga) registruoja visus asmenis, kurių registravimas yra privalomas pagal šio Įstatymo 45 straipsnį.
+2. Mokesčių mokėtojų registro objektai – mokesčių mokėtojai ir kiti asmenys, kuriems atsiranda arba gali atsirasti piniginės prievolės valstybės biudžetui, taip pat asmenys, kuriems mokesčių įstatymuose, Pinigų plovimo ir teroristų finansavimo prevencijos įstatyme arba kituose įstatymuose, reglamentuojančiuose informacijos teikimą mokesčių administratoriui, nustatyta prievolė teikti informaciją mokesčių administratoriui ir (arba) apie kuriuos mokesčių įstatymuose, Pinigų plovimo ir teroristų finansavimo prevencijos įstatyme arba kituose įstatymuose, reglamentuojančiuose informacijos teikimą mokesčių administratoriui, tretiesiems asmenims nustatyta prievolė teikti informaciją mokesčių administratoriui, ir (arba) kuriems teikiamos mokesčių administratoriaus paslaugos.
 
-44 straipsnis. Mokesčių mokėtojų registro tvarkymas
+3. Mokesčių mokėtojų registro informacinės sistemos valdytoja ir duomenų, įskaitant asmens duomenis, valdytoja yra Valstybinė mokesčių inspekcija prie Finansų ministerijos.
 
-Mokesčių mokėtojų duomenų rinkimo, kaupimo, apdorojimo, sisteminimo, saugojimo, naudojimo ir teikimo tvarka nustatoma Mokesčių mokėtojų registro nuostatuose, tvirtinamuose Lietuvos Respublikos Vyriausybės.
+4. Mokesčių mokėtojų registro informacinės sistemos objektai Mokesčių mokėtojų registro informacinėje sistemoje registruojami neatlygintinai.
 
-45 straipsnis. Mokesčių mokėtojų registravimas
+5. Mokesčių mokėtojų registro informacinėje sistemoje tvarkomi duomenys, išskyrus šio Įstatymo 38 straipsnyje nurodytus viešai skelbiamus duomenis, yra nevieši. Mokesčių mokėtojų registro informacinės sistemos duomenys teikiami laikantis Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymo 28 straipsnio 11 dalyje nurodytų apribojimų ir, jeigu teikiami fizinio asmens duomenys, – laikantis Reglamento (ES) 2016/679 5 straipsnyje apibrėžtų asmens duomenų tvarkymo principų ir 6 straipsnyje nustatytų asmens duomenų teisėto tvarkymo sąlygų ir atsižvelgiant į Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo 3 straipsnyje nustatytus asmens kodo tvarkymo ypatumus.
 
-1. Jei Mokesčių mokėtojų registro nuostatai nenustato kitaip, asmuo, kuriam pagal mokesčio įstatymą yra nustatyta prievolė mokėti mokestį, privalo užsiregistruoti pas atitinkamą vietos mokesčių administratorių (registro tvarkymo įstaigą) ir pateikti Mokesčių mokėtojų registro nuostatuose nurodytus mokesčių mokėtojo registravimo duomenis.
+6. Mokesčių mokėtojų registro informacinėje sistemoje tvarkomi duomenys, išskyrus asmens duomenis, duomenis, kurie laikomi paslaptyje, duomenis, susijusius su visuomenės ir nacionaliniu saugumu, ir duomenis, sudarančius juridinio asmens konfidencialią informaciją ar galinčius atskleisti jo komercinę (verslo) paslaptį, gali būti atveriami pakartotinai naudoti.
 
-2. Fiziniai asmenys, gaunantys su darbo ar jų esmę atitinkančiais santykiais susijusių pajamų, mokesčių mokėtojais registruojasi per savo darbdavį – mokestį išskaičiuojantį asmenį.
+7. Mokesčių mokėtojų registro informacinėje sistemoje tvarkomi duomenys teikiami duomenų gavėjams neatlygintinai.
 
-3. Tam tikro turto mokesčių mokėtojus registruoja atitinkamas mokesčių administratorius (atitinkama registro tvarkymo įstaiga), remdamasis šio turto teisinį registravimą atliekančios institucijos pateikta informacija.
+8. Mokesčių mokėtojų registro duomenų tvarkymo Mokesčių mokėtojų registro informacinėje sistemoje tikslas – užtikrinti asmenų mokestinių prievolių ir kitų pareigų, susijusių su informacijos teikimu mokesčių administratoriui, vykdymą.
 
-4. Mokesčių administratorius (atitinkama registro tvarkymo įstaiga), remdamasis disponuojama informacija, gali savo iniciatyva užregistruoti asmenį mokesčių mokėtoju arba patikslinti jo duomenis, jei asmuo tinkamai nevykdo šio Įstatymo 46 straipsnyje nurodytų pareigų. Apie nurodytus veiksmus, jei asmens adresas yra žinomas, informuojamas atitinkamai mokesčių mokėtoju įregistruotas asmuo arba mokesčių mokėtojas, kurio duomenys yra patikslinami.
+Straipsnio pakeitimai:
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
 
-46 straipsnis. Mokesčių mokėtojų registravimo laikas ir pranešimas apie pasikeitusius arba atsiradusius naujus duomenis
+44 straipsnis. Neteko galios nuo 2026-07-01
+Straipsnio naikinimas:
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
 
-1. Jei Mokesčių mokėtojų registro nuostatai nenustato kitaip, asmuo, kuriam pagal mokesčio įstatymą yra nustatyta prievolė mokėti mokestį, privalo įsiregistruoti pas atitinkamą vietos mokesčių administratorių, atliekantį registro tvarkymo įstaigos funkcijas, ne vėliau kaip per 5 darbo dienas nuo teisinio asmens įregistravimo, o jei teisinis registravimas įstatymų nenumatytas arba jei asmuo pradeda veiklą anksčiau negu po 5 darbo dienų po teisinio registravimo, – ne vėliau kaip veiklos vykdymo pradžios dieną.
+45 straipsnis. Mokesčių mokėtojų registravimas ir mokesčių mokėtojo duomenų pateikimas mokesčių administratoriui
 
-2. Asmuo, įsiregistravęs mokesčių mokėtoju, apie pasikeitusius ar naujus mokesčių mokėtojo registravimo duomenis atitinkamam mokesčių administratoriui, atliekančiam registro tvarkymo įstaigos funkcijas, turi pranešti ne vėliau kaip per 5 darbo dienas po duomenų pasikeitimo ar atsiradimo.
+1. Mokesčių mokėtojų registro duomenų tvarkytojas Mokesčių mokėtojų registro informacinėje sistemoje registruoja visus Mokesčių mokėtojų registro informacinės sistemos objektus.
 
-3. Mokesčių mokėtojų registro nuostatuose numatytais atvejais šio straipsnio 1 ir 2 dalyse nurodytų duomenų (dalies jų) mokesčių mokėtojas tiesiogiai mokesčių administratoriui (registro tvarkymo įstaigai) pateikti neprivalo, jei analogiški duomenys yra pateikiami kitam atitinkamam valstybės registrui, su kuriuo mokesčių mokėtojų registro valdytojas yra sudaręs duomenų gavimo sutartį. Tokiais atvejais mokesčių mokėtojai registruojami ir jų duomenys mokesčių mokėtojų registre tikslinami pagal atitinkamo valstybės registro mokesčių administratoriui pateiktą informaciją.
+2. Asmuo, kuriam pagal mokesčio įstatymą yra nustatyta prievolė mokėti mokestį, privalo pateikti Mokesčių mokėtojų registro duomenų tvarkytojui Mokesčių mokėtojų registro informacinės sistemos nuostatuose nurodytus mokesčių mokėtojo registravimo duomenis (toliau – registravimo duomenys).
+
+3. Fizinių asmenų, gaunančių su darbo ar jų esmę atitinkančiais santykiais susijusių pajamų, registravimo duomenis privalo pateikti Mokesčių mokėtojų registro duomenų tvarkytojui jų darbdavys – mokestį išskaičiuojantis asmuo.
+
+4. Tam tikro turto mokesčių mokėtojus Mokesčių mokėtojų registro duomenų tvarkytojas registruoja remdamasis šio turto teisinį registravimą atliekančios institucijos pateikta informacija.
+
+5. Mokesčių mokėtojų registro duomenų tvarkytojas, remdamasis disponuojama informacija, gali Mokesčių mokėtojų registro informacinėje sistemoje savo iniciatyva registruoti asmenį arba patikslinti jo duomenis, jeigu asmuo netinkamai vykdo šio Įstatymo 46 straipsnyje nurodytas pareigas, taip pat kitais Mokesčių mokėtojų registro informacinės sistemos nuostatuose nustatytais atvejais, kai tokie atvejai būtini mokesčių administratoriaus funkcijoms atlikti. Apie nurodytus veiksmus asmenys informuojami Mokesčių mokėtojų registro informacinės sistemos nuostatuose nustatyta tvarka ir, jeigu duomenų tvarkymo veiksmai yra susiję su fiziniu asmeniu, laikantis Reglamente (ES) 2016/679 nustatytų reikalavimų.
+
+Straipsnio pakeitimai:
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
+
+46 straipsnis. Mokesčių mokėtojų registravimo duomenų pateikimo laikas ir pranešimas apie pasikeitusius arba atsiradusius naujus duomenis
+
+1. Asmuo, kuriam pagal mokesčio įstatymą yra nustatyta prievolė mokėti mokestį, privalo pateikti Mokesčių mokėtojų registro duomenų tvarkytojui registravimo duomenis ne vėliau kaip per 5 darbo dienas nuo asmens teisinio įregistravimo dienos, o jeigu teisinis registravimas įstatymų nenumatytas arba jeigu asmuo pradeda veiklą anksčiau negu po 5 darbo dienų po teisinio registravimo dienos, – ne vėliau kaip veiklos vykdymo pradžios dieną.
+
+2. Asmuo, įregistruotas Mokesčių mokėtojų registro informacinėje sistemoje, apie pasikeitusius ar naujus registravimo duomenis Mokesčių mokėtojų registro duomenų tvarkytojui turi pranešti ne vėliau kaip per 5 darbo dienas po duomenų pasikeitimo ar atsiradimo.
+
+3. Mokesčių mokėtojų registro informacinės sistemos nuostatuose numatytais atvejais šio straipsnio 1 ir 2 dalyse nurodytų duomenų (dalies jų) mokesčių mokėtojas tiesiogiai Mokesčių mokėtojų registro duomenų tvarkytojui pateikti neprivalo, jeigu analogiški duomenys yra tvarkomi kitoje atitinkamo registro informacinėje sistemoje, valstybės informacinėje sistemoje ar kitoje informacinėje sistemoje, iš kurios Mokesčių mokėtojų registro duomenų tvarkytojas gauna registravimo duomenis pagal duomenų teikimo sutartį. Tokiais atvejais mokesčių mokėtojai registruojami ir jų duomenys Mokesčių mokėtojų registro informacinėje sistemoje tikslinami pagal iš atitinkamo registro informacinės sistemos, valstybės informacinės sistemos ar kitos informacinės sistemos Mokesčių mokėtojų registro duomenų tvarkytojo gautą informaciją.
+
+Straipsnio pakeitimai:
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
 
 47 straipsnis. Mokesčių mokėtojo identifikacinis numeris
 
 1. Kiekvienam asmeniui, įregistruotam mokesčių mokėtoju, suteikiamas mokesčių mokėtojo identifikacinis numeris.
 
-2. Juridiniams asmenims identifikuoti naudojamas juridinių asmenų registro identifikacinis kodas, fiziniams asmenims – gyventojų registro asmenų kodas.
+2. Juridiniams asmenims identifikuoti naudojamas Juridinių asmenų registro informacinėje sistemoje nurodytas juridinių asmenų kodas, fiziniams asmenims – Gyventojų registro informacinėje sistemoje nurodytas asmenų kodas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
 
-3. Mokesčių mokėtojams, kuriems dėl kokių nors priežasčių negalima naudoti juridinių asmenų kodo ar gyventojų asmenų kodo, priskiriamas mokesčių mokėtojo identifikacinis numeris, kurio taikymo tvarką nustato centrinis mokesčių administratorius (vadovaujančioji registro tvarkymo įstaiga).
+3. Mokesčių mokėtojams, kuriems dėl kokių nors priežasčių negalima naudoti juridinių asmenų kodo ar gyventojų asmenų kodo, priskiriamas mokesčių mokėtojo identifikacinis numeris, kurio taikymo tvarka nustatyta Mokesčių mokėtojų registro informacinės sistemos nuostatuose.
+Straipsnio dalies pakeitimai:
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
 
 4. Mokesčių mokėtojai savo pateikiamose mokesčių deklaracijose bei mokėjimų į biudžetą dokumentuose privalo nurodyti savo mokesčių mokėtojo identifikacinį numerį.
 
@@ -1191,16 +1235,13 @@ Licencijas išduodanti institucija informaciją apie licencijų verstis tam tikr
 
 Daiktus, daiktines teises ir juridinius faktus registruojanti įstaiga informaciją apie jos registruojamus (registruotinus) objektus mokesčių administratoriui teikia šios įstaigos ir centrinio mokesčių administratoriaus tarpusavio sutartyje nustatytais būdais ir terminais.
 
-53 straipsnis. Gyventojų registrą tvarkančios įstaigos teikiama informacija
+53 straipsnis. Neteko galios nuo 2026-07-01
+Straipsnio naikinimas:
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
 
-Gyventojų registrą tvarkanti įstaiga gyventojų registro duomenis mokesčių administratoriui teikia vadovaujančios gyventojų registrą tvarkančios įstaigos ir centrinio mokesčių administratoriaus tarpusavio sutartyje nustatytais būdais ir terminais.
-
-54 straipsnis. Juridinių asmenų registro tvarkytojo teikiama informacija
-
-Juridinių asmenų registro tvarkytojas juridinių asmenų registro duomenis mokesčių administratoriui teikia jo ir centrinio mokesčių administratoriaus tarpusavio sutartyje nustatytais būdais ir terminais.
-traipsnio pakeitimai:
-[Nr. XI-558](../../pakeitimai/2009/XI-558.md), 2009-12-10, Žin., 2009, Nr. 153-6896 (2009-12-28)
-[Nr. XI-1875](../../pakeitimai/2011/XI-1875.md), 2011-12-22, Žin., 2011, Nr. 163-7766 (2011-12-31)
+54 straipsnis. Neteko galios nuo 2026-07-01
+Straipsnio naikinimas:
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
 
 55 straipsnis. Prižiūrimų finansų rinkos dalyvių teikiama informacija
 
@@ -1870,7 +1911,9 @@ Straipsnio pakeitimai:
 
 3. Likviduojamam juridiniam asmeniui visiškai įvykdžius mokestinę prievolę, turimos mokesčio permokos grąžinamos jam šio Įstatymo 87 straipsnyje nustatyta tvarka. Neribotos civilinės atsakomybės juridinio asmens turimos mokesčio permokos po šio juridinio asmens likvidavimo grąžinamos jo dalyviams.
 
-4. Pranešimus apie likviduojamo juridinio asmens atsiskaitymą su biudžetu juridinių asmenų registro tvarkytojui pateikia Valstybinė mokesčių inspekcija.
+4. Pranešimus apie likviduojamo juridinio asmens atsiskaitymą su biudžetu Juridinių asmenų registro duomenų tvarkytojui pateikia Valstybinė mokesčių inspekcija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
 
 91 straipsnis. Reorganizuojamo ir pertvarkomo juridinio asmens mokestinės prievolės vykdymas
 
@@ -2062,7 +2105,9 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XII-1897](../../pakeitimai/2015/XII-1897.md), 2015-06-25, paskelbta TAR 2015-07-07, i. k. 2015-11087
 
-4. Mokesčių mokėtojo turtas taip pat gali būti areštuojamas, jeigu patikrinimo, ar teisingai apskaičiuotas ir sumokėtas mokestis, metu, taip pat pavedimo dėl specialisto išvados teikimo vykdymo metu nustatoma mokesčių įstatymų pažeidimų ir yra pagrįsta rizika, kad mokesčių mokėtojas jam priklausantį turtą gali paslėpti, parduoti ar kitokiu būdu jo netekti ir dėl to gali būti sunku arba neįmanoma išieškoti mokesčio ir su juo susijusių sumų. Šiuo atveju gali būti areštuojamas tik toks mokesčių mokėtojo turtas, kuris registruojamas atitinkamo turto registre, taip pat mokesčių mokėtojui grąžintina mokesčio permoka (skirtumas).
+4. Mokesčių mokėtojo turtas taip pat gali būti areštuojamas, jeigu atliekant patikrinimą, ar teisingai apskaičiuotas ir sumokėtas mokestis, taip pat vykdant pavedimą dėl specialisto išvados teikimo nustatoma mokesčių įstatymų pažeidimų ir yra pagrįsta rizika, kad mokesčių mokėtojas jam priklausantį turtą gali paslėpti, parduoti ar kitokiu būdu jo netekti ir dėl to gali būti sunku arba neįmanoma išieškoti mokesčio ir su juo susijusių sumų. Šiuo atveju gali būti areštuojamas tik toks mokesčių mokėtojo turtas, kuris registruojamas atitinkamo turto registro informacinėje sistemoje, taip pat mokesčių mokėtojui grąžintina mokesčio permoka (skirtumas).
+Straipsnio dalies pakeitimai:
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
 
 5. Mokesčių administratorius įkainoja areštuojamą turtą rinkos kainomis. Mokesčių mokėtojas, nesutikdamas su mokesčių administratoriaus įkainojimu, turi teisę jį ginčyti įstatymų nustatyta tvarka.
 
@@ -2086,9 +2131,10 @@ Straipsnio pakeitimai:
 
 2) sudaryti su mokesčių mokėtoju hipotekos arba įkeitimo sutartį.
 
-2. Šio straipsnio 1 dalies 1 punkte numatytais atvejais mokesčių administratorius duomenis apie priverstinės hipotekos (įkeitimo) nustatymą, pakeitimą ar pabaigą nedelsdamas, ne vėliau kaip per 24 valandas, pateikia priklausomai nuo įkeisto objekto – Nekilnojamojo turto registrui arba Sutarčių ir teisių suvaržymų registrui ir priverstinė hipoteka (įkeitimas) įregistruojama atitinkamai Nekilnojamojo turto registre arba Sutarčių ir teisių suvaržymų registre šio registro nuostatų nustatyta tvarka.
+2. Šio straipsnio 1 dalies 1 punkte numatytais atvejais mokesčių administratorius duomenis apie priverstinės hipotekos (įkeitimo) nustatymą, pakeitimą ar pabaigą nedelsdamas, ne vėliau kaip per 24 valandas, pateikia priklausomai nuo įkeisto objekto Nekilnojamojo turto registro duomenų tvarkytojui arba Sutarčių ir teisių suvaržymų registro duomenų tvarkytojui ir priverstinė hipoteka (įkeitimas) įregistruojama (-as) atitinkamai Nekilnojamojo turto registro informacinėje sistemoje arba Sutarčių ir teisių suvaržymų registro informacinėje sistemoje šių registrų informacinių sistemų nuostatuose nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2733](../../pakeitimai/2019/XIII-2733.md), 2019-12-19, paskelbta TAR 2020-01-06, i. k. 2020-00108
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
 
 Straipsnio pakeitimai:
 [Nr. XI-1849](../../pakeitimai/2011/XI-1849.md), 2011-12-22, Žin., 2012, Nr. 6-185 (2012-01-10)
@@ -2359,11 +2405,10 @@ Mokestinio patikrinimo rūšys yra:
 
 2) teminis patikrinimas – mokestinės prievolės įvykdymo patikrinimas, kuris apima mokesčių mokėtojo mokamo tam tikro mokesčio (mokesčių), administruojamo (administruojamų) atitinkamo mokesčių administratoriaus, per tam tikrą laikotarpį apskaičiavimo, deklaravimo ir sumokėjimo teisingumo patikrinimą;
 
-3) operatyvus patikrinimas – įstatymuose ir jų lydimuosiuose teisės aktuose numatytų atskirų mokesčių mokėtojų pareigų apskaitos, mokesčių deklaravimo, sumokėjimo, registravimosi mokesčių mokėtoju ir kitose srityse vykdymo patikrinimas. Operatyvus patikrinimas atliekamas vadovaujantis šiuo Įstatymu, taip pat Administracinių nusižengimų kodeksu ir kitais įstatymais.
-TAR pastaba. 3 punkto nuostatos taikomos ir tais atvejais, kai baudos paskirtos už administracinius teisės pažeidimus, numatytus Lietuvos Respublikos administracinių teisės pažeidimų kodekse, patvirtintame 1984 m. įstatymu Nr. X-4449 (toliau – Administracinių teisės pažeidimų kodeksas).
-Tais atvejais, kai bauda paskirta už Administracinių teisės pažeidimų kodekse numatytą administracinį teisės pažeidimą, kurio teisena, vadovaujantis Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymo 5 straipsnio nuostatomis, vyksta pagal Administracinių teisės pažeidimų kodeksą, taikomos iki įstatymo Nr. XII-2312 įsigaliojimo (2017-01-01) galiojusios Lietuvos Respublikos mokesčių administravimo įstatymo nuostatos.
+3) operatyvus patikrinimas – įstatymuose ir jų lydimuosiuose teisės aktuose numatytų atskirų mokesčių mokėtojų pareigų apskaitos, mokesčių deklaravimo, sumokėjimo, registravimo duomenų pateikimo ir kitose srityse vykdymo patikrinimas. Operatyvus patikrinimas atliekamas vadovaujantis šiuo Įstatymu, taip pat Administracinių nusižengimų kodeksu ir kitais įstatymais.
 Straipsnio punkto pakeitimai:
 [Nr. XII-2312](../../pakeitimai/2016/XII-2312.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10422
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
 
 116 straipsnis. Mokestinio patikrinimo atlikimo vieta
 
@@ -3150,7 +3195,9 @@ Dokumentų įteikimo mokesčių administratoriui data laikoma ta data, kurią mo
 
 1) tiesiogiai įteikiant;
 
-2) siunčiant registruotu laišku;
+2) siunčiant registruotąja pašto siunta;
+Straipsnio punkto pakeitimai:
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
 
 3) telekomunikacijų galiniais įrenginiais;
 
@@ -3158,13 +3205,16 @@ Dokumentų įteikimo mokesčių administratoriui data laikoma ta data, kurią mo
 
 2. Tiesioginio dokumento įteikimo mokesčių mokėtojui diena laikoma ta diena, kai mokesčių mokėtojas (jo atstovas) savo parašu patvirtina mokesčių administratoriui liekančiuose dokumentuose apie dokumento gavimą arba kai mokesčių administratoriaus pareigūnas pažymi apie mokesčių mokėtojo (jo atstovo) atsisakymą priimti dokumentą ar patvirtinti jo gavimą.
 
-3. Registruotu laišku dokumentai siunčiami pagal mokesčių mokėtojo registre nurodytą mokesčių mokėtojo adresą arba mokesčių mokėtojo nurodytą adresą korespondencijai gauti. Tais atvejais, kai minėtų duomenų mokesčių administratorius neturi, dokumentai siunčiami pagal atitinkamame registre nurodytą mokesčių mokėtojo adresą (juridiniams asmenimis – pagal juridinių asmenų registre nurodytą adresą, fiziniams asmenims – gyventojų registre nurodytą adresą). Dokumentų, siunčiamų registruotu laišku, įteikimo mokesčių mokėtojui diena laikoma penkta darbo diena, einanti po mokesčių administratoriaus siunčiamos korespondencijos perdavimo paštui dienos.
+3. Registruotąja pašto siunta dokumentai siunčiami pagal Mokesčių mokėtojų registro informacinėje sistemoje nurodytą mokesčių mokėtojo adresą arba mokesčių mokėtojo nurodytą adresą korespondencijai gauti. Tais atvejais, kai adreso duomenų mokesčių administratorius neturi, dokumentai siunčiami pagal atitinkamo registro informacinėje sistemoje nurodytą mokesčių mokėtojo adresą (juridiniams asmenimis – pagal Juridinių asmenų registro informacinėje sistemoje nurodytą juridinio asmens buveinės adresą, fiziniams asmenims – Gyventojų registro informacinėje sistemoje nurodytą adresą). Dokumentų, siunčiamų registruotąja pašto siunta, įteikimo mokesčių mokėtojui diena laikoma penkta darbo diena, einanti po mokesčių administratoriaus siunčiamos korespondencijos perdavimo paštui dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
 
 4. Telekomunikacijų galiniais įrenginiais dokumentai siunčiami mokesčių mokėtojo nurodytu elektroninio pašto adresu ir patvirtinami teisės aktų nustatyta tvarka. Dokumentai laikomi įteiktais jų išsiuntimo dieną. Mokesčių administratoriaus ir mokesčių mokėtojo susitarime gali būti numatytos kitokios šio dokumentų įteikimo būdo sąlygos.
 
-5. Tais atvejais, kai dokumentų įteikti šio straipsnio 1 dalies 1, 2 ir 3 punktuose nurodytais būdais mokesčių mokėtojui neįmanoma (mokesčių mokėtojas (jo atstovas) nerandamas arba duomenų apie mokesčių mokėtojo adresą nėra atitinkamame registre), mokesčių administratorius, siekdamas įteikti dokumentus, centrinio mokesčių administratoriaus interneto svetainėje paskelbia pranešimą (pranešime nurodomas juridinio asmens pavadinimas, juridinio asmens identifikacinis kodas, fizinio asmens vardas, pavardė, individualios veiklos vykdymo patvirtinimo dokumento (individualios veiklos pažymos, verslo liudijimo) numeris, kvietimo atvykti priežastis; kai mokesčių mokėtojas yra investicinis fondas ir (ar) pensijų fondas, šios nuostatos mutatis mutandis taikomos tiems investicinių fondų ir (ar) pensijų fondų atsakingiems asmenims ar kitiems asmenims, kurie pagal specialiuosius mokesčių įstatymus privalo vykdyti atitinkamas šio mokesčio mokėtojo mokestines prievoles), kuriame mokesčių mokėtojui (jo atstovui) per nustatytą terminą (ne trumpesnį kaip 5 dienos ir ne ilgesnį kaip 20 dienų nuo pranešimo paskelbimo dienos) pasiūloma atvykti pas mokesčių administratorių atsiimti atitinkamo dokumento šio straipsnio 1 dalyje nurodytu būdu. Jeigu mokesčių mokėtojas per nustatytą terminą neatvyksta, dokumentas laikomas įteiktu minėto pranešimo paskelbimo centrinio mokesčių administratoriaus interneto svetainėje dieną. Šioje dalyje nurodytų procedūrų mokesčių administratorius neprivalo taikyti, jeigu mokesčių mokėtojui įteiktinas centrinio mokesčių administratoriaus sprendimas priimtas išnagrinėjus mokesčių mokėtojo skundą dėl vietos mokesčių administratoriaus priimto sprendimo. Pranešime nurodytų duomenų skelbimo laikotarpis yra ne ilgesnis kaip pranešime nurodytas laikotarpis mokesčių mokėtojui atvykti pas mokesčių administratorių.
+5. Tais atvejais, kai dokumentų įteikti šio straipsnio 1 dalies 1, 2 ir 3 punktuose nurodytais būdais mokesčių mokėtojui neįmanoma (mokesčių mokėtojas (jo atstovas) nerandamas arba duomenų apie mokesčių mokėtojo adresą nėra atitinkamo registro informacinėje sistemoje), mokesčių administratorius, siekdamas įteikti dokumentus, centrinio mokesčių administratoriaus interneto svetainėje paskelbia pranešimą (pranešime nurodomas juridinio asmens pavadinimas, juridinio asmens kodas, fizinio asmens vardas, pavardė, individualios veiklos vykdymo patvirtinimo dokumento (individualios veiklos pažymos, verslo liudijimo) numeris, kvietimo atvykti priežastis; kai mokesčių mokėtojas yra investicinis fondas ir (ar) pensijų fondas, šios nuostatos mutatis mutandis taikomos tiems investicinių fondų ir (ar) pensijų fondų atsakingiems asmenims ar kitiems asmenims, kurie pagal specialiuosius mokesčių įstatymus privalo vykdyti atitinkamas šio mokesčio mokėtojo mokestines prievoles), kuriame mokesčių mokėtojui (jo atstovui) per nustatytą terminą (ne trumpesnį kaip 5 dienos ir ne ilgesnį kaip 20 dienų nuo pranešimo paskelbimo dienos) pasiūloma atvykti pas mokesčių administratorių atsiimti atitinkamo dokumento šio straipsnio 1 dalyje nurodytu būdu. Jeigu mokesčių mokėtojas per nustatytą terminą neatvyksta, dokumentas laikomas įteiktu šioje dalyje nurodyto pranešimo paskelbimo centrinio mokesčių administratoriaus interneto svetainėje dieną. Šioje dalyje nurodytų procedūrų mokesčių administratorius neprivalo taikyti, jeigu mokesčių mokėtojui įteiktinas centrinio mokesčių administratoriaus sprendimas priimtas išnagrinėjus mokesčių mokėtojo skundą dėl vietos mokesčių administratoriaus priimto sprendimo. Pranešime nurodytų duomenų skelbimo laikotarpis yra ne ilgesnis kaip pranešime nurodytas laikotarpis mokesčių mokėtojui atvykti pas mokesčių administratorių.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1658](../../pakeitimai/2022/XIV-1658.md), 2022-12-13, paskelbta TAR 2022-12-22, i. k. 2022-26362
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
 
 Straipsnio pakeitimai:
 [Nr. X-1249](../../pakeitimai/2007/X-1249.md), 2007-07-03, Žin., 2007, Nr. 80-3220 (2007-07-19)
@@ -3708,3 +3758,8 @@ Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 1, 2, 14, 2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-617](../../pakeitimai/2025/XIV-2805--2026-06-30.md), 2025-11-27, paskelbta TAR 2025-12-02, i. k. 2025-20538
 Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 1, 2, 14, 26, 86, 88, 93, 105, 106, 110 straipsnių pakeitimo įstatymo Nr. XIV-2805 9 straipsnio pakeitimo įstatymas
+
+51.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-511](../../pakeitimai/2025/XV-511.md), 2025-11-13, paskelbta TAR 2025-11-25, i. k. 2025-19749
+Lietuvos Respublikos mokesčių administravimo įstatymo Nr. IX-2112 25, 26, 33, 38, 40, 43, 45, 46, 47, 90, 101, 103, 115, 164 straipsnių pakeitimo ir 44, 53, 54 straipsnių pripažinimo netekusiais galios įstatymas
