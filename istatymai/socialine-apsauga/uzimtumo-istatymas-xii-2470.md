@@ -1,5 +1,10 @@
 Įstatymas paskelbtas: TAR 2016-07-05, i. k. 2016-18825
 
+TAR pastaba. Prašymai dėl atvykimo išmokos iš užsienio pritrauktiems darbuotojams ir dėl išmokos darbdaviui, pritraukusiam darbuotoją iš užsienio, pateikti iki 2026 m. birželio 30 d., baigiami nagrinėti ir sprendimai dėl šių išmokų skyrimo ir mokėjimo priimami vadovaujantis iki 2026 m. birželio 30 d. galiojusiomis Lietuvos Respublikos užimtumo įstatymo ir jo įgyvendinamųjų teisės aktų nuostatomis.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1012](../../pakeitimai/2026/XV-1012.md), 2026-06-11, paskelbta TAR 2026-06-16, i. k. 2026-10395
+Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 48-1 ir 48-2 straipsnių pakeitimo įstatymas
+
 LIETUVOS RESPUBLIKOS
 UŽIMTUMO
 ĮSTATYMAS
@@ -1873,11 +1878,15 @@ b) yra ne mažesnis kaip darbdavio darbuotojų praeitų kalendorinių metų (pri
 
 3. Šio straipsnio 1 ar 2 dalyje nustatytas sąlygas atitinkantiems asmenims skiriama ir mokama vienkartinė 4,1 Lietuvos Respublikos Vyriausybės patvirtintos minimaliosios mėnesinės algos dydžio atvykimo išmoka iš užsienio pritrauktiems darbuotojams.
 
-4. Atvykimo išmoką iš užsienio pritrauktiems darbuotojams skiria ir moka Užimtumo tarnyba. Asmuo dėl atvykimo išmokos iš užsienio pritrauktiems darbuotojams skyrimo kreipiasi į Užimtumo tarnybą ne anksčiau kaip po 6 mėnesių ir ne vėliau kaip per 2 metus nuo jo darbo Lietuvoje pagal neterminuotą darbo sutartį pradžios. Sprendimas dėl atvykimo išmokos iš užsienio pritrauktiems darbuotojams skyrimo priimamas ne vėliau kaip per 15 darbo dienų nuo asmens kreipimosi į Užimtumo tarnybą dienos.
+4. Atvykimo išmoką iš užsienio pritrauktiems darbuotojams skiria ir moka Užimtumo tarnyba, neviršydama šioms išmokoms skirtų atitinkamų metų valstybės biudžeto asignavimų. Užimtumo tarnyba kiekvienam ketvirčiui skirtą lėšų sumą atvykimo išmokai iš užsienio pritrauktiems darbuotojams mokėti skelbia Užimtumo tarnybos interneto svetainėje. Asmuo dėl atvykimo išmokos iš užsienio pritrauktiems darbuotojams skyrimo kreipiasi į Užimtumo tarnybą ne anksčiau kaip po 6 mėnesių ir ne vėliau kaip per 2 metus nuo savo darbo Lietuvoje pagal neterminuotą darbo sutartį pradžios.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1012](../../pakeitimai/2026/XV-1012.md), 2026-06-11, paskelbta TAR 2026-06-16, i. k. 2026-10395
 
 5. Šio straipsnio 4 dalies nuostatos dėl laikotarpio, per kurį asmuo turi kreiptis dėl atvykimo išmokos iš užsienio pritrauktiems darbuotojams skyrimo, netaikomos Ukrainos piliečiams, atitinkantiems šio straipsnio 2 dalyje nustatytas sąlygas. Šie asmenys į Užimtumo tarnybą turi kreiptis ne anksčiau kaip po 3 mėnesių ir ne vėliau kaip per 2 metus nuo jų darbo Lietuvoje pagal neterminuotą darbo sutartį pradžios.
 
-6. Kreipimosi dėl atvykimo išmokos iš užsienio pritrauktiems darbuotojams, šios išmokos skyrimo ir mokėjimo tvarką nustato Užimtumo tarnybos direktorius.
+6. Prašymai skirti atvykimo išmoką iš užsienio pritrauktiems darbuotojams teikiami kiekvieno ketvirčio pirmą ir antrą mėnesį. Asmens atitiktis šio straipsnio 1 arba 2 dalyje nustatytoms sąlygoms įvertinama ir sprendimas skirti atvykimo išmoką iš užsienio pritrauktiems darbuotojams dėl asmenų, atitinkančių šio straipsnio 1 arba 2 dalyje nustatytas sąlygas, arba sprendimas šios išmokos neskirti priimamas per 10 darbo dienų nuo ketvirčio trečio mėnesio pradžios. Paskirtos atvykimo išmokos iš užsienio pritrauktiems darbuotojams išmokamos iki kiekvieno ketvirčio pabaigos. Tuo atveju, kai nepakanka ketvirčiui skirtų lėšų atvykimo išmokoms iš užsienio pritrauktiems darbuotojams, kurie atitinka šio straipsnio 1 arba 2 dalyje nustatytas sąlygas, išmokėti, prioritetas išmokėti šias išmokas teikiamas tiems asmenims, kuriems greičiausiai sueina šio straipsnio 4 arba 5 dalyje nurodytas 2 metų kreipimosi dėl šios išmokos skyrimo terminas. Paskirtų ir pagal prioritetą neišmokėtų atvykimo išmokų iš užsienio pritrauktiems darbuotojams mokėjimas atidedamas kitam ketvirčiui, o ketvirtą ketvirtį – kitam ateinančių metų ketvirčiui ir šios išmokos išmokamos šioje dalyje nustatyta tvarka pagal nurodytą prioritetą. Kreipimosi dėl atvykimo išmokos iš užsienio pritrauktiems darbuotojams, šios išmokos skyrimo ir mokėjimo tvarką nustato Užimtumo tarnybos direktorius.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1012](../../pakeitimai/2026/XV-1012.md), 2026-06-11, paskelbta TAR 2026-06-16, i. k. 2026-10395
 
 7. Aukštą pridėtinę vertę kuriančių profesijų, kurių darbuotojų trūksta Lietuvos Respublikoje, sąrašą tvirtina ekonomikos ir inovacijų ministras. Į šį sąrašą įtraukiamos Lietuvos profesijų klasifikatoriaus 1, 2 ar 3 pagrindinėms grupėms priskirtos profesijos. Aukštą pridėtinę vertę kuriančių profesijų, kurių darbuotojų trūksta Lietuvos Respublikoje, sąrašas sudaromas remiantis verslo ir darbdavių asociacijų pateiktais duomenimis, nacionalinės žmogiškųjų išteklių stebėsenos, atliekamos Lietuvos Respublikos Vyriausybės nustatyta tvarka, informacija bei agentūros, kuri atsakinga už tiesioginių užsienio investicijų plėtrą ir kurios savininko teises ir pareigas įgyvendina Lietuvos Respublikos ekonomikos ir inovacijų ministerija, rekomendacijomis.
 
@@ -1896,9 +1905,13 @@ Straipsnio pakeitimai:
 
 2. Šio straipsnio 1 dalyje nustatytas sąlygas atitinkantiems darbdaviams už kiekvieną įdarbintą asmenį, atitinkantį šio įstatymo 481 straipsnio 1 dalyje nustatytas sąlygas, skiriama ir mokama vienkartinė išmoka darbdaviui, pritraukusiam darbuotoją iš užsienio, kurios dydis yra lygus įdarbinto asmens vidutiniam vieno mėnesio bruto darbo užmokesčiui, skaičiuojant per 12 mėnesių laikotarpį nuo asmens įdarbinimo pagal neterminuotą darbo sutartį, sudarytą vadovaujantis šio įstatymo 481 straipsnio 1 dalies 3 punktu, dienos, bet ne didesnis kaip 7,2 Lietuvos Respublikos Vyriausybės patvirtintos minimaliosios mėnesinės algos vienam įdarbintam asmeniui.
 
-3. Išmoką darbdaviui, pritraukusiam darbuotoją iš užsienio, skiria ir moka Užimtumo tarnyba. Darbdavys dėl išmokos darbdaviui, pritraukusiam darbuotoją iš užsienio, skyrimo kreipiasi į Užimtumo tarnybą ne anksčiau kaip po 12 mėnesių ir ne vėliau kaip per 2 metus nuo darbuotojo darbo Lietuvoje pagal neterminuotą darbo sutartį pradžios. Sprendimas dėl išmokos darbdaviui, pritraukusiam darbuotoją iš užsienio, skyrimo priimamas ne vėliau kaip per 15 darbo dienų nuo darbdavio kreipimosi į Užimtumo tarnybą dienos.
+3. Išmoką darbdaviui, pritraukusiam darbuotoją iš užsienio, skiria ir moka Užimtumo tarnyba, neviršydama šioms išmokoms skirtų atitinkamų metų valstybės biudžeto asignavimų. Užimtumo tarnyba kiekvienam ketvirčiui skirtą lėšų sumą išmokai darbdaviui, pritraukusiam darbuotoją iš užsienio, mokėti skelbia Užimtumo tarnybos interneto svetainėje. Darbdavys dėl išmokos darbdaviui, pritraukusiam darbuotoją iš užsienio, skyrimo kreipiasi į Užimtumo tarnybą ne anksčiau kaip po 12 mėnesių ir ne vėliau kaip per 2 metus nuo darbuotojo darbo Lietuvoje pagal neterminuotą darbo sutartį pradžios.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1012](../../pakeitimai/2026/XV-1012.md), 2026-06-11, paskelbta TAR 2026-06-16, i. k. 2026-10395
 
-4. Kreipimosi dėl išmokos darbdaviui, pritraukusiam darbuotoją iš užsienio, šios išmokos skyrimo ir mokėjimo tvarką nustato Užimtumo tarnybos direktorius.
+4. Prašymai skirti išmoką darbdaviui, pritraukusiam darbuotoją iš užsienio, priimami kiekvieno ketvirčio pirmą ir antrą mėnesį. Darbdavio atitiktis šio straipsnio 1 dalyje nustatytoms sąlygoms įvertinama ir sprendimas skirti išmoką šio straipsnio 1 dalyje nustatytas sąlygas atitinkančiam darbdaviui, pritraukusiam darbuotoją iš užsienio, arba sprendimas šios išmokos neskirti priimamas per 10 darbo dienų nuo ketvirčio trečio mėnesio pradžios. Paskirtos išmokos darbdaviams, pritraukusiems darbuotoją iš užsienio, išmokamos iki kiekvieno ketvirčio pabaigos. Tuo atveju, kai nepakanka ketvirčiui skirtų lėšų išmokai šio straipsnio 1 dalyje nustatytas sąlygas atitinkantiems darbdaviams, pritraukusiems darbuotoją iš užsienio, išmokėti, prioritetas išmokėti šias išmokas teikiamas tiems darbdaviams, kuriems greičiausiai sueina šio straipsnio 3 dalyje nurodytas 2 metų kreipimosi dėl šios išmokos skyrimo terminas. Paskirtų ir pagal prioritetą neišmokėtų išmokų darbdaviams, pritraukusiems darbuotoją iš užsienio, mokėjimas atidedamas kitam ketvirčiui, o ketvirtą ketvirtį – kitam ateinančių metų ketvirčiui ir šios išmokos išmokamos šioje dalyje nustatyta tvarka pagal nurodytą prioritetą. Kreipimosi dėl išmokos darbdaviui, pritraukusiam darbuotoją iš užsienio, šios išmokos skyrimo ir mokėjimo tvarką nustato Užimtumo tarnybos direktorius.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1012](../../pakeitimai/2026/XV-1012.md), 2026-06-11, paskelbta TAR 2026-06-16, i. k. 2026-10395
 
 Papildyta straipsniu:
 [Nr. XIV-1106](../../pakeitimai/2022/XIV-1106.md), 2022-05-19, paskelbta TAR 2022-06-01, i. k. 2022-11864
@@ -2426,3 +2439,8 @@ Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 60 straipsnio pakeitimo į
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-955](../../pakeitimai/2026/XV-955.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08457
 Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 1, 24, 56, 57 straipsnių ir priedo pakeitimo įstatymas
+
+46.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1012](../../pakeitimai/2026/XV-1012.md), 2026-06-11, paskelbta TAR 2026-06-16, i. k. 2026-10395
+Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 48-1 ir 48-2 straipsnių pakeitimo įstatymas
