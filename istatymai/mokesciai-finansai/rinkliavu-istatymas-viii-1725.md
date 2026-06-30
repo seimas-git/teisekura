@@ -348,6 +348,10 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XV-623](../../pakeitimai/2025/XV-623.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20826
 
+14) skiriamą savivaldybės biudžeto lėšomis įrengto kolumbariumo nišą.
+Papildyta straipsnio punktu:
+[Nr. XV-804](../../pakeitimai/2026/XV-804.md), 2026-04-09, paskelbta TAR 2026-04-15, i. k. 2026-06075
+
 2. Iš vietinės rinkliavos mokėtojo negali būti reikalaujama atlyginti už objektą, už kurį pagal šį įstatymą nustatyta vietinė rinkliava, kitaip negu sumokant vietinę rinkliavą.
 
 Straipsnio pakeitimai:
@@ -727,3 +731,8 @@ Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 11 straipsnio pakeitimo 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-623](../../pakeitimai/2025/XV-623.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20826
 Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 9, 11 straipsnių ir priedo pakeitimo įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-804](../../pakeitimai/2026/XV-804.md), 2026-04-09, paskelbta TAR 2026-04-15, i. k. 2026-06075
+Lietuvos Respublikos rinkliavų įstatymo Nr. VIII-1725 11 straipsnio pakeitimo įstatymas
