@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 2004, Nr. 54-1832, i. k. 1041010ISTA0IX-2085
 
-TAR pastaba. Iki 2026 m. birželio 29 d. pradėtoms, bet nebaigtoms licencijų išdavimo ir atšaukimo procedūroms taikomos iki 2026 m. birželio 29 d. galiojusio teisinio reguliavimo nuostatos. Iki 2026 m. birželio 29 d. pradėtoms, bet nebaigtoms juridinių asmenų kvalifikuotosios įstatinio kapitalo ir (arba) balsavimo teisių dalies įsigijimo, reikšmingos įstatinio kapitalo ir (arba) balsavimo teisių dalies įsigijimo, perleidimo, reikšmingo turto ir (arba) įsipareigojimų perleidimo, įmonių jungimo ir skaidymo procedūroms taikomos iki 2026 m. birželio 29 d. galiojusio teisinio reguliavimo nuostatos. Iki 2026 m. birželio 29 d. pradėtoms, bet nebaigtoms poveikio priemonių taikymo procedūroms taikomos iki 2026 m. birželio 29 d. galiojusio teisinio reguliavimo nuostatos.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
-Lietuvos Respublikos bankų įstatymo Nr. IX-2085 2, 9, 10, 16, 19, 25, 34, 48, 52, 53, 57, 58, 59, 61, 62, 67, 69, 72, 73, 74, 81 straipsnių, priedo pakeitimo ir Įstatymo papildymo septintuoju-1–septintuoju-3 ir dešimtuoju-2 skirsniais įstatymas
-
 LIETUVOS RESPUBLIKOS
 BANKŲ
 ĮSTATYMAS
@@ -2276,6 +2271,10 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XV-295](../../pakeitimai/2025/XV-295.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11964
 
+132) pažeidžiami Reglamento (ES) 2024/3005 2 straipsnio 2 dalies c punkto antroje pastraipoje nustatyti reikalavimai;
+Papildyta straipsnio punktu:
+[Nr. XV-846](../../pakeitimai/2026/XV-846.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06955
+
 14) trukdoma priežiūros institucijai ar jos įgaliotiems asmenims atlikti patikrinimus;
 
 15) vykdant bent vieną iš Finansinių priemonių rinkų įstatymo 3 straipsnio 26 dalies 3 ir 6 punktuose nurodytų veiklų, pasiekiama šio Įstatymo 9 straipsnio 22 dalyje nurodyta ribinė vertė ir neturima banko licencijos, išskyrus atvejus, kai banko licencijos neturima, nes šio Įstatymo 9 straipsnio 22 dalyje nurodytos įmonės priežiūros institucijai šio Įstatymo 9 straipsnio 24 dalyje nustatyta tvarka buvo pateikusios prašymą netaikyti joms reikalavimo gauti banko licenciją ir gavo priežiūros institucijos sprendimą pritarti šiam prašymui, vadovaujantis šio Įstatymo 9 straipsnio 24–27 dalyse nustatyta tvarka;
@@ -2961,6 +2960,10 @@ Papildyta punktu:
 Papildyta punktu:
 [Nr. XV-295](../../pakeitimai/2025/XV-295.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11964
 
+11. 2024 m. lapkričio 27 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/3005 dėl reitingavimo pagal aplinkos, socialinius ir valdymo (ASV) kriterijus veiklos skaidrumo ir sąžiningumo, kuriuo iš dalies keičiami reglamentai (ES) 2019/2088 ir (ES) 2023/2859.
+Papildyta straipsnio dalimi:
+[Nr. XV-846](../../pakeitimai/2026/XV-846.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06955
+
 Priedo pakeitimai:
 [Nr. X-273](../../pakeitimai/2005/X-273.md), 2005-06-23, Žin., 2005, Nr. 84-3110 (2005-07-12)
 [Nr. X-1038](../../pakeitimai/2007/X-1038.md), 2007-01-18, Žin., 2007, Nr. 12-499 (2007-01-30)
@@ -3220,3 +3223,8 @@ Lietuvos Respublikos bankų įstatymo Nr. IX-2085 2, 60, 63, 69, 73 straipsnių 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-938](../../pakeitimai/2026/XV-938.md), 2026-05-14, paskelbta TAR 2026-05-25, i. k. 2026-08791
 Lietuvos Respublikos bankų įstatymo Nr. IX-2085 2, 9, 10, 16, 19, 25, 34, 48, 52, 53, 57, 58, 59, 61, 62, 67, 69, 72, 73, 74, 81 straipsnių, priedo pakeitimo ir Įstatymo papildymo septintuoju-1–septintuoju-3 ir dešimtuoju-2 skirsniais įstatymas
+
+31.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-846](../../pakeitimai/2026/XV-846.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06955
+Lietuvos Respublikos bankų įstatymo Nr. IX-2085 73, 75-1 straipsnių ir priedo pakeitimo įstatymas
