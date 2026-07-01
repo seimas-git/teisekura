@@ -1512,11 +1512,12 @@ X SKYRIUS
 
 1. Priežiūros institucija yra Lietuvos bankas.
 
-2. Priežiūros institucija prižiūri, kaip laikomasi šio įstatymo, su jo įgyvendinimu susijusių teisės aktų, Reglamento (ES) Nr. 260/2012, Reglamento (ES) 2015/751, Reglamento (ES) 2021/1230 ir kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, (toliau šiame skyriuje – šis įstatymas ir (arba) kiti teisės aktai) reikalavimų, ir savo nustatyta tvarka nagrinėja asmenų pateiktus skundus dėl galimo šio įstatymo ir (arba) kitų teisės aktų pažeidimo (toliau – teisės akto pažeidimas).
+2. Priežiūros institucija prižiūri, kaip laikomasi šio įstatymo, su jo įgyvendinimu susijusių teisės aktų, Reglamento (ES) Nr. 260/2012, Reglamento (ES) 2015/751, Reglamento (ES) 2021/1230, Reglamento (ES) 2022/2554, Reglamento (ES) 2024/3005 ir kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, (toliau šiame skyriuje – šis įstatymas ir (arba) kiti teisės aktai) reikalavimų, ir savo nustatyta tvarka nagrinėja asmenų pateiktus skundus dėl galimo šio įstatymo ir (arba) kitų teisės aktų pažeidimo (toliau – teisės akto pažeidimas).
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1301](../../pakeitimai/2018/XIII-1092.md), 2018-06-27, paskelbta TAR 2018-07-04, i. k. 2018-11306
 [Nr. XIV-1895](../../pakeitimai/2023/XIV-1895.md), 2023-04-25, paskelbta TAR 2023-05-05, i. k. 2023-08614
 [Nr. XV-302](../../pakeitimai/2025/XV-270.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11971
+[Nr. XV-858](../../pakeitimai/2026/XV-858.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06967
 
 3. Priežiūros institucija priežiūros funkcijas atlieka vadovaudamasi Lietuvos Respublikos Lietuvos banko įstatymu, šiuo įstatymu ir kitais finansų rinką reglamentuojančiais teisės aktais, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai.
 
@@ -1593,6 +1594,10 @@ Straipsnio pakeitimai:
 41) pažeidžiami Reglamente (ES) 2022/2554 nustatyti reikalavimai;
 Papildyta straipsnio punktu:
 [Nr. XV-302](../../pakeitimai/2025/XV-270.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11971
+
+42) pažeidžiami Reglamento (ES) 2024/3005 2 straipsnio 2 dalies c punkto antroje pastraipoje nustatyti reikalavimai;
+Papildyta straipsnio punktu:
+[Nr. XV-858](../../pakeitimai/2026/XV-858.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06967
 
 5) padaromas kitas teisės akto pažeidimas.
 
@@ -1763,6 +1768,10 @@ Papildyta punktu:
 
 6. 2023 m. gegužės 31 d. Europos Parlamento ir Tarybos reglamentas (ES) 2023/1113 dėl informacijos, teikiamos pervedant lėšas ir tam tikrą kriptoturtą, kuriuo iš dalies keičiama Direktyva (ES) 2015/849.
 
+7. 2024 m. lapkričio 27 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/3005 dėl reitingavimo pagal aplinkos, socialinius ir valdymo (ASV) kriterijus veiklos skaidrumo ir sąžiningumo, kuriuo iš dalies keičiami reglamentai (ES) 2019/2088 ir (ES) 2023/2859.
+Papildyta punktu:
+[Nr. XV-858](../../pakeitimai/2026/XV-858.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06967
+
 _________________
 
 Priedo pakeitimai:
@@ -1886,3 +1895,8 @@ Lietuvos Respublikos mokėjimų įstatymo Nr. VIII-1370 2, 3, 56, 57, 76, 80 str
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-325](../../pakeitimai/2025/XV-270.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11986
 Lietuvos Respublikos mokėjimų įstatymo Nr. VIII-1370 2 straipsnio pakeitimo ir Įstatymo papildymo 55-1 straipsniu įstatymas
+
+24.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-858](../../pakeitimai/2026/XV-858.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06967
+Lietuvos Respublikos mokėjimų įstatymo Nr. VIII-1370 76, 80 straipsnių ir priedo pakeitimo įstatymas
