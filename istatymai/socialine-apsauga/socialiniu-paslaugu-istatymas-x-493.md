@@ -69,7 +69,9 @@ BENDROSIOS NUOSTATOS
 
 21. Socialinis darbuotojas – asmuo, dirbantis socialinį darbą.
 
-22. Socialinių paslaugų įstaiga – socialines paslaugas teikiantis Lietuvos Respublikoje ar kitoje Europos Sąjungos valstybėje narėje arba kitoje Europos ekonominės erdvės valstybėje įsisteigęs juridinis asmuo ar kita organizacija, jų padalinys, atitinkantys šiame įstatyme nustatytus reikalavimus.
+22. Socialinių paslaugų įstaiga – socialines paslaugas teikiantis Lietuvos Respublikoje ar kitoje Europos Sąjungos valstybėje narėje arba kitoje Europos ekonominės erdvės valstybėje įsisteigęs juridinis asmuo ar kita organizacija, jų padalinys, Lietuvos Respublikoje ar kitoje Europos Sąjungos valstybėje narėje arba kitoje Europos ekonominės erdvės valstybėje įsisteigusio juridinio asmens ar kitos organizacijos, kurių paskirtis nėra susijusi su socialinių paslaugų teikimu, socialines paslaugas teikiantis padalinys, atitinkantys šiame įstatyme nustatytus reikalavimus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1063](../../pakeitimai/2026/XV-1063.md), 2026-06-25, paskelbta TAR 2026-07-01, i. k. 2026-11362
 
 23. Socialinių paslaugų įstaigos užimtumo specialistas – socialinių paslaugų įstaigos darbuotojas, organizuojantis ir (ar) vykdantis dienos užimtumo veiklas, siekiant socialinės įtraukties.
 
@@ -83,7 +85,9 @@ BENDROSIOS NUOSTATOS
 
 28. Vaikas su negalia – vaikas, kuriam Asmens su negalia teisių apsaugos pagrindų įstatymo nustatyta tvarka nustatytas neįgalumo lygis, kuris iš dalies ar visiškai neįgijęs amžių atitinkančio savarankiškumo ir kurio galimybės ugdytis ir dalyvauti visuomenės gyvenime yra ribotos.
 
-29. Vaikus globojanti šeima – sutuoktiniai ar vienas gyvenantis asmuo, ne jaunesnis kaip 21 metų (reikalavimas būti sukakusiam 21 metų amžių netaikomas vaiko artimajam giminaičiui), įstatymų ir kitų teisės aktų nustatyta tvarka prižiūrintys ar globojantys vaikus ar jais besirūpinantys.
+29. Vaikus globojanti šeima – sutuoktiniai ar vienas gyvenantis pilnametis asmuo, įstatymų ir kitų teisės aktų nustatyta tvarka prižiūrintys ar globojantys vaikus ar jais besirūpinantys.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1063](../../pakeitimai/2026/XV-1063.md), 2026-06-25, paskelbta TAR 2026-07-01, i. k. 2026-11362
 
 30. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos civiliniame kodekse, Lietuvos Respublikos apsaugos nuo smurto artimoje aplinkoje įstatyme, Lietuvos Respublikos asmenų perkėlimo į Lietuvos Respubliką įstatyme, Lietuvos Respublikos pagalbos nuo nusikalstamos veikos nukentėjusiems asmenims įstatyme, Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“, Lietuvos Respublikos šeimynų įstatyme, Lietuvos Respublikos vaiko teisių apsaugos pagrindų įstatyme, Asmens su negalia teisių apsaugos pagrindų įstatyme, Lietuvos Respublikos vietos savivaldos įstatyme ir 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamente (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrasis duomenų apsaugos reglamentas).
 
@@ -466,7 +470,9 @@ SOCIALINIŲ PASLAUGŲ TEIKIMAS
 
 8. Socialinių paslaugų įstaigos vadovas privalo turėti aukštojo mokslo kvalifikaciją ir tobulinti profesinę kompetenciją. Valstybės ir savivaldybės biudžetinių socialinių paslaugų įstaigų vadovų veikla vertinama kiekvienais metais socialinės apsaugos ir darbo ministro nustatyta tvarka. Viešųjų socialinių paslaugų įstaigų vadovų veiklos vertinimas kiekvienais metais ir tvarka nustatomi viešosios įstaigos įstatuose.
 
-9. Socialinių paslaugų įstaigų vadovai, taip pat pretenduojantys šias pareigas eiti asmenys turi būti nepriekaištingos reputacijos. Kandidatas į socialinių paslaugų įstaigos vadovus ar socialinių paslaugų įstaigos vadovas yra laikomas nepriekaištingos reputacijos šio įstatymo tikslais, jeigu jis atitinka Lietuvos Respublikos valstybės tarnybos įstatyme įstaigų vadovų nepriekaištingai reputacijai nustatytus reikalavimus.
+9. Socialinių paslaugų įstaigų vadovai, taip pat pretenduojantys šias pareigas eiti asmenys turi būti nepriekaištingos reputacijos. Kai socialinių paslaugų įstaiga yra Lietuvos Respublikoje ar kitoje Europos Sąjungos valstybėje narėje arba kitoje Europos ekonominės erdvės valstybėje įsisteigusio juridinio asmens ar kitos organizacijos, kurios paskirtis nėra susijusi su socialinių paslaugų teikimu, socialines paslaugas teikiantis padalinys, šie reikalavimai taikomi ir Lietuvos Respublikoje ar kitoje Europos Sąjungos valstybėje narėje arba kitoje Europos ekonominės erdvės valstybėje įsisteigusio juridinio asmens ar kitos organizacijos, kurio padalinys yra socialinių paslaugų įstaiga, vadovui. Šioje dalyje nurodyti asmenys yra laikomi nepriekaištingos reputacijos šio įstatymo tikslais, jeigu jie atitinka Lietuvos Respublikos valstybės tarnybos įstatyme įstaigų vadovų nepriekaištingai reputacijai nustatytus reikalavimus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1063](../../pakeitimai/2026/XV-1063.md), 2026-06-25, paskelbta TAR 2026-07-01, i. k. 2026-11362
 
 10. Socialinių paslaugų įstaigos vadovą į pareigas priimantis asmuo privalo įsitikinti, kad į socialinių paslaugų įstaigos vadovo pareigas būtų priimti tik nepriekaištingos reputacijos reikalavimus atitinkantys asmenys.
 
@@ -1320,3 +1326,8 @@ Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 24 straipsnio pak
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-958](../../pakeitimai/2026/XV-958.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08461
 Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 5 straipsnio ir priedo pakeitimo įstatymas
+
+32.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1063](../../pakeitimai/2026/XV-1063.md), 2026-06-25, paskelbta TAR 2026-07-01, i. k. 2026-11362
+Lietuvos Respublikos socialinių paslaugų įstatymo Nr. X-493 2, 11, 14, 18, 21, 22, 23, 26, 28, 35 straipsnių pakeitimo ir Įstatymo papildymo 28-1 straipsniu įstatymas
