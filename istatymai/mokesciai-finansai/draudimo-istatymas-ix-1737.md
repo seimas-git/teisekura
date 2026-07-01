@@ -4235,6 +4235,10 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XV-297](../../pakeitimai/2025/XV-297.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11966
 
+164) pažeisti Reglamento (ES) 2024/3005 2 straipsnio 2 dalies c punkto antroje pastraipoje nustatyti reikalavimai;
+Papildyta straipsnio punktu:
+[Nr. XV-852](../../pakeitimai/2026/XV-852.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06961
+
 17) trukdoma priežiūros institucijai arba jos įgaliotiems asmenims atlikti patikrinimus;
 
 18) draudimo įmonės, trečiosios valstybės draudimo įmonės filialo, Europos ekonominės erdvės valstybės draudimo įmonės draudimo sutarčių standartinės sąlygos neatitinka teisės aktų nustatytų reikalavimų;
@@ -4712,6 +4716,10 @@ Papildyta punktu:
 Papildyta punktu:
 [Nr. XV-297](../../pakeitimai/2025/XV-297.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11966
 
+18. 2024 m. lapkričio 27 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/3005 dėl reitingavimo pagal aplinkos, socialinius ir valdymo (ASV) kriterijus veiklos skaidrumo ir sąžiningumo, kuriuo iš dalies keičiami reglamentai (ES) 2019/2088 ir (ES) 2023/2859.
+Papildyta punktu:
+[Nr. XV-852](../../pakeitimai/2026/XV-852.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06961
+
 Priedo pakeitimai:
 [Nr. XIII-1853](../../pakeitimai/2018/XIII-1853.md), 2018-12-20, paskelbta TAR 2019-01-02, i. k. 2019-00018
 [Nr. XIV-554](../../pakeitimai/2021/XIV-554.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21222
@@ -4924,3 +4932,8 @@ Lietuvos Respublikos draudimo įstatymo Nr. IX-1737 207 straipsnio pakeitimo įs
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-297](../../pakeitimai/2025/XV-297.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11966
 Lietuvos Respublikos draudimo įstatymo Nr. IX-1737 10, 22, 205, 212 straipsnių ir priedo pakeitimo įstatymas
+
+14.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-852](../../pakeitimai/2026/XV-852.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06961
+Lietuvos Respublikos draudimo įstatymo Nr. IX-1737 2, 54, 66, 137, 147, 205 straipsnių ir priedo pakeitimo įstatymas
