@@ -1457,6 +1457,10 @@ Straipsnio punkto pakeitimai:
 [Nr. XIV-805](../../pakeitimai/2021/XIV-805.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27383
 [Nr. XV-304](../../pakeitimai/2025/XV-304.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11973
 
+111) pažeisti Reglamento (ES) 2024/3005 2 straipsnio 2 dalies c punkto antroje pastraipoje nustatyti reikalavimai;
+Papildyta straipsnio punktu:
+[Nr. XV-853](../../pakeitimai/2026/XV-853.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06962
+
 12) trukdoma priežiūros institucijai arba jos įgaliotiems asmenims atlikti patikrinimus;
 
 13) pensijų asociacija nesuformavo pakankamų visos veiklos techninių atidėjinių arba neturi pakankamai turto techniniams atidėjiniams padengti, arba neturi pakankamų reguliuojamų nuosavų lėšų.
@@ -1625,6 +1629,10 @@ Papildyta straipsnio dalimi:
 10. 2022 m. gruodžio 14 d. Europos Parlamento ir Tarybos reglamentas (ES) 2022/2554 dėl skaitmeninės veiklos atsparumo finansų sektoriuje, kuriuo iš dalies keičiami reglamentai (EB) Nr. 1060/2009, (ES) Nr. 648/2012, (ES) Nr. 600/2014, (ES) Nr. 909/2014 ir (ES) 2016/1011.
 Papildyta punktu:
 [Nr. XV-304](../../pakeitimai/2025/XV-304.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11973
+
+11. 2024 m. lapkričio 27 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/3005 dėl reitingavimo pagal aplinkos, socialinius ir valdymo (ASV) kriterijus veiklos skaidrumo ir sąžiningumo, kuriuo iš dalies keičiami reglamentai (ES) 2019/2088 ir (ES) 2023/2859.
+Papildyta punktu:
+[Nr. XV-853](../../pakeitimai/2026/XV-853.md), 2026-04-23, paskelbta TAR 2026-04-28, i. k. 2026-06962
 
 Priedo pakeitimai:
 [Nr. XIV-805](../../pakeitimai/2021/XIV-805.md), 2021-12-21, paskelbta TAR 2021-12-28, i. k. 2021-27383
