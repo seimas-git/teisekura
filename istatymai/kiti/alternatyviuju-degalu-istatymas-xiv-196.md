@@ -713,7 +713,9 @@ Straipsnio pakeitimai:
 
 10. Konkursų sąlygos ir įkrovimo prieigų planavimo ir plėtros dokumentai turi būti rengiami konsultuojantis su skirstomųjų tinklų operatoriais ir (ar) perdavimo sistemos operatoriumi, prie kurių valdomų tinklų būtų prijungiamos planuojamos įrengti įkrovimo prieigos, kad būtų įvertintas elektros tinklų galios didinimo galimybių ir plėtros poreikis.
 
-11. Savivaldybės taryba arba jos įgaliota institucija priima sprendimą dėl viešai prieinamos įkrovimo prieigos operatoriaus veiklos vykdymo vadovaudamasi Vietos savivaldos įstatymo 56 straipsnyje nustatyta tvarka.
+11. Savivaldybės taryba arba jos įgaliota institucija priima sprendimą dėl viešai prieinamos įkrovimo prieigos operatoriaus veiklos vykdymo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1134](../../pakeitimai/2026/XV-1134.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11973
 
 12. Elektrinių kelių transporto priemonių naudojimo ir įkrovimo prieigų plėtros Lietuvoje veiksmų plane turi būti numatyta:
 
@@ -1321,3 +1323,8 @@ Lietuvos Respublikos alternatyviųjų degalų įstatymo Nr. XIV-196 16 ir 20 str
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-906](../../pakeitimai/2026/XV-906.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08238
 Lietuvos Respublikos alternatyviųjų degalų įstatymo Nr. XIV-196 33 ir 33-6 straipsnių pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1134](../../pakeitimai/2026/XV-1134.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11973
+Lietuvos Respublikos alternatyviųjų degalų įstatymo Nr. XIV-196 23 straipsnio pakeitimo įstatymas
