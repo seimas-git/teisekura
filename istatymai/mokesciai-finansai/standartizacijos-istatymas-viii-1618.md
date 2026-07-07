@@ -91,7 +91,9 @@ STANDARTAI IR STANDARTIZACIJOS LEIDINIAI, JŲ RENGIMAS, TAIKYMAS, KAUPIMAS IR PL
 
 1. Nacionaliniai standartai ir nacionaliniai standartizacijos leidiniai rengiami nacionalinės standartizacijos institucijos nustatyta tvarka.
 
-2. Nacionaliniai standartai ir nacionaliniai standartizacijos leidiniai rengiami pagal darbo programą, kuri rengiama, skelbiama ir apie kurią pranešama Reglamente (ES) Nr. 1025/2012 nustatyta tvarka. Darbo programoje taip pat pateikiama informacija apie rengiamas perimtųjų standartų ir perimtųjų standartizacijos leidinių redakcijas lietuvių kalba.
+2. Nacionaliniai standartai ir nacionaliniai standartizacijos leidiniai rengiami pagal darbo programą, kuri rengiama, skelbiama ir apie kurią pranešama Reglamente (ES) Nr. 1025/2012 nustatyta tvarka. Darbo programoje taip pat pateikiama informacija apie rengiamas perimtųjų standartų ir perimtųjų standartizacijos leidinių redakcijas lietuvių kalba. Planuojant perimtųjų standartų ir perimtųjų standartizacijos leidinių redakcijų lietuvių kalba rengimą, pirmenybė teikiama privalomai taikomų perimtųjų standartų redakcijų lietuvių kalba rengimui. Rengiamos privalomai taikomų perimtųjų standartų redakcijos lietuvių kalba atrenkamos ir įtraukiamos į darbo programą nacionalinės standartizacijos institucijos vadovo nustatyta tvarka, atsižvelgiant į konkrečių standartų taikymą, įvertinant valstybės ir savivaldybės institucijų ir įstaigų teikiamą informaciją bei siūlymus ir pirmenybę teikiant perimtiesiems darniesiems standartams.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1150](../../pakeitimai/2026/XV-1150.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11914
 
 3. Suinteresuotųjų subjektų atstovai, dalyvaujantys rengiant nacionalinius standartus ir nacionalinius standartizacijos leidinius, autorių turtines teises neatlygintinai perduoda nacionalinei standartizacijos institucijai.
 
@@ -103,7 +105,9 @@ STANDARTAI IR STANDARTIZACIJOS LEIDINIAI, JŲ RENGIMAS, TAIKYMAS, KAUPIMAS IR PL
 
 1. Standartai taikomi savanoriškai, išskyrus atvejus, kai teisės aktuose yra nustatyta, kad jie privalomi.
 
-2. Prieš nustatant privalomą perimtųjų standartų taikymą, turi būti parengtos jų redakcijos lietuvių kalba.
+2. Neteko galios nuo 2026-11-01
+Straipsnio dalies naikinimas:
+[Nr. XV-1150](../../pakeitimai/2026/XV-1150.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11914
 
 3. Informaciją apie privalomai taikomus perimtuosius standartus nacionalinė standartizacijos institucija teikia Europos standartizacijos organizacijoms.
 
@@ -198,3 +202,8 @@ Lietuvos Respublikos standartizacijos įstatymo 6 straipsnio pakeitimo įstatyma
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-3057](../../pakeitimai/2020/XIII-3057.md), 2020-06-11, paskelbta TAR 2020-06-19, i. k. 2020-13474
 Lietuvos Respublikos standartizacijos įstatymo Nr. VIII-1618 pakeitimo įstatymas
+
+4.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1150](../../pakeitimai/2026/XV-1150.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11914
+Lietuvos Respublikos standartizacijos įstatymo Nr. VIII-1618 6 ir 7 straipsnių pakeitimo įstatymas
