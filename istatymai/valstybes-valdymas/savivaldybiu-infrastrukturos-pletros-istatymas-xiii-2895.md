@@ -1,5 +1,10 @@
 Įstatymas paskelbtas: TAR 2020-05-22, i. k. 2020-10869
 
+TAR pastaba. Savivaldybės infrastruktūros plėtros organizatorius pagal ankstesnį teisinį reguliavimą savivaldybės infrastruktūros plėtros iniciatoriaus pateiktą prašymą sudaryti savivaldybės infrastruktūros plėtros sutartį baigia nagrinėti vadovaudamasis prašymo pateikimo dieną galiojusio teisinio reguliavimo nuostatomis. Ši nuostata netaikoma, kai nagrinėjant prašymą sudaryti savivaldybės infrastruktūros plėtros sutartį iki savivaldybės infrastruktūros plėtros sutarties pasirašymo dienos šį prašymą savivaldybės infrastruktūros plėtros organizatoriui pateikęs asmuo raštu nurodo, kad pagal ankstesnį teisinį reguliavimą pateikto prašymo nagrinėjimą savivaldybės infrastruktūros plėtros organizatorius vykdytų vadovaudamasis galiojančio teisinio reguliavimo nuostatomis.  Savivaldybės infrastruktūros plėtros organizatoriui priimant sprendimą nutraukti savivaldybės infrastruktūros plėtros sutartį, sudarytą vadovaujantis ankstesnio teisinio reguliavimo nuostatomis, taikomos ankstesnio teisinio reguliavimo nuostatos.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1147](../../pakeitimai/2026/XV-1147.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11911
+Lietuvos Respublikos savivaldybių infrastruktūros plėtros įstatymo Nr. XIII-2895 2, 8, 10 ir 13 straipsnių pakeitimo įstatymas
+
 LIETUVOS RESPUBLIKOS
 SAVIVALDYBIŲ INFRASTRUKTŪROS PLĖTROS
 ĮSTATYMAS
@@ -26,7 +31,9 @@ Straipsnio dalies pakeitimai:
 
 3. Neprioritetinė savivaldybės infrastruktūra – savivaldybės infrastruktūra, esanti teritorijoje, kuri nepatenka į savivaldybės ir (ar) vietovės lygmens bendruosiuose planuose nustatytas prioritetinės plėtros teritorijas ir kurioje savivaldybė neįsipareigoja vystyti socialinės ir (ar) inžinerinės infrastruktūros.
 
-4. Prioritetinė savivaldybės infrastruktūra – savivaldybės tarybos sprendimu pagal savivaldybės tarybos patvirtintus kriterijus pripažinta prioritetine ir (ar), atsižvelgiant į strateginio planavimo dokumentus, savivaldybės ir (ar) vietovės lygmens bendruosiuose planuose nustatytoms prioritetinės plėtros teritorijoms ir jų vystymui skirta savivaldybės infrastruktūra.
+4. Prioritetinė savivaldybės infrastruktūra – dviejų ar daugiau eismo juostų gatvės, tiesiamos ne siauresnėse kaip 20 m pločio kelio juostose, ir (ar) savivaldybės tarybos sprendimu pagal savivaldybės tarybos patvirtintus kriterijus pripažinta prioritetine ir (ar), atsižvelgiant į strateginio planavimo dokumentus, savivaldybės ir (ar) vietovės lygmens bendruosiuose planuose nustatytoms prioritetinės plėtros teritorijoms ir joms vystyti skirta savivaldybės infrastruktūra.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1147](../../pakeitimai/2026/XV-1147.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11911
 
 5. Savivaldybės infrastruktūra – socialinė savivaldybės infrastruktūra ir inžinerinė savivaldybės infrastruktūra.
 
@@ -36,7 +43,9 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-646](../../pakeitimai/2021/XIV-646.md), 2021-11-16, paskelbta TAR 2021-11-25, i. k. 2021-24312
 
-8. Savivaldybės infrastruktūros plėtros iniciatorius – Lietuvos Respublikos ar užsienio valstybės fizinis ar juridinis asmuo, kita organizacija ar jų padalinys, inicijuojantys ir įgyvendinantys savivaldybės infrastruktūros plėtrą savivaldybės teritorijoje pagal savivaldybės infrastruktūros plėtros sutartį.
+8. Savivaldybės infrastruktūros plėtros iniciatorius – Lietuvos Respublikos ar užsienio valstybės fizinis ar juridinis asmuo, kita organizacija ar jų padalinys, kurie veikdami savarankiškai ar pagal jungtinės veiklos sutartį inicijuoja ir įgyvendina savivaldybės infrastruktūros plėtrą savivaldybės teritorijoje pagal savivaldybės infrastruktūros plėtros sutartį.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1147](../../pakeitimai/2026/XV-1147.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11911
 
 9. Savivaldybės infrastruktūros plėtros išlaidos – savivaldybės infrastruktūros plėtros iniciatoriaus išlaidos įgyvendinant savivaldybės infrastruktūros plėtrą pagal savivaldybės infrastruktūros plėtros sutartį.
 
@@ -197,13 +206,19 @@ Straipsnio dalies pakeitimai:
 
 9) savivaldybės infrastruktūros plėtros iniciatoriaus (kai jis yra savivaldybės infrastruktūros plėtros įmokos mokėtojas ir jam nuosavybės teise priklausančiame žemės sklype (jo dalyje) pagal teritorijų planavimo dokumentą numatyta savivaldybės infrastruktūros plėtra) sutikimas, kad, vadovaujantis šio įstatymo 15 straipsnio 5 dalimi, atsiskaitant už savivaldybės infrastruktūros plėtrai Vyriausybės nustatyta tvarka savivaldybės nuosavybėn perleidžiamą jam nuosavybės teise priklausantį žemės sklypą (jo dalį), būtų įskaityta savivaldybės infrastruktūros plėtros įmoka ar jos dalis;
 
-10) žemės sklypo (jo dalies) įsigijimo savivaldybės nuosavybėn, kai jis numatomas, sąlygos ir terminai.
+10) žemės sklypo (jo dalies) įsigijimo savivaldybės nuosavybėn, kai jis numatomas, sąlygos ir terminai;
+
+11) numatoma ar nenumatoma galimybė naudoti neužbaigtą statyti ir (ar) įrengti inžinerinę savivaldybės infrastruktūrą, jos naudojimo tvarka ir sąlygos; sutikimas suteikti savivaldybės infrastruktūros valdytojui teisę spręsti dėl kitiems asmenims (vartotojams) priklausančios infrastruktūros (inžinerinių tinklų ar susisiekimo komunikacijų) prijungimo prie neužbaigtos statyti ir (ar) įrengti inžinerinės savivaldybės infrastruktūros, kai numatoma galimybė naudoti neužbaigtą statyti ir (ar) įrengti inžinerinę savivaldybės infrastruktūrą.
+Papildyta straipsnio punktu:
+[Nr. XV-1147](../../pakeitimai/2026/XV-1147.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11911
 
 5. Savivaldybės infrastruktūros plėtros sutartyje šalių sutarimu gali būti kitų šio straipsnio 4 dalyje nenurodytų, bet jų esmei neprieštaraujančių sąlygų.
 
 6. Savivaldybės infrastruktūros plėtros sutartis įsigalioja, kai ją pasirašo sutarties šalys ir savivaldybės infrastruktūros plėtros organizatorius pasirašytą šios sutarties tekstą be šioje dalyje nurodytų asmens duomenų paskelbia Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ (toliau – IS „Infostatyba“). Draudžiama skelbti savivaldybės infrastruktūros plėtros iniciatoriaus, statytojo (vystytojo), kuris yra fizinis asmuo, ir kitų fizinių asmenų vardą ir pavardę, asmens kodą, gimimo datą, gyvenamąją vietą ir kitus duomenis, iš kurių gali būti nustatyta to asmens tapatybė. Už duomenų pateikimą be draudžiamų skelbti asmens duomenų atsako savivaldybės infrastruktūros plėtros organizatorius, teikiantis skelbti sutarties tekstą IS „Infostatyba“.
 
-7. Savivaldybės infrastruktūros plėtros sutarties šalių rašytiniu susitarimu sutartis gali būti keičiama, gali būti pratęsiamas savivaldybės infrastruktūros plėtros sutartyje nurodytas jos galiojimo terminas (iki kompensacijų už savivaldybės infrastruktūros plėtros iniciatoriaus (iniciatorių) lėšomis suprojektuotą ir pastatytą ar įrengtą savivaldybės infrastruktūrą išmokėjimo dienos) ar ji nutraukiama šio įstatymo ir Civilinio kodekso nustatytais atvejais ir tvarka.
+7. Savivaldybės infrastruktūros plėtros sutarties šalių rašytiniu susitarimu sutartis gali būti keičiama, gali būti pratęsiamas savivaldybės infrastruktūros plėtros sutartyje nurodytas jos galiojimo terminas (iki kompensacijų už savivaldybės infrastruktūros plėtros iniciatoriaus (iniciatorių) lėšomis suprojektuotą ir pastatytą ar įrengtą inžinerinę savivaldybės infrastruktūrą išmokėjimo dienos) ar ši sutartis nutraukiama šio įstatymo ir Civilinio kodekso nustatytais atvejais ir tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1147](../../pakeitimai/2026/XV-1147.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11911
 
 8. Savivaldybės infrastruktūros plėtros sutartis keičiama, kai Statybos įstatymo nustatyta tvarka pasikeičia savivaldybės infrastruktūros plėtros iniciatorius (iniciatoriai) (statytojas, vystytojas).
 
@@ -211,9 +226,12 @@ Straipsnio dalies pakeitimai:
 
 1) neišduodamas statybą leidžiantis dokumentas ir savivaldybės infrastruktūros plėtros iniciatorius (iniciatoriai) (statytojas, vystytojas) pateikia prašymą savivaldybės infrastruktūros plėtros organizatoriui dėl savivaldybės infrastruktūros plėtros sutarties nutraukimo;
 
-2) panaikinamas statybą leidžiančio dokumento galiojimas;
+2) panaikinamas statybą leidžiančio dokumento (dokumentų), kuriam (kuriems) išduoti savivaldybės infrastruktūros plėtros sutartis buvo privaloma, galiojimas;
 
-3) statybos darbai nuo statybą leidžiančio dokumento išdavimo dienos nepradedami per 3 metus.
+3) inžinerinės savivaldybės infrastruktūros statybos darbai nuo statybą leidžiančio dokumento išdavimo dienos arba nuo savivaldybės infrastruktūros plėtros sutarties sudarymo dienos, kai Statybos įstatymo nustatytais atvejais statybą leidžiantis dokumentas neprivalomas, nepradedami per 3 metus.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-1147](../../pakeitimai/2026/XV-1147.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11911
 
 10. Savivaldybės infrastruktūros plėtros organizatorius ne vėliau kaip per 10 darbo dienų nuo savivaldybės infrastruktūros plėtros iniciatoriaus (iniciatorių) (statytojo, vystytojo) prašymo gavimo dienos, statybą leidžiančio dokumento panaikinimo dienos ar šio straipsnio 9 dalies 3 punkte nurodyto 3 metų termino pabaigos priima sprendimą dėl savivaldybės infrastruktūros plėtros sutarties nutraukimo, apie priimtą sprendimą per 3 darbo dienas raštu informuoja savivaldybės infrastruktūros plėtros sutarties šalis ir šio straipsnio 6 dalyje nustatyta tvarka jį paskelbia IS „Infostatyba“.
 
@@ -263,7 +281,9 @@ a) šio įstatymo 15 straipsnio 2 ir 3 dalyse nustatytus atvejus, kai savivaldyb
 
 b) kai šio įstatymo 8 straipsnio 4 dalies 3 punkte nustatytu atveju savivaldybės infrastruktūros plėtros sutartyje susitarta dėl kiekvienos kitos to paties savivaldybės infrastruktūros plėtros iniciatoriaus mokėtinos savivaldybės infrastruktūros plėtros įmokos sumos įskaitymo į kompensacijos (mokėtinos už pagal anksčiau šio savivaldybės infrastruktūros plėtros iniciatoriaus sudarytą savivaldybės infrastruktūros plėtros sutartį suprojektuotą ir pastatytą ar įrengtą inžinerinę savivaldybės infrastruktūrą) sumą. Savivaldybės infrastruktūros plėtros įmoka dalimis turi būti sumokėta ne vėliau kaip iki statinių statybos užbaigimo dienos (jeigu atliekamos atskirų statinių statybos užbaigimo procedūros, – iki pirmojo statinio statybos užbaigimo). Jeigu statinio projekte, pagal kurį bus vykdomi statybos darbai, numatyta atskirų statinių statybą pradėti ne tuo pačiu metu (etapais), savivaldybės infrastruktūros plėtros įmoka savivaldybės infrastruktūros plėtros iniciatoriaus prašymu sumokama šio įstatymo 9 straipsnio 2 dalies 6 punkte nustatyta tvarka tik už tą statinį, apie kurio statybos pradžią pranešta;
 
-2) per savivaldybės infrastruktūros plėtros sutartyje nustatytą terminą, bet ne vėliau kaip iki statinių, kuriems reikalinga infrastruktūros plėtra, statybos užbaigimo (jeigu atliekamos atskirų statinių statybos užbaigimo procedūros – iki pirmojo statinio statybos užbaigimo) Statybos įstatymo nustatyta tvarka pastato ar kitų teisės aktų nustatyta tvarka įrengia ir neatlygintinai perduoda savivaldybės infrastruktūros plėtros sutartyje nurodytą infrastruktūrą šioje sutartyje nurodytiems savivaldybės infrastruktūros valdytojams;
+2) per savivaldybės infrastruktūros plėtros sutartyje nustatytą terminą, bet ne vėliau kaip iki statinių, kuriems reikalinga infrastruktūros plėtra, statybos užbaigimo (jeigu atliekamos atskirų statinių statybos užbaigimo procedūros – iki pirmojo statinio statybos užbaigimo) Statybos įstatymo nustatyta tvarka pastato ar kitų teisės aktų nustatyta tvarka įrengia ir neatlygintinai perduoda savivaldybės infrastruktūros plėtros sutartyje nurodytą inžinerinę savivaldybės infrastruktūrą šioje sutartyje nurodytiems savivaldybės infrastruktūros valdytojams valdyti nuosavybės teise. Kai savivaldybės infrastruktūros plėtros sutartyje nustatyta, kad joje nurodyta inžinerinė savivaldybės infrastruktūra gali būti naudojama iki jos statybos ir (ar) įrengimo užbaigimo, savivaldybės infrastruktūros plėtros iniciatorius: iki statinių, kuriems reikalinga infrastruktūros plėtra, statybos užbaigimo (jeigu atliekamos atskirų statinių statybos užbaigimo procedūros – iki pirmojo statinio statybos užbaigimo) Statybos įstatymo nustatyta tvarka pastato ar kitų teisės aktų nustatyta tvarka įrengia savivaldybės infrastruktūros plėtros sutartyje nurodytą inžinerinę savivaldybės infrastruktūrą ir savivaldybės infrastruktūros valdytojui perduoda teisę priimti sprendimus dėl kitiems asmenims (vartotojams) priklausančios infrastruktūros (inžinerinių tinklų ar susisiekimo komunikacijų) prijungimo prie neužbaigtos statyti ir (ar) įrengti inžinerinės savivaldybės infrastruktūros; neatlygintinai perduoda savivaldybės infrastruktūros plėtros sutartyje nurodytą užbaigtą statyti ir (ar) įrengti inžinerinę savivaldybės infrastruktūrą šioje sutartyje nurodytiems savivaldybės infrastruktūros valdytojams valdyti nuosavybės teise nurodytais terminais ir sąlygomis;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1147](../../pakeitimai/2026/XV-1147.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11911
 
 3) per savivaldybės infrastruktūros plėtros sutartyje nustatytą terminą, bet ne vėliau kaip iki statinių, kuriems reikalinga infrastruktūros plėtra, statybos užbaigimo (jeigu atliekamos atskirų statinių statybos užbaigimo procedūros – iki pirmojo statinio statybos užbaigimo) žemės sklypas (jo dalis), reikalingas savivaldybės infrastruktūros plėtrai, gali būti įsigyjamas savivaldybės nuosavybėn Vyriausybės nustatyta tvarka.
 
@@ -354,9 +374,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2419](../../pakeitimai/2023/XIV-2419.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25640
 
-4. Kompensacijos už prioritetinės savivaldybės infrastruktūros plėtrą pagal teritorijų planavimo dokumentuose nustatytus vystymo etapus, savivaldybės infrastruktūros plėtros sutartyse nustatytas kompensavimo sąlygas, savivaldybės infrastruktūros perdavimo savivaldybės infrastruktūros valdytojui (valdytojams) terminą mokamos iš savivaldybės biudžeto ir (ar) kituose įstatymuose nustatytais atvejais – iš savivaldybės infrastruktūros valdytojo biudžeto, taip pat iš Programos lėšų, sukauptų iš prioritetinės savivaldybės infrastruktūros įmokų. Savivaldybė ir (ar) savivaldybės infrastruktūros valdytojas privalo kompensuoti savivaldybės infrastruktūros plėtros sutartyje numatytas savivaldybės infrastruktūros plėtros iniciatoriaus išlaidas, patirtas įgyvendinant savivaldybės infrastruktūros plėtros sutartyje numatytos prioritetinės savivaldybės infrastruktūros plėtrą. Kompensacijos už neprioritetinės savivaldybės infrastruktūros plėtrą mokamos iš savivaldybės infrastruktūros plėtros įmokų, kurios surenkamos iš statytojų (vystytojų), prisijungiančių prie savivaldybės infrastruktūros plėtros iniciatoriaus pastatytos ar įrengtos savivaldybės infrastruktūros. Kompensacijos už neprioritetinės infrastruktūros plėtrą nemokamos, kai prie savivaldybės infrastruktūros plėtros iniciatoriaus pastatytos ar įrengtos savivaldybės infrastruktūros nauji statytojai (vystytojai) neprisijungia.
+4. Kompensacijos už prioritetinės savivaldybės infrastruktūros plėtrą pagal teritorijų planavimo dokumentuose nustatytus vystymo etapus, savivaldybės infrastruktūros plėtros sutartyse nustatytas kompensavimo sąlygas, savivaldybės infrastruktūros perdavimo savivaldybės infrastruktūros valdytojui (valdytojams) terminą mokamos iš savivaldybės biudžeto ir (ar) kituose įstatymuose nustatytais atvejais – iš savivaldybės infrastruktūros valdytojo biudžeto, taip pat iš Programos lėšų, sukauptų iš prioritetinės savivaldybės infrastruktūros įmokų. Savivaldybė ir (ar) savivaldybės infrastruktūros valdytojas privalo kompensuoti savivaldybės infrastruktūros plėtros sutartyje numatytas savivaldybės infrastruktūros plėtros iniciatoriaus išlaidas, patirtas įgyvendinant savivaldybės infrastruktūros plėtros sutartyje numatytos prioritetinės savivaldybės infrastruktūros plėtrą. Kompensacijos už neprioritetinės savivaldybės infrastruktūros plėtrą mokamos iš savivaldybės infrastruktūros plėtros įmokų, kurios surenkamos iš statytojų (vystytojų), prisijungiančių prie savivaldybės infrastruktūros plėtros iniciatoriaus pastatytos ar įrengtos savivaldybės infrastruktūros ir (ar) statančių (rekonstruojančių) statinius, kuriems reikalinga savivaldybės infrastruktūra šios infrastruktūros aptarnaujamoje teritorijoje, nustatytoje teritorijų planavimo dokumentuose ar, kai juose nenustatyta, savivaldybės infrastruktūros valdytojo patvirtintuose dokumentuose. Kompensacijos už neprioritetinės infrastruktūros plėtrą nemokamos, kai prie savivaldybės infrastruktūros plėtros iniciatoriaus pastatytos ar įrengtos savivaldybės infrastruktūros nauji statytojai (vystytojai) neprisijungia ir (ar) statomiems (rekonstruojamiems) statiniams savivaldybės infrastruktūra nereikalinga.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-646](../../pakeitimai/2021/XIV-646.md), 2021-11-16, paskelbta TAR 2021-11-25, i. k. 2021-24312
+[Nr. XV-1147](../../pakeitimai/2026/XV-1147.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11911
 
 5. Kompensacijos dydis negali viršyti infrastruktūros plėtros iniciatoriaus išlaidų, patirtų įgyvendinant nurodytą savivaldybės infrastruktūros plėtrą, dydžio.
 
@@ -470,3 +491,8 @@ Lietuvos Respublikos savivaldybių infrastruktūros plėtros įstatymo Nr. XIII-
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-3086](../../pakeitimai/2024/XIV-3086.md), 2024-11-07, paskelbta TAR 2024-11-18, i. k. 2024-20024
 Lietuvos Respublikos savivaldybių infrastruktūros plėtros įstatymo Nr. XIII-2895 15 straipsnio pakeitimo įstatymas
+
+5.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1147](../../pakeitimai/2026/XV-1147.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11911
+Lietuvos Respublikos savivaldybių infrastruktūros plėtros įstatymo Nr. XIII-2895 2, 8, 10 ir 13 straipsnių pakeitimo įstatymas
