@@ -1,3 +1,5 @@
+Konstitucinis įstatymas paskelbtas: TAR 2024-07-05, i. k. 2024-12627
+
 LIETUVOS RESPUBLIKOS
 PILIEČIŲ ĮSTATYMŲ LEIDYBOS INICIATYVOS
 KONSTITUCINIS ĮSTATYMAS
@@ -183,7 +185,9 @@ INICIATYVINĖS GRUPĖS REGISTRAVIMAS
 
 1. Vyriausioji rinkimų komisija ne vėliau kaip per 5 darbo dienas nuo sprendimo įregistruoti iniciatyvinę grupę priėmimo dienos turi išduoti šios grupės koordinatoriams reikiamą piliečių parašų rinkimo lapų skaičių, sukurti Vyriausiosios rinkimų komisijos informacinėje sistemoje prieigą prie elektroninės formos piliečių parašų rinkimo lapo ir sudaryti galimybę jame pasirašyti elektroninių ryšių priemonėmis ir susipažinti ne tik su iniciatyvos projektu, bet ir su jo aiškinamuoju raštu. Iniciatyvinė grupė gali pasirinkti piliečių parašus rinkti tik elektroniniu būdu ir piliečių parašų rinkimo lapų neimti arba imti tik jų dalį.
 
-2. Piliečių parašų rinkimo lape turi būti išdėstomas visas Vyriausiosios rinkimų komisijos sprendimu patvirtinto iniciatyvos projekto tekstas, įrašoma, kad piliečiai, pasirašydami šiame lape, patvirtina savo siūlymą Seimui priimti šį iniciatyvos projektą, nurodoma vieta piliečių parašams, kartu nurodant kiekvieno pasirašančiojo vardą, pavardę, asmens tapatybę patvirtinančio dokumento numerį, gimimo datą, pasirašymo datą, taip pat gali būti pateikiama papildoma informacija, reikalinga šiame įstatyme nustatytiems reikalavimams užtikrinti. Piliečių parašų rinkimo lapo pabaigoje turi būti nurodomi parašus rinkusio asmens vardas ir pavardė, jo asmens tapatybę patvirtinančio dokumento numeris, gyvenamosios vietos adresas, parašas ir pasirašymo data.
+2. Piliečių parašų rinkimo lape turi būti išdėstomas visas Vyriausiosios rinkimų komisijos sprendimu patvirtinto iniciatyvos projekto tekstas, įrašoma, kad piliečiai, pasirašydami šiame lape, patvirtina savo siūlymą Seimui priimti šį iniciatyvos projektą, nurodoma vieta piliečių parašams, kartu nurodant kiekvieno pasirašančiojo vardą, pavardę, asmens tapatybę patvirtinančio dokumento numerį, gimimo datą, pasirašymo datą, taip pat gali būti pateikiama papildoma informacija, reikalinga šiame įstatyme nustatytiems reikalavimams užtikrinti. Piliečių parašų rinkimo lapo pabaigoje turi būti nurodomi parašus rinkusio asmens vardas ir pavardė, jo asmens tapatybę patvirtinančio dokumento numeris, parašas ir pasirašymo data.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1130](../pakeitimai/2026/XV-1130.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11969
 
 3. Elektroninės formos piliečių parašų rinkimo lapas turi atitikti Vyriausiosios rinkimų komisijos sprendimu dėl iniciatyvinės grupės įregistravimo patvirtintą piliečių parašų rinkimo lapo formą, išskyrus reikalavimą jame išdėstyti iniciatyvos projekto tekstą ir piliečių parašus rinkusio asmens duomenis. Elektroninės formos piliečių parašų rinkimo lape pateikiama aktyvi nuoroda į Vyriausiosios rinkimų komisijos interneto svetainėje skelbiamą iniciatyvos projektą ir jo aiškinamąjį raštą. Sukūrus prieigą prie elektroninės formos piliečių parašų rinkimo lapo, informacija apie šią prieigą ir aktyvi nuoroda į elektroninės formos piliečių parašų rinkimo lapą nedelsiant paskelbiamos Vyriausiosios rinkimų komisijos interneto svetainėje.
 
@@ -345,3 +349,10 @@ Pripažinti netekusiu galios Lietuvos Respublikos piliečių įstatymų leidybos
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 Respublikos Prezidentas                                                                                          Gitanas Nausėda
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Konstitucinis įstatymas
+[Nr. XV-1130](../pakeitimai/2026/XV-1130.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11969
+Lietuvos Respublikos piliečių įstatymų leidybos iniciatyvos konstitucinio įstatymo Nr. XIV-2829 10 straipsnio pakeitimo konstitucinis įstatymas
