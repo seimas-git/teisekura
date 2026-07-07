@@ -2252,18 +2252,25 @@ Straipsnio dalies pakeitimai:
 
 9. Elektros ir elektroninės įrangos gamintojai ir importuotojai turi organizuoti savo organizuojamose elektros ir elektroninės įrangos atliekų tvarkymo sistemose, komunalinių atliekų tvarkymo sistemai priklausančiose didelių gabaritų atliekų surinkimo aikštelėse, iš platintojų surinktų buitinių elektros ir elektroninės įrangos atliekų tvarkymą taip:
 
+1) po 2005 m. rugpjūčio 13 d. Lietuvos Respublikos vidaus rinkai verslo tikslais tiektos elektros ir elektroninės įrangos, išskyrus fotovoltines plokštes, visų buitinių atliekų (istorinių elektros ir elektroninės įrangos atliekų) tvarkymą rinkoje dalyvaujantys elektros ir elektroninės įrangos gamintojai ir importuotojai turi finansuoti proporcingai savo užimamai atitinkamos kategorijos produktų grupės įrangos rinkos daliai;
+
+2) elektros ir elektroninės įrangos gamintojai ir importuotojai turi finansuoti buitinių elektros ir elektroninės įrangos atliekų, gautų iš fotovoltinių plokščių, patiektų Lietuvos Respublikos vidaus rinkai verslo tikslais po 2012 m. rugpjūčio 13 d., tvarkymą;
+
+3) elektros ir elektroninės įrangos gamintojai ir importuotojai turi finansuoti visos savo nuo 2018 m. rugpjūčio 15 d. Lietuvos Respublikos vidaus rinkai verslo tikslais tiektos elektros ir elektroninės įrangos buitinių atliekų tvarkymą.
+
 Straipsnio dalies pakeitimai:
-[Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
-1) iki 2005 m. rugpjūčio 13 d. Lietuvos Respublikos vidaus rinkai verslo tikslais tiektos elektros ir elektroninės įrangos visų buitinių atliekų (istorinių elektros ir elektroninės įrangos atliekų) tvarkymą rinkoje dalyvaujantys elektros ir elektroninės įrangos gamintojai ir importuotojai turi finansuoti proporcingai jų užimamai atitinkamos kategorijos produktų grupės įrangos rinkos daliai;
+10. Elektros ir elektroninės įrangos gamintojai ir importuotojai privalo užtikrinti nebuitinių elektros ir elektroninės įrangos atliekų tvarkymą taip:
 
-2) elektros ir elektroninės įrangos gamintojai ir importuotojai turi finansuoti visos savo nuo 2005 m. rugpjūčio 13 d. Lietuvos Respublikos vidaus rinkai verslo tikslais tiektos elektros ir elektroninės įrangos buitinių atliekų tvarkymą.
+1) po 2005 m. rugpjūčio 13 d. Lietuvos Respublikos vidaus rinkai verslo tikslais tiektos elektros ir elektroninės įrangos, išskyrus fotovoltines plokštes, atliekų (istorinių elektros ir elektroninės įrangos atliekų), atiduodamų perkant naują tos pačios paskirties elektros ir elektroninę įrangą, tvarkymą privalo finansuoti gamintojai ir importuotojai, tiekiantys šią įrangą;
 
-10. Elektros ir elektroninės įrangos gamintojai ir importuotojai privalo užtikrinti ne buitinių elektros ir elektroninės įrangos atliekų tvarkymą taip:
+2) elektros ir elektroninės įrangos gamintojai ir importuotojai turi finansuoti nebuitinių elektros ir elektroninės įrangos atliekų, gautų iš fotovoltinių plokščių, patiektų Lietuvos Respublikos vidaus rinkai verslo tikslais po 2012 m. rugpjūčio 13 d., tvarkymą;
 
-1) elektros ir elektroninės įrangos, Lietuvos Respublikos vidaus rinkai verslo tikslais tiektos iki 2005 m. rugpjūčio 13 d., atliekų (istorinių elektros ir elektroninės įrangos atliekų), atiduodamų perkant naują tos pačios paskirties elektros ir elektroninę įrangą, tvarkymą privalo finansuoti gamintojai ir importuotojai, tiekiantys šią įrangą;
+3) elektros ir elektroninės įrangos gamintojai ir importuotojai privalo finansuoti nuo 2018 m. rugpjūčio 15 d. Lietuvos Respublikos vidaus rinkai verslo tikslais tiektos savo elektros ir elektroninės įrangos nebuitinių atliekų tvarkymą.
 
-2) elektros ir elektroninės įrangos gamintojai ir importuotojai privalo finansuoti nuo 2005 m. rugpjūčio 13 d. Lietuvos Respublikos vidaus rinkai verslo tikslais tiektos savo elektros ir elektroninės įrangos ne buitinių atliekų tvarkymą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 11. Šio straipsnio 10 dalyje nenurodytų ne buitinių elektros ir elektroninės įrangos atliekų tvarkymą turi užtikrinti šių atliekų turėtojai – perduoti tokias atliekas turinčiam teisę tvarkyti atliekų tvarkytojui.
 
@@ -4024,3 +4031,8 @@ Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 2, 4, 25, 28, 30, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 pakeitimo įstatymas
+
+31.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
+Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 1, 2, 4, 30, 32-1, 34, 34-1, 34-18, 34-22, 34-24, 34-25, 34-26, 34-30, 34-31 straipsnių, aštuntojo-4 skirsnio, aštuntojo-5 skirsnio pavadinimo, 5 priedo pakeitimo ir Įstatymo papildymo 4-3 straipsniu įstatymas
