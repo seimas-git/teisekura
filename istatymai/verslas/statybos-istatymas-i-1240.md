@@ -1484,7 +1484,6 @@ STATYBINIAI TYRIMAI. STATINIO PROJEKTAVIMAS
 24 straipsnis. Statinio projektas. Prisijungimo sąlygos
 
 1. Atsižvelgiant į statinio kategoriją ir statybos darbų rūšį, rengiami statinio projektai:
-
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2413](../../pakeitimai/2023/XIV-1754--2024-01-01.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25634
 
@@ -1496,7 +1495,9 @@ Straipsnio dalies pakeitimai:
 
 4) kapitalinio remonto projektas – ypatingojo ar neypatingojo statinio kapitaliniam remontui; kultūros paveldo statinio kapitaliniam remontui;
 
-5) paprastojo remonto projektas – branduolinės energetikos objekto statinių paprastajam remontui; kultūros paveldo statinio paprastajam remontui;
+5) paprastojo remonto projektas – branduolinės energetikos objekto statinių paprastajam remontui;
+Straipsnio punkto pakeitimai:
+[Nr. XV-547](../../pakeitimai/2026/XV-547.md), 2025-11-18, paskelbta TAR 2025-12-02, i. k. 2025-20531
 
 6) supaprastintas statybos projektas – naujo nesudėtingojo statinio statybai;
 
@@ -1518,7 +1519,9 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio punktu:
 [Nr. XIV-2413](../../pakeitimai/2023/XIV-1754--2024-01-01.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25634
 
-2. Jeigu numatoma atlikti statybos darbus, priskiriamus skirtingoms statybos rūšims, arba numatoma atlikti kultūros paveldo statinio tvarkomuosius statybos darbus, tvarkomuosius paveldosaugos darbus, gali būti rengiamas vienas skirtingas statybos rūšis, tvarkomuosius statybos ir paveldosaugos darbus jungiantis statinio projektas, statinio projekto pavadinime nurodant atliekamų darbų rūšis.
+2. Jeigu numatoma atlikti statybos darbus, priskiriamus skirtingoms statybos rūšims, arba numatoma atlikti kultūros paveldo statybos ir tvarkybos darbus, rengiamas vienas skirtingas statybos ir (ar) tvarkybos rūšis jungiantis statinio projektas, statinio projekto pavadinime nurodant atliekamų darbų rūšis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-547](../../pakeitimai/2026/XV-547.md), 2025-11-18, paskelbta TAR 2025-12-02, i. k. 2025-20531
 
 21. Jeigu rekonstruojamo pastato tūris padidėja daugiau negu 100 procentų, jam taikomi įstatymuose ir jų įgyvendinamuosiuose teisės aktuose, teritorijų planavimo dokumentuose nustatyti naujo statinio projektavimui ir statybai keliami reikalavimai.
 Papildyta straipsnio dalimi:
@@ -1562,13 +1565,15 @@ Straipsnio dalies pakeitimai:
 [Nr. XV-1145](../../pakeitimai/2026/XV-1145.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11922
 
 6. Savivaldybės administracija, gavusi šio straipsnio 4 dalyje nurodytus duomenis, per 3 darbo dienas pateikia aplinkos ministro patvirtintos formos paraiškas:
+
+1) Kultūros paveldo departamentui prie Kultūros ministerijos (jo teritoriniam padaliniui) – specialiesiems paveldosaugos reikalavimams, taikomiems regioninio ir nacionalinio reikšmingumo lygmens kultūros paveldo objektui ar jo teritorijai, tokio kultūros paveldo objekto teritorijoje esančiam statiniui, regioninio, nacionalinio reikšmingumo lygmens ir (ar) valstybės saugomoje kultūros paveldo vietovėje ar jų apsaugos zonose esančiam statiniui, parengti;
+
+2) savivaldybės administracijos padaliniui ar valstybės tarnautojui, atsakingam už nekilnojamojo kultūros paveldo apsaugą, – specialiesiems paveldosaugos reikalavimams, taikomiems vietinio reikšmingumo lygmens ar savivaldybės saugomam kultūros paveldo objektui ar jo teritorijai, tokio kultūros paveldo objekto teritorijoje esančiam statiniui, vietinio reikšmingumo lygmens arba savivaldybės saugomoje kultūros paveldo vietovėje ar jų apsaugos zonose esančiam statiniui, parengti;
+
+3) saugomos teritorijos direkcijai – specialiesiems saugomos teritorijos tvarkymo ir apsaugos reikalavimams, taikomiems konkrečiam projektuojamam statiniui, sklypui ar teritorijai konservacinės apsaugos prioriteto teritorijoje ar kompleksinėje saugomoje teritorijoje, parengti.
+
 Straipsnio dalies pakeitimai:
-[Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
-[Nr. XIV-2413](../../pakeitimai/2023/XIV-1754--2024-01-01.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25634
-
-1) Kultūros paveldo departamentui prie Kultūros ministerijos (jo teritoriniam padaliniui) – specialiesiems paveldosaugos reikalavimams, taikomiems kultūros paveldo objektui ar jo teritorijai, kultūros paveldo objekto teritorijoje esančiam statiniui, kultūros paveldo vietovėje ar jų apsaugos zonose, parengti;
-
-2) saugomos teritorijos direkcijai – specialiesiems saugomos teritorijos tvarkymo ir apsaugos reikalavimams, taikomiems konkrečiam projektuojamam statiniui, sklypui ar teritorijai konservacinės apsaugos prioriteto teritorijoje ar kompleksinėje saugomoje teritorijoje, parengti.
+[Nr. XV-547](../../pakeitimai/2026/XV-547.md), 2025-11-18, paskelbta TAR 2025-12-02, i. k. 2025-20531
 
 7. Specialieji paveldosaugos reikalavimai ir specialieji saugomos teritorijos tvarkymo ir apsaugos reikalavimai parengiami per 7 darbo dienas gavus savivaldybės administracijos paraišką ir pateikiami savivaldybės administracijos valstybės tarnautojui (-ams), atliekančiam (-iems) savivaldybės vyriausiojo architekto funkcijas (toliau – savivaldybės vyriausiasis architektas). Savivaldybės vyriausiasis architektas, gavęs šio straipsnio 4 dalyje nurodytus duomenis, per 10 darbo dienų parengia specialiuosius architektūros reikalavimus. Savivaldybės vyriausiasis architektas gali konsultuotis su visuomene dėl specialiųjų architektūros reikalavimų nustatymo, jeigu rengdamas šiuos reikalavimus nustato papildomos informacijos, kurią gali suteikti visuomenė, poreikį. Tokiu atveju specialiųjų architektūros reikalavimų projektas paskelbiamas Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ ir konsultuojamasi su visuomene aplinkos ministro nustatyta tvarka. Konsultuojantis su visuomene, savivaldybės vyriausiojo architekto sprendimu specialiųjų architektūros reikalavimų išdavimo terminas pratęsiamas ne ilgiau kaip 20 darbo dienų.
 Straipsnio dalies pakeitimai:
@@ -1740,7 +1745,9 @@ d) atliekant nesudėtingojo statinio kapitalinį remontą, kai keičiama statini
 
 a) ypatingajam ar neypatingajam statiniui konservacinės apsaugos prioriteto ar kompleksinėje saugomoje teritorijoje, kai atliekamas esminis statinio išvaizdos keitimas;
 
-b) kultūros paveldo statiniui, kai atliekamas esminis statinio išvaizdos keitimas;
+b) Neteko galios nuo 2026-11-01
+Papunkčio naikinimas:
+[Nr. XV-547](../../pakeitimai/2026/XV-547.md), 2025-11-18, paskelbta TAR 2025-12-02, i. k. 2025-20531
 
 c) ypatingajam ar neypatingajam statiniui kultūros paveldo objekto teritorijoje ar kultūros paveldo vietovėje, kai atliekamas esminis statinio išvaizdos keitimas;
 
@@ -1750,16 +1757,9 @@ e) branduolinės energetikos objekto statiniui;
 
 f) atliekant nesudėtingojo statinio paprastąjį remontą, kai keičiama statinio kategorija į neypatingąjį ar ypatingąjį statinį;
 
-6) leidimas pakeisti statinio ar patalpos paskirtį, kai dėl to keičiasi:
-
-a) pastato priskyrimas atitinkamai pastatų paskirties grupei;
-
-b) patalpos priskyrimas atitinkamai patalpų paskirties grupei;
-
-c) inžinerinio statinio priskyrimas atitinkamai inžinerinių statinių grupei;
-
+6) leidimas pakeisti statinio arba jo dalies paskirtį, kai dėl to keičiasi statinio ar jo dalies priskyrimas atitinkamai statinių ar patalpų paskirties grupei;
 Straipsnio punkto pakeitimai:
-[Nr. XV-264](../../pakeitimai/2025/XV-264.md), 2025-06-10, paskelbta TAR 2025-06-19, i. k. 2025-11113
+[Nr. XV-547](../../pakeitimai/2026/XV-547.md), 2025-11-18, paskelbta TAR 2025-12-02, i. k. 2025-20531
 
 61) leidimas formuoti nekilnojamojo turto kadastro objektus:
 
@@ -1943,13 +1943,14 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2413](../../pakeitimai/2023/XIV-1754--2024-01-01.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25634
 
-10. Savivaldybių administracijos paveldosaugos padaliniai tikrina statinio projektų atitiktį nekilnojamojo kultūros paveldo apsaugą ir tvarkybą reglamentuojantiems teisės aktams, kai tvarkomieji statybos darbai projektuojami savivaldybės tarybos saugomais paskelbtuose kultūros paveldo objektuose, saugomais paskelbtuose kultūros paveldo vietovėse ir jų apsaugos zonose esančiuose statiniuose (išskyrus ten esančius regioninio ir nacionalinio reikšmingumo lygmens kultūros paveldo objektus, valstybės saugomus kultūros paveldo objektus, paminklus). Kultūros ministerijos įgaliota institucija ar įstaiga tikrina statinio projektų atitiktį nekilnojamojo kultūros paveldo apsaugą ir tvarkybą reglamentuojantiems teisės aktams, kai tvarkomieji statybos darbai projektuojami valstybės saugomais paskelbtuose objektuose, jų teritorijose ir apsaugos zonose, regioninio ir nacionalinio reikšmingumo lygmens kultūros paveldo objektuose ir jų teritorijose, valstybės saugomomis paskelbtose kultūros paveldo vietovėse ir jų apsaugos zonose (išskyrus ten esančius savivaldybės tarybos saugomais paskelbtus kultūros paveldo objektus), regioninio ir nacionalinio reikšmingumo lygmens kultūros paveldo vietovėse ir jų apsaugos zonose (išskyrus ten esančius savivaldybės tarybos saugomais paskelbtus kultūros paveldo objektus), kultūriniuose rezervatuose ir draustiniuose, kompleksiniuose (kraštovaizdžio) draustiniuose, istoriniuose nacionaliniuose, istoriniuose regioniniuose parkuose esančiuose statiniuose (išskyrus ten esančius savivaldybės tarybos saugomais paskelbtus kultūros paveldo objektus).
+10. Savivaldybių administracijos paveldosaugos padaliniai tikrina statinio projektų atitiktį nekilnojamojo kultūros paveldo apsaugą ir tvarkybą reglamentuojantiems teisės aktams, kai statybos ir (ar) tvarkomieji statybos darbai projektuojami vietinio reikšmingumo lygmens ar savivaldybės tarybos saugomais paskelbtuose kultūros paveldo objektuose, saugomais paskelbtuose kultūros paveldo vietovėse ir jų apsaugos zonose esančiuose statiniuose (išskyrus ten esančius regioninio ir nacionalinio reikšmingumo lygmens kultūros paveldo objektus, valstybės saugomus kultūros paveldo objektus, paminklus). Kultūros ministerijos įgaliota institucija ar įstaiga tikrina statinio projektų atitiktį nekilnojamojo kultūros paveldo apsaugą ir tvarkybą reglamentuojantiems teisės aktams, kai statybos ir (ar) tvarkomieji statybos darbai projektuojami valstybės saugomais paskelbtuose objektuose, jų teritorijose ir apsaugos zonose, regioninio ir nacionalinio reikšmingumo lygmens kultūros paveldo objektuose ir jų teritorijose, valstybės saugomomis paskelbtose kultūros paveldo vietovėse ir jų apsaugos zonose (išskyrus ten esančius vietinio reikšmingumo lygmens ar savivaldybės tarybos saugomais paskelbtus kultūros paveldo objektus), regioninio ir nacionalinio reikšmingumo lygmens kultūros paveldo vietovėse ir jų apsaugos zonose (išskyrus ten esančius vietinio reikšmingumo lygmens ar savivaldybės tarybos saugomais paskelbtus kultūros paveldo objektus), kultūriniuose rezervatuose ir draustiniuose, kompleksiniuose (kraštovaizdžio) draustiniuose, istoriniuose nacionaliniuose, istoriniuose regioniniuose parkuose esančiuose statiniuose (išskyrus ten esančius vietinio reikšmingumo lygmens ar savivaldybės tarybos saugomais paskelbtus kultūros paveldo objektus).
 Straipsnio dalies pakeitimai:
 [Nr. XIII-706](../../pakeitimai/2017/XIII-706.md), 2017-11-07, paskelbta TAR 2017-11-14, i. k. 2017-17968
 [Nr. XIII-2187](../../pakeitimai/2019/XIII-2187.md), 2019-06-06, paskelbta TAR 2019-06-20, i. k. 2019-09971
 [Nr. XIV-340](../../pakeitimai/2021/XIV-340.md), 2021-05-20, paskelbta TAR 2021-06-04, i. k. 2021-12948
 [Nr. XIV-1754](../../pakeitimai/2019/XIII-2187--2023-01-01.md), 2022-12-22, paskelbta TAR 2022-12-30, i. k. 2022-27572
 [Nr. XIV-2413](../../pakeitimai/2023/XIV-1754--2024-01-01.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25634
+[Nr. XV-547](../../pakeitimai/2026/XV-547.md), 2025-11-18, paskelbta TAR 2025-12-02, i. k. 2025-20531
 
 11. Kai šio įstatymo nustatytais atvejais statybą leidžiančius dokumentus išduoda Valstybinė teritorijų planavimo ir statybos inspekcija prie Aplinkos ministerijos, statybą leidžiančio dokumento išdavimo procedūras ji atlieka aplinkos ministro nustatyta tvarka.
 
@@ -2063,7 +2064,9 @@ Straipsnio dalies pakeitimai:
 
 29. Leidimas statyti, rekonstruoti, atlikti kapitalinį remontą ar griauti branduolinės energetikos objekto statinius išduodamas Lietuvos Respublikos branduolinės energijos įstatymo nustatyta tvarka. Leidimas atlikti branduolinės energetikos objekto statinio atnaujinimą (modernizavimą), paprastąjį remontą, pakeisti branduolinės energetikos objekto statinio ar jo dalies paskirtį, tęsti sustabdytą branduolinės energetikos objekto statinio statybą išduodamas šio įstatymo nustatyta tvarka.
 
-30. Statybą leidžiantis dokumentas kultūros paveldo statinio tvarkomiesiems statybos darbams atlikti išduodamas šio įstatymo nustatyta tvarka, atsižvelgiant į statybos rūšį.
+30. Statybą leidžiantis dokumentas kultūros paveldo statinio statybos darbams atlikti išduodamas šio įstatymo ir Nekilnojamojo kultūros paveldo apsaugos įstatymo nustatyta tvarka, atsižvelgiant į statybos rūšį.
+Straipsnio dalies pakeitimai:
+[Nr. XV-547](../../pakeitimai/2026/XV-547.md), 2025-11-18, paskelbta TAR 2025-12-02, i. k. 2025-20531
 
 31. Laikinųjų statinių naudojimo terminas gali būti pratęstas suinteresuotųjų asmenų prašymu. Laikinųjų statinių naudojimo termino pratęsimo tvarką nustato aplinkos ministras. Laikinasis statinys ir teisės į jį Nekilnojamojo turto registre neregistruojami.
 
@@ -2141,7 +2144,9 @@ Straipsnio dalies pakeitimai:
 
 16) ar projektinių pasiūlymų, kuriuose planuojamas naujų nekilnojamojo turto kadastro objektų formavimas ar esamų pertvarkymas (padalijimas, atidalijimas, sujungimas, perdalijimas (amalgamacija)), sprendiniai atitinka aplinkos ministro nustatytus reikalavimus;
 
-17) kaip savivaldybės saugomais paskelbtų kultūros paveldo statinio, taip pat statinio, suprojektuoto savivaldybės saugomu paskelbto kultūros paveldo objekto teritorijoje, savivaldybės saugoma paskelbtoje kultūros paveldo vietovėje, savivaldybės saugomu paskelbto kultūros paveldo objekto ar kultūros paveldo vietovės apsaugos zonose, projektiniai pasiūlymai atitinka nekilnojamojo kultūros paveldo apsaugą ir tvarkybą reglamentuojančių teisės aktų reikalavimus ir specialiuosius paveldosaugos reikalavimus; kaip projektiniais pasiūlymais išsaugomas nekilnojamųjų kultūros vertybių ir jų aplinkos autentiškumas, šių vertybių vertingosios savybės; kaip projektiniai pasiūlymai, parengti kultūros paveldo objektų ar kultūros paveldo vietovių teritorijose arba jų apsaugos zonose, atitinka Specialiųjų žemės naudojimo sąlygų įstatymo 60 straipsnyje nustatytas specialiąsias žemės naudojimo sąlygas ir specialiuosius paveldosaugos reikalavimus (jeigu jie išduoti);
+17) kaip vietinio reikšmingumo lygmens ar savivaldybės saugomais paskelbtų kultūros paveldo statinio, taip pat statinio, suprojektuoto savivaldybės saugomu paskelbto kultūros paveldo objekto teritorijoje, savivaldybės saugoma paskelbtoje kultūros paveldo vietovėje, savivaldybės saugomu paskelbto kultūros paveldo objekto ar kultūros paveldo vietovės apsaugos zonose, projektiniai pasiūlymai atitinka nekilnojamojo kultūros paveldo apsaugą ir tvarkybą reglamentuojančių teisės aktų reikalavimus ir specialiuosius paveldosaugos reikalavimus; kaip projektiniais pasiūlymais išsaugomas nekilnojamųjų kultūros vertybių ir jų aplinkos autentiškumas, šių vertybių vertingosios savybės; kaip projektiniai pasiūlymai, parengti kultūros paveldo objektų ar kultūros paveldo vietovių teritorijose arba jų apsaugos zonose, atitinka Specialiųjų žemės naudojimo sąlygų įstatymo 60 straipsnyje nustatytas specialiąsias žemės naudojimo sąlygas ir specialiuosius paveldosaugos reikalavimus (jeigu jie išduoti);
+Straipsnio punkto pakeitimai:
+[Nr. XV-547](../../pakeitimai/2026/XV-547.md), 2025-11-18, paskelbta TAR 2025-12-02, i. k. 2025-20531
 
 18) Neteko galios nuo 2025-06-20
 Straipsnio punkto naikinimas:
@@ -2167,7 +2172,10 @@ b) kai planuojamai ūkinei veiklai atlikta atranka dėl poveikio aplinkai vertin
 
 c) kai planuojamai ūkinei veiklai atliktas poveikio aplinkai vertinimas, ar projektiniai pasiūlymai atitinka sprendime nurodytą ūkinės veiklos mastą, fizines ir technines charakteristikas, ar bus įgyvendintos sprendime nustatytos sąlygos ir suprojektuotos sprendime nustatytos priemonės reikšmingam neigiamam poveikiui aplinkai išvengti, jam sumažinti, atkurti tai, kas pažeista, ir (ar) jam kompensuoti.
 
-3. Kultūros ministerijos įgaliota institucija ar įstaiga tikrina, kaip kultūros paveldo statinių, taip pat statinių, suprojektuotų kultūros paveldo objektų teritorijose, kultūros paveldo vietovėse arba jų apsaugos zonose, projektiniai pasiūlymai, išskyrus šio straipsnio 1 dalies 19 punkte nurodytus atvejus, atitinka nekilnojamojo kultūros paveldo apsaugą ir tvarkybą reglamentuojančių teisės aktų reikalavimus ir specialiuosius paveldosaugos reikalavimus (jeigu jie išduoti); kaip projektiniais pasiūlymais išsaugomas nekilnojamųjų kultūros vertybių ir jų aplinkos autentiškumas, šių vertybių vertingosios savybės; kaip projektiniai pasiūlymai, parengti kultūros paveldo objektų ar kultūros paveldo vietovių teritorijose arba jų apsaugos zonose, atitinka Specialiųjų žemės naudojimo sąlygų įstatymo 60 straipsnyje nustatytas specialiąsias žemės naudojimo sąlygas.
+3. Kultūros ministerijos įgaliota institucija ar įstaiga tikrina, kaip kultūros paveldo statinių, taip pat statinių, suprojektuotų kultūros paveldo objektų teritorijose, kultūros paveldo vietovėse arba jų apsaugos zonose, projektiniai pasiūlymai, išskyrus šio straipsnio 1 dalies 17 punkte nurodytus atvejus, atitinka nekilnojamojo kultūros paveldo apsaugą ir tvarkybą reglamentuojančių teisės aktų reikalavimus ir specialiuosius paveldosaugos reikalavimus (jeigu jie išduoti); kaip projektiniais pasiūlymais išsaugomas nekilnojamųjų kultūros vertybių ir jų aplinkos autentiškumas, šių vertybių vertingosios savybės; kaip projektiniai pasiūlymai, parengti kultūros paveldo objektų ar kultūros paveldo vietovių teritorijose arba jų apsaugos zonose, atitinka Specialiųjų žemės naudojimo sąlygų įstatymo 60 straipsnyje nustatytas specialiąsias žemės naudojimo sąlygas.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-547](../../pakeitimai/2026/XV-547.md), 2025-11-18, paskelbta TAR 2025-12-02, i. k. 2025-20531
 
 4. Lietuvos Respublikos sveikatos apsaugos ministerijos įgaliota institucija ar įstaiga tikrina:
 
@@ -2783,7 +2791,10 @@ STATINIŲ NAUDOJIMAS IR PRIEŽIŪRA
 
 1. Statinių naudotojai privalo:
 
-1) naudoti statinį (jo patalpas) pagal paskirtį, išskyrus Vyriausybės nustatytus atvejus ir tvarką;
+1) naudoti statinį (jo patalpas) pagal paskirtį, išskyrus Vyriausybės nustatytus reikalavimus ir tvarką, kuriais vadovaujantis nepakeitus statinio (jo patalpų) paskirties mažesnėje statinio (jo patalpų) dalyje vykdoma veikla, atitinkanti tam statiniui (jo patalpoms) taikomus esminius statinio reikalavimus;
+TAR pastaba. Statybos įstatymo 47 straipsnio 1 dalies 1 punkto reikalavimas dėl statinio (jo patalpų) naudojimo pagal paskirtį netaikomas iki 2026 m. spalio 31 d. Vyriausybės nustatytais atvejais ir tvarka pradėtam statinio (jo patalpų) naudojimui ne pagal paskirtį.
+Straipsnio punkto pakeitimai:
+[Nr. XV-1145](../../pakeitimai/2026/XV-1145.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11922
 
 2) laikytis normatyviniuose statybos techniniuose dokumentuose ar normatyviniuose statinio saugos ir paskirties dokumentuose nustatytų statinio naudojimo ir priežiūros reikalavimų, kad būtų išlaikytos statinio (jo dalių, inžinerinių sistemų) savybės, atitinkančios Reglamente (ES) 2024/3110 nustatytus esminius statinių reikalavimus;
 
@@ -2961,6 +2972,10 @@ Straipsnio punkto pakeitimai:
 
 4) didesniems kaip 500 kvadratinių metrų (nuo 2015 m. liepos 9 d. – didesniems kaip 250 kvadratinių metrų) naudingojo patalpų ploto viešbučių, administracinės, prekybos, paslaugų, maitinimo, transporto, kultūros, mokslo, sporto, gydymo ir poilsio paskirties pastatams. Šiuose pastatuose gerai matomoje vietoje turi būti iškabintas žmonėms gerai įžiūrimas ne senesnis kaip 10 metų pastato energinio naudingumo sertifikatas arba jo kopija. Šio punkto nuostatos taikomos ir pastatams, kurių didesnę kaip 500 kvadratinių metrų (nuo 2015 m. liepos 9 d. – didesnę kaip 250 kvadratinių metrų) naudingojo patalpų ploto dalį sudaro viešbučių, administracinės, prekybos, paslaugų, maitinimo, transporto, kultūros, mokslo, sporto, gydymo ir poilsio paskirties patalpos;
 Straipsnio punkto pakeitimai:
+[Nr. XV-1034](../../pakeitimai/2026/XV-1034.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11111
+
+5) didesniems kaip 3 000 kvadratinių metrų naudingojo patalpų ploto gyvenamosios paskirties pastatams, nuo 2030 m. liepos 9 d. – didesniems kaip 1 500 kvadratinių metrų, nuo 2035 m. liepos 9 d. – didesniems kaip 1 000 kvadratinių metrų naudingojo patalpų ploto gyvenamosios paskirties pastatams.
+Papildyta straipsnio punktu:
 [Nr. XV-1034](../../pakeitimai/2026/XV-1034.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11111
 
 4. Energinio naudingumo sertifikavimas neprivalomas šio straipsnio 2 dalyje išvardytiems pastatams.
@@ -3784,3 +3799,8 @@ Lietuvos Respublikos statybos įstatymo Nr. I-1240 2, 11-1, 12, 14, 18, 22, 24, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-983](../../pakeitimai/2026/XV-983.md), 2026-06-02, paskelbta TAR 2026-06-10, i. k. 2026-10158
 Lietuvos Respublikos statybos įstatymo Nr. I-1240 18 straipsnio pakeitimo įstatymas
+
+42.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-547](../../pakeitimai/2026/XV-547.md), 2025-11-18, paskelbta TAR 2025-12-02, i. k. 2025-20531
+Lietuvos Respublikos statybos įstatymo Nr. I-1240 24, 27 ir 27-1 straipsnių pakeitimo įstatymas
