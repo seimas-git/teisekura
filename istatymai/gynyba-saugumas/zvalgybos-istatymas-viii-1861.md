@@ -364,10 +364,16 @@ Straipsnio pakeitimai:
 6) siekiamas rezultatas.
 
 7. Šio straipsnio 1 dalyje nurodyti veiksmai negali trukti ilgiau kaip 6 mėnesius. Prireikus šių veiksmų atlikimas gali būti pratęsiamas dar iki 3 mėnesių. Pratęsimų skaičius neribojamas. Apygardos teismas, kaskart dar 3 mėnesiams pratęsdamas išduotą leidimą atlikti teismo sankcionuojamus veiksmus, įvertina pateikto teikimo pratęsti šių veiksmų atlikimą pagrįstumą.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos žvalgybos įstatymo 13 straipsnio (2025 m. gruodžio 23 d. redakcija, TAR, 2026-01-06, Nr. 71) 7 dalis tiek, kiek joje nėra nustatytos sąlygos arba kriterijai, į kuriuos atsižvelgiant vertinamas šio straipsnio 1 dalyje nurodytų teismo sankcionuojamų veiksmų pratęsimas, prieštarauja Lietuvos Respublikos Konstitucijos 22 straipsniui, konstituciniam teisinės valstybės principui.
+Straipsnio dalies pakeitimai:
+[Nr. KT51-A-N5/2026](../../pakeitimai/2026/KT51-A-N5_2026.md), 2026-07-07, paskelbta TAR 2026-07-08, i. k. 2026-11671
 
 8. Žvalgybos institucijos dėl šio straipsnio 1 dalyje nurodytų veiksmų sankcionavimo turi teisę kreiptis į bet kurį apygardos teismą. Teismui atsisakius sankcionuoti veiksmus, kreiptis į kitą apygardos teismą dėl tų pačių veiksmų sankcionavimo draudžiama.
 
 9. Šio straipsnio 2 dalyje nurodyto teisėjo nutartis atsisakyti sankcionuoti šio straipsnio 1 dalyje nurodytus veiksmus arba atsisakyti pratęsti šių veiksmų atlikimo terminą per 7 dienas nuo nutarties gavimo dienos gali būti skundžiama apygardos teismo pirmininkui. Skundą apygardos teismo pirmininkas privalo išnagrinėti ir nutartį priimti ne vėliau kaip per 7 dienas nuo skundo gavimo dienos. Apygardos teismo pirmininko sprendimas yra galutinis.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos žvalgybos įstatymo 13 straipsnio (2025 m. gruodžio 23 d. redakcija, TAR, 2026-01-06, Nr. 71) 9 dalis tiek, kiek pagal ją apygardos teismo teisėjo nutartis atsisakyti sankcionuoti šio straipsnio 1 dalyje nurodytus veiksmus arba atsisakyti pratęsti šių veiksmų atlikimo terminą gali būti skundžiama apygardos teismo pirmininkui, prieštarauja Lietuvos Respublikos Konstitucijos 22 straipsniui, 111 straipsnio 1 daliai, konstituciniam teisinės valstybės principui.
+Straipsnio dalies pakeitimai:
+[Nr. KT51-A-N5/2026](../../pakeitimai/2026/KT51-A-N5_2026.md), 2026-07-07, paskelbta TAR 2026-07-08, i. k. 2026-11671
 
 10. Žvalgybos institucijos užduoties vykdymo tvarką nustato žvalgybos institucijos vadovas. Žvalgybos pareigūnas ar žvalgybos slaptasis bendradarbis, prieš pradėdamas vykdyti žvalgybos institucijos užduotį, žvalgybos institucijos vadovo nustatyta tvarka supažindinamas su žvalgybos institucijos užduoties ribomis.
 
@@ -412,8 +418,10 @@ Straipsnio dalies naikinimas:
 [Nr. XIII-3254](../../pakeitimai/2020/XIII-3254.md), 2020-06-30, paskelbta TAR 2020-07-15, i. k. 2020-15769
 
 4. Žvalgybos informacija tvarkoma žvalgybos institucijos vadovo nustatyta tvarka ir saugoma tiek, kiek to reikia žvalgybos ir kontržvalgybos uždaviniams vykdyti.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos žvalgybos įstatymo (2012 m. spalio 17 d. redakcija; Žin., 2012, Nr. 129-6463) 16 straipsnis (su 2023 m. gruodžio 19 d. pakeitimu, TAR, 2023‑12‑29, Nr. 25906) tiek, kiek juo nenustatyti žvalgybos informacijos saugojimo poreikio periodinės peržiūros vykdymo terminai, nepasitvirtinusios arba nebereikalingos žvalgybos informacijos sunaikinimo terminai, prieštarauja Lietuvos Respublikos Konstitucijos 22 straipsniui, konstituciniam teisinės valstybės principui.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2392](../../pakeitimai/2023/XIV-2392.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25906
+[Nr. KT51-A-N5/2026](../../pakeitimai/2026/KT51-A-N5_2026.md), 2026-07-07, paskelbta TAR 2026-07-08, i. k. 2026-11671
 
 161 straipsnis. Asmens duomenų tvarkymas nacionalinio saugumo ar gynybos tikslais
 
@@ -461,6 +469,10 @@ Papildyta straipsniu:
 3) baudžiamajam procesui.
 
 6. Asmenys, neteisėtai atskleidę žvalgybos informaciją ar panaudoję šią informaciją kitiems tikslams, negu numato šis įstatymas, atsako teisės aktų nustatyta tvarka.
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos žvalgybos įstatymo (2012 m. spalio 17 d. redakcija; Žin., 2012, Nr. 129-6463) 17 straipsnis tiek, kiek juo nenustatytos žvalgybos informacijos panaudojimo baudžiamajame procese sąlygos, užtikrinančios asmens teisės į privataus gyvenimo neliečiamumą ribojimo proporcingumą, prieštarauja Lietuvos Respublikos Konstitucijos 22 straipsniui, konstituciniam teisinės valstybės principui.
+
+Straipsnio pakeitimai:
+[Nr. KT51-A-N5/2026](../../pakeitimai/2026/KT51-A-N5_2026.md), 2026-07-07, paskelbta TAR 2026-07-08, i. k. 2026-11671
 
 18 straipsnis. Žvalgybos informacijos teikimas
 
@@ -503,10 +515,9 @@ Straipsnio punkto pakeitimai:
 2) žvalgybos informacijos pateikimas tarptautinei organizacijai ir institucijai arba užsienio valstybės kompetentingai institucijai galėtų pakenkti nacionalinio saugumo ar užsienio politikos interesams;
 
 3) tai padarytų žalos žvalgybos institucijos veiklai.
-
-6. Neteko galios nuo 2024-01-01
-Straipsnio dalies naikinimas:
-[Nr. XIV-2392](../../pakeitimai/2023/XIV-2392.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25906
+TAR pastaba. Pripažinti, kad Lietuvos Respublikos žvalgybos įstatymo (2012 m. spalio 17 d. redakcija; Žin., 2012, Nr. 129-6463) 18 straipsnis (su 2023 m. gruodžio 19 d. pakeitimais, TAR, 2023‑12‑29, Nr. 25906, ir 2025 m. gruodžio 23 d. pakeitimais, TAR, 2026‑01‑06, Nr. 71) tiek, kiek juo nustatyta, kad žvalgybos institucijos žvalgybos informaciją teikia Lietuvos Respublikos teisėsaugos institucijoms baudžiamajam procesui pradėti, nenustačius tokio žvalgybos informacijos teikimo sąlygų, užtikrinančių asmens teisės į privataus gyvenimo neliečiamumą ribojimo proporcingumą, prieštarauja Lietuvos Respublikos Konstitucijos 22 straipsniui, konstituciniam teisinės valstybės principui.
+Straipsnio punkto pakeitimai:
+[Nr. KT51-A-N5/2026](../../pakeitimai/2026/KT51-A-N5_2026.md), 2026-07-07, paskelbta TAR 2026-07-08, i. k. 2026-11671
 
 PENKTASIS SKIRSNIS
 ŽVALGYBOS INSTITUCIJŲ VEIKLOS KOORDINAVIMAS IR KONTROLĖ
@@ -2321,3 +2332,8 @@ Lietuvos Respublikos žvalgybos įstatymo Nr. VIII-1861 pakeitimo įstatymas
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-665](../../pakeitimai/2025/XV-665.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22538
 Lietuvos Respublikos žvalgybos įstatymo Nr. VIII-1861 64-1 straipsnio pakeitimo įstatymas
+
+28.
+Lietuvos Respublikos Konstitucinis Teismas, Nutarimas
+[Nr. KT51-A-N5/2026](../../pakeitimai/2026/KT51-A-N5_2026.md), 2026-07-07, paskelbta TAR 2026-07-08, i. k. 2026-11671
+Dėl Lietuvos Respublikos žvalgybos įstatymo nuostatų atitikties Lietuvos Respublikos Konstitucijai
