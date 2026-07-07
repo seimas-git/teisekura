@@ -617,6 +617,19 @@ Straipsnio punkto pakeitimai:
 
 6) tvirtina viešuosius interesus elektros energetikos sektoriuje atitinkančių paslaugų kainų skaičiavimo metodiką, nustato viešuosius interesus atitinkančių paslaugų kainas;
 
+61) nustato gaminančių vartotojų dėl didmeninės elektros energijos rinkos kainų pokyčių sukuriamo finansinio poveikio vartotojams, gamintojams ir (ar) kitiems Tarybos nustatytiems subjektams vertinimo sąlygas ir tvarką, kuria taip pat nustatomas atliekamo vertinimo laikotarpis ir jo atnaujinimo sąlygos, ir atlieka šį vertinimą;
+TAR pastaba. Šio įstatymo 1 straipsnio 1 dalyje išdėstytame Elektros energetikos įstatymo 9 straipsnio 3 dalies 61 punkte nurodytas elektros energiją iš atsinaujinančių išteklių gaminančių vartotojų sukuriamo finansinio poveikio vartotojams, gamintojams ir (ar) kitiems Tarybos nustatytiems subjektams vertinimas pirmą kartą atliekamas ne vėliau kaip iki 2026-09-30.
+Papildyta straipsnio punktu:
+[Nr. XV-1153](../../pakeitimai/2026/XV-1153.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11976
+
+62) nustato tiekėjo ataskaitos ir nepriklausomo auditoriaus išvados, nurodytų šio įstatymo 41 straipsnio 9 dalyje, teikimo sąlygas ir tvarką;
+Papildyta straipsnio punktu:
+[Nr. XV-1153](../../pakeitimai/2026/XV-1153.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11976
+
+63) atlieka tiekėjų elektros energijos vartotojams taikomų su elektros energijos tiekimu susijusių kainų ar mokesčių (įskaitant mokesčius už gaminančių vartotojų pagamintos elektros energijos sukeltą disbalansą) stebėseną ir vertinimą Tarybos nustatyta tvarka ir sąlygomis ir ne rečiau kaip du kartus per metus savo interneto svetainėje skelbia tiekėjo praėjusį laikotarpį taikytos vidutinės galutinės elektros energijos kainos nereguliuojamos dalies sudedamąsias dalis, įskaitant tiekėjo taikomų tiekimo paslaugos kainų ir mėnesio mokesčių dalis;
+Papildyta straipsnio punktu:
+[Nr. XV-1153](../../pakeitimai/2026/XV-1153.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11976
+
 7) atlieka viešuosius interesus atitinkančias paslaugas teikiančių ir lėšas už viešuosius interesus atitinkančių paslaugų teikimą gaunančių asmenų priežiūrą ir kontrolę;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2868](../../pakeitimai/2020/XIII-2868.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09587
@@ -2726,6 +2739,11 @@ Straipsnio dalies pakeitimai:
 
 8. Šio straipsnio 5, 6 ir 7 dalyse nustatyti reikalavimai netaikomi nepriklausomiems paklausos telkėjams, kurie nevykdo tiekimo veiklos ir nėra susiję su nepriklausomu tiekėju.
 
+9. Tiekėjas, teikiantis šio įstatymo 74 straipsnio 2 dalies 9 punkte nurodytas viešuosius interesus atitinkančias paslaugas, vadovaudamasis Tarybos nustatyta tvarka ir sąlygomis, kiekvienais metais ne vėliau kaip iki einamųjų metų birželio 1 dienos Tarybai pateikia ataskaitą, susijusią su gaminančių vartotojų, kuriems taikomi Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 2 dalyje nurodyti elektros energijos kiekio apskaitos principai, nuo praėjusių metų balandžio 1 dienos iki einamųjų metų kovo 31 dienos į elektros tinklus patiekto ir suvartoto elektros energijos kiekio, neviršijančio į elektros tinklus patiekto elektros energijos kiekio, vertės užtikrinimo duomenimis, ir nepriklausomo auditoriaus atliktos šios ataskaitos patikros išvadą. Šios dalies nuostatos mutatis mutandis taikomos garantinio elektros energijos tiekimo atveju.
+TAR pastaba. Elektros energetikos įstatymo 41 straipsnio 9 dalyje nurodyta ataskaita ir nepriklausomo auditoriaus atliktos šios ataskaitos patikros išvada, kurias tiekėjas yra įpareigotas pateikti Valstybinei energetikos reguliavimo tarybai, pirmą kartą teikiamos už laikotarpį nuo 2025-04-01  iki 2026-03-31  ne vėliau kaip iki 2026-10-01, o vėlesniais laikotarpiais – ne vėliau kaip iki einamųjų metų birželio 1 d.
+Papildyta straipsnio dalimi:
+[Nr. XV-1153](../../pakeitimai/2026/XV-1153.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11976
+
 Straipsnio pakeitimai:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
 
@@ -2893,9 +2911,11 @@ Straipsnio dalies pakeitimai:
 
 2) jeigu vartotojas, kuriam buvo suteiktas garantinis tiekimas, garantinio tiekimo laikotarpiu pasirenka nepriklausomą tiekėją, vartotojas privalo sumokėti garantiniam elektros energijos tiekėjui už suvartotą elektros energiją pagal garantinio elektros energijos tiekėjo pateiktą mokėjimo dokumentą;
 
-3) buitiniams vartotojams, kuriems užtikrinamas garantinis tiekimas, taikoma garantinio tiekimo kaina, kuri apskaičiuojama vidutinę einamojo ataskaitinio mėnesio elektros energijos biržos kainą, susiformavusią Lietuvos kainų zonoje kitos paros rinkoje, padauginus iš koeficiento 1,15. Vartotojams, išskyrus buitinius vartotojus, kuriems užtikrinamas garantinis tiekimas, taikoma garantinio tiekimo kaina, kuri apskaičiuojama vidutinę einamojo ataskaitinio mėnesio elektros energijos biržos kainą, susiformavusią Lietuvos kainų zonoje kitos paros rinkoje, padauginus iš koeficiento 1,25. Šią kainą apskaičiuoja garantinis elektros energijos tiekėjas ir paskelbia savo interneto svetainėje. Skirtumas tarp faktinių ataskaitinio laikotarpio pajamų ir garantinio elektros energijos tiekėjo patirtų garantinio elektros energijos tiekimo veiklos sąnaudų, įskaitant elektros energijos įsigijimo sąnaudas, priskiriamas garantinio elektros energijos tiekėjo sąnaudoms ar pajamoms pagal šio įstatymo 9 straipsnio 3 dalies 4 punkte nurodytą metodiką.
+3) buitiniams vartotojams, kuriems užtikrinamas garantinis tiekimas, taikoma garantinio tiekimo kaina, kuri apskaičiuojama vidutinę einamojo ataskaitinio mėnesio elektros energijos biržos kainą, susiformavusią Lietuvos kainų zonoje kitos paros rinkoje, dauginant iš koeficiento 1,15. Kai toks buitinis vartotojas yra gaminantis vartotojas, kuriam taikomi Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 2 dalyje nustatyti elektros energijos kiekio apskaitos principai, atgautos elektros energijos kiekio atveju taikoma garantinio tiekimo kaina, kuri apskaičiuojama vidutinę einamojo ataskaitinio mėnesio elektros energijos biržos kainą, susiformavusią Lietuvos kainų zonoje kitos paros rinkoje, dauginant iš koeficiento 0,10. Vartotojams, išskyrus buitinius vartotojus, kuriems užtikrinamas garantinis tiekimas, taikoma garantinio tiekimo kaina, kuri apskaičiuojama vidutinę einamojo ataskaitinio mėnesio elektros energijos biržos kainą, susiformavusią Lietuvos kainų zonoje kitos paros rinkoje, dauginant iš koeficiento 1,25. Kai toks vartotojas, išskyrus buitinį vartotoją, yra gaminantis vartotojas, kuriam taikomi Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 2 dalyje nustatyti elektros energijos kiekio apskaitos principai, atgauto kiekio atveju taikoma garantinio tiekimo kaina, kuri apskaičiuojama vidutinę einamojo ataskaitinio mėnesio elektros energijos biržos kainą, susiformavusią Lietuvos kainų zonoje kitos paros rinkoje, dauginant iš koeficiento 0,20. Garantinio tiekimo trukmei viršijus 6 mėnesius per paskutinius 24 mėnesius, nuo kito kalendorinio mėnesio šiame punkte nurodyti koeficientai buitiniams vartotojams (įskaitant gaminančius vartotojus) yra didinami 0,10 dydžiu, o kitiems vartotojams (įskaitant gaminančius vartotojus) – 0,20 dydžiu. Šias kainas apskaičiuoja garantinis elektros energijos tiekėjas ir paskelbia savo interneto svetainėje. Skirtumas tarp faktinių ataskaitinio laikotarpio pajamų ir garantinio elektros energijos tiekėjo patirtų garantinio elektros energijos tiekimo veiklos sąnaudų, įskaitant elektros energijos įsigijimo sąnaudas, priskiriamas garantinio elektros energijos tiekėjo sąnaudoms ar pajamoms pagal šio įstatymo 9 straipsnio 3 dalies 4 punkte nurodytą metodiką.
+TAR pastaba. išdėstytame Elektros energetikos įstatymo 44 straipsnio 2 dalies 3 punkte nurodytus koeficientus, naudojamus elektros energijos garantinio tiekimo kainai apskaičiuoti, garantinis elektros energijos tiekėjas taiko apskaičiuodamas elektros energijos garantinio tiekimo kainą už 2027 m. sausio, taip pat vėlesniais mėnesiais suvartotą elektros energiją, o šio įstatymo 3 straipsnyje išdėstytame Elektros energetikos įstatymo 44 straipsnio 2 dalies 3 punkte nurodytas elektros energijos garantinio tiekimo 6 mėnesių terminas pradedamas skaičiuoti nuo 2027-01-01.  Nebuitiniams gaminantiems vartotojams, kuriems taikomi Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 2 dalyje nustatyti elektros energijos kiekio apskaitos principai ir kuriems užtikrinamas garantinis elektros energijos tiekimas, 6 mėnesius nuo 2027 m. sausio 1 dienos Elektros energetikos įstatymo 44 straipsnio 2 dalies 3 punkte nurodyta garantinio tiekimo kaina atgauto elektros energijos kiekio atveju apskaičiuojama taikant 0,10 dydžio koeficientą. Pasibaigus šiam pereinamajam (6 mėnesių) terminui taikomas Elektros energetikos įstatymo 44 straipsnio 2 dalies 3 punkte nustatytas 0,20 dydžio koeficientas.
 Straipsnio punkto pakeitimai:
 [Nr. XV-167](../../pakeitimai/2020/XIII-2900.md), 2025-04-17, paskelbta TAR 2025-04-25, i. k. 2025-07427
+[Nr. XV-1153](../../pakeitimai/2026/XV-1153.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11976
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1667](../../pakeitimai/2020/XIII-2900.md), 2022-12-13, paskelbta TAR 2022-12-21, i. k. 2022-26105
@@ -3006,12 +3026,16 @@ Straipsnio dalies pakeitimai:
 
 7) ne vėliau kaip per 2 darbo dienas pranešti Tarybai apie įsiteisėjusią teismo nutartį iškelti bankroto bylą ar apie priimtą kreditorių susirinkimo nutarimą dėl bankroto procedūros atlikimo ne teismo tvarka;
 
-8) siūlyti buitiniams vartotojams 12 ir 24 mėnesių, o kitiems vartotojams – 12 mėnesių fiksuotos kainos sutartis, kai turi daugiau kaip 200 000 vartotojų. Nepriklausomas tiekėjas taip pat gali siūlyti ir kitokios trukmės ar neterminuotas fiksuotos kainos sutartis. Nepriklausomo tiekėjo ir vartotojo sudarytoje fiksuotos kainos sutartyje nustatyta elektros energijos kaina gali būti diferencijuojama piko ir ne piko valandomis. Nepriklausomas tiekėjas negali vienašališkai pakeisti su vartotoju sudarytos terminuotos fiksuotos kainos sutarties sąlygų ar nutraukti tokios sutarties nepasibaigus jos terminui, išskyrus atvejus, nustatytus šio įstatymo 51 straipsnio 31 dalyje ir 43 straipsnio 19 dalyje, ar kai vartotojas nesilaiko su nepriklausomu tiekėju sudaryto skolos už suvartotą elektros energiją, įskaitant jos persiuntimą ir su tuo susijusias paslaugas bei viešuosius interesus atitinkančias paslaugas, padengimo dalimis grafiko. Elektros energijos tiekimui pagal terminuotas fiksuotos kainos sutartis inter alia taikomos šio įstatymo 41, 47, 49, 51, 52 ir 61 straipsnių nuostatos tiek, kiek jos neprieštarauja šio straipsnio nuostatoms.
+8) siūlyti buitiniams vartotojams 12 ir 24 mėnesių, o kitiems vartotojams – 12 mėnesių fiksuotos kainos sutartis, kai turi daugiau kaip 200 000 vartotojų. Nepriklausomas tiekėjas taip pat gali siūlyti ir kitokios trukmės ar neterminuotas fiksuotos kainos sutartis. Nepriklausomo tiekėjo ir vartotojo sudarytoje fiksuotos kainos sutartyje nustatyta elektros energijos kaina gali būti diferencijuojama piko ir ne piko valandomis. Nepriklausomas tiekėjas negali vienašališkai pakeisti su vartotoju sudarytos terminuotos fiksuotos kainos sutarties sąlygų ar nutraukti tokios sutarties nepasibaigus jos terminui, išskyrus atvejus, nustatytus šio įstatymo 51 straipsnio 31 dalyje ir 43 straipsnio 19 dalyje, ar kai vartotojas nesilaiko su nepriklausomu tiekėju sudaryto skolos už suvartotą elektros energiją, įskaitant jos persiuntimą ir su tuo susijusias paslaugas bei viešuosius interesus atitinkančias paslaugas, padengimo dalimis grafiko. Elektros energijos tiekimui pagal terminuotas fiksuotos kainos sutartis inter alia taikomos šio įstatymo 41, 47, 49, 51, 52 ir 61 straipsnių nuostatos tiek, kiek jos neprieštarauja šio straipsnio nuostatoms;
 Papildyta straipsnio punktu:
 [Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
 Straipsnio punkto pakeitimai:
 [Nr. XV-512](../../pakeitimai/2020/XIII-2900.md), 2025-11-13, paskelbta TAR 2025-11-28, i. k. 2025-20133
 [Nr. XV-1035](../../pakeitimai/2026/XV-1035.md), 2026-06-16, paskelbta TAR 2026-06-26, i. k. 2026-11112
+
+9) užtikrinti, kad buitiniams vartotojams pritaikyti abonentiniai (administravimo ar kiti fiksuoto pobūdžio) mokesčiai būtų pagrįsti faktiškai patiriamomis elektros energijos tiekimo veiklos išlaidomis, objektyvūs, nediskriminuojantys ir neviršytų 2 eurų per mėnesį dydžio.
+Papildyta straipsnio punktu:
+[Nr. XV-1153](../../pakeitimai/2026/XV-1153.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11976
 
 Papildyta straipsnio dalimi:
 [Nr. XIII-2900](../../pakeitimai/2020/XIII-2900.md), 2020-05-07, paskelbta TAR 2020-05-14, i. k. 2020-10395
@@ -4424,7 +4448,23 @@ Straipsnio dalies pakeitimai:
 
 13. Taryba, vadovaudamasi Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio nuostatomis, tvirtina Elektros energiją gaminančių vartotojų naudojimosi elektros tinklais paslaugų kainos skaičiavimo metodiką ir nustato gaminančių vartotojų naudojimosi elektros tinklais paslaugų kainą.
 
-14. Viešuosius interesus atitinkančių paslaugų kainą ir ją sudarančių atskirų sudedamųjų dalių kainas pagal šiame įstatyme nustatytą galutinį viešuosius interesus atitinkančių paslaugų sąrašą nustato Taryba.
+14. Viešuosius interesus atitinkančių paslaugų kainą, kurią moka šio įstatymo 74 straipsnio 4 dalies 1–3 punktuose nurodyti asmenys, ir (arba) viešuosius interesus atitinkančių paslaugų kainą, kurią moka šio įstatymo 74 straipsnio 4 dalies 4 punkte nurodyti asmenys, bei jas sudarančių atskirų sudedamųjų dalių kainas pagal šiame įstatyme nustatytą galutinį viešuosius interesus atitinkančių paslaugų sąrašą nustato Taryba. Taryba viešuosius interesus atitinkančių paslaugų kainas už šio įstatymo 74 straipsnio 2 dalies 9 punkte teikiamas viešuosius interesus atitinkančias paslaugas nustato ne ilgesniam negu dvejų metų laikotarpiui, atsižvelgdama į pagal šio įstatymo 9 straipsnio 3 dalies 61 punkte atliktą vertinimą ir į informaciją, pateiktą pagal šio įstatymo 41 straipsnio 9 dalį, savo iniciatyva šias kainas peržiūri ir (ar) atnaujina. Šio įstatymo 9 straipsnio 3 dalies 61 punkte nurodytas vertinimas atliekamas ne vėliau kaip iki birželio 1 dienos, vertinant ne trumpesnį kaip dvejų metų laikotarpį.
+TAR pastaba. Valstybinės energetikos reguliavimo tarybos nustatyta kaina už Elektros energetikos įstatymo 67 straipsnio 14 dalyje nurodytą viešuosius interesus atitinkančią paslaugą taikoma nuo 2027-01-01.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1153](../../pakeitimai/2026/XV-1153.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11976
+
+15. Viešuosius interesus atitinkančių paslaugų kaina už šio įstatymo 74 straipsnio 2 dalies 9 punkte nurodytą viešuosius interesus atitinkančią paslaugą, kurią moka:
+
+1) šio įstatymo 74 straipsnio 4 dalies 1–3 punktuose nurodyti asmenys, negali būti didesnė kaip 0,003 euro (be PVM) už 1 kWh iš elektros tinklų suvartotos elektros energijos;
+
+2) šio įstatymo 74 straipsnio 4 dalies 4 punkte nurodyti asmenys, negali būti didesnė kaip 0,01 euro (be PVM) už 1 kWh į elektros tinklus patiektos elektros energijos.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-1153](../../pakeitimai/2026/XV-1153.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11976
+
+16. Kai dėl šio straipsnio 15 dalyje nustatytų kainų ribojimų tiekėjai ir garantinis elektros energijos tiekėjas negauna visos sumos, reikalingos gaminančių vartotojų, kuriems taikomi Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 2 dalyje nurodyti elektros energijos kiekio apskaitos principai, nuo praėjusių metų balandžio 1 dienos iki einamųjų metų kovo 31 dienos į elektros tinklus patiekto ir suvartoto elektros energijos kiekio, neviršijančio į elektros tinklus patiekto elektros energijos kiekio, vertei užtikrinti, neužtikrinta vertės dalis nėra finansuojama iš viešuosius interesus atitinkančių paslaugų.
+Papildyta straipsnio dalimi:
+[Nr. XV-1153](../../pakeitimai/2026/XV-1153.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11976
 
 Straipsnio pakeitimai:
 [Nr. XIII-1970](../../pakeitimai/2019/XIII-1970.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03168
@@ -5055,7 +5095,9 @@ Straipsnio pakeitimai:
 
 733 straipsnis. Elektros energijos įrenginių valdymo sistemų saugumas
 
-1. Didesnės kaip 100 kW įrengtosios galios elektros energijos gamybos ir (ar) energijos kaupimo įrenginių informacijos valdymo sistemos ir gamybos valdymo sistemos saugumas turi būti užtikrinamas taip, kad prie šių sistemų nebūtų galima valstybių, kurios pagal Lietuvos Respublikos Seimo tvirtinamą nacionalinio saugumo strategiją kelia grėsmę Lietuvos Respublikos nacionaliniam saugumui ir nacionalinio saugumo interesų užtikrinimui, subjektų prieiga, leidžianti nuotoliniu būdu valdyti elektros energijos gamybos ir (ar) energijos kaupimo įrenginių galios keitimo parametrus ir įjungti ar išjungti šiuos įrenginius.
+1. Elektrinių, įskaitant hibridines elektrines, arba energijos kaupimo įrenginių, kurių elektros energijos gamybos modulio didžiausias pajėgumas didesnis kaip 100 kW, informacijos valdymo sistemos ir gamybos valdymo sistemos saugumas turi būti užtikrinamas taip, kad prie šių sistemų nebūtų galima valstybių, kurios pagal Lietuvos Respublikos Seimo tvirtinamą nacionalinio saugumo strategiją kelia grėsmę Lietuvos Respublikos nacionaliniam saugumui ir nacionalinio saugumo interesų užtikrinimui, subjektų prieiga, leidžianti nuotoliniu būdu valdyti elektros energijos gamybos ir (ar) energijos kaupimo įrenginių galios keitimo parametrus ir įjungti ar išjungti šiuos įrenginius.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1153](../../pakeitimai/2026/XV-1153.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11976
 
 2. Tinklų operatoriai parengia šio straipsnio 1 dalyje nurodyto elektros energijos įrenginių valdymo sistemų saugumo reikalavimo įgyvendinimo sąlygas ir jų įgyvendinimo deklaracijos formą, kurios nustatomos metodikoje dėl bendrųjų techninių reikalavimų ir (ar) tinklų operatoriaus Pasinaudojimo elektros tinklais tvarkos apraše.
 
@@ -5096,31 +5138,45 @@ Straipsnio punkto pakeitimai:
 
 7) energetikos objektų darbo saugumo užtikrinimo, Ignalinos atominės elektrinės radioaktyviųjų atliekų tvarkymo ir joje panaudoto branduolinio kuro tvarkymo veikla;
 
-8) elektros tinklų operatoriaus atliekamas elektros tinklų optimizavimas, plėtra ir (ar) rekonstravimas, užtikrinantys elektros gamybos naudojant atsinaujinančius energijos išteklius plėtrą.
+8) elektros tinklų operatoriaus atliekamas elektros tinklų optimizavimas, plėtra ir (ar) rekonstravimas, užtikrinantys elektros gamybos naudojant atsinaujinančius energijos išteklius plėtrą;
+
+9) tiekėjų veikla, apimanti pareigą gaminantiems vartotojams, kuriems taikomi Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 2 dalyje nustatyti elektros energijos kiekio apskaitos principai, užtikrinti per kaupimo laikotarpį, nurodytą Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 2 dalies 1 punkte, į elektros tinklus patiekto elektros energijos kiekio susigrąžinimą tokia pat (tolygia patiektam elektros energijos kiekiui) verte.
+Papildyta straipsnio punktu:
+[Nr. XV-1153](../../pakeitimai/2026/XV-1153.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11976
 
 3. Tvirtindama viešuosius interesus atitinkančių paslaugų teikimo apimtis ateinantiems kalendoriniams metams ir nustatydama įpareigojimus teikti viešuosius interesus atitinkančias paslaugas, Vyriausybė vadovaujasi viešaisiais interesais elektros energetikos sektoriuje ir užtikrina konkurencingą viešuosius interesus atitinkančias paslaugas teiksiančių asmenų atrankos procedūrą. Energetikos ministerija ne rečiau kaip kartą per 5 metus turi atlikti viešuosius interesus atitinkančių paslaugų analizę, kuri, be kita ko, apimtų kiekvienos viešuosius interesus atitinkančios paslaugos turinio, aplinkybių, kuriomis energetikos veikla priskiriama šioms paslaugoms, vertinimą, taip pat paslaugų, kurios yra būtinos viešiesiems poreikiams užtikrinti, galimų finansavimo šaltinių vertinimą ir optimalios paslaugų apimties nustatymą, siekiant mažiausios finansinės naštos vartotojams.
 
 4. Viešuosius interesus atitinkančių paslaugų lėšos Vyriausybės nustatyta tvarka renkamos iš asmenų, kurie:
 
-1) naudoja elektros energiją ūkiniams poreikiams tenkinti ir kurių elektros energijos gamybos ir (ar) vartojimo įrenginiai prijungti prie elektros tinklų operatoriaus valdomų elektros tinklų;
+1) naudoja elektros energiją ūkiniams poreikiams tenkinti ir kurių elektros energijos gamybos ir (ar) vartojimo įrenginiai prijungti prie tinklų operatoriaus valdomų elektros tinklų, už visą iš tinklų operatoriaus valdomų elektros tinklų suvartotą elektros energijos kiekį, išskyrus gaminančių vartotojų suvartotą elektros energijos kiekį, už kurį buvo atsiskaityta gaminančių vartotojų iš atsinaujinančių išteklių pagaminta elektros energija, taikant Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 2 dalyje nurodytus elektros energijos kiekio apskaitos principus ir (ar) Atsinaujinančių išteklių energetikos įstatymo 204 straipsnyje nustatytą grynąjį atsiskaitymą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1153](../../pakeitimai/2026/XV-1153.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11976
 
 2) naudoja savo pasigamintą elektros energiją savo ūkiniams poreikiams tenkinti ir kurių elektros energijos gamybos įrenginiai prijungti prie elektros tinklų operatoriaus valdomų elektros tinklų, – už visą savo ir asmenų, iš jų gaunančių elektros energiją tiesioginėmis linijomis, ūkiniams poreikiams tenkinti faktiškai suvartotą elektros energiją;
 
-3) savo ūkiniams poreikiams tenkinti naudoja termofikaciniu režimu kombinuotojo elektros energijos ir šilumos gamybos ciklo elektrinėse pasigamintą elektros energiją ir kurių elektros energijos gamybos įrenginiai prijungti prie elektros tinklų operatoriaus valdomų elektros tinklų, – už jų termofikaciniu režimu kombinuotojo elektros energijos ir šilumos gamybos ciklo elektrinėse pasigamintą ir savo bei asmenų, iš jų gaunančių elektros energiją tiesioginėmis linijomis, ūkiniams poreikiams tenkinti faktiškai suvartotą elektros energiją.
+3) savo ūkiniams poreikiams tenkinti naudoja termofikaciniu režimu kombinuotojo elektros energijos ir šilumos gamybos ciklo elektrinėse pasigamintą elektros energiją ir kurių elektros energijos gamybos įrenginiai prijungti prie elektros tinklų operatoriaus valdomų elektros tinklų, – už jų termofikaciniu režimu kombinuotojo elektros energijos ir šilumos gamybos ciklo elektrinėse pasigamintą ir savo bei asmenų, iš jų gaunančių elektros energiją tiesioginėmis linijomis, ūkiniams poreikiams tenkinti faktiškai suvartotą elektros energiją;
+
+4) yra gaminantys vartotojai, tiekiantys elektros energiją į elektros tinklus, taikant Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 2 dalyje nurodytus elektros energijos kiekio apskaitos principus, už jų pagamintą ir kaupimo laikotarpiu į tinklų operatoriaus valdomus elektros tinklus patiektą elektros energijos kiekį.
+Papildyta straipsnio punktu:
+[Nr. XV-1153](../../pakeitimai/2026/XV-1153.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11976
 
 5. Viešuosius interesus atitinkančių paslaugų lėšos nerenkamos už:
 
-1) gamintojų naudojant atsinaujinančius energijos išteklius pasigamintą ir ūkinei veiklai vykdyti suvartotą elektros energijos kiekį;
+1) gaminančių vartotojų ir gamintojų naudojant atsinaujinančius energijos išteklius pasigamintą ir, nepatiekiant į tinklų operatoriaus valdomus elektros tinklus, savo reikmėms ir (ar) ūkinei veiklai vykdyti suvartotą elektros energijos kiekį;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1153](../../pakeitimai/2026/XV-1153.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11976
 
 2) elektros energiją, būtiną elektros energijos gamybos technologiniam procesui užtikrinti, taip pat už elektros energiją skirtą energijos kaupimo įrenginių, kurių įrengtoji elektrinė galia yra ne mažesnė nei 1 MW, įkrovimui, kada energijos kaupimo įrenginių įkrovimui patiektas elektros energijos kiekis, išskyrus technologinius nuostolius, vėliau yra grąžinamas į operatorių elektros tinklus, o termofikaciniu režimu kombinuotojo elektros energijos ir šilumos gamybos ciklo elektrinėse – už elektros energiją, būtiną bendram elektros energijos ir šilumos gamybos technologiniam procesui užtikrinti;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1891](../../pakeitimai/2018/XIII-1456--2019-01-01.md), 2018-12-20, paskelbta TAR 2018-12-28, i. k. 2018-21884
 
-3) elektros energiją, būtiną elektros energijos perdavimo ir skirstymo veiklos technologiniam procesui užtikrinti. Šios energijos metinis kiekis negali būti didesnis už tiems kalendoriniams metams Tarybos konkrečiam skirstomųjų tinklų operatoriui apskaičiuojant elektros energijos skirstymo paslaugos kainų viršutines ribas naudotą procentinį dydį (normatyvinį arba faktinį, jeigu pastarasis mažesnis);
+3) elektros energiją, būtiną elektros energijos perdavimo ir skirstymo veiklos technologiniam procesui užtikrinti. Šios energijos metinis kiekis negali būti didesnis už tiems kalendoriniams metams Tarybos konkrečiam skirstomųjų tinklų operatoriui apskaičiuojant elektros energijos skirstymo paslaugos kainų viršutines ribas naudotą procentinį dydį (normatyvinį arba faktinį, jeigu pastarasis mažesnis).
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1970](../../pakeitimai/2019/XIII-1970.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03168
 
-4) elektros energijos kiekį, kuris elektros energiją gaminančio vartotojo buvo patiektas į elektros tinklus ir po to suvartotas savo reikmėms ir ūkio poreikiams;
+4) Neteko galios nuo 2026-09-15
+Straipsnio punkto naikinimas:
+[Nr. XV-1153](../../pakeitimai/2026/XV-1153.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11976
 
 5) Neteko galios nuo 2022-01-01
 Straipsnio punkto naikinimas:
@@ -5128,13 +5184,16 @@ Straipsnio punkto naikinimas:
 Papildyta straipsnio punktu:
 [Nr. XIII-2868](../../pakeitimai/2020/XIII-2868.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09587
 
-51. Atsinaujinančių išteklių energijos bendrijai ir (ar) jos dalyviams už tą elektros energijos kiekį, kuris buvo pagamintas atsinaujinančių išteklių bendrijai priklausančiuose energijos gamybos įrenginiuose, buvo patiektas į elektros tinklus ir po to suvartotas atsinaujinančių išteklių energijos bendrijos ir (ar) jos dalyvių reikmėms ir ūkio poreikiams, surinktos viešuosius interesus atitinkančių paslaugų lėšos kompensuojamos Viešuosius interesus atitinkančių paslaugų elektros energetikos sektoriuje lėšų administravimo tvarkos apraše nustatyta tvarka.
+51. Atsinaujinančių išteklių energijos bendrijai ir (ar) jos dalyviams kompensuojamos už jų pagamintą elektros energijos kiekį surinktos viešuosius interesus atitinkančių paslaugų lėšos, išskyrus lėšas, surinktas už tą elektros energijos kiekį, kuris buvo pagamintas atsinaujinančių išteklių bendrijai priklausančiuose energijos gamybos įrenginiuose, patiektas į elektros tinklus ir vėliau suvartotas atsinaujinančių išteklių energijos bendrijos ir (ar) jos dalyvių reikmėms ir ūkio poreikiams, taip pat lėšas, surinktas už šios bendrijos dalyvių į elektros tinklus patiektą elektros energijos kiekį, kai taikomi Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 2 dalyje nustatyti elektros energijos kiekio apskaitos principai. Kompensavimas vykdomas Viešuosius interesus atitinkančių paslaugų elektros energetikos sektoriuje lėšų administravimo tvarkos apraše nustatyta tvarka.
 Papildyta straipsnio dalimi:
 [Nr. XIV-627](../../pakeitimai/2020/XIII-2900.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24219
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1170](../../pakeitimai/2020/XIII-2900.md), 2022-06-23, paskelbta TAR 2022-07-07, i. k. 2022-14907
+[Nr. XV-1153](../../pakeitimai/2026/XV-1153.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11976
 
-6. Viešuosius interesus atitinkančių paslaugų lėšos gali būti naudojamos tik šio straipsnio 2 dalyje nustatytoms viešuosius interesus atitinkančioms paslaugoms finansuoti ir viešuosius interesus atitinkančių paslaugų lėšų administravimo sąnaudoms padengti.
+6. Viešuosius interesus atitinkančių paslaugų lėšos gali būti naudojamos tik šio straipsnio 2 dalyje nustatytoms viešuosius interesus atitinkančioms paslaugoms finansuoti ir viešuosius interesus atitinkančių paslaugų lėšų administravimo sąnaudoms padengti. Lėšos už šio straipsnio 2 dalies 9 punkte nurodytų viešuosius interesus atitinkančių paslaugų teikimą renkamos iš šio straipsnio 4 dalyje nurodytų asmenų ir išmokamos Vyriausybės nustatyta tvarka tiekėjams ir garantiniam elektros energijos tiekėjui proporcingai jų patirtam neigiamam elektros energijos, apskaitytos taikant Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 2 dalyje nurodytus elektros energijos kiekio apskaitos principus, vertės rezultatui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1153](../../pakeitimai/2026/XV-1153.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11976
 
 7. Rinkos dalyviai viešuosius interesus atitinkančių paslaugų teikimo sąnaudų apskaitą tvarko atskirai nuo visų kitų jų vykdomų veiklų sąnaudų apskaitos, vadovaudamiesi Tarybos patvirtintomis apskaitos atskyrimo taisyklėmis.
 Straipsnio dalies pakeitimai:
@@ -5950,3 +6009,8 @@ Lietuvos Respublikos elektros energetikos įstatymo Nr. VIII-1881 2 ir 67 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-1035](../../pakeitimai/2026/XV-1035.md), 2026-06-16, paskelbta TAR 2026-06-26, i. k. 2026-11112
 Lietuvos Respublikos elektros energetikos įstatymo Nr. VIII-1881 43 ir 46 straipsnių pakeitimo įstatymas
+
+70.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1153](../../pakeitimai/2026/XV-1153.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11976
+Lietuvos Respublikos elektros energetikos įstatymo Nr. VIII-1881 9, 41, 44, 46, 67, 73-3 ir 74 straipsnių pakeitimo įstatymas
