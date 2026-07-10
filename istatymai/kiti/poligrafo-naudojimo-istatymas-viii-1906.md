@@ -29,6 +29,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies naikinimas:
 [Nr. XII-2377](../../pakeitimai/2016/XII-2377.md), 2016-05-19, paskelbta TAR 2016-06-02, i. k. 2016-14737
 
+6. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatyme ir Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“.
+Papildyta straipsnio dalimi:
+[Nr. XV-1135](../../pakeitimai/2026/XV-1135.md), 2026-07-07, paskelbta TAR 2026-07-10, i. k. 2026-11785
+
 3 straipsnis. Tyrimo subjektų veiklos teisiniai pagrindai
 
 1. Tyrimo subjektai savo veikloje vadovaujasi Lietuvos Respublikos Konstitucija, šiuo ir kitais įstatymais, kitais Seimo priimtais teisės aktais, Lietuvos Respublikos tarptautinėmis sutartimis, Respublikos Prezidento dekretais, Vyriausybės nutarimais bei kitais teisės aktais.
@@ -50,25 +54,26 @@ Straipsnio dalies naikinimas:
 5) Specialiųjų tyrimų tarnyba;
 
 6) Vadovybės apsaugos tarnyba.
-Papildyta straipsnio punktu:
-[Nr. XIII-2916](../../pakeitimai/2020/XIII-2916.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10917
 
 2. Šio įstatymo 5 straipsnio 2 dalyje nustatytais atvejais tyrimo subjektai tiria poligrafu tuos asmenis, kurių veikla yra susijusi su įslaptintos informacijos naudojimu, apsauga ar susipažinimu su ja:
 
-1) atitinkamos institucijos valstybės tarnautojus, darbuotojus, dirbančius pagal darbo sutartis, pareigūnus ir karius, asmenis, atrinktus tarnybai ar darbui šiose institucijose, taip pat kriminalinės žvalgybos slaptuosius dalyvius ir žvalgybos slaptuosius bendradarbius;
+1) atitinkamos institucijos valstybės tarnautojus, darbuotojus, dirbančius pagal darbo sutartis, pareigūnus ir karius, asmenis, atrinktus tarnybai ar darbui šiose institucijose, tiekėjų – juridinių asmenų, kitų organizacijų ar jų padalinių, turinčių tiekėjo patikimumo pažymėjimą ar pretenduojančių tokį pažymėjimą gauti, darbuotojus bei tiekėjus – fizinius asmenis, turinčius ar pretenduojančius gauti tiekėjo leidimą dirbti ar susipažinti su įslaptinta informacija, kriminalinės žvalgybos slaptuosius dalyvius, taip pat asmenis, esančius žvalgybos slaptaisiais bendradarbiais ar pretenduojančius jais tapti;
 
-2) valstybės tarnautojus, darbuotojus, dirbančius pagal darbo sutartis, pareigūnus ir karius, asmenis, atrinktus valstybės tarnybai ar darbui, taip pat kriminalinės žvalgybos slaptuosius dalyvius, jeigu to prašo kitos Lietuvos Respublikos valstybės institucijos.
+2) valstybės tarnautojus, darbuotojus, dirbančius pagal darbo sutartis, pareigūnus ir karius, asmenis, atrinktus tarnybai ar darbui, taip pat kriminalinės žvalgybos slaptuosius dalyvius, jeigu to prašo kitos Lietuvos Respublikos valstybės institucijos arba sprendimą tikrinti priima tyrimo subjektai, atliekantys asmenų, turinčių ar pretenduojančių gauti leidimą dirbti ar susipažinti su įslaptinta informacija, tikrinimą.
+
+3. Šio įstatymo 5 straipsnio 3 dalyje nustatytais atvejais tyrimo subjektas, nurodytas šio straipsnio 1 dalies 3 punkte, vykdydamas Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“ nustatytas funkcijas ir užtikrindamas užsieniečių buvimo, gyvenimo Lietuvos Respublikoje ir vykimo per Lietuvos Respublikos teritoriją kontrolę, gali tirti poligrafu užsieniečius.
 
 Straipsnio pakeitimai:
 [Nr. XII-1561](../../pakeitimai/2015/XII-1561.md), 2015-03-26, paskelbta TAR 2015-04-08, i. k. 2015-05373
+[Nr. XV-1135](../../pakeitimai/2026/XV-1135.md), 2026-07-07, paskelbta TAR 2026-07-10, i. k. 2026-11785
 
 5 straipsnis. Tyrimo tikslas ir atvejai
 
-1. Tyrimo tikslas – patikrinti šio įstatymo 4 straipsnio 2 dalyje nurodytų asmenų ir jų suteiktos arba atitinkamų valstybės institucijų surinktos informacijos, susijusios su šiame straipsnyje nurodytais asmenimis ir jų aplinka, patikimumą.
+1. Tyrimo tikslas – patikrinti šio įstatymo 4 straipsnio 2 ir 3 dalyse nurodytų asmenų ir jų suteiktos arba atitinkamų valstybės institucijų surinktos informacijos, susijusios su šiame straipsnyje nurodytais asmenimis ir jų aplinka, patikimumą.
 
 2. Asmenys, nurodyti šio įstatymo 4 straipsnio 2 dalyje, gali būti tiriami šiais atvejais:
 
-1) sprendžiant klausimą dėl leidimo dirbti ar susipažinti su įslaptinta informacija išdavimo ar panaikinimo, kai yra pagrindas manyti, kad asmuo nuslėpė arba pateikė melagingus biografijos faktus ar kitus duomenis apie save ir savo aplinką;
+1) siekiant patikrinti, kai yra pagrindo manyti, ar asmuo nenuslėpė arba nepateikė melagingų duomenų apie Valstybės ir tarnybos paslapčių įstatymo 17 straipsnio 2 dalyje numatytas aplinkybes, dėl kurių asmuo negali būti laikomas patikimu ir lojaliu Lietuvos valstybei;
 
 2) vykdant kontržvalgybą;
 
@@ -82,8 +87,15 @@ Straipsnio pakeitimai:
 
 7) asmeniui pateikus prašymą atlikti pakartotinį tyrimą.
 
+3. Asmenys, nurodyti šio įstatymo 4 straipsnio 3 dalyje, gali būti tiriami šiais atvejais:
+
+1) kai Lietuvos Respublikos įstatymo „Dėl užsieniečių teisinės padėties“ pagrindu siekiama atlikti jų keliamos grėsmės valstybės saugumui vertinimą;
+
+2) asmeniui pateikus prašymą atlikti pakartotinį tyrimą.
+
 Straipsnio pakeitimai:
 [Nr. XII-1561](../../pakeitimai/2015/XII-1561.md), 2015-03-26, paskelbta TAR 2015-04-08, i. k. 2015-05373
+[Nr. XV-1135](../../pakeitimai/2026/XV-1135.md), 2026-07-07, paskelbta TAR 2026-07-10, i. k. 2026-11785
 
 6 straipsnis. Tyrimo apribojimai
 
@@ -103,9 +115,13 @@ Straipsnio punkto pakeitimai:
 
 7 straipsnis. Tyrimo atlikimo tvarka
 
-1. Sprendimą dėl tyrimo atlikimo, atsižvelgdamas į šio įstatymo 5 straipsnyje nustatytus tyrimo tikslą ir atvejus, priima tyrimo subjekto vadovas. Sprendime atlikti tyrimą nurodoma: asmens, kuriam skiriamas tyrimas, vardas, pavardė, tyrimo tikslas ir pagrindas (šio įstatymo 5 straipsnio 2 dalyje nurodytas atvejis). Tyrimo specialistas arba kitas tyrimo subjekto vadovo įgaliotas asmuo su sprendimu atlikti tyrimą asmenį, kuriam skiriamas tyrimas, supažindina pasirašytinai ir kartu paskiria tyrimo laiką ir vietą.
+1. Sprendimą dėl tyrimo atlikimo, atsižvelgdamas į šio įstatymo 5 straipsnyje nustatytus tyrimo tikslą ir atvejus, priima tyrimo subjekto vadovas arba jo įgaliotas asmuo. Sprendime atlikti tyrimą nurodoma: asmens, kuriam skiriamas tyrimas, vardas, pavardė, tyrimo tikslas ir pagrindas (šio įstatymo 5 straipsnio 2 ar 3 dalyje nurodytas atvejis). Tyrimo specialistas arba kitas tyrimo subjekto vadovo įgaliotas asmuo su sprendimu atlikti tyrimą asmenį, kuriam skiriamas tyrimas, supažindina pasirašytinai ir kartu paskiria tyrimo laiką ir vietą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1135](../../pakeitimai/2026/XV-1135.md), 2026-07-07, paskelbta TAR 2026-07-10, i. k. 2026-11785
 
-2. Prašymą atlikti tyrimą šio įstatymo 4 straipsnio 2 dalies 2 punkte nurodytiems asmenims ir medžiagą apie tiriamą asmenį tyrimo subjekto vadovui pateikia valstybės institucijos, kurioje tarnauja, dirba ar yra atrinktas tarnauti, dirbti tiriamasis asmuo, vadovas arba jo įgaliotas asmuo. Tyrimo subjekto vadovas ne vėliau kaip per 5 darbo dienas nuo prašymo atlikti tyrimą gavimo dienos jį išnagrinėja ir apie priimtą sprendimą raštu informuoja prašymą pateikusį asmenį. Priėmus sprendimą tyrimo neatlikti, nurodomos motyvuotos tokio sprendimo priežastys.
+2. Prašymą atlikti tyrimą šio įstatymo 4 straipsnio 2 dalies 2 punkte nurodytiems asmenims ir medžiagą apie tiriamą asmenį tyrimo subjekto vadovui ar jo įgaliotam asmeniui pateikia valstybės institucijos, kurioje tarnauja, dirba ar yra atrinktas tarnauti, dirbti tiriamas asmuo, vadovas arba jo įgaliotas asmuo. Tyrimo subjekto vadovas arba jo įgaliotas asmuo prašymą atlikti tyrimą išnagrinėja ne vėliau kaip per 5 darbo dienas nuo jo gavimo dienos ir apie priimtą sprendimą raštu informuoja prašymą pateikusį asmenį. Priėmus sprendimą tyrimo neatlikti, nurodomos motyvuotos tokio sprendimo priėmimo priežastys. Prašymas atlikti tyrimą neteikiamas šio įstatymo 5 straipsnio 2 dalies 1 punkte nustatytu atveju, kai tyrimo subjektai atlieka asmenų, turinčių ar pretenduojančių gauti leidimą dirbti ar susipažinti su įslaptinta informacija, tikrinimą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1135](../../pakeitimai/2026/XV-1135.md), 2026-07-07, paskelbta TAR 2026-07-10, i. k. 2026-11785
 
 3. Tyrimas atliekamas ne anksčiau kaip po 2 darbo dienų nuo asmens, kuriam jis skiriamas, supažindinimo su sprendimu atlikti tyrimą dienos, o tiriamojo asmens sutikimu tyrimas gali būti atliekamas nedelsiant.
 
@@ -164,9 +180,10 @@ Straipsnio dalies pakeitimai:
 
 3) nutraukti tyrimą, jei tiriamojo asmens psichinė, psichologinė ar fizinė būklė trukdo kokybiškai jį atlikti.
 
-4. Šio straipsnio 3 dalies 3 punkte numatytais atvejais tyrimo specialistas apie tyrimo nutraukimą, nurodydamas priežastis, nedelsdamas raštu praneša tyrimo subjekto vadovui, kuris priima sprendimą pakartoti tyrimą arba jį nutraukti. Tyrimo subjekto vadovo sprendimas pakartoti tyrimą dėl šio įstatymo 4 straipsnio 2 dalies 2 punkte nurodytų asmenų arba jį nutraukti turi būti suderintas su prašymą atlikti tyrimą pateikusiu asmeniu.
+4. Šio straipsnio 3 dalies 3 punkte numatytais atvejais tyrimo specialistas apie tyrimo nutraukimą, nurodydamas priežastis, nedelsdamas raštu praneša tyrimo subjekto vadovui arba jo įgaliotam asmeniui, kuris priima sprendimą pakartoti tyrimą arba jį nutraukti. Tyrimo subjekto vadovo arba jo įgalioto asmens sprendimas pakartoti tyrimą dėl šio įstatymo 4 straipsnio 2 dalies 2 punkte nurodytų asmenų arba jį nutraukti turi būti suderintas su prašymą atlikti tyrimą pateikusiu asmeniu.
 Straipsnio dalies pakeitimai:
 [Nr. XII-1561](../../pakeitimai/2015/XII-1561.md), 2015-03-26, paskelbta TAR 2015-04-08, i. k. 2015-05373
+[Nr. XV-1135](../../pakeitimai/2026/XV-1135.md), 2026-07-07, paskelbta TAR 2026-07-10, i. k. 2026-11785
 
 5. Tyrimo specialistas, surašęs melagingą tyrimo išvadą, atsako įstatymų nustatyta tvarka.
 
@@ -182,14 +199,17 @@ Straipsnio dalies pakeitimai:
 
 4) sužinoti galutinę tyrimo išvadą.
 
-2. Asmuo, kuris buvo tiriamas poligrafu, per vieną mėnesį po susipažinimo su galutine tyrimo išvada gali kreiptis į kitą tyrimo subjektą, prašydamas atlikti pakartotinį tyrimą. Galutinį sprendimą dėl tokio prašymo priima tyrimo subjekto, kuriam buvo pateiktas prašymas atlikti pakartotinį tyrimą, vadovas.
+2. Asmuo, kuris buvo tiriamas poligrafu, per vieną mėnesį nuo susipažinimo su galutine tyrimo išvada dienos gali kreiptis į kitą tyrimo subjektą, prašydamas atlikti pakartotinį tyrimą. Galutinį sprendimą dėl tokio prašymo priima tyrimo subjekto, kuriam buvo pateiktas prašymas atlikti pakartotinį tyrimą, vadovas arba jo įgaliotas asmuo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1135](../../pakeitimai/2026/XV-1135.md), 2026-07-07, paskelbta TAR 2026-07-10, i. k. 2026-11785
 
 10 straipsnis. Tyrimo ar jo atsisakymo pasekmės
 
-Tyrimo išvada yra naudojama kaip papildoma informacija, apibūdinanti tiriamą asmenį ir jo aplinką. Jeigu asmens tyrimo išvada yra neigiama, taip pat asmeniui atsisakius tirtis poligrafu, atsižvelgiant į visą turimą informaciją apie tiriamą asmenį ir jo aplinką, jam leidimas dirbti ar susipažinti su įslaptinta informacija neišduodamas ar turėtas panaikinamas Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymo nustatytais atvejais ir tvarka.
+Tyrimo išvada yra naudojama kaip papildoma informacija, apibūdinanti tiriamą asmenį ir jo aplinką. Jeigu asmens, nurodyto šio įstatymo 4 straipsnio 2 dalyje, tyrimo išvada yra neigiama, sprendimas dėl leidimo dirbti ar susipažinti su įslaptinta informacija išdavimo ar turėto leidimo panaikinimo priimamas atsižvelgiant į visą turimą informaciją apie tiriamą asmenį ir jo aplinką, o jeigu šis asmuo atsisako tirtis poligrafu, jam leidimas dirbti ar susipažinti su įslaptinta informacija neišduodamas ar turėtas panaikinamas Valstybės ir tarnybos paslapčių įstatymo nustatytais atvejais ir tvarka. Jeigu asmens, nurodyto šio įstatymo 4 straipsnio 3 dalyje, tyrimo išvada yra neigiama, išvada dėl jo keliamos grėsmės valstybės saugumui daroma atsižvelgiant į visą turimą informaciją apie tiriamą asmenį ir jo aplinką, o jeigu šis asmuo atsisako tirtis poligrafu, daroma išvada, kad šis asmuo gali kelti grėsmę valstybės saugumui.
 
 Straipsnio pakeitimai:
 [Nr. XII-2377](../../pakeitimai/2016/XII-2377.md), 2016-05-19, paskelbta TAR 2016-06-02, i. k. 2016-14737
+[Nr. XV-1135](../../pakeitimai/2026/XV-1135.md), 2026-07-07, paskelbta TAR 2026-07-10, i. k. 2026-11785
 
 11 straipsnis. Tyrimo metu gautos informacijos panaudojimas ir apsauga
 
@@ -239,3 +259,8 @@ Lietuvos Respublikos poligrafo naudojimo įstatymo Nr. VIII-1906 6 straipsnio pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2916](../../pakeitimai/2020/XIII-2916.md), 2020-05-07, paskelbta TAR 2020-05-22, i. k. 2020-10917
 Lietuvos Respublikos poligrafo naudojimo įstatymo Nr. VIII-1906 4 straipsnio pakeitimo įstatymas
+
+6.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1135](../../pakeitimai/2026/XV-1135.md), 2026-07-07, paskelbta TAR 2026-07-10, i. k. 2026-11785
+Lietuvos Respublikos poligrafo naudojimo įstatymo Nr. VIII-1906 2, 4, 5, 7, 8, 9 ir 10 straipsnių pakeitimo įstatymas
