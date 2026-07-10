@@ -596,3 +596,13 @@ Lietuvos Respublikos šalpos pensijų įstatymo Nr. I-675 pakeitimo įstatymo Nr
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-952](../../pakeitimai/2026/XV-952.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08453
 Lietuvos Respublikos šalpos pensijų įstatymo Nr. I-675 1 straipsnio pakeitimo įstatymas
+
+38.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1064](../../pakeitimai/2026/XV-1064.md), 2026-06-25, paskelbta TAR 2026-07-01, i. k. 2026-11365
+Lietuvos Respublikos šalpos pensijų įstatymo Nr. I-675 7, 10, 15, 16, 17, 18 ir 20 straipsnių pakeitimo įstatymas
+
+39.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1123](../../pakeitimai/2026/XV-1064.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11781
+Lietuvos Respublikos šalpos pensijų įstatymo Nr. I-675 pakeitimo įstatymo Nr. XIV-2760 3 straipsnio pakeitimo įstatymas
