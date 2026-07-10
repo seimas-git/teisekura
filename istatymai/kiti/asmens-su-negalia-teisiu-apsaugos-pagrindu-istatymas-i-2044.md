@@ -1051,3 +1051,8 @@ Lietuvos Respublikos asmens su negalia teisių apsaugos pagrindų įstatymo Nr. 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-947](../../pakeitimai/2026/XV-947.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08448
 Lietuvos Respublikos asmens su negalia teisių apsaugos pagrindų įstatymo Nr. I-2044 1 straipsnio ir priedo pakeitimo įstatymas
+
+45.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1122](../../pakeitimai/2026/XV-1122.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11780
+Lietuvos Respublikos neįgaliųjų socialinės integracijos įstatymo Nr. I-2044 pakeitimo įstatymo Nr. XIV-1722 2 ir 3 straipsnių pakeitimo įstatymas
