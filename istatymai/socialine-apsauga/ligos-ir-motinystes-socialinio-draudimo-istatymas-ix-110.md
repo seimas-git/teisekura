@@ -516,10 +516,11 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1338](../../pakeitimai/2018/XIII-1338.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11433
 
-2. Motinystės išmoka per mėnesį negali būti mažesnė už 8 bazinės socialinės išmokos, kurios dydį Lietuvos Respublikos socialinės paramos išmokų atskaitos rodiklių ir bazinio bausmių ir nuobaudų dydžio nustatymo įstatymo nustatyta tvarka tvirtina Vyriausybė, dydžius, galiojusius praeitą mėnesį iki teisės gauti motinystės išmoką atsiradimo dienos.
+2. Motinystės išmoka per mėnesį negali būti mažesnė už 8 bazinės socialinės išmokos, kurios dydį Lietuvos Respublikos socialinės apsaugos išmokų atskaitos rodiklių ir bazinio bausmių ir nuobaudų dydžio nustatymo įstatymo nustatyta tvarka tvirtina Vyriausybė, dydžius, galiojusius praeitą mėnesį iki teisės gauti motinystės išmoką atsiradimo dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-831](../../pakeitimai/2017/XIII-245.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20050
 [Nr. XIV-2054](../../pakeitimai/2023/XIV-2054.md), 2023-06-13, paskelbta TAR 2023-06-23, i. k. 2023-12583
+[Nr. XV-1124](../../pakeitimai/2026/XV-1124.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11782
 
 3. Jeigu apdraustasis asmuo motinystės išmokos gavimo laikotarpiu turi pajamų, nuo kurių skaičiuojamos motinystės socialinio draudimo įmokos, ar iš tuo laikotarpiu vykdytos darbinės veiklos gautų pajamų, kurios pagal šį įstatymą nėra draudžiamosios pajamos, ar gauna šio įstatymo nustatytas ligos (įskaitant išmokas, darbdavio mokamas dvi pirmąsias ligos dienas) ar profesinės reabilitacijos išmokas, ligos dėl nelaimingo atsitikimo darbe arba profesinės ligos išmokas, mokamas vadovaujantis Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymu, ir jų dydis yra mažesnis už motinystės išmoką, jam mokamas motinystės išmokos ir jo atitinkamą mėnesį turėtų pajamų ir (ar) išmokų skirtumas Ligos ir motinystės socialinio draudimo išmokų nuostatuose nustatyta tvarka. Jeigu šių pajamų ir (ar) išmokų dydis yra didesnis už motinystės išmoką arba jai lygus, motinystės išmoka nemokama. Mokant motinystės išmoką, į draudžiamąsias pajamas neįtraukiamos motinystės išmokos mokėjimo metu gautos draudžiamosios pajamos už darbą, atliktą iki pirmosios nėštumo ir gimdymo atostogų dienos. Asmenys, gaunantys pajamų tik iš sporto ar atlikėjo veiklos arba pagal autorines sutartis, laikomi turinčiais draudžiamųjų pajamų visą mėnesį, jeigu motinystės socialinio draudimo įmokos sumokėtos nuo pajamų sumos, ne mažesnės negu minimalioji mėnesinė alga. Jeigu motinystės socialinio draudimo įmokos sumokėtos nuo mažesnės negu minimalioji mėnesinė alga sumos, šių asmenų draudžiamųjų pajamų turėjimo laikotarpis laikomas proporcingai mažesniu. Savarankiškai dirbantiems asmenims, nurodytiems Valstybinio socialinio draudimo įstatymo 5 straipsnio 2 dalyje, įgijusiems teisę gauti motinystės išmoką, ši išmoka mokama neatsižvelgiant į pajamas, gautas vykdant jų, kaip Valstybinio socialinio draudimo įstatymo 5 straipsnio 2 dalyje nurodytų savarankiškai dirbančių asmenų, veiklą. Mokant motinystės išmoką, neatsižvelgiama į meno kūrėjo statusą turinčio asmens draudimo valstybės lėšomis sumas.
 Straipsnio dalies pakeitimai:
@@ -578,10 +579,11 @@ Straipsnio pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1338](../../pakeitimai/2018/XIII-1338.md), 2018-06-28, paskelbta TAR 2018-07-05, i. k. 2018-11433
 
-2. Tėvystės išmoka per mėnesį negali būti mažesnė už 8 bazinės socialinės išmokos, kurios dydį Socialinės paramos išmokų atskaitos rodiklių ir bazinio bausmių ir nuobaudų dydžio nustatymo įstatymo nustatyta tvarka tvirtina Vyriausybė, dydžius, galiojusius praeitą mėnesį iki teisės gauti tėvystės išmoką atsiradimo dienos.
+2. Tėvystės išmoka per mėnesį negali būti mažesnė už 8 bazinės socialinės išmokos, kurios dydį Socialinės apsaugos išmokų atskaitos rodiklių ir bazinio bausmių ir nuobaudų dydžio nustatymo įstatymo nustatyta tvarka tvirtina Vyriausybė, dydžius, galiojusius praeitą mėnesį iki teisės gauti tėvystės išmoką atsiradimo dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-831](../../pakeitimai/2017/XIII-245.md), 2017-12-05, paskelbta TAR 2017-12-13, i. k. 2017-20050
 [Nr. XIV-2054](../../pakeitimai/2023/XIV-2054.md), 2023-06-13, paskelbta TAR 2023-06-23, i. k. 2023-12583
+[Nr. XV-1124](../../pakeitimai/2026/XV-1124.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11782
 
 3. Jeigu apdraustasis asmuo tėvystės išmokos gavimo laikotarpiu turi pajamų, nuo kurių skaičiuojamos motinystės socialinio draudimo įmokos, ar iš tuo laikotarpiu vykdytos darbinės veiklos gautų pajamų, kurios pagal šį įstatymą nėra draudžiamosios pajamos, ar gauna šio įstatymo nustatytas ligos (įskaitant išmokas, darbdavio mokamas dvi pirmąsias ligos dienas) ar profesinės reabilitacijos išmokas, ligos dėl nelaimingo atsitikimo darbe arba profesinės ligos išmokas, mokamas vadovaujantis Nelaimingų atsitikimų darbe ir profesinių ligų socialinio draudimo įstatymu, ir jų dydis yra mažesnis už tėvystės išmoką, jam mokamas tėvystės išmokos ir jo atitinkamą mėnesį turėtų pajamų ir (ar) išmokų skirtumas Ligos ir motinystės socialinio draudimo išmokų nuostatuose nustatyta tvarka. Jeigu šių pajamų ir (ar) išmokų dydis yra didesnis už tėvystės išmoką arba jai lygus, tėvystės išmoka nemokama. Mokant tėvystės išmoką, į draudžiamąsias pajamas neįtraukiamos tėvystės išmokos mokėjimo metu gautos draudžiamosios pajamos už darbą, atliktą iki pirmosios tėvystės atostogų dienos. Asmenys, gaunantys pajamų tik iš sporto ar atlikėjo veiklos arba pagal autorines sutartis, laikomi turinčiais draudžiamųjų pajamų visą mėnesį, jeigu motinystės socialinio draudimo įmokos sumokėtos nuo pajamų sumos, ne mažesnės negu minimalioji mėnesinė alga. Jeigu motinystės socialinio draudimo įmokos sumokėtos nuo mažesnės negu minimalioji mėnesinė alga sumos, šių asmenų draudžiamųjų pajamų turėjimo laikotarpis laikomas proporcingai mažesniu. Savarankiškai dirbantiems asmenims, nurodytiems Valstybinio socialinio draudimo įstatymo 5 straipsnio 2 dalyje, įgijusiems teisę gauti tėvystės išmoką, ši išmoka mokama neatsižvelgiant į pajamas, gautas vykdant jų, kaip Valstybinio socialinio draudimo įstatymo 5 straipsnio 2 dalyje nurodytų savarankiškai dirbančių asmenų, veiklą. Mokant tėvystės išmoką, neatsižvelgiama į meno kūrėjo statusą turinčio asmens draudimo valstybės lėšomis sumas.
 Straipsnio dalies pakeitimai:
@@ -633,7 +635,16 @@ Straipsnio dalies pakeitimai:
 
 8) kitas iš vaiko globėjų yra atleistas arba nušalintas nuo pareigų;
 
-9) kitas iš vaiko tėvų (įtėvių) ar globėjų atlieka laisvės atėmimo bausmę įkalinimo įstaigoje ir dėl to negali prižiūrėti vaiko.
+9) kitas iš vaiko tėvų (įtėvių) ar globėjų atlieka laisvės atėmimo bausmę įkalinimo įstaigoje ir dėl to negali prižiūrėti vaiko;
+
+10) kitam iš vaiko tėvų (įtėvių) ar globėjų nustatytas 75 procentų ir didesnis netekto dalyvumo lygis (iki 2023 m. gruodžio 31 d. – 75 procentų ir didesnis netekto darbingumo lygis; iki 2005 m. birželio 30 d. – I invalidumo grupė);
+TAR pastaba. Vaiko priežiūros išmoka už Ligos ir motinystės socialinio draudimo įstatymo 22 straipsnio 4 dalyje numatytą papildomą 2 mėnesių trukmės vaiko priežiūros atostogų dalį, įsigaliojus 2026-06-30 įstatymo Nr. XV-1124 4 straipsniui, teisę į vaiko priežiūros išmoką turinčiam vienam vaiką auginančiam vienam iš tėvų (įtėvių) ar globėjų jo prašymu mokama už kito iš tėvų (įtėvių) ar globėjų, atitinkančio 2026-06-30 įstatymo Nr. XV-1124 4 straipsnyje išdėstytame Ligos ir motinystės socialinio draudimo įstatymo 22 straipsnio 5 dalies 10 punkte nurodytas sąlygas, pagal teisinio reguliavimo nuostatas, galiojusias iki šio įstatymo įsigaliojimo dienos, likusį nepanaudotą neperleidžiamų 2 mėnesių trukmės vaiko priežiūros atostogų, numatytų Lietuvos Respublikos darbo kodekso 134 straipsnio 3 dalyje, ar vaiko priežiūros laikotarpį arba jo dalį, bet ne ilgiau kaip iki pasirinktos trukmės vaiko priežiūros išmokos mokėjimo termino, iki vaikui sueis 18 arba 24 mėnesiai, paskutinės dienos.
+Papildyta straipsnio punktu:
+[Nr. XV-1124](../../pakeitimai/2026/XV-1124.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11782
+
+11) vaiko, kurio priežiūrai suteiktos vaiko priežiūros atostogos, globėju paskirtas tik vienas asmuo.
+Papildyta straipsnio punktu:
+[Nr. XV-1124](../../pakeitimai/2026/XV-1124.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11782
 
 6. Vienas iš vaiko senelių ar buvęs vienas iš vaiko tėvų nuolatinių globėjų (rūpintojų) turi teisę gauti vaiko priežiūros išmoką, išskyrus vaiko priežiūros išmoką, skiriamą ir mokamą vadovaujantis šio straipsnio 2 ir 3 dalimis, jeigu jis (ji) atitinka visas šias sąlygas:
 Straipsnio dalies pakeitimai:
@@ -707,9 +718,10 @@ Straipsnio dalies pakeitimai:
 
 4. Jeigu apdraustajam asmeniui vaiko priežiūros atostogos suteikiamos pagal Darbo kodekso 134 straipsnio 2 dalį, išskyrus atvejus, nustatytus šio įstatymo 22 straipsnio 1 dalies 2 punkte, ir jis pasirenka gauti vaiko priežiūros išmoką 24 mėnesius, vaiko priežiūros išmoka jam skiriama ir mokama 24 mėnesius, išskyrus atvejį, numatytą šio įstatymo 22 straipsnio 3 dalyje, iš kurių šio įstatymo 22 straipsnio 2 ir 4 dalyse nustatytais laikotarpiais jam skiriamos ir mokamos vaiko priežiūros išmokos dydis yra 78 procentai šios išmokos gavėjo kompensuojamojo uždarbio dydžio, likusius pirmųjų įvaikinto vaiko auginimo metų mėnesius – 45 procentai, o antraisiais įvaikinto vaiko auginimo metais – 30 procentų šios išmokos gavėjo kompensuojamojo uždarbio dydžio.
 
-5. Vaiko priežiūros išmoka per mėnesį negali būti mažesnė už 8 bazinės socialinės išmokos, kurios dydį Socialinės paramos išmokų atskaitos rodiklių ir bazinio bausmių ir nuobaudų dydžio nustatymo įstatymo nustatyta tvarka tvirtina Vyriausybė, dydžius, galiojusius praeitą mėnesį iki teisės gauti vaiko priežiūros išmoką atsiradimo dienos.
+5. Vaiko priežiūros išmoka per mėnesį negali būti mažesnė už 8 bazinės socialinės išmokos, kurios dydį Socialinės apsaugos išmokų atskaitos rodiklių ir bazinio bausmių ir nuobaudų dydžio nustatymo įstatymo nustatyta tvarka tvirtina Vyriausybė, dydžius, galiojusius praeitą mėnesį iki teisės gauti vaiko priežiūros išmoką atsiradimo dienos.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2054](../../pakeitimai/2023/XIV-2054.md), 2023-06-13, paskelbta TAR 2023-06-23, i. k. 2023-12583
+[Nr. XV-1124](../../pakeitimai/2026/XV-1124.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11782
 
 6. Jeigu apdraustajam asmeniui gimsta du ir daugiau vaikų ar apdraustasis asmuo įvaikina arba globoja du ir daugiau vaikų ir jam yra suteiktos šių vaikų priežiūros atostogos arba pasirinktas vaiko priežiūros laikotarpis, išskyrus atvejus, numatytus šio įstatymo 22 straipsnio 1 dalies 2 punkte, vaiko priežiūros išmoka (šio straipsnio 1–5 dalyse nurodytais atvejais) didinama atsižvelgiant į vienu metu gimusių ar įvaikintų arba globojamų vaikų skaičių, tačiau mokama bendra išmokų suma negali būti didesnė kaip 78 procentai išmokos gavėjo kompensuojamojo uždarbio dydžio.
 
@@ -1280,3 +1292,8 @@ Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo Nr. IX-1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-643](../../pakeitimai/2025/XV-643.md), 2025-12-09, paskelbta TAR 2025-12-15, i. k. 2025-21473
 Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo Nr. IX-110 22 straipsnio pakeitimo įstatymas
+
+42.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1124](../../pakeitimai/2026/XV-1124.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11782
+Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymo Nr. IX-110 17, 18, 21, 22, 24, 25, 26 ir 28 straipsnių pakeitimo įstatymas
