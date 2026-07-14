@@ -836,6 +836,19 @@ VALSTYBEI SVARBIŲ PROJEKTŲ TERITORIJŲ PLANAVIMAS
 
 9. Vystant stambiems projektams skirtas teritorijas, Ekonomikos ir inovacijų ministerijos pasirinkimu taikoma bendra arba šiame straipsnyje numatyta valstybei svarbių projektų teritorijų planavimo dokumentų rengimo, derinimo, keitimo, koregavimo, tikrinimo, tvirtinimo, galiojimo, viešinimo ir ginčų sprendimo tvarka. Pasirinkus taikyti bendrą teritorijų planavimo dokumentų rengimo, derinimo, keitimo, koregavimo, tikrinimo, tvirtinimo, galiojimo, viešinimo ir ginčų sprendimo tvarką, šio įstatymo 35 straipsnio 4 dalies nuostatos netaikomos.
 
+10. Rengiant valstybei svarbių projektų, skirtų gynybos ir saugumo pramonės projektams arba gynybos ir saugumo pramonės produktų gamybos vystymo projektams vystyti, teritorijų planavimo dokumentus taikomos šios sutrumpintos procedūros:
+
+1) teritorijos vystymo koncepcija rengiama, jeigu jos rengimas numatytas planavimo darbų programoje;
+
+2) teritorijų planavimo dokumentui rengti reikalingos teritorijos planavimo sąlygos išduodamos per 7 dienas nuo planavimo organizatoriaus prašymo gavimo institucijoje dienos;
+
+3) derinimo procedūros atliekamos ir derinimo išvada ar atsisakymo derinti valstybei svarbaus projekto teritorijų planavimo dokumentą motyvuota išvada paskelbiama TPS „Vartai“ per 7 dienas nuo teritorijų planavimo dokumento pateikimo derinančioms institucijoms dienos;
+
+4) teritorijų planavimo valstybinę priežiūrą atliekanti institucija ne vėliau kaip per 7 dienas nuo teritorijų planavimo dokumento gavimo dienos jį patikrina ir pateikia išvadą dėl valstybei svarbaus projekto teritorijų planavimo dokumento tvirtinimo.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-1148](../../pakeitimai/2026/XV-1148.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11912
+
 Straipsnio pakeitimai:
 [Nr. XIV-158](../../pakeitimai/2021/XIV-158.md), 2021-01-12, paskelbta TAR 2021-01-22, i. k. 2021-01175
 [Nr. XV-384](../../pakeitimai/2025/XV-384.md), 2025-06-30, paskelbta TAR 2025-06-30, i. k. 2025-12039
@@ -1203,7 +1216,8 @@ Straipsnio punkto pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIV-2420](../../pakeitimai/2024/XIV-2420.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25641
 
-6. Šiame įstatyme nurodyti asmens duomenys tvarkomi vadovaujantis 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamentu (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendruoju duomenų apsaugos reglamentu) ir kitais teisės aktais, reglamentuojančiais asmens duomenų apsaugą. Lietuvos Respublikos teritorijų planavimo dokumentų registro informacinėje sistemoje, Lietuvos Respublikos teritorijų planavimo dokumentų rengimo ir teritorijų planavimo proceso valstybinės priežiūros informacinėje sistemoje, Topografijos, inžinerinės infrastruktūros, teritorijų planavimo ir statybos elektroninių vartų informacinėje sistemoje, savivaldybių interneto svetainėse viešai, iki jose skelbiami teritorijų planavimo dokumentai, gali būti skelbiami šie duomenys:
+6. Šiame įstatyme nurodyti asmens duomenys tvarkomi vadovaujantis 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamentu (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendruoju duomenų apsaugos reglamentu) ir kitais teisės aktais, reglamentuojančiais asmens duomenų apsaugą. TPS „Vartai“, savivaldybių interneto svetainėse viešai, iki jose skelbiami teritorijų planavimo dokumentai, gali būti skelbiami šie duomenys:
+
 Straipsnio dalies pakeitimai:
 [Nr. XV-212](../../pakeitimai/2025/XV-212.md), 2025-05-15, paskelbta TAR 2025-05-28, i. k. 2025-09426
 
@@ -1913,3 +1927,8 @@ Lietuvos Respublikos teritorijų planavimo įstatymo Nr. I-1120 1, 2 ir 4 straip
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-825](../../pakeitimai/2026/XV-212--2026-07-01.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06396
 Lietuvos Respublikos teritorijų planavimo įstatymo Nr. I-1120 6, 20, 23, 26, 27, 28, 29, 30, 31, 34, 35, 37, 39 ir 47 straipsnių pakeitimo įstatymas
+
+34.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1148](../../pakeitimai/2026/XV-1148.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11912
+Lietuvos Respublikos teritorijų planavimo įstatymo Nr. I-1120 2, 6, 15, 18, 20, 23, 25, 27, 28, 30, 31, 33, 34, 35, 42-1 ir 47 straipsnių pakeitimo įstatymas
