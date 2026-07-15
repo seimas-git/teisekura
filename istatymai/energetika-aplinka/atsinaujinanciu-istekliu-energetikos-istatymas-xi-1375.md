@@ -1,5 +1,10 @@
 Įstatymas paskelbtas: Žin. 2011, Nr. 62-2936, i. k. 1111010ISTA0XI-1375
 
+TAR pastaba. 2026 m. liepos 7 d. įstatymo Nr. XV-1152 1 straipsnio 1 dalies nuostatos taikomos Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo 20-1 straipsnio 2 dalies 1 punkte ir 20-4 straipsnio 1 dalies 1 punkte nurodytu laikotarpiu, prasidėjusiu nuo 2026 m. balandžio 1 d., taip pat vėlesniais kaupimo laikotarpiais.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1152](../../pakeitimai/2026/XV-1152.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11975
+Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1375 20-1 ir 20-4 straipsnių pakeitimo įstatymas
+
 LIETUVOS RESPUBLIKOS ATSINAUJINANČIŲ IŠTEKLIŲ ENERGETIKOS ĮSTATYMAS
 
 2011 m. gegužės 12 d. Nr. XI-1375 Vilnius
@@ -1371,10 +1376,11 @@ Straipsnio punkto pakeitimai:
 
 3) jeigu pasibaigus kalendoriniam mėnesiui gaminančio vartotojo suvartotas elektros energijos kiekis yra didesnis negu jo kaupimo laikotarpiu sukauptas į elektros tinklus patiektas elektros energijos kiekis, už šį skirtumą gaminantis vartotojas moka gaminančio vartotojo ir elektros energijos tiekėjo sudarytoje elektros energijos pirkimo–pardavimo sutartyje nustatytą kainą;
 
-4) gaminančio vartotojo per kaupimo laikotarpį suvartotos elektros energijos kiekį viršijantis į elektros tinklus patiektas elektros energijos kiekis į kitą kaupimo laikotarpį nėra perkeliamas, už šį kiekį energijos tiekėjas gaminančiam vartotojui kompensuoja iš anksto tarpusavio sutartyse nustatyta tvarka ir sąlygomis. Garantinio tiekimo atveju, kai gaminančio vartotojo per kaupimo laikotarpį į elektros tinklus patiektos elektros energijos kiekis viršija suvartotos elektros energijos kiekį, skirstymo tinklų operatorius gaminančiam vartotojui kompensuoja už faktinį, bet ne didesnį kaip 5 procentų, gaminančio vartotojo per kaupimo laikotarpį arba nuo garantinio tiekimo pradžios, jeigu garantinis tiekimas vykdomas trumpiau, negu nustatytas kaupimo laikotarpis, patiektą elektros energijos kiekį Valstybinės energetikos reguliavimo tarybos nustatyta tvarka apskaičiuota elektros energijos kaina. Gaminančiam vartotojui, nepasibaigus kaupimo laikotarpiui, keičiant elektros energijos tiekėją arba pasirenkant naują, sukaupto, bet nesuvartoto elektros energijos kiekio perkėlimas ir atsiskaitymas už jį atliekamas energetikos ministro nustatyta tvarka;
+4) gaminančio vartotojo per kaupimo laikotarpį suvartotos elektros energijos kiekį viršijantis į elektros tinklus patiektas elektros energijos kiekis į kitą kaupimo laikotarpį nėra perkeliamas, už šį kiekį energijos tiekėjas gaminančiam vartotojui kompensuoja iš anksto tarpusavio sutartyse nustatyta tvarka, taikant ne žemesnį svertinį vidurkį nei elektros energijos biržos kainos, susiformavusios Lietuvos kainų zonoje gaminančių vartotojų elektros energijos patiekimo į elektros tinklus metu, svertinis vidurkis. Šį taikomą svertinį vidurkį apskaičiuoja elektros energijos tiekėjas, remdamasis suminiais gaminančių vartotojų, su kuriais yra sudaręs elektros energijos pirkimo–pardavimo sutartį, kaupimo laikotarpiu į elektros tinklus patiekto elektros energijos kiekio duomenimis. Garantinio tiekimo atveju, kai gaminančio vartotojo per kaupimo laikotarpį į elektros tinklus patiektos elektros energijos kiekis viršija suvartotos elektros energijos kiekį, skirstymo tinklų operatorius gaminančiam vartotojui kompensuoja už faktinį, bet ne didesnį kaip 5 procentų gaminančio vartotojo per kaupimo laikotarpį arba nuo garantinio tiekimo pradžios, jeigu garantinis tiekimas vykdomas trumpiau, negu nustatytas kaupimo laikotarpis, patiektą elektros energijos kiekį Valstybinės energetikos reguliavimo tarybos nustatyta tvarka apskaičiuota elektros energijos kaina. Gaminančiam vartotojui, nepasibaigus kaupimo laikotarpiui, keičiant elektros energijos tiekėją arba pasirenkant naują, sukaupto, bet nesuvartoto elektros energijos kiekio perkėlimas ir atsiskaitymas už jį atliekamas energetikos ministro nustatyta tvarka;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
 [Nr. XIV-1169](../../pakeitimai/2022/XIV-1169.md), 2022-06-23, paskelbta TAR 2022-07-07, i. k. 2022-14906
+[Nr. XV-1152](../../pakeitimai/2026/XV-1152.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11975
 
 5) gaminančių vartotojų grupės elektrinėse, kurių prijungimo prie elektros tinklų taškas nesutampa su elektros energijos vartojimo vietos prijungimo tašku, pagaminto elektros energijos kiekio apskaita tvarkoma atsižvelgiant į gaminančio vartotojo nuosavybės teise ar kitais teisėtais pagrindais valdomos elektrinės dalį. Tokiu atveju įrengiamas tik vienas elektros energijos apskaitos prietaisas, o atskiro gaminančio vartotojo į elektros tinklus patiektas elektros energijos kiekis apskaičiuojamas pagal apskaitos prietaiso rodmenis proporcingai gaminančio vartotojo nuosavybės teise ar kitais teisėtais pagrindais valdomos elektrinės daliai.
 
@@ -1440,10 +1446,18 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIV-1169](../../pakeitimai/2022/XIV-1169.md), 2022-06-23, paskelbta TAR 2022-07-07, i. k. 2022-14906
 
-8. Gaminančių vartotojų ir asmenų, siekiančių tapti gaminančiais vartotojais, elektrinės gali būti statomos, įrengiamos ir eksploatuojamos Elektros energetikos įstatymo nustatyta tvarka kitų asmenų, turinčių leidimą plėtoti elektros energijos gamybos pajėgumus ir leidimą gaminti elektros energiją, ir atsinaujinančių išteklių energijos bendrijų.
+8. Gaminančių vartotojų ir asmenų, siekiančių tapti gaminančiais vartotojais, elektrinės gali būti statomos, įrengiamos ir eksploatuojamos Elektros energetikos įstatymo nustatyta tvarka kitų asmenų, turinčių leidimą plėtoti elektros energijos gamybos pajėgumus ir leidimą gaminti elektros energiją, ir atsinaujinančių išteklių energijos bendrijų. Vykdant šioje dalyje nurodytą veiklą:
+
+1) kai elektrinė nėra tiesiogine elektros linija ar kitaip tiesiogiai sujungta su kitų elektros tinklų naudotojų vidaus elektros tinklais, elektrinės įrengimas galimas tinklų naudotojo vidaus tinkle, jeigu to paties asmens valdomi elektros energijos gamybos ir (arba) vartojimo įrenginiai yra prijungti viename tame pačiame elektros įrenginių prijungimo prie elektros tinklų taške. Jeigu šiame punkte nurodytą elektrinę siekiama įrengti prie vartojimo elektros įrenginių, kurie yra prijungti ar prijungiami prie elektros tinklų, arba vartojimo įrenginius prie elektrinės, kuri yra prijungta ar prijungiama prie elektros tinklų, toks prijungimas galimas tik gavus naujas prijungimo sąlygas ir gavus leidimą plėtoti elektros energijos gamybos pajėgumus ar leidimą gaminti elektros energiją;
+
+2) jeigu elektros energija nėra apskaitoma elektros energijos apskaitos prietaisais, pagal kuriuos vykdoma elektros energijos, persiųstos į elektros tinklus ir iš jų, apskaita, elektros energija suvartojama elektrinės vidaus tinkle;
+
+3) jeigu elektros energija yra apskaitoma elektros energijos apskaitos prietaisais, pagal kuriuos vykdoma elektros energijos, persiųstos į elektros tinklus ir iš jų, apskaita, elektros energija negali būti priskirta kitam asmeniui, kuris stato, įrengia ir eksploatuoja gaminančio vartotojo elektrinę.
+
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1001](../../pakeitimai/2022/XIV-1001.md), 2022-03-31, paskelbta TAR 2022-04-07, i. k. 2022-07250
 [Nr. XIV-2389](../../pakeitimai/2023/XIV-2389.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25900
+[Nr. XV-1152](../../pakeitimai/2026/XV-1152.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11975
 
 81. Asmenys, planuojantys vykdyti ir vykdantys energetikos veiklą pagal šio straipsnio 8 dalies nuostatas, turi laikytis šių veiklos sąlygų:
 
@@ -1469,7 +1483,9 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XIV-2389](../../pakeitimai/2023/XIV-2389.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25900
 
-9. Gaminantis vartotojas nemoka už viešuosius interesus atitinkančias paslaugas elektros energetikos sektoriuje už tą elektros energijos kiekį, kurį kaupimo laikotarpiu gaminantis vartotojas patiekė į elektros tinklus ir po to suvartojo savo reikmėms ir ūkio poreikiams.
+9. Neteko galios nuo 2026-07-16
+Straipsnio dalies naikinimas:
+[Nr. XV-1152](../../pakeitimai/2026/XV-1152.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11975
 
 91. Gaminantiems vartotojams, kurių nuosavybės teise ar kitais teisėtais pagrindais valdomos elektrinės (ar jos dalies) įrengtoji galia yra mažesnė kaip 400 kW arba mažesnė kaip 200 kW, kai gaminančio vartotojo elektrinė (ar jos dalis) įrengta ir pradedama eksploatuoti po 2026 m. sausio 1 d., atsakomybė už pagamintos elektros energijos sukeltą disbalansą netaikoma. Už tokio gaminančio vartotojo pagamintos elektros energijos sukeltą disbalansą finansiškai atsako tiekėjas, su kuriuo gaminantis vartotojas yra sudaręs elektros energijos pirkimo–pardavimo sutartį arba elektros energijos pirkimo–pardavimo ir persiuntimo paslaugos teikimo sutartį. Kitų gaminančių vartotojų atsakomybę už jų sukeltą disbalansą ir pareigas nustato Reglamento (ES) 2019/943 5 straipsnio 1 dalies nuostatos ir Elektros energetikos įstatymo 59 straipsnis.
 Papildyta straipsnio dalimi:
@@ -1490,7 +1506,9 @@ Straipsnio dalies pakeitimai:
 
 3) kai prijungiami elektros energijos gamybos įrenginiai, kurių prijungimo prie elektros tinklų taškas nesutampa su elektros energijos vartojimo vietos prijungimo tašku, vartotojai apmoka 100 procentų skirstomųjų tinklų operatoriaus sąnaudų;
 
-4) kai mažinama su vartojimo vietos prijungimo tašku sutampančiame prijungimo prie skirstomųjų tinklų taške prijungtų elektros gamybos įrenginių leistina generuoti galia ir (ar) elektrinės įrengtoji galia, vartotojai apmoka 100 procentų skirstomųjų tinklų operatoriaus sąnaudų.
+4) Neteko galios nuo 2026-07-16
+Straipsnio punkto naikinimas:
+[Nr. XV-1152](../../pakeitimai/2026/XV-1152.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11975
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2869](../../pakeitimai/2020/XIII-2869.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09588
@@ -1589,7 +1607,9 @@ Papildyta straipsniu:
 
 2) virtualioje asmens sąskaitoje sukaupta lėšų suma didinama suma, kurią asmuo sumoka nepriklausomam elektros energijos tiekėjui pagal šios dalies 5 punkte nurodytą sąskaitą;
 
-3) virtualioje asmens sąskaitoje sukaupta lėšų suma mažinama suma, kuri apskaičiuojama nepriklausomo elektros energijos tiekėjo asmeniui patiektos elektros energijos kiekį padauginus iš asmens ir nepriklausomo elektros energijos tiekėjo sudarytoje elektros energijos pirkimo–pardavimo sutartyje nustatytos elektros energijos kainos be pridėtinės vertės mokesčio ir (arba) sumos už kitas susijusias paslaugas;
+3) virtualioje asmens sąskaitoje sukaupta lėšų suma mažinama suma, kuri yra apskaičiuojama nepriklausomo elektros energijos tiekėjo asmeniui patiektos elektros energijos kiekį dauginant iš asmens ir nepriklausomo elektros energijos tiekėjo sudarytoje elektros energijos pirkimo–pardavimo sutartyje nustatytos elektros energijos kainos be sumos už kitas susijusias paslaugas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1152](../../pakeitimai/2026/XV-1152.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11975
 
 4) jeigu pasibaigus kalendoriniam mėnesiui virtualioje asmens sąskaitoje sukaupta lėšų suma, apskaičiuota vadovaujantis šios dalies 3 punktu, yra didesnė už nulį arba lygi nuliui, nepriklausomas elektros energijos tiekėjas asmeniui pateikia sąskaitos balansą;
 
@@ -1629,7 +1649,9 @@ Papildyta straipsniu:
 
 7. Šio straipsnio 2 dalyje ir šio straipsnio 3 dalies 1 punkte nurodytų asmenų elektros energijos vartojimo vietose nuo 2024 m. balandžio 1 d. vienu metu gali būti taikomi šio straipsnio 1 dalyje ir šio įstatymo 201 straipsnio 2 dalyje nurodyti elektros energijos kiekio apskaitos principai.
 
-8. Šio straipsnio nuostatos mutatis mutandis taikomos ir garantinio elektros energijos tiekimo atveju.
+8. Šio straipsnio nuostatos mutatis mutandis taikomos garantinio elektros energijos tiekimo atveju.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1152](../../pakeitimai/2026/XV-1152.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11975
 
 Papildyta straipsniu:
 [Nr. XIV-2389](../../pakeitimai/2023/XIV-2389.md), 2023-12-19, paskelbta TAR 2023-12-29, i. k. 2023-25900
@@ -3478,3 +3500,8 @@ Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-861](../../pakeitimai/2026/XV-861.md), 2026-04-23, paskelbta TAR 2026-05-04, i. k. 2026-07400
 Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1375 1, 2, 3, 5, 6, 7, 11, 12, 13-1, 14, 14-1, 15-1, 16, 19, 20, 20-1, 20-2, 22, 22-1, 23, 28, 29, 30, 31, 37, 38, 39-1, 39-3, 39-4, 39-5, 39-6, 45, 46, 48, 49, 51, 55, 57, 59, 60, 63, 64, 65 straipsnių, septintojo skirsnio pavadinimo, priedo pakeitimo ir Įstatymo papildymo 1-1, 39-7, 48-1, 48-2, 58-1 straipsniais įstatymo Nr. XV-330 51 straipsnio pakeitimo įstatymas
+
+37.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1152](../../pakeitimai/2026/XV-1152.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11975
+Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1375 20-1 ir 20-4 straipsnių pakeitimo įstatymas
