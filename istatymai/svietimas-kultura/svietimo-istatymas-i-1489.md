@@ -3086,3 +3086,13 @@ Lietuvos Respublikos švietimo įstatymo Nr. I-1489 56 straipsnio pakeitimo įst
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-1014](../../pakeitimai/2026/XV-805.md), 2026-06-11, paskelbta TAR 2026-06-16, i. k. 2026-10397
 Lietuvos Respublikos švietimo įstatymo Nr. I-1489 40, 43, 46 ir 48 straipsnių pakeitimo įstatymas
+
+72.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1121](../../pakeitimai/2026/XV-1121.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11779
+Lietuvos Respublikos švietimo įstatymo Nr. I-1489 56 straipsnio pakeitimo įstatymo Nr. XV-805 1 straipsnio pakeitimo įstatymas
+
+73.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1158](../../pakeitimai/2026/XV-1121.md), 2026-07-14, paskelbta TAR 2026-07-23, i. k. 2026-12175
+Lietuvos Respublikos švietimo įstatymo Nr. I-1489 11 straipsnio pakeitimo įstatymo Nr. XIV-655 1 ir 2 straipsnių pakeitimo įstatymas
