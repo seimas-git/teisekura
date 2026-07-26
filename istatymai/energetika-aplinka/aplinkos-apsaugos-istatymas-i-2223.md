@@ -3090,7 +3090,9 @@ Papildyta straipsniu:
 
 1023 straipsnis. Juridinių asmenų atsakomybė už Vyriausybės ar jos įgaliotos institucijos nustatytos elektros ir elektroninės įrangos atliekų ar eksploatuoti netinkamų transporto priemonių tvarkymo užduoties neįvykdymą
 
-Vyriausybės ar jos įgaliotos institucijos nustatytos eksploatuoti netinkamų transporto priemonių tvarkymo užduoties neįvykdymas kolektyviai gamintojų ir (ar) importuotojų pareigas vykdančiai eksploatuoti netinkamų transporto priemonių tvarkymo organizavimo licenciją turinčiai gamintojų ir (ar) importuotojų organizacijai ir (ar) eksploatuoti netinkamų transporto priemonių tvarkytojui, vykdančiam eksploatuoti netinkamų transporto priemonių išardymą, sulaužymą, sukarpymą ar kitokį susmulkinimą, smulkinimo atliekų paruošimą naudoti ir (ar) šalinti, išardytų dalių paruošimą pakartotinai naudoti, užtraukia baudą nuo penkių tūkstančių keturių šimtų iki dvylikos tūkstančių eurų.
+Vyriausybės ar jos įgaliotos institucijos nustatytos eksploatuoti netinkamų transporto priemonių tvarkymo užduoties neįvykdymas individualiai eksploatuoti netinkamų transporto priemonių tvarkymą organizuojančiam gamintojui ir (ar) importuotojui ar kolektyviai gamintojų ir (ar) importuotojų pareigas vykdančiai eksploatuoti netinkamų transporto priemonių tvarkymo organizavimo licenciją turinčiai gamintojų ir (ar) importuotojų organizacijai ir (ar) eksploatuoti netinkamų transporto priemonių tvarkytojui, vykdančiam eksploatuoti netinkamų transporto priemonių išardymą, sulaužymą, sukarpymą ar kitokį susmulkinimą, smulkinimo atliekų paruošimą naudoti ir (ar) šalinti, išardytų dalių paruošimą pakartotinai naudoti, užtraukia baudą nuo penkių tūkstančių keturių šimtų iki dvylikos tūkstančių eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1033](../../pakeitimai/2026/XV-1033.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11110
 
 Vyriausybės ar jos įgaliotos institucijos nustatytos temperatūros keitimo įrangos, nurodytos Vyriausybės ar jos įgaliotos institucijos tvirtinamame elektros ir elektroninės įrangos atliekų tvarkymo užduočių apraše, atliekų tvarkymo kiekybinės užduoties neįvykdymas užtraukia baudą nuo trijų tūkstančių aštuonių šimtų iki septynių tūkstančių penkių šimtų eurų už kiekvieną nesutvarkytą temperatūros keitimo įrangos atliekų toną individualiai elektros ir elektroninės įrangos atliekų tvarkymą organizuojančiam gamintojui ir (ar) importuotojui ar kolektyviai gamintojų ir (ar) importuotojų pareigas vykdančiai elektros ir elektroninės įrangos atliekų tvarkymo organizavimo licenciją turinčiai gamintojų ir (ar) importuotojų organizacijai.
 
@@ -4423,3 +4425,8 @@ Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 1, 37, 40-1, 47, 51,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-917](../../pakeitimai/2026/XV-917.md), 2026-05-12, paskelbta TAR 2026-05-15, i. k. 2026-08250
 Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 43, 50 ir 53 straipsnių pakeitimo įstatymas
+
+40.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1033](../../pakeitimai/2026/XV-1033.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11110
+Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 102-3 straipsnio pakeitimo įstatymas
