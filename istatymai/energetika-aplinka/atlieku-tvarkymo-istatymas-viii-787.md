@@ -2425,14 +2425,24 @@ Straipsnio punkto pakeitimai:
 [Nr. XIII-1018](../../pakeitimai/2018/XIII-1018.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01031
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-7) įvykdyti Vyriausybės ar jos įgaliotos institucijos nustatytas eksploatuoti netinkamų transporto priemonių tvarkymo užduotis organizuojant ir finansuojant iš eksploatuoti netinkamų transporto priemonių išmontuotų neigiamą rinkos vertę turinčių atliekų ir (ar) rinkos vertės neturinčių atliekų tvarkymą, įskaitant ir atvejus, kai eksploatuoti netinkamos transporto priemonės ir (ar) iš jų išmontuotos neigiamą rinkos vertę turinčios atliekos ir (ar) rinkos vertės neturinčios atliekos yra eksportuojamos.
+7) įvykdyti Vyriausybės ar jos įgaliotos institucijos nustatytas eksploatuoti netinkamų transporto priemonių tvarkymo užduotis organizuojant ir finansuojant iš eksploatuoti netinkamų transporto priemonių išmontuotų neigiamą rinkos vertę turinčių atliekų ir (ar) rinkos vertės neturinčių atliekų tvarkymą, įskaitant ir atvejus, kai eksploatuoti netinkamos transporto priemonės ir (ar) iš jų išmontuotos neigiamą rinkos vertę turinčios atliekos ir (ar) rinkos vertės neturinčios atliekos yra eksportuojamos;
 Papildyta straipsnio punktu:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-2. Šiame straipsnyje nustatytas pareigas transporto priemonių gamintojai ir (ar) importuotojai turi vykdyti kolektyviai – steigdami Organizaciją ir (ar) tapdami tokios Organizacijos dalyviais ir jai pavesdami vykdyti šiame straipsnyje nustatytas pareigas arba sutartiniais pagrindais jai pavesdami vykdyti šiame straipsnyje nustatytas pareigas netapdami Organizacijos dalyviais.
+8) registruojantis ir (ar) teikiant šios dalies 6 punkte nurodytas apskaitos ataskaitas, aplinkos ministro nustatyta tvarka pateikti banko garantiją ir (ar) laidavimo draudimo sutartį, įrodančią, kad visų eksploatuoti netinkamų transporto priemonių, kurios gali susikaupti per 3 mėnesius naudojant gamintojų ir (ar) importuotojų tiektas Lietuvos Respublikos vidaus rinkai verslo tikslais transporto priemones, tvarkymas bus finansuojamas, jeigu jie individualiai organizuoja tokių eksploatuoti netinkamų transporto priemonių tvarkymą. Banko garantijos ir (ar) laidavimo draudimo sutarties sudarymo, pateikimo ir jų reikalavimų vykdymo tvarką, banko garantijos ir (ar) laidavimo draudimo sutarties sumos apskaičiavimo atsižvelgiant į eksploatuoti netinkamų transporto priemonių kiekį (vienetais) ir aplinkos ministro nustatyta tvarka apskaičiuotas eksploatuoti netinkamos transporto priemonės neigiamą rinkos vertę turinčių atliekų ir (ar) rinkos vertės neturinčių atliekų paruošimo naudoti ir (ar) šalinti, vežimo ir naudojimo vidutines sąnaudas tvarką, lėšų, gautų pagal šiuos dokumentus, naudojimo ir grąžinimo tvarką nustato aplinkos ministras.
+Papildyta straipsnio punktu:
+[Nr. XV-1031](../../pakeitimai/2026/XV-1031.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11107
+
+2. Šiame straipsnyje nustatytas pareigas transporto priemonių gamintojai ir (ar) importuotojai turi teisę vykdyti:
+
+1) individualiai – organizuodami eksploatuoti netinkamų transporto priemonių, susikaupusių naudojant jų tiektas Lietuvos Respublikos vidaus rinkai verslo tikslais transporto priemones, tvarkymą;
+
+2) kolektyviai – steigdami Organizaciją ir (ar) tapdami tokios Organizacijos dalyviais ir jai pavesdami vykdyti šiame straipsnyje nustatytas pareigas arba sutartiniais pagrindais jai pavesdami vykdyti šiame straipsnyje nustatytas pareigas netapdami Organizacijos dalyviais.
+
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1018](../../pakeitimai/2018/XIII-1018.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01031
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+[Nr. XV-1031](../../pakeitimai/2026/XV-1031.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11107
 
 3. Vykdydami šio straipsnio 1 dalies 2 ir 3 punktuose nustatytas pareigas, transporto priemonių gamintojai ir (ar) importuotojai turi užtikrinti ne mažiau kaip vienos eksploatuoti netinkamų transporto priemonių priėmimo vietos kiekvienoje apskrityje buvimą ir organizuoti tokiose vietose priimtų eksploatuoti netinkamų transporto priemonių perdavimą tokias atliekas turinčiam teisę tvarkyti atliekų tvarkytojui.
 
@@ -2469,12 +2479,16 @@ Straipsnio dalies pakeitimai:
 
 2) sudaryti sutartis dėl išmontuotų iš eksploatuoti netinkamų transporto priemonių teigiamą rinkos vertę turinčių atliekų naudojimo su tokių atliekų tvarkytojais ir (ar) atliekų eksportuotojais, kurie gali patvirtinti, kad iš tų atliekų pagamintas produktas, kaip nustatyta šio Įstatymo 3431 straipsnio 4 dalies 2 punkte;
 
-3) sudaryti šio Įstatymo 345 straipsnio 4 dalies 2 punkte nurodytas sutartis su Organizacijomis.
+3) sudaryti šio Įstatymo 345 straipsnio 4 dalies 2 punkte ir 346 straipsnio 1 dalies 2 punkte nurodytas sutartis su Organizacijomis ir individualiai eksploatuoti netinkamų transporto priemonių tvarkymą organizuojančiais gamintojais ir (ar) importuotojais.
+Straipsnio punkto pakeitimai:
+[Nr. XV-1031](../../pakeitimai/2026/XV-1031.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11107
 
 Papildyta straipsnio dalimi:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-10. Šio straipsnio 1 dalies 4 punkto nuostatos netaikomos transporto priemones Lietuvos Respublikos teritorijoje pagaminantiems ar įvežantiems į Lietuvos Respublikos teritoriją ir savoms reikmėms sunaudojantiems gamintojams ir (ar) importuotojams.
+10. Šio straipsnio 1 dalies 4 ir 8 punktų nuostatos netaikomos transporto priemones Lietuvos Respublikos teritorijoje pagaminantiems ir (ar) įvežantiems į Lietuvos Respublikos teritoriją ir savoms reikmėms sunaudojantiems gamintojams ir (ar) importuotojams.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1031](../../pakeitimai/2026/XV-1031.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11107
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
@@ -2500,17 +2514,20 @@ Straipsnio pakeitimai:
 
 345 straipsnis. Papildomi kolektyvaus eksploatuoti netinkamų transporto priemonių tvarkymo organizavimo reikalavimai
 
-1. Siekdami kolektyviai organizuoti eksploatuoti netinkamų transporto priemonių tvarkymą, gamintojai ir (ar) importuotojai gali steigti Organizaciją ir (ar) tapti įsteigtos Organizacijos dalyviais, jai pavesti organizuoti eksploatuoti netinkamų transporto priemonių tvarkymą ir vykdyti šio Įstatymo 344 straipsnio 1 dalies 2, 3, 4, 5, 7 punktuose ir 3 dalyje nustatytas pareigas arba Organizacijai sutartiniais pagrindais pavesti organizuoti eksploatuoti netinkamų transporto priemonių tvarkymą ir vykdyti šio Įstatymo 344 straipsnio 1 dalies 2, 3, 4, 5, 7 punktuose ir 3 dalyje nustatytas pareigas netapdami Organizacijos dalyviais. Pavedant pareigas vykdyti Organizacijai, privaloma laikytis šių reikalavimų:
+1. Siekdami kolektyviai organizuoti eksploatuoti netinkamų transporto priemonių tvarkymą, transporto priemonių gamintojai ir (ar) importuotojai gali steigti Organizaciją ir (ar) tapti įsteigtos Organizacijos dalyviais, jai pavesti organizuoti eksploatuoti netinkamų transporto priemonių tvarkymą ir vykdyti šio Įstatymo 344 straipsnio 1 dalies 2, 3, 4, 5, 7 punktuose ir 3 dalyje nustatytas pareigas arba Organizacijai sutartiniais pagrindais pavesti organizuoti eksploatuoti netinkamų transporto priemonių tvarkymą ir vykdyti šio Įstatymo 344 straipsnio 1 dalies 2, 3, 4, 5, 7 punktuose ir 3 dalyje nustatytas pareigas netapdami Organizacijos dalyviais. Pavedant šiame punkte nurodytas pareigas vykdyti Organizacijai, privaloma laikytis šių reikalavimų:
 
-1) Norėdami kolektyviai organizuoti eksploatuoti netinkamų transporto priemonių tvarkymą ir vykdyti šio Įstatymo 344 straipsnio 1 dalies 2, 3, 4, 5, 7 punktuose ir 3 dalyje nustatytas pareigas, gamintojai ir (ar) importuotojai pirmą kartą pavesti Organizacijai vykdyti šias pareigas arba pakeisti Organizaciją, kuri jų pavedimu ateinančiais kalendoriniais metais vykdys nurodytas pareigas, gali ne vėliau kaip iki einamųjų metų gruodžio 1 dienos, išskyrus atvejus, kai gamintojai ir (ar) importuotojai transporto priemonių tiekimą Lietuvos Respublikos vidaus rinkai verslo tikslais pradeda po gruodžio 1 dienos.
+1) Norėdami kolektyviai organizuoti eksploatuoti netinkamų transporto priemonių tvarkymą ir vykdyti šio Įstatymo 344 straipsnio 1 dalies 2, 3, 4, 5, 7 punktuose ir 3 dalyje nustatytas pareigas, transporto priemonių gamintojai ir (ar) importuotojai pirmą kartą pavesti vykdyti šias pareigas Organizacijai, kuri jų pavedimu einamaisiais ar ateinančiais kalendoriniais metais vykdys nurodytas pareigas, gali ne vėliau kaip iki einamojo ketvirčio paskutinio mėnesio pirmos dienos ir turi apie tai informuoti aplinkos ministro įgaliotą instituciją, skaičiuojančią transporto priemonių gamintojų ir (ar) importuotojų ir jų Organizacijų užimamas transporto priemonių rinkos dalis, išskyrus atvejus, kai gamintojai ir (ar) importuotojai transporto priemonių tiekimą Lietuvos Respublikos vidaus rinkai verslo tikslais pradeda po gruodžio 1 dienos.
 
-2) Gamintojai ir (ar) importuotojai, kurie transporto priemonių tiekimą Lietuvos Respublikos vidaus rinkai verslo tikslais pradeda po gruodžio 1 dienos, vykdyti šios dalies 1 punkte nurodytas pareigas Organizacijai gali pavesti per vieną mėnesį nuo užsiregistravimo aplinkos ministro nustatyta tvarka Vieningoje gaminių, pakuočių ir atliekų apskaitos informacinėje sistemoje dienos.
+2) Transporto priemonių gamintojai ir (ar) importuotojai einamaisiais kalendoriniais metais kas ketvirtį gali pakeisti Organizaciją ir turi ne vėliau kaip iki einamojo ketvirčio paskutinio mėnesio pirmos dienos informuoti esamą Organizaciją ir aplinkos ministro įgaliotą instituciją, skaičiuojančią transporto priemonių gamintojų ir (ar) importuotojų ir jų Organizacijų užimamas transporto priemonių rinkos dalis, apie šios dalies 1 punkte nurodytų pareigų pavedimą vykdyti kitai Organizacijai nuo kito ketvirčio pirmos dienos iki einamųjų kalendorinių metų pabaigos.
 
-3) Gamintojai ir (ar) importuotojai, pavedę savo pareigas vykdyti vienai Organizacijai, negali pavesti kitai Organizacijai jų pareigas vykdyti tuo pačiu kalendorinių metų laikotarpiu, išskyrus atvejus, kai Organizacijai išduotos licencijos galiojimas sustabdytas arba panaikintas.
+3) Transporto priemonių gamintojai ir (ar) importuotojai, kurie transporto priemonių tiekimą Lietuvos Respublikos vidaus rinkai verslo tikslais pradeda po gruodžio 1 dienos, vykdyti šios dalies 1 punkte nurodytas pareigas Organizacijai gali pavesti per vieną mėnesį nuo užsiregistravimo aplinkos ministro nustatyta tvarka Vieningoje gaminių, pakuočių ir atliekų apskaitos informacinėje sistemoje dienos.
 
-4) Sustabdžius ar panaikinus Organizacijai licencijos galiojimą, per vieną mėnesį gamintojai ir (ar) importuotojai gali kitai Organizacijai pavesti einamaisiais metais vykdyti gamintojams ir (ar) importuotojams nustatytas pareigas.
+4) Sustabdžius ar panaikinus Organizacijai licencijos galiojimą, per vieną mėnesį transporto priemonių gamintojai ir (ar) importuotojai gali pavesti kitai Organizacijai einamaisiais metais vykdyti transporto priemonių gamintojams ir (ar) importuotojams šios dalies 1 punkte nurodytas pareigas.
 
-5) Visiems gamintojams ir (ar) importuotojams, kurie šios dalies 2 ir 4 punktuose nurodytais atvejais Organizacijai vykdyti pareigas einamaisiais metais paveda po einamųjų kalendorinių metų I ketvirčio pabaigos, turi būti taikomos vienodos pareigų vykdymo sąlygos, tai yra vienodi eksploatuoti netinkamų transporto priemonių tvarkymo įkainiai, įsipareigojimas dėl Vyriausybės ar jos įgaliotos institucijos nustatytų eksploatuoti netinkamų transporto priemonių tvarkymo užduočių įvykdymo lygio, bet šiuo likusiu einamųjų metų laikotarpiu jos gali skirtis nuo pareigų vykdymo sąlygų, kurios nuo šių einamųjų metų pradžios taikomos anksčiau pareigų vykdymą Organizacijai pavedusiems gamintojams ir (ar) importuotojams.
+5) Visiems transporto priemonių gamintojams ir (ar) importuotojams, kurie šios dalies 3 ir 4 punktuose nurodytais atvejais Organizacijai vykdyti šios dalies 1 punkte nurodytas pareigas einamaisiais metais paveda pasibaigus einamųjų kalendorinių metų I ketvirčiui, turi būti taikomos vienodos pareigų vykdymo sąlygos, tai yra vienodi eksploatuoti netinkamų transporto priemonių tvarkymo įkainiai, įsipareigojimas dėl Vyriausybės ar jos įgaliotos institucijos nustatytų eksploatuoti netinkamų transporto priemonių tvarkymo užduočių įvykdymo lygio, bet šiuo likusiu einamųjų metų laikotarpiu taikomos pareigų vykdymo sąlygos gali skirtis nuo sąlygų, kurios nuo einamųjų metų pradžios buvo taikytos transporto priemonių gamintojams ir (ar) importuotojams, anksčiau pavedusiems Organizacijai vykdyti savo pareigas.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-1031](../../pakeitimai/2026/XV-1031.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11107
 
 2. Eksploatuoti netinkamų transporto priemonių tvarkymo organizavimo licencija gali būti išduodama Organizacijai, kuriai organizuoti eksploatuoti netinkamų transporto priemonių tvarkymą kaip jos dalyviai ar sutartiniais pagrindais pavedė Lietuvos Respublikos vidaus rinkai verslo tikslais tiekiantys transporto priemones gamintojai ir (ar) importuotojai, kurių bendra užimama transporto priemonių rinkos dalis, aplinkos ministro nustatyta tvarka apskaičiuojama pagal transporto priemonių gamintojų ir importuotojų, pavedusių Organizacijai vykdyti šio straipsnio 1 dalyje nustatytas pareigas, deklaruotą ataskaitiniu laikotarpiu Lietuvos Respublikos vidaus rinkai verslo tikslais tiektų transporto priemonių skaičių, yra ne mažesnė kaip 10 procentų.
 
@@ -2534,6 +2551,27 @@ Straipsnio pakeitimai:
 346 straipsnis. Neteko galios nuo 2026-01-01
 Straipsnio naikinimas:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+
+346 straipsnis. Individualus eksploatuoti netinkamų transporto priemonių tvarkymo organizavimas
+
+1. Vykdydami šio Įstatymo 344 straipsnio 1 dalies 2, 3 ir 7 punktuose nustatytas pareigas, aplinkos ministro nustatyta tvarka užsiregistravę transporto priemonių gamintojai ir (ar) importuotojai, individualiai organizuojantys eksploatuoti netinkamų transporto priemonių, susikaupusių naudojant jų tiektas Lietuvos Respublikos vidaus rinkai verslo tikslais transporto priemones, tvarkymą:
+
+1) privalo su eksploatuoti netinkamų transporto priemonių surinkėjais sudaryti sutartis dėl eksploatuoti netinkamų transporto priemonių surinkimo ir vežimo. Sutartyse turi būti numatyta apmokėjimo už eksploatuoti netinkamų transporto priemonių surinkimą ir vežimą tvarka, šalių teisės, pareigos ir atsakomybė už sutartinių įsipareigojimų nevykdymą, sutartinių įsipareigojimų vykdymo kontrolės tvarka, pretenzijų pateikimo, nagrinėjimo ir ginčų sprendimo tvarka, sutarties galiojimo terminas, jos keitimo ar nutraukimo sąlygos ir tvarka;
+
+2) privalo su visais eksploatuoti netinkamų transporto priemonių tvarkytojais, vykdančiais eksploatuoti netinkamų transporto priemonių išardymą, sulaužymą, sukarpymą ar kitokį susmulkinimą, smulkinimo atliekų paruošimą naudoti ir (ar) šalinti, išardytų dalių paruošimą pakartotinai naudoti, sudaryti sutartis dėl išmontuotų iš eksploatuoti netinkamų transporto priemonių neigiamą rinkos vertę turinčių atliekų ir (ar) rinkos vertės neturinčių atliekų tvarkymo organizavimo proporcingai transporto priemonių gamintojo ir (ar) importuotojo užimamai rinkos daliai, kuri aplinkos ministro nustatyta tvarka apskaičiuojama pagal transporto priemonių gamintojo ir (ar) importuotojo deklaruotą ataskaitiniu laikotarpiu tiektą Lietuvos Respublikos vidaus rinkai verslo tikslais transporto priemonių kiekį (vienetais). Sutartyse turi būti numatyta išmontuotų iš eksploatuoti netinkamų transporto priemonių neigiamą rinkos vertę turinčių ir (ar) rinkos vertės neturinčių atliekų tvarkymo organizavimo tvarka, sutarties šalių teisės, pareigos ir atsakomybė už nevykdymą sutartinių įsipareigojimų, tai yra transporto priemonių gamintojui ir (ar) importuotojui proporcingai jo užimamai rinkos daliai organizuoti išmontuotų iš eksploatuoti netinkamų transporto priemonių neigiamą rinkos vertę turinčių ir (ar) rinkos vertės neturinčių atliekų tvarkymą ir eksploatuoti netinkamų transporto priemonių tvarkytojui, vykdančiam eksploatuoti netinkamų transporto priemonių išardymą, sulaužymą, sukarpymą ar kitokį susmulkinimą ir smulkinimo atliekų paruošimą naudoti ir (ar) šalinti, išardytų dalių paruošimą pakartotinai naudoti, sudaryti išmontuotų iš eksploatuoti netinkamų transporto priemonių neigiamą rinkos vertę turinčių ir (ar) rinkos vertės neturinčių atliekų vežimo sąlygas, teikti transporto priemonių gamintojui ir (ar) importuotojui informaciją apie išmontuotų iš eksploatuoti netinkamų transporto priemonių teigiamą rinkos vertę turinčių, neigiamą rinkos vertę turinčių ir rinkos vertės neturinčių atliekų sutvarkymą ir paruoštas pakartotinai naudoti dalis ir (ar) medžiagas, sutartinių įsipareigojimų vykdymo kontrolės tvarka, pretenzijų pateikimo, nagrinėjimo ir ginčų sprendimo tvarka, sutarties galiojimo terminas, jos keitimo ar nutraukimo sąlygos ir tvarka;
+
+3) privalo sudaryti sutartis dėl išmontuotų iš eksploatuoti netinkamų transporto priemonių neigiamą rinkos vertę turinčių ir (ar) rinkos vertės neturinčių atliekų vežimo ir apdorojimo su tokių atliekų tvarkytojais ir (ar) eksportuotojais, kurie gali patvirtinti, kad iš tų atliekų pagamintas produktas, kaip nustatyta šio Įstatymo 3431 straipsnio 4 dalies 2 punkte. Sutartyse turi būti numatyta apmokėjimo už išmontuotų iš eksploatuoti netinkamų transporto priemonių neigiamą rinkos vertę turinčių ir (ar) rinkos vertės neturinčių atliekų vežimą ir apdorojimą tvarka, šių atliekų sutvarkymą patvirtinančios informacijos teikimo eksploatuoti netinkamų transporto priemonių tvarkytojams, vykdantiems eksploatuoti netinkamų transporto priemonių išardymą, sulaužymą, sukarpymą ar kitokį susmulkinimą, smulkinimo atliekų paruošimą naudoti ir (ar) šalinti, išardytų dalių paruošimą pakartotinai naudoti, tvarka, šalių teisės, pareigos ir atsakomybė už sutartinių įsipareigojimų nevykdymą, sutartinių įsipareigojimų vykdymo kontrolės tvarka, pretenzijų pateikimo, nagrinėjimo ir ginčų sprendimo tvarka, sutarties galiojimo terminas, jos keitimo ar nutraukimo sąlygos ir tvarka;
+
+4) gali su eksploatuoti netinkamų transporto priemonių eksportuotojais sudaryti sutartis dėl surinktų eksploatuoti netinkamų transporto priemonių tvarkymo. Sutartyse turi būti numatyta apmokėjimo už eksploatuoti netinkamų transporto priemonių surinkimą, vežimą, apdorojimą tvarka, šalių teisės, pareigos ir atsakomybė už sutartinių įsipareigojimų nevykdymą, sutartinių įsipareigojimų vykdymo kontrolės tvarka, pretenzijų pateikimo, nagrinėjimo ir ginčų sprendimo tvarka, sutarties galiojimo terminas, jos keitimo ar nutraukimo sąlygos ir tvarka;
+
+5) turi aplinkos ministro nustatyta tvarka kiekvienais metais pateikti eksploatuoti netinkamų transporto priemonių tvarkymo organizavimo veiklos ataskaitą.
+
+2. Individualiai eksploatuoti netinkamų transporto priemonių tvarkymą organizuojantys transporto priemonių gamintojai ir (ar) importuotojai šio straipsnio 1 dalies 1, 2 ir 4 punktuose nurodytas sutartis dėl eksploatuoti netinkamų transporto priemonių tvarkymo sudaro su atliekų tvarkytojais, kurie pagal šio Įstatymo 3431 straipsnio 1 dalį turi teisę išrašyti eksploatuoti netinkamų transporto priemonių sutvarkymą įrodančius dokumentus.
+
+3. Šio straipsnio 1 ir 2 dalių nuostatos netaikomos transporto priemones savoms reikmėms naudojantiems transporto priemonių gamintojams ir (ar) importuotojams. Tokie gamintojai ir (ar) importuotojai šio Įstatymo ir kitų teisės aktų, reglamentuojančių atliekų tvarkymą, nustatyta tvarka privalo savoms reikmėms naudotas eksploatuoti netinkamas transporto priemones tvarkyti patys arba perduoti šias atliekas tokių atliekų tvarkytojui.
+
+Papildyta straipsniu:
+[Nr. XV-1031](../../pakeitimai/2026/XV-1031.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11107
 
 AŠTUNTASIS3 SKIRSNIS
 ALYVOS ATLIEKŲ TVARKYMO YPATUMAI
@@ -3656,9 +3694,10 @@ INFORMACINĖ SISTEMA
 
 351 straipsnis. Naudojimasis informacine sistema
 
-1. Šio Įstatymo 7, 341, 342, 343, 344, 345, 347, 348, 349, 3412, 3413, 3415, 3416, 3417, 3418, 3419, 3423, 3425, 3427, 3428, 3429, 3431, 3432, 3435, 3438, 3439 ir 3440 straipsniuose nurodytos procedūros, susijusios su registravimusi, apskaitos vykdymu, ataskaitų teikimu, gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančių dokumentų išrašymu, banko garantijos ir (ar) laidavimo draudimo sutarties pateikimu, gaminių ir (ar) pakuočių atliekų tvarkymo organizavimo licencijavimu, vykdomos naudojantis Vieninga gaminių, pakuočių ir atliekų apskaitos informacine sistema.
+1. Šio Įstatymo 7, 341, 342, 343, 344, 345, 346, 347, 348, 349, 3412, 3413, 3415, 3416, 3417, 3418, 3419, 3423, 3425, 3427, 3428, 3429, 3431, 3432, 3435, 3438, 3439 ir 3440 straipsniuose nurodytos procedūros, susijusios su registravimusi, apskaitos vykdymu, ataskaitų teikimu, gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančių dokumentų išrašymu, banko garantijos ir (ar) laidavimo draudimo sutarties pateikimu, gaminių ir (ar) pakuočių atliekų tvarkymo organizavimo licencijavimu, vykdomos naudojantis Vieninga gaminių, pakuočių ir atliekų apskaitos informacine sistema.
 Straipsnio dalies pakeitimai:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+[Nr. XV-1031](../../pakeitimai/2026/XV-1031.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11107
 
 2. Jeigu nėra techninių galimybių naudotis Vieninga gaminių, pakuočių ir atliekų apskaitos informacine sistema, šio straipsnio 1 dalyje nurodytos procedūros vykdomos aplinkos ministro nustatyta tvarka.
 
@@ -4036,3 +4075,8 @@ Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 pakeitimo įstatym
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 1, 2, 4, 30, 32-1, 34, 34-1, 34-18, 34-22, 34-24, 34-25, 34-26, 34-30, 34-31 straipsnių, aštuntojo-4 skirsnio, aštuntojo-5 skirsnio pavadinimo, 5 priedo pakeitimo ir Įstatymo papildymo 4-3 straipsniu įstatymas
+
+32.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1031](../../pakeitimai/2026/XV-1031.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11107
+Lietuvos Respublikos atliekų tvarkymo įstatymo Nr. VIII-787 34-4, 34-5 ir 35-1 straipsnių pakeitimo ir Įstatymo papildymo 34-6 straipsniu įstatymas
