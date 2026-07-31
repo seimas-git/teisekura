@@ -1555,7 +1555,7 @@ Straipsnio dalies pakeitimai:
 
 Juridinių asmenų padarytus pažeidimus tiria, juridinių asmenų padarytų pažeidimų protokolus surašo ir bylas dėl ekonominių sankcijų skyrimo nagrinėja:
 
-1) vyriausieji valstybiniai aplinkos apsaugos inspektoriai – dėl šio įstatymo 55–58 straipsniuose, 581 straipsnyje (dėl dažų, lakų, transporto priemonių pakartotinės apdailos produktų naudojimo Lietuvos Respublikos teritorijoje), 59–1102 straipsniuose, 1103 straipsnio pirmojoje dalyje, 1104–128 straipsniuose numatytų pažeidimų;
+1) vyriausieji valstybiniai aplinkos apsaugos inspektoriai – dėl šio įstatymo 55–58 straipsniuose, 581 straipsnyje (dėl dažų, lakų, transporto priemonių pakartotinės apdailos produktų naudojimo Lietuvos Respublikos teritorijoje), 59–1101 straipsniuose, 1103 straipsnio pirmojoje dalyje, 1104–128 straipsniuose numatytų pažeidimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1369](../../pakeitimai/2022/XIV-1369.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15199
 [Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
@@ -1628,7 +1628,7 @@ Straipsnio punkto pakeitimai:
 [Nr. XIII-756](../../pakeitimai/2017/XIII-704.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18807
 [Nr. XIII-1109](../../pakeitimai/2018/XIII-1109.md), 2018-04-19, paskelbta TAR 2018-04-27, i. k. 2018-06746
 
-7) vyresnieji valstybiniai aplinkos apsaugos inspektoriai ir valstybiniai aplinkos apsaugos inspektoriai – dėl šio Įstatymo 55–58 straipsniuose, 581 straipsnyje (dėl dažų, lakų, transporto priemonių pakartotinės apdailos produktų naudojimo Lietuvos Respublikos teritorijoje), 59–1102 straipsniuose, 1103 straipsnio pirmojoje dalyje, 1104–128 straipsniuose numatytų pažeidimų;
+7) vyresnieji valstybiniai aplinkos apsaugos inspektoriai ir valstybiniai aplinkos apsaugos inspektoriai – dėl šio įstatymo 55–58 straipsniuose, 581 straipsnyje (dėl dažų, lakų, transporto priemonių pakartotinės apdailos produktų naudojimo Lietuvos Respublikos teritorijoje), 59–1101 straipsniuose, 1103 straipsnio pirmojoje dalyje, 1104–128 straipsniuose numatytų pažeidimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1369](../../pakeitimai/2022/XIV-1369.md), 2022-06-30, paskelbta TAR 2022-07-11, i. k. 2022-15199
 [Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
@@ -3324,13 +3324,8 @@ Už šio straipsnio dešimtojoje, vienuoliktojoje ir dvyliktojoje dalyse numatyt
 Papildyta straipsniu:
 [Nr. XIV-2788](../../pakeitimai/2024/XIV-2788.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11787
 
-1102 straipsnis. Juridinių asmenų atsakomybė už Reglamente (ES) 2023/956 nustatytų pasienio anglies dioksido korekcinio mechanizmo pereinamojo laikotarpio reikalavimų pažeidimą
-
-Reglamento (ES) 2023/956 32 straipsnyje nustatytos pasienio anglies dioksido korekcinio mechanizmo (toliau – PADKM) ataskaitos nepateikimas laiku arba neteisingos ar neišsamios ataskaitos pateikimas užtraukia baudą nuo dešimt iki penkiasdešimt eurų už kiekvieną nepraneštą išmetamo šiltnamio efektą sukeliančių dujų ekvivalento toną pagal Įgyvendinimo reglamento (ES) 2023/1773 16 straipsnio 2 dalį.
-
-Reglamento (ES) 2023/956 32 straipsnyje nustatytos PADKM ataskaitos nepateikimas ilgiau kaip 6 mėnesius arba daugiau kaip dviejų iš eilės einančių neteisingų ar neišsamių PADKM ataskaitų pateikimas užtraukia baudą nuo penkiasdešimt iki devyniasdešimt eurų už kiekvieną nepraneštą išmetamo šiltnamio efektą sukeliančių dujų ekvivalento toną pagal Įgyvendinimo reglamento (ES) 2023/1773 16 straipsnio 4 dalį.
-
-Papildyta straipsniu:
+1102 straipsnis. Neteko galios nuo 2026-08-01
+Straipsnio naikinimas:
 [Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
 
 1103 straipsnis. Juridinių asmenų atsakomybė už Reglamente (ES) 2023/956 nustatytų pasienio anglies dioksido korekcinio mechanizmo reikalavimų pažeidimą
@@ -3539,6 +3534,29 @@ Už šio straipsnio šeštojoje dalyje numatytą pažeidimą gali būti skiriama
 
 Papildyta straipsniu:
 [Nr. XIV-2788](../../pakeitimai/2024/XIV-2788.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11787
+
+1182 straipsnis. Juridinių asmenų atsakomybė už Reglamente (ES) Nr. 2023/1115 nustatytų su informacijos saugojimu ir teikimu Vyriausybės įgaliotoms institucijoms, išsamaus patikrinimo sistemos netaikymu arba šios sistemos reikalavimų pažeidimu, Reglamento (ES) Nr.  2023/1115  I priede nurodytų produktų pateikimu, tiekimu rinkai, eksportu susijusių reikalavimų pažeidimą
+
+Reglamente (ES) Nr. 2023/1115 nustatytų informacijos saugojimo ir teikimo Vyriausybės įgaliotoms institucijoms reikalavimų pažeidimas po rašytinio įspėjimo užtraukia baudą nuo šešių šimtų iki vieno tūkstančio eurų.
+
+Šio straipsnio pirmojoje dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą, kurios dydis – nuo 0,5 iki 1 procento veiklos vykdytojo arba prekiautojo bendros metinės apyvartos Europos Sąjungos mastu finansiniais metais, einančiais prieš priimant sprendimą skirti baudą, apskaičiuotos laikantis 2004 m. sausio 20 d. Tarybos reglamento (EB) Nr. 139/2004 dėl koncentracijų tarp įmonių kontrolės (EB Susijungimų reglamento) (toliau – Tarybos reglamentas (EB) Nr. 139/2004) 5 straipsnio 1 dalyje išdėstytų įmonių bendros apyvartos skaičiavimo nuostatų.
+
+Reglamente (ES) Nr. 2023/1115 nustatytos išsamaus patikrinimo sistemos netaikymas arba šios sistemos reikalavimų pažeidimas po rašytinio įspėjimo užtraukia baudą, kurios dydis – nuo 1 iki 2 procentų veiklos vykdytojo arba prekiautojo bendros metinės apyvartos Europos Sąjungos mastu finansiniais metais, einančiais prieš priimant sprendimą skirti baudą, apskaičiuotos laikantis Tarybos reglamento (EB) Nr. 139/2004 5 straipsnio 1 dalyje išdėstytų įmonių bendros apyvartos skaičiavimo nuostatų.
+
+Šio straipsnio trečiojoje dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą, kurios dydis nuo 2 iki 3 procentų veiklos vykdytojo arba prekiautojo bendros metinės apyvartos Europos Sąjungos mastu finansiniais metais, einančiais prieš priimant sprendimą skirti baudą, apskaičiuotos laikantis Tarybos reglamento (EB) Nr. 139/2004 5 straipsnio 1 dalyje išdėstytų įmonių bendros apyvartos skaičiavimo nuostatų.
+
+Reglamento (ES) Nr. 2023/1115 I priede nurodytų produktų pateikimas arba tiekimas rinkai, arba eksportas pažeidžiant Reglamento (ES) Nr. 2023/1115 3 straipsnyje nustatytus reikalavimus užtraukia baudą, kurios dydis nuo 3 iki 4 procentų veiklos vykdytojo arba prekiautojo bendros metinės apyvartos Europos Sąjungos mastu finansiniais metais, einančiais prieš priimant sprendimą skirti baudą, apskaičiuotos laikantis Tarybos reglamento (EB) Nr. 139/2004 5 straipsnio 1 dalyje išdėstytų įmonių bendros apyvartos skaičiavimo nuostatų.
+
+Šio straipsnio penktojoje dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą, kurios dydis nuo 4 iki 8 procentų veiklos vykdytojo arba prekiautojo bendros metinės apyvartos Europos Sąjungos mastu finansiniais metais, einančiais prieš priimant sprendimą skirti baudą, apskaičiuotos laikantis Tarybos reglamento (EB) Nr. 139/2004 5 straipsnio 1 dalyje išdėstytų įmonių bendros apyvartos skaičiavimo nuostatų.
+
+Už šio straipsnio penktojoje, šeštojoje dalyse numatytus pažeidimus skiriamas Reglamento (ES) Nr. 2023/1115 I priede nurodytų produktų ir (arba) iš produktų pateikimo arba tiekimo rinkai arba eksporto pažeidžiant Reglamento (ES) Nr. 2023/1115 3 straipsnyje nustatytus reikalavimus gautų pajamų konfiskavimas.
+
+Įsiteisėjus nutarimui arba teismo sprendimui skirti  šio straipsnio šeštojoje dalyje numatytą baudą, juridinis asmuo įtraukiamas į Reglamento (ES) Nr. 2023/1115 I priede nurodytų produktų pateikimo arba tiekimo rinkai arba eksporto reikalavimus pažeidusių ir šio straipsnio šeštojoje dalyje nurodytas baudas gavusių juridinių asmenų sąrašą, skelbiamą atitinkamai Vyriausybės įgaliotų institucijų interneto svetainėse.
+
+Po šio straipsnio šeštojoje dalyje numatyto pažeidimo padarytas Reglamento (ES) Nr. 2023/1115 I priede nurodytų produktų pateikimo arba tiekimo rinkai arba eksporto pažeidžiant Reglamento (ES) Nr. 2023/1115 3 straipsnyje nustatytus reikalavimus pažeidimas ar vėlesni pakartotiniai pažeidimai, taip pat 1 ha ar didesnio miško ploto sunaikinimas, 2 ha ar didesnio miško ploto nualinimas laikomi sunkiais pažeidimais ir už juos skiriamas laikinas (iki vienų metų) draudimas pateikti rinkai arba tiekti rinkai arba eksportuoti atitinkamas biržos prekes ir produktus, kurie buvo pateikti rinkai arba tiekti rinkai arba eksportuoti pažeidžiant Reglamento (ES) Nr. 2023/1115 3 straipsnyje nustatytus reikalavimus ir draudžiama taikyti Reglamento (ES) Nr. 2023/1115 13 straipsnyje nustatytą supaprastintą išsamų patikrinimą.
+
+Papildyta straipsniu:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
 
 119 straipsnis. Juridinių asmenų atsakomybė už miško išteklių naudojimo ir jų atkūrimo reikalavimų pažeidimą
 
