@@ -24,13 +24,21 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-3294](../../pakeitimai/2020/XIII-3294.md), 2020-09-24, paskelbta TAR 2020-10-07, i. k. 2020-20889
 
-21. Masinis nekilnojamojo turto vertinimas (toliau – masinis vertinimas) – nekilnojamojo turto vertinimo būdas, kai, naudojant Nekilnojamojo turto registro, kitų valstybės registrų ir valstybės informacinių sistemų bei rinkos duomenis, taikant statistines duomenų analizės ir vertinimo technologijas, sudaromi nekilnojamojo turto vidutinės rinkos vertės nustatymo modeliai, pagal kuriuos, vadovaujantis šiuo įstatymu, įvertinami Nekilnojamojo turto kadastro objektai ir parengiama bendra tam tikros teritorijos masinio nekilnojamojo turto vertinimo ataskaita.
+21. Linijinis inžinerinis statinys – inžinerinis statinys, kuris grafiškai vaizduojamas linija ir kurį apibūdinantys kadastro duomenys yra statinio ašinės linijos pradžios, pabaigos ir posūkių taškų koordinatės valstybinėje koordinačių sistemoje, o pagrindinis geometrinis matmuo – ilgis.
 Papildyta straipsnio dalimi:
-[Nr. XIV-2578](../../pakeitimai/2024/XIV-2578.md), 2024-04-25, paskelbta TAR 2024-05-02, i. k. 2024-08219
+[Nr. XV-1066](../../pakeitimai/2026/XV-1066.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11521
 
-22. Masinio nekilnojamojo turto vertinimo įmonė (toliau – masinio vertinimo įmonė) – įmonė, tvarkanti Nekilnojamojo turto kadastrą ir Nekilnojamojo turto registrą ir atliekanti masinį nekilnojamojo turto vertinimą.
+22. Masinis nekilnojamojo turto vertinimas (toliau – masinis vertinimas) – nekilnojamojo turto vertinimo būdas, kai, naudojant Nekilnojamojo turto registro, kitų valstybės registrų ir valstybės informacinių sistemų bei rinkos duomenis, taikant statistines duomenų analizės ir vertinimo technologijas, sudaromi nekilnojamojo turto vidutinės rinkos vertės nustatymo modeliai, pagal kuriuos, vadovaujantis šiuo įstatymu, įvertinami Nekilnojamojo turto kadastro objektai ir parengiama bendra tam tikros teritorijos masinio nekilnojamojo turto vertinimo ataskaita.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2578](../../pakeitimai/2024/XIV-2578.md), 2024-04-25, paskelbta TAR 2024-05-02, i. k. 2024-08219
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1066](../../pakeitimai/2026/XV-1066.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11521
+
+23. Masinio nekilnojamojo turto vertinimo įmonė (toliau – masinio vertinimo įmonė) – įmonė, tvarkanti Nekilnojamojo turto kadastrą ir Nekilnojamojo turto registrą ir atliekanti masinį nekilnojamojo turto vertinimą.
+Papildyta straipsnio dalimi:
+[Nr. XIV-2578](../../pakeitimai/2024/XIV-2578.md), 2024-04-25, paskelbta TAR 2024-05-02, i. k. 2024-08219
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1066](../../pakeitimai/2026/XV-1066.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11521
 
 3. Matininkas – fizinis asmuo, turintis Nacionalinės žemės tarnybos prie Aplinkos ministerijos išduotą matininko kvalifikacijos pažymėjimą, kuriuo suteikiama teisė nustatyti nekilnojamųjų daiktų kadastro duomenis, atstatyti žemės sklypų ribas žyminčius riboženklius.
 Straipsnio dalies pakeitimai:
@@ -76,9 +84,14 @@ Papildyta straipsnio dalimi:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-3294](../../pakeitimai/2020/XIII-3294.md), 2020-09-24, paskelbta TAR 2020-10-07, i. k. 2020-20889
 
-12. Riboženklis – žemės sklypo ribas vietovėje žymintis standartizuotas ženklas.
+111. Plotinis inžinerinis statinys – inžinerinis statinys, kuris grafiškai vaizduojamas uždaru kontūru ir kurį apibūdinantys kadastro duomenys yra statinio kontūro charakteringų taškų koordinatės valstybinėje koordinačių sistemoje, o pagrindinis geometrinis matmuo – plotas.
+Papildyta straipsnio dalimi:
+[Nr. XV-1066](../../pakeitimai/2026/XV-1066.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11521
+
+12. Riboženklis – žemės sklypo ribas ir jų posūkio taškus vietovėje žymintis standartizuotas ženklas.
 Straipsnio dalies pakeitimai:
 [Nr. XV-781](../../pakeitimai/2026/XV-781.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05184
+[Nr. XV-1066](../../pakeitimai/2026/XV-1066.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11521
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-3294](../../pakeitimai/2020/XIII-3294.md), 2020-09-24, paskelbta TAR 2020-10-07, i. k. 2020-20889
 
@@ -88,9 +101,11 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-3294](../../pakeitimai/2020/XIII-3294.md), 2020-09-24, paskelbta TAR 2020-10-07, i. k. 2020-20889
 
-14. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžiamos Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme ir Lietuvos Respublikos privalomojo turto ir verslo vertinimo įstatyme.
+14. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme ir Lietuvos Respublikos privalomojo turto ir verslo vertinimo įstatyme.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2578](../../pakeitimai/2024/XIV-2578.md), 2024-04-25, paskelbta TAR 2024-05-02, i. k. 2024-08219
+Straipsnio dalies pakeitimai:
+[Nr. XV-1066](../../pakeitimai/2026/XV-1066.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11521
 
 Straipsnio pakeitimai:
 [Nr. X-1007](../../pakeitimai/2006/X-1007.md), 2006-12-21, Žin., 2007, Nr. 4-159 (2007-01-11)
@@ -376,6 +391,30 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIV-2128](../../pakeitimai/2023/XIV-2128.md), 2023-06-29, paskelbta TAR 2023-07-11, i. k. 2023-14317
 
+8. Inžinerinio statinio – kelio, kuris suformuotas ar kurio kadastro duomenys keičiami tenkinant viešąjį interesą – Žemės įstatymo 45 straipsnio 1 dalyje nurodytoms reikmėms ir (ar) įgyvendinant ypatingos valstybinės svarbos projektus, ir (ar) krašto apsaugos tikslams, kadastrinių matavimų metu nustačius, kad šio inžinerinio statinio – kelio ribos kerta:
+
+1) besiribojančio Nekilnojamojo turto kadastro žemėlapyje pažymėto valstybinės žemės sklypo ribas, matininkas rengia šio matuojamo nekilnojamojo daikto kadastro duomenų bylą turėdamas:
+
+a) valstybinės žemės sklypo patikėtinio arba jo įgalioto asmens aplinkos ministro nustatyta tvarka išduotą aplinkos ministro nustatytos formos rašytinį sutikimą, o kai valstybinės žemės sklypas valdomas bendrosios dalinės nuosavybės teise kartu su kitais bendraturčiais – ir visų bendraturčių arba jų įgaliotų asmenų aplinkos ministro nustatyta tvarka išduotą aplinkos ministro nustatytos formos rašytinį sutikimą, kad dalis nurodyto inžinerinio statinio – kelio patektų į valstybinės žemės sklypą ir šio matuojamo inžinerinio statinio – kelio ribos būtų pažymėtos Nekilnojamojo turto kadastro žemėlapyje;
+
+b) inžinerinio statinio – kelio kadastrinių matavimų iniciatoriaus aplinkos ministro nustatytos formos rašytinį įsipareigojimą savo lėšomis inicijuoti Nekilnojamojo turto kadastro žemėlapyje pažymėto valstybinės žemės sklypo, kurį kerta matuojamo inžinerinio statinio – kelio ribos, riboms patikslinti reikalingų šio Įstatymo 7 straipsnio 2 dalyje nurodytų dokumentų parengimą ir (ar) šio žemės sklypo kadastrinius matavimus;
+
+2) besiribojančio Nekilnojamojo turto kadastro žemėlapyje pažymėto žemės sklypo, išskyrus šio straipsnio 8 dalies 1 punkte nurodytą žemės sklypą, ribas, matininkas rengia šio matuojamo nekilnojamojo daikto kadastro duomenų bylą turėdamas:
+
+a) žemės sklypo, kurio ribas kerta matuojamo inžinerinio statinio – kelio ribos, savininko ar jo įgalioto asmens aplinkos ministro nustatyta tvarka išduotą aplinkos ministro nustatytos formos rašytinį sutikimą, o kai žemės sklypas valdomas bendrosios dalinės nuosavybės teise kartu su kitais bendraturčiais – ir visų bendraturčių arba jų įgaliotų asmenų aplinkos ministro nustatyta tvarka išduotą aplinkos ministro nustatytos formos rašytinį sutikimą, kad dalis nurodyto inžinerinio statinio – kelio patektų į jiems priklausantį žemės sklypą ir kad šio inžinerinio statinio – kelio ribos būtų pažymėtos Nekilnojamojo turto kadastro žemėlapyje;
+
+b) inžinerinio statinio – kelio kadastrinių matavimų iniciatoriaus aplinkos ministro nustatytos formos rašytinį įsipareigojimą savo lėšomis inicijuoti Nekilnojamojo turto kadastro žemėlapyje pažymėto šio žemės sklypo, kurį kerta matuojamo inžinerinio statinio – kelio ribos, riboms patikslinti reikalingų šio Įstatymo 7 straipsnio 2 dalyje nurodytų dokumentų parengimą ir (ar) šio žemės sklypo kadastrinius matavimus;
+
+3) besiribojančio Nekilnojamojo turto kadastro žemėlapyje jau pažymėto žemės sklypo, kuris nuosavybės ar patikėjimo teise valdomas to paties kaip matuojamo inžinerinio statinio – kelio savininko arba valstybinės ar savivaldybės žemės sklypo patikėtinio, ribas, matininkas rengia šio matuojamo nekilnojamojo daikto kadastro duomenų bylą turėdamas šio savininko arba valstybinės ar savivaldybės žemės sklypo patikėtinio ar jo įgalioto asmens aplinkos ministro nustatytos formos rašytinį įsipareigojimą patikslinti žemės sklypo, kurį kerta matuojamo inžinerinio statinio – kelio ribos, ribas.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-1066](../../pakeitimai/2026/XV-1066.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11521
+
+9. Žemės sklypo, kuris suformuotas ar kurio kadastro duomenys keičiami tenkinant viešąjį interesą – Žemės įstatymo 45 straipsnio 1 dalyje nurodytoms reikmėms ir (ar) įgyvendinant ypatingos valstybinės svarbos projektus, ir (ar) krašto apsaugos tikslams, kadastrinių matavimų metu nustačius, kad šio žemės sklypo ribos kerta besiribojančio inžinerinio statinio – kelio ir (arba) kito žemės sklypo ribas, matininkas rengia šio matuojamo žemės sklypo kadastro duomenų bylą turėdamas inžinerinio statinio – kelio ir (arba) žemės sklypo, kurio ribas kerta matuojamo žemės sklypo ribos, savininko arba valstybinės ar savivaldybės žemės sklypo patikėtinio ar jo įgalioto asmens aplinkos ministro nustatyta tvarka išduotą aplinkos ministro nustatytos formos rašytinį sutikimą, kad matuojamo žemės sklypo ribos būtų pažymėtos Nekilnojamojo turto kadastro žemėlapyje, ir žemės sklypo kadastrinių matavimų iniciatoriaus aplinkos ministro nustatytos formos rašytinį įsipareigojimą savo lėšomis inicijuoti Nekilnojamojo turto kadastro žemėlapyje pažymėto inžinerinio statinio – kelio, kurį kerta žemės sklypo ribos, riboms patikslinti reikalingo statinio projekto parengimą ir (ar) šio inžinerinio statinio kadastrinius matavimus ir (arba) žemės sklypo, kurį kerta matuojamo žemės sklypo ribos, riboms patikslinti reikalingų šio Įstatymo 7 straipsnio 2 dalyje nurodytų dokumentų parengimą ir (ar) šio žemės sklypo kadastrinius matavimus.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-1066](../../pakeitimai/2026/XV-1066.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11521
+
 Straipsnio pakeitimai:
 [Nr. X-1007](../../pakeitimai/2006/X-1007.md), 2006-12-21, Žin., 2007, Nr. 4-159 (2007-01-11)
 [Nr. X-1406](../../pakeitimai/2007/X-1406.md), 2007-12-21, Žin., 2008, Nr. 4-120 (2008-01-10)
@@ -393,13 +432,25 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2425](../../pakeitimai/2023/XIV-2128.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25648
 
-21. Nekilnojamojo turto kadastre įrašyto žemės sklypo, kurį kerta Nekilnojamojo turto kadastro žemėlapyje šio Įstatymo 17 straipsnio 4 dalies 4 punkte nustatytu atveju pažymėtas kelias, ribos turi būti patikslintos ir šie patikslinimai Nekilnojamojo turto kadastre įrašyti ne vėliau kaip per 3 metus nuo tokio kelio ribų pažymėjimo Nekilnojamojo turto kadastro žemėlapyje. Žemės sklypo ribos turi būti tikslinamos rengiant šio Įstatymo 7 straipsnio 2 dalyje nurodytus dokumentus. Jeigu valstybinės žemės sklypas išnuomotas ar suteiktas naudotis kitais pagrindais, valstybinės žemės patikėtinis apie į jo patikėjimo teise valdomą žemės sklypą patenkančią kelio dalį turi pranešti nuomininkui ir (ar) kitam naudotojui per 3 mėnesius nuo tokio kelio ribų pažymėjimo Nekilnojamojo turto kadastro žemėlapyje.
+21. Nekilnojamojo turto kadastre įrašyto valstybinės žemės sklypo, kurio ribas kerta Nekilnojamojo turto kadastro žemėlapyje šio Įstatymo 17 straipsnio 51 dalies 1 punkto b papunktyje ir (ar) 2 punkto a papunktyje nustatytais atvejais ir sąlygomis pažymėto inžinerinio statinio – kelio ir (arba) kito žemės sklypo ribos, ribos turi būti patikslintos ir šie patikslinimai Nekilnojamojo turto kadastre įrašyti per 3 metus nuo valstybinės žemės sklypo ribas kertančio inžinerinio statinio – kelio ir (arba) kito žemės sklypo ribų pažymėjimo Nekilnojamojo turto kadastro žemėlapyje. Žemės sklypo ribos turi būti tikslinamos rengiant šio Įstatymo 7 straipsnio 2 dalyje nurodytus dokumentus. Jeigu valstybinės žemės sklypas išnuomotas ar suteiktas naudotis kitais pagrindais, valstybinės žemės patikėtinis apie į jo patikėjimo teise valdomą žemės sklypą patenkančią inžinerinio statinio – kelio ir (arba) kito žemės sklypo dalį turi pranešti nuomininkui ir (ar) kitam naudotojui per 3 mėnesius nuo valstybinės žemės sklypo ribas kertančio inžinerinio statinio – kelio ir (arba) kito žemės sklypo ribų pažymėjimo Nekilnojamojo turto kadastro žemėlapyje.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2425](../../pakeitimai/2023/XIV-2128.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25648
+Straipsnio dalies pakeitimai:
+[Nr. XV-1066](../../pakeitimai/2026/XV-1066.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11521
 
-22. Viešojo administravimo subjekto sprendimas pakeisti nustatytus nekilnojamojo daikto kadastro duomenis, jeigu tokio sprendimo reikia, priimamas arba Statybos įstatyme nurodytas dokumentas, surašytas, kai užbaigiama statinio statyba, kurios metu pakeisti nustatyti statinio kadastro duomenys, tvirtinamas tik kai viešojo administravimo subjektui pateikiama Kadastro tvarkytojo suderinta nekilnojamojo daikto kadastro duomenų byla. Nekilnojamojo daikto kadastro duomenų byla laikoma suderinta, kai aplinkos ministro nustatyta tvarka priimamas Kadastro tvarkytojo sprendimas suderinti nekilnojamojo daikto kadastro duomenų bylą.
+22. Nekilnojamojo turto kadastre įrašyto žemės sklypo, išskyrus šio straipsnio 21 dalyje nurodytus žemės sklypus, ar inžinerinio statinio – kelio, kurių ribas kerta Nekilnojamojo turto kadastro žemėlapyje šio Įstatymo 17 straipsnio 51 dalies 1 punkto b papunktyje ir 2 punkto b papunktyje nustatytais atvejais ir sąlygomis pažymėto inžinerinio statinio – kelio ir (arba) kito žemės sklypo ribos, ribos turi būti patikslintos ir šie patikslinimai Nekilnojamojo turto kadastre įrašyti ne vėliau kaip per 3 metus nuo žemės sklypo ar inžinerinio statinio – kelio ribas kertančio inžinerinio statinio – kelio ir (arba) kito žemės sklypo ribų pažymėjimo Nekilnojamojo turto kadastro žemėlapyje.
+Papildyta straipsnio dalimi:
+[Nr. XV-1066](../../pakeitimai/2026/XV-1066.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11521
+
+23. Nekilnojamojo turto kadastre įrašyto žemės sklypo, kurio ribas kerta Nekilnojamojo turto kadastro žemėlapyje šio Įstatymo 17 straipsnio 51 dalies 2 punkto c papunktyje nustatytu atveju ir sąlygomis pažymėto inžinerinio statinio – kelio ribos, ribos šio žemės sklypo savininko iniciatyva turi būti patikslintos ir šie patikslinimai Nekilnojamojo turto kadastre įrašyti ne vėliau kaip per 3 metus nuo tokio inžinerinio statinio – kelio ir (arba) žemės sklypo ribų pažymėjimo Nekilnojamojo turto kadastro žemėlapyje.
+Papildyta straipsnio dalimi:
+[Nr. XV-1066](../../pakeitimai/2026/XV-1066.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11521
+
+24. Viešojo administravimo subjekto sprendimas pakeisti nustatytus nekilnojamojo daikto kadastro duomenis, jeigu tokio sprendimo reikia, priimamas arba Statybos įstatyme nurodytas dokumentas, surašytas, kai užbaigiama statinio statyba, kurios metu pakeisti nustatyti statinio kadastro duomenys, tvirtinamas tik kai viešojo administravimo subjektui pateikiama Kadastro tvarkytojo suderinta nekilnojamojo daikto kadastro duomenų byla. Nekilnojamojo daikto kadastro duomenų byla laikoma suderinta, kai aplinkos ministro nustatyta tvarka priimamas Kadastro tvarkytojo sprendimas suderinti nekilnojamojo daikto kadastro duomenų bylą.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2992](../../pakeitimai/2024/XIV-2992.md), 2024-10-01, paskelbta TAR 2024-10-10, i. k. 2024-17762
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1066](../../pakeitimai/2026/XV-1066.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11521
 
 3. Nekilnojamojo turto kadastre įrašytų duomenų pakeitimo tvarką ir reikalavimus bei leistinus kadastro duomenų neatitikimų dydžius dėl skirtingo tikslumo kadastrinių matavimų nustato Kadastro nuostatai.
 
@@ -810,9 +861,13 @@ Straipsnio dalies pakeitimai:
 
 1) georeferenciniai duomenys: vektorinė ar rastrinė kartografinė medžiaga; valstybinio ir vietinio geodezinio pagrindo taškų, susietų su valstybine koordinačių sistema, koordinatės ir kita šiuos taškus apibūdinanti atributinė informacija;
 
-2) administracinių vienetų ribų, pavadinimų, kodų;
+2) administracinių vienetų teritorijų ribų, pavadinimų, kodų;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1066](../../pakeitimai/2026/XV-1066.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11521
 
-3) gyvenamųjų vietovių ribų, pavadinimų, kodų;
+3) gyvenamųjų vietovių teritorijų ribų, pavadinimų, kodų;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1066](../../pakeitimai/2026/XV-1066.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11521
 
 4) kadastro vietovių ribų, pavadinimų, kodų;
 
@@ -851,28 +906,59 @@ Straipsnio dalies pakeitimai:
 
 3. Nekilnojamojo turto kadastro žemėlapis naudojamas teritorijų planavimo, žemėtvarkos projektų rengimo darbams, kitiems kadastrams bei registrams, nustatant nekilnojamojo turto apmokestinimą ir kitiems tikslams.
 
-4. Įrašydamas nekilnojamųjų daiktų kadastro duomenis į nekilnojamojo turto kadastrą, Kadastro tvarkytojas aplinkos ministro nustatyta tvarka pažymi šiuos daiktus nekilnojamojo turto kadastro žemėlapyje. Prieš pažymint nekilnojamojo turto kadastro žemėlapyje nekilnojamojo daikto ribas patikrinama, ar:
+4. Įrašydamas nekilnojamųjų daiktų kadastro duomenis į Nekilnojamojo turto kadastrą, Kadastro tvarkytojas aplinkos ministro nustatyta tvarka pažymi šiuos daiktus Nekilnojamojo turto kadastro žemėlapyje. Prieš pažymint Nekilnojamojo turto kadastro žemėlapyje nekilnojamojo daikto, servituto ar sodininkų bendrijai priskirtos mėgėjų sodo teritorijos ribas patikrinama, ar:
+
+1) nekilnojamojo daikto, servituto planai, sodininkų bendrijai priskirtos mėgėjų sodo teritorijos ribų planai parengti taip, kad naudojantis valstybinės koordinačių sistemos duomenimis būtų galima nustatyti nekilnojamojo daikto ar servituto, ar sodininkų bendrijai priskirtos mėgėjų sodo teritorijos vietą ir ribas Lietuvos Respublikos sausumos teritorijoje ar jūrinėje teritorijoje;
+
+2) žemės sklypų ribos Nekilnojamojo turto kadastro žemėlapyje nekerta gretimų ir jau pažymėtų Nekilnojamojo turto kadastro žemėlapyje žemės sklypų ribų arba su jomis nesiriboja, išskyrus atvejus, kai šių žemės sklypų ribos aplinkos ministro nustatyta tvarka atliekant kadastrinius matavimus nustatytos tiksliau;
+
+3) nekilnojamojo daikto ribos nekerta administracinių vienetų teritorijų ribų, išskyrus atvejus, kai inžineriniai statiniai suformuoti kelių savivaldybių teritorijoje ir išduotas šių inžinerinių statinių statybą leidžiantis dokumentas (jei jis reikalingas);
+
+4) žemės sklypo ribos nekerta su šio žemės sklypo ribomis besiribojančių inžinerinių statinių – kelių, išskyrus atvejus, kai inžinerinis statinys – kelias yra žemės sklypui nustatyto ir Nekilnojamojo turto registre įregistruoto servituto, suteikiančio teisę važiuoti transporto priemonėmis ir (ar) tiesti centralizuotus (bendrojo naudojimo) inžinerinės infrastruktūros tinklus (požemines ir antžemines komunikacijas), prižiūrėti juos ir jais naudotis, ribose, ar hidrografijos objektų, išskyrus hidrografijos objektus, kurie kelią kerta per pralaidas, ribų;
+
+5) nekilnojamojo daikto, išskyrus inžinerinius tinklus, ribos nekerta sodininkų bendrijoms priskirtų mėgėjų sodo teritorijų ribų;
+
+6) nekilnojamojo daikto, išskyrus inžinerinį statinį – kelią, geležinkelio kelią, hidrografijos objektą, inžinerinį tinklą ir žemės sklypą, suformuotą krašto apsaugos tikslams, reikalingą valstybinės reikšmės miškui, hidrografijos objektui, keliui, geležinkelio keliui, valstybės sienos apsaugai, ribos nekerta gyvenamųjų vietovių teritorijų ribų;
+
+7) nekilnojamojo daikto, išskyrus inžinerinį statinį, ribos nekerta kadastro vietovių ir (ar) blokų ribų;
+
+8) inžinerinio statinio ribos nekerta kito to paties pogrupio (paskirties) inžinerinio statinio ribų, išskyrus atvejus, kai linijiniai inžineriniai statiniai yra skirtingame gylyje arba jų ribos įeina į šulinį ir (ar) kamerą, arba inžineriniai statiniai – keliai yra skirtingų lygių sankryžose ir sankirtose;
+
+9) plotinio inžinerinio statinio ribos nekerta (viena kitos nedengia) Nekilnojamojo turto kadastro žemėlapyje pažymėto linijinio inžinerinio statinio, suformuoto žemės paviršiaus plote, ribų, išskyrus atvejus, kai žemės paviršiaus plote suformuoto linijinio inžinerinio statinio plotas žemės paviršiuje yra mažesnis nei 1 kv. m;
+
+10) inžinerinio statinio – kelio ribos nekerta besiribojančių Nekilnojamojo turto kadastro žemėlapyje pažymėtų žemės sklypų, išskyrus atvejus, kai žemės sklypui yra nustatytas ir Nekilnojamojo turto registre įregistruotas servitutas, suteikiantis teisę važiuoti transporto priemonėmis ir (ar) tiesti centralizuotus (bendrojo naudojimo) inžinerinės infrastruktūros tinklus (požemines ir antžemines komunikacijas), prižiūrėti  juos ir jais naudotis, ir inžinerinis statinys – kelias yra šio servituto ribose, taip pat hidrografijos objektų, išskyrus hidrografijos objektus, kurie kelią kerta per pralaidas, ribų;
+
+11) žemės sklypo ribos nekerta Nekilnojamojo turto kadastro žemėlapyje pažymėtų servitutų ribų;
+
+12) servituto ribos nekerta žemės sklypo, kuriam nustatytas šis servitutas, ribų;
+
+13) sodininkų bendrijoms priskirtų mėgėjų sodo teritorijų ribos nekerta besiribojančių Nekilnojamojo turto kadastro žemėlapyje pažymėtų žemės sklypų, sodininkų bendrijoms priskirtų mėgėjų sodo teritorijų, administracinių vienetų teritorijų, gyvenamųjų vietovių teritorijų, kadastro vietovių ir blokų, kelių ir hidrografijos objektų, išskyrus hidrografijos objektus, kurie kelią kerta per pralaidas, ribų.
+
 Straipsnio dalies pakeitimai:
-[Nr. XIV-2992](../../pakeitimai/2024/XIV-2992.md), 2024-10-01, paskelbta TAR 2024-10-10, i. k. 2024-17762
-
-1) nekilnojamojo daikto planai parengti taip, kad naudojantis valstybinės koordinačių sistemos duomenimis būtų galima nustatyti nekilnojamojo daikto vietą ir ribas Lietuvos Respublikos sausumos teritorijoje ar jūrinėje teritorijoje;
-Straipsnio punkto pakeitimai:
-[Nr. XII-2172](../../pakeitimai/2015/XII-2172.md), 2015-12-15, paskelbta TAR 2015-12-29, i. k. 2015-20861
-[Nr. XIII-3294](../../pakeitimai/2020/XIII-3294.md), 2020-09-24, paskelbta TAR 2020-10-07, i. k. 2020-20889
-
-2) žemės sklypų ribos nekilnojamojo turto kadastro žemėlapyje nekerta gretimų ir jau pažymėtų nekilnojamojo turto kadastro žemėlapyje žemės sklypų ribų arba su jomis nesiriboja, išskyrus atvejus, kai šių žemės sklypų ribos aplinkos ministro nustatyta tvarka atliekant kadastrinius matavimus nustatytos tiksliau;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2992](../../pakeitimai/2024/XIV-2992.md), 2024-10-01, paskelbta TAR 2024-10-10, i. k. 2024-17762
-
-3) žemės sklypo ribos nekerta administracinių vienetų, kadastro vietovių ir blokų ribų dėl priežasčių, nesusijusių su nekilnojamojo turto kadastro žemėlapiui naudojamos kartografinės medžiagos tikslumu ar administracinių vienetų, kadastro vietovių ir blokų ribų tikslumu;
-
-4) žemės sklypo ribos nekerta su šio sklypo ribomis besiribojančių kelių ar hidrografijos objektų ribų dėl priežasčių, nesusijusių su Nekilnojamojo turto kadastro žemėlapiui naudojamos kartografinės medžiagos tikslumu. Jeigu kelias kerta valstybinės žemės sklypo, išskyrus žemės sklypą, valdomą bendrosios dalinės nuosavybės teise su kitais bendraturčiais, ribas ir yra pateiktas valstybinės žemės sklypo patikėtinio rašytinis sutikimas, kad dalis kelio, kuris kerta nurodytą valstybinės žemės sklypą, patektų į valstybinės žemės sklypą ir tokio kelio ribos gali būti pažymėtos Nekilnojamojo turto kadastro žemėlapyje, – Kadastro tvarkytojas kelio ribas pažymi nekilnojamojo turto kadastro žemėlapyje. Valstybinės žemės sklypo patikėtinio rašytinis sutikimas neišduodamas, kai su keliu besiribojantis valstybinis žemės sklypas suprojektuotas teritorijų planavimo dokumente kaip grąžinamas natūra, perduodamas neatlygintinai nuosavybėn, parduodamas, išnuomojamas, perduodamas neatlygintinai naudoti ar valdyti patikėjimo teise arba numatoma jį panaudoti visuomenės poreikiams, nurodytiems Žemės įstatymo 45 straipsnyje arba Lietuvos Respublikos žemės paėmimo visuomenės poreikiams įgyvendinant ypatingos valstybinės svarbos projektus įstatyme.
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2425](../../pakeitimai/2023/XIV-2128.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25648
+[Nr. XV-1066](../../pakeitimai/2026/XV-1066.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11521
 
 5. Nenustačius aplinkybių, trukdančių pažymėti nekilnojamąjį daiktą, Kadastro tvarkytojas aplinkos ministro nustatyta tvarka pažymi jį nekilnojamojo turto kadastro žemėlapyje. Kad nekilnojamasis daiktas yra pažymėtas kadastro žemėlapyje, rodo Kadastro tvarkytojo žyma – spaudas nekilnojamojo daikto plane. Šio spaudo formą ir turinį nustato ir tvirtina Kadastro tvarkytojas.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2992](../../pakeitimai/2024/XIV-2992.md), 2024-10-01, paskelbta TAR 2024-10-10, i. k. 2024-17762
+
+51. Nustačius šio straipsnio 4 dalyje nurodytų aplinkybių, trukdančių pažymėti nekilnojamojo daikto ribas, Kadastro tvarkytojas nežymi jų Nekilnojamojo turto kadastro žemėlapyje, išskyrus atvejus, kai:
+
+1) žemės sklypo, kuris suformuotas ar kurio kadastro duomenys keičiami tenkinant viešąjį interesą – Žemės įstatymo 45 straipsnio 1 dalyje nurodytoms reikmėms ir (ar) įgyvendinant ypatingos valstybinės svarbos projektus, ir (ar) krašto apsaugos tikslams, ribos:
+
+a) kerta su šio žemės sklypo ribomis besiribojančio kito žemės sklypo ribas arba su jomis nesiriboja ir šio žemės sklypo kadastro duomenų byloje yra pateikti šio Įstatymo 8 straipsnio 9 dalyje nurodyti sutikimas ir įsipareigojimas (šio žemės sklypo ribos pažymimos Nekilnojamojo turto kadastro žemėlapyje);
+
+b) kerta su šio žemės sklypo ribomis besiribojančio inžinerinio statinio – kelio ribas ir šio žemės sklypo kadastro duomenų byloje yra pateikti šio Įstatymo 8 straipsnio 9 dalyje nurodyti sutikimas ir įsipareigojimas (šio žemės sklypo ribos pažymimos Nekilnojamojo turto kadastro žemėlapyje);
+
+2) inžinerinio statinio – kelio, kuris suformuotas ar kurio kadastro duomenys keičiami tenkinant viešąjį interesą – Žemės įstatymo 45 straipsnio 1 dalyje nurodytoms reikmėms ir (ar) įgyvendinant ypatingos valstybinės svarbos projektus, ir (ar) krašto apsaugos tikslams, ribos kerta:
+
+a) valstybinės žemės sklypo ribas ir inžinerinio statinio – kelio kadastro duomenų byloje yra pateikti šio Įstatymo 8 straipsnio 8 dalies 1 punkte nurodyti sutikimas ir įsipareigojimas (šio kelio ribos pažymimos Nekilnojamojo turto kadastro žemėlapyje);
+
+b) žemės sklypo, išskyrus šio straipsnio šios dalies 2 punkto a papunktyje nurodytą žemės sklypą, ribas ir inžinerinio statinio – kelio kadastro duomenų byloje yra pateikti šio Įstatymo 8 straipsnio 8 dalies 2 punkte nurodyti sutikimas ir įsipareigojimas (šio inžinerinio statinio – kelio ribos pažymimos Nekilnojamojo turto kadastro žemėlapyje);
+
+c) kitų šio prašomo pažymėti inžinerinio statinio – kelio savininko arba valstybinės ar savivaldybės žemės sklypo patikėtinio nuosavybės ar patikėjimo teise valdomų žemės sklypų ribas ir inžinerinio statinio – kelio kadastro duomenų byloje yra pateiktas šio Įstatymo 8 straipsnio 8 dalies 3 punkte nurodytas įsipareigojimas (šio inžinerinio statinio – kelio ribos pažymimos Nekilnojamojo turto kadastro žemėlapyje).
+
+Papildyta straipsnio dalimi:
+[Nr. XV-1066](../../pakeitimai/2026/XV-1066.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11521
 
 6. Leistinus Nekilnojamojo turto kadastro objektų ir (ar) kitų objektų neatitikimų dydžius ir Nekilnojamojo turto kadastro žemėlapio tikslinimo dėl to, kad buvo naudota skirtingo tikslumo kartografinė medžiaga, tvarką nustato aplinkos ministras.
 Straipsnio dalies pakeitimai:
@@ -1065,3 +1151,8 @@ Lietuvos Respublikos nekilnojamojo turto kadastro įstatymo Nr. VIII-1764 1 ir 2
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-781](../../pakeitimai/2026/XV-781.md), 2026-03-26, paskelbta TAR 2026-03-30, i. k. 2026-05184
 Lietuvos Respublikos nekilnojamojo turto kadastro įstatymo Nr. VIII-1764 2 ir 8 straipsnių pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1066](../../pakeitimai/2026/XV-1066.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11521
+Lietuvos Respublikos nekilnojamojo turto kadastro įstatymo Nr. VIII-1764 pakeitimo įstatymas
