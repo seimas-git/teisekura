@@ -160,19 +160,22 @@ RINKIMŲ TEISĖ
 
 10 straipsnis. Pasyvioji rinkimų teisė
 
-1. Seimo nariu gali būti renkamas Lietuvos Respublikos pilietis, kuris nėra susijęs priesaika ar pasižadėjimu su užsienio valstybe, rinkimų dieną yra ne jaunesnis kaip 21 metų ir nuolat gyvena Lietuvos Respublikoje.
+1. Seimo nariu gali būti renkamas Lietuvos Respublikos pilietis, kuris nėra susijęs priesaika ar pasižadėjimu su užsienio valstybe, rinkimų dieną yra ne jaunesnis kaip 21 metų ir nuolat gyvena Lietuvos Respublikoje. Nuolat gyvenančiu Lietuvos Respublikoje laikomas asmuo, kuris ne vėliau kaip likus 130 dienų iki rinkimų dienos savo gyvenamąją vietą pagal Lietuvos Respublikos teisės aktus yra deklaravęs Lietuvos Respublikoje.
 
-2. Respublikos Prezidentu gali būti renkamas Lietuvos Respublikos pilietis pagal kilmę, kuris ne trumpiau kaip trejus pastaruosius metus gyvena Lietuvos Respublikoje, iki rinkimų dienos yra sukakęs ne mažiau kaip 40 metų ir gali būti renkamas Seimo nariu.
+2. Respublikos Prezidentu gali būti renkamas Lietuvos Respublikos pilietis pagal kilmę, kuris ne trumpiau kaip trejus pastaruosius metus gyvena Lietuvos Respublikoje, iki rinkimų dienos yra sukakęs ne mažiau kaip 40 metų ir gali būti renkamas Seimo nariu. Trejus pastaruosius metus gyvenančiu Lietuvos Respublikoje laikomas asmuo, kuris ne vėliau kaip likus trejiems metams iki rinkimų dienos yra deklaravęs gyvenamąją vietą Lietuvos Respublikoje.
 
 3. Savivaldybės tarybos nariu gali būti renkamas nuolatinis šios savivaldybės gyventojas, kuriam rinkimų dieną yra sukakę 18 metų.
 
 4. Meru gali būti renkamas Lietuvos Respublikos pilietis, kuriam rinkimų dieną yra sukakę 18 metų ir kuris yra nuolatinis šios savivaldybės gyventojas.
 
-5. Nuolatiniu savivaldybės gyventoju laikomas Lietuvos Respublikos pilietis, teisę gyventi Lietuvos Respublikoje turintis kitos Europos Sąjungos valstybės narės pilietis, kitas asmuo, turintis teisę nuolat gyventi Lietuvos Respublikoje ir šią teisę patvirtinantį dokumentą, jeigu jie ne vėliau kaip likus 60 dienų iki rinkimų dienos savo gyvenamąją vietą pagal Lietuvos Respublikos teisės aktus yra deklaravę šios savivaldybės teritorijoje arba yra įtraukti į gyvenamosios vietos nedeklaravusių asmenų apskaitą šioje savivaldybėje.
+5. Nuolatiniu savivaldybės gyventoju laikomas Lietuvos Respublikos pilietis, teisę gyventi Lietuvos Respublikoje turintis kitos Europos Sąjungos valstybės narės pilietis, kitas asmuo, turintis teisę nuolat gyventi Lietuvos Respublikoje ir šią teisę patvirtinantį dokumentą, jeigu jie ne vėliau kaip likus 130 dienų iki rinkimų dienos savo gyvenamąją vietą pagal Lietuvos Respublikos teisės aktus yra deklaravę šios savivaldybės teritorijoje.
 
-6. Lietuvos Respublikoje Europos Parlamento nariu gali būti renkamas Lietuvos Respublikos pilietis arba nuolat gyvenantis Lietuvos Respublikoje kitos Europos Sąjungos valstybės narės pilietis, kurie rinkimų dieną yra ne jaunesni kaip 21 metų ir nėra kandidatai į Europos Parlamentą kitoje Europos Sąjungos valstybėje narėje.
+6. Lietuvos Respublikoje Europos Parlamento nariu gali būti renkamas Lietuvos Respublikos pilietis arba kitos Europos Sąjungos valstybės narės pilietis, kurie nuolat gyvena Lietuvos Respublikoje, rinkimų dieną yra ne jaunesni kaip 21 metų ir nėra kandidatai į Europos Parlamentą kitoje Europos Sąjungos valstybėje narėje.
 
-7. Nuolat gyvenančiu Lietuvos Respublikoje kitos Europos Sąjungos valstybės narės piliečiu, galinčiu būti renkamu Europos Parlamento nariu, laikomas kitos Europos Sąjungos valstybės narės pilietis, kuris pagal Lietuvos Respublikos teisės aktus yra įgijęs teisę gyventi Lietuvos Respublikoje ir deklaravęs gyvenamąją vietą Lietuvos Respublikoje ne vėliau kaip likus 60 dienų iki rinkimų dienos.
+7. Nuolat gyvenančiu Lietuvos Respublikoje asmeniu, galinčiu būti renkamu Europos Parlamento nariu, laikomas Lietuvos Respublikos pilietis, kitos Europos Sąjungos valstybės narės pilietis, kuris pagal Lietuvos Respublikos teisės aktus yra įgijęs teisę gyventi Lietuvos Respublikoje, jeigu jie ne vėliau kaip likus 130 dienų iki rinkimų dienos yra deklaravę gyvenamąją vietą Lietuvos Respublikoje.
+
+Straipsnio pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 11 straipsnis. Pasyviosios rinkimų teisės apribojimai
 
@@ -370,7 +373,9 @@ Rinkimų komisija veiklą vykdo ir sprendimus priima objektyviai, be išankstini
 
 1. Rinkimų komisijos nariu gali būti nepriekaištingos reputacijos Lietuvos Respublikos pilietis, turintis teisę būti renkamas Seimo nariu (neatsižvelgiant į kandidatui į Seimo narius nustatytą jauniausią amžių, bet sudarant rinkimų komisiją jis turi būti ne jaunesnis kaip 18 metų). Vyriausiosios rinkimų komisijos, apygardos ir savivaldybės rinkimų komisijos narys privalo turėti aukštąjį išsilavinimą.
 
-2. Savivaldybės administracijos direktoriaus į rinkimų komisijos narius siūlomas asmuo turi būti tos savivaldybės administracijos karjeros valstybės tarnautojas.
+2. Savivaldybės administracijos direktoriaus į rinkimų komisijos narius siūlomas asmuo turi būti tos savivaldybės administracijos karjeros valstybės tarnautojas arba darbuotojas, dirbantis pagal darbo sutartį.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 3. Teisingumo ministro, Lietuvos teisininkų draugijos (toliau – Teisininkų draugija), savivaldybės administracijos direktoriaus siūlymu paskirti rinkimų komisijų nariai, jeigu jie yra politinių organizacijų nariai, prieš pradėdami eiti pareigas rinkimų komisijoje privalo sustabdyti savo narystę politinėje organizacijoje ir negali dalyvauti jos veikloje tol, kol eina pareigas rinkimų komisijoje.
 
@@ -609,9 +614,13 @@ Papildyta straipsnio punktu:
 
 1. Įgyvendindama šiame kodekse nustatytus uždavinius ir funkcijas, Vyriausioji rinkimų komisija turi teisę:
 
-1) neatlygintinai gauti iš visų valstybės registrų, valstybės ir savivaldybių institucijų ir įstaigų, taip pat kitų įstaigų, įmonių ir organizacijų, kitų juridinių ir fizinių asmenų, politinių organizacijų ir rinkimų politinių kampanijų dalyvių, rinkimų komisijų duomenis ir dokumentus, reikalingus savo funkcijoms atlikti;
+1) neatlygintinai gauti iš visų registrų informacinių sistemų, valstybės ir savivaldybių institucijų ir įstaigų, taip pat kitų įstaigų, įmonių ir organizacijų, kitų juridinių ir fizinių asmenų, politinių organizacijų ir rinkimų politinių kampanijų dalyvių, rinkimų komisijų duomenis ir dokumentus, reikalingus savo funkcijoms atlikti;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
-2) neatlygintinai gauti valstybės registruose ir informacinėse sistemose tvarkomus asmens duomenis, įskaitant ir specialių kategorijų asmens duomenis, reikalingus savo funkcijoms atlikti, ir jais naudotis;
+2) neatlygintinai gauti visose registrų informacinėse sistemose tvarkomus asmens duomenis, įskaitant ir specialių kategorijų asmens duomenis, reikalingus savo funkcijoms atlikti, ir jais naudotis;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 3) reikalauti iš visų valstybės ir savivaldybių institucijų ir įstaigų, taip pat kitų įstaigų, įmonių ir organizacijų, kitų juridinių ir fizinių asmenų, rinkimų komisijų, kad būtų laikomasi šio kodekso ir kitų rinkimų rengimą ir vykdymą reglamentuojančių teisės aktų reikalavimų ir būtų pašalinti šio kodekso ir kitų įstatymų pažeidimai;
 
@@ -635,7 +644,9 @@ Papildyta straipsnio punktu:
 
 1. Vyriausioji rinkimų komisija sudaroma iš pirmininko ir narių. Vyriausiąją rinkimų komisiją sudaro Seimas:
 
-1) po eilinių ar pirmalaikių Seimo rinkimų praėjus ne mažiau kaip 140 ir ne daugiau kaip 200 dienų;
+1) po eilinių ar pirmalaikių Seimo rinkimų praėjus ne mažiau kaip 140 ir ne daugiau kaip 200 dienų. Jeigu tuo metu vyksta rinkimų ar referendumo politinė kampanija, Vyriausioji rinkimų komisija sudaroma ne vėliau kaip per 30 dienų nuo paskutinių tais metais vykusių rinkimų ar referendumo galutinių rezultatų paskelbimo dienos;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 2) po to, kai, vadovaudamasis šio kodekso 37 straipsnio 1 dalies 9 punktu, priima nutarimą nutraukti Vyriausiosios rinkimų komisijos įgaliojimus. Nauja Vyriausioji rinkimų komisija sudaroma ne vėliau kaip per 14 dienų nuo Seimo nutarimo nutraukti Vyriausiosios rinkimų komisijos įgaliojimus įsigaliojimo dienos.
 
@@ -658,6 +669,14 @@ Papildyta straipsnio punktu:
 5. Visais atvejais asmenų, paskirtų į Vyriausiąją rinkimų komisiją iš teisingumo ministro, Respublikos Prezidento ir Teisininkų draugijos pasiūlytų kandidatūrų, turi būti ne mažiau kaip politinių partijų (jų koalicijų) pasiūlytų Vyriausiosios rinkimų komisijos narių. Jeigu šių asmenų yra mažiau, Vyriausioji rinkimų komisija padidinama po lygiai iš teisingumo ministro ir Teisininkų draugijos pasiūlytų kandidatūrų.
 
 6. Vyriausiosios rinkimų komisijos veiklą aptarnauja Vyriausiosios rinkimų komisijos sekretoriatas (toliau – Sekretoriatas). Sekretoriatą sudaro valstybės tarnautojai ir darbuotojai, dirbantys pagal darbo sutartis.
+
+7. Vyriausiosios rinkimų komisijos nariai per 1 mėnesį nuo paskyrimo kreipiasi dėl leidimo dirbti ir susipažinti su įslaptinta informacija, žymima ne žemesne slaptumo žyma negu „Slaptai“, išdavimo, siekiant užtikrinti šio kodekso 45 straipsnio įgyvendinimą.
+Papildyta straipsnio dalimi:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
+
+8. Vyriausiosios rinkimų komisijos pirmininkas turi atitikti reikalavimus, būtinus išduodant leidimą dirbti ar susipažinti su įslaptinta informacija, žymima ne žemesne slaptumo žyma negu „Slaptai“, ir dėl jo iki jo paskyrimo turi būti gauta kompetentingos institucijos išvada, kad jam gali būti išduotas leidimas dirbti ar susipažinti su įslaptinta informacija.
+Papildyta straipsnio dalimi:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 35 straipsnis. Vyriausiosios rinkimų komisijos narių priesaika
 
@@ -861,6 +880,10 @@ Tepadeda man Dievas.“
 
 2. Nagrinėdama pranešimą, Vyriausioji rinkimų komisija turi teisę kreiptis į asmenį, dėl kurio veiksmų gautas pranešimas, su prašymu per nustatytą terminą pateikti paaiškinimus ir, esant galimybei, juos pagrindžiančius dokumentus.
 
+3. Valstybės institucijos įstatymų nustatyta tvarka teikia informaciją Vyriausiajai rinkimų komisijai apie rizikas rinkimų procesui.
+Papildyta straipsnio dalimi:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
+
 TREČIASIS SKIRSNIS
 KITOS RINKIMŲ KOMISIJOS
 
@@ -878,7 +901,9 @@ KITOS RINKIMŲ KOMISIJOS
 
 2) Teisininkų draugijos pasiūlytas aukštąjį teisinį išsilavinimą turintis asmuo. Pirmenybė teikiama asmenims, gyvenantiems ar dirbantiems savivaldybės, kuri visa ar jos dalis priskirta šiai rinkimų apygardai, teritorijoje;
 
-3) savivaldybės administracijos direktoriaus pasiūlytas kiekvienos savivaldybės, kuri visa ar jos dalis priskirta šiai rinkimų apygardai, administracijoje dirbantis karjeros valstybės tarnautojas;
+3) savivaldybės administracijos direktoriaus pasiūlytas kiekvienos savivaldybės, kuri visa ar jos dalis priskirta šiai rinkimų apygardai, administracijoje dirbantis karjeros valstybės tarnautojas arba darbuotojas, dirbantis pagal darbo sutartį;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 4) politinių partijų, jų koalicijų, kurios per paskutinius Seimo rinkimus yra gavusios Seimo narių mandatų daugiamandatėje rinkimų apygardoje, ir politinių partijų, kurioms skiriami valstybės biudžeto asignavimai politinės partijos veiklai finansuoti (toliau – finansuojama partija), pasiūlyti asmenys.
 
@@ -888,7 +913,9 @@ KITOS RINKIMŲ KOMISIJOS
 
 2) Teisininkų draugijos pasiūlytas aukštąjį teisinį išsilavinimą turintis asmuo. Pirmenybė teikiama asmenims, gyvenantiems ar dirbantiems savivaldybės teritorijoje;
 
-3) savivaldybės administracijos direktoriaus pasiūlytas šioje administracijoje dirbantis karjeros valstybės tarnautojas;
+3) savivaldybės administracijos direktoriaus pasiūlytas šioje administracijoje dirbantis karjeros valstybės tarnautojas arba darbuotojas, dirbantis pagal darbo sutartį;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 4) politinių partijų, jų koalicijų, per paskutinius Seimo rinkimus gavusių Seimo narių mandatų daugiamandatėje rinkimų apygardoje, ir finansuojamų partijų pasiūlyti asmenys.
 
@@ -898,7 +925,9 @@ KITOS RINKIMŲ KOMISIJOS
 
 2) Teisininkų draugijos pasiūlytas aukštąjį teisinį išsilavinimą turintis asmuo. Pirmenybė teikiama asmenims, gyvenantiems ar dirbantiems savivaldybės teritorijoje;
 
-3) tos savivaldybės administracijos direktoriaus pasiūlytas šioje administracijoje dirbantis karjeros valstybės tarnautojas;
+3) tos savivaldybės administracijos direktoriaus pasiūlytas šioje administracijoje dirbantis karjeros valstybės tarnautojas arba darbuotojas, dirbantis pagal darbo sutartį;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 4) politinių partijų, jų koalicijų, per paskutinius Seimo rinkimus gavusių Seimo narių mandatų daugiamandatėje rinkimų apygardoje, ir finansuojamų partijų pasiūlyti asmenys;
 
@@ -992,7 +1021,10 @@ KITOS RINKIMŲ KOMISIJOS
 
 9. Jeigu politinė partija, politinis komitetas, jų koalicija nesiūlo kandidatūrų arba pasiūlytos kandidatūros neatitinka šio kodekso reikalavimų, arba jos siūlomos po nustatyto termino, arba komisijoje lieka laisva vieta, apygardos, savivaldybės rinkimų komisija trūkstamus apylinkės rinkimų komisijos narius Vyriausiosios rinkimų komisijos nustatyta tvarka skiria iš šiame kodekse nurodyto apylinkių rinkimų ir referendumo komisijų narių rezervo. Jeigu šiame rezerve nėra asmenų, kurie gali būti skiriami apylinkės rinkimų komisijos nariais, trūkstamas kandidatūras į apylinkės rinkimų komisijos narius turi pasiūlyti savivaldybės administracijos direktorius. Apygardos, savivaldybės rinkimų komisija gali sumažinti apylinkės rinkimų komisijos narių skaičių, bet jį sumažinus, apylinkės rinkimų komisijoje turi būti mažiausiai 5 nariai. Visais atvejais apylinkės rinkimų komisija negali būti sudaroma tik iš vienai partijai priklausančių asmenų.
 
-10. Apylinkės rinkimų komisijos pirmininką iš šios komisijos narių skiria apygardos, savivaldybės rinkimų komisija. Apylinkės rinkimų komisijos pirmininku skiriamas asmuo, turintis darbo Vyriausiosios rinkimų komisijos, apygardos, savivaldybės rinkimų komisijos ar apylinkės rinkimų komisijos pirmininku ar nariu patirties, arba asmuo, turintis aukštąjį išsilavinimą.
+10. Apylinkės rinkimų komisijos pirmininką iš šios komisijos narių skiria apygardos, savivaldybės rinkimų komisija. Apylinkės rinkimų komisijos pirmininku skiriamas asmuo, turintis darbo Vyriausiosios rinkimų komisijos, apygardos, savivaldybės rinkimų komisijos ar apylinkės rinkimų komisijos pirmininku ar nariu patirties, arba asmuo, turintis aukštąjį išsilavinimą. Apygardų, savivaldybių rinkimų komisijos apylinkių rinkimų komisijų pirmininkus skiria kiekvienam kandidatų į apylinkių rinkimų komisijas pasiūliusiam subjektui proporcingai visam jo pasiūlytų kandidatų skaičiui.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 11. Apylinkės rinkimų komisija pirmajame posėdyje, dalyvaujant ne mažiau kaip 3/5 visų šios apylinkės rinkimų komisijos narių, išsirenka savo pirmininko pavaduotoją ir sekretorių.
 
@@ -1417,11 +1449,14 @@ TEISĖS BŪTI KANDIDATU ĮGYVENDINIMO TVARKA
 
 4. Reikalavimas paremti parašais netaikomas:
 
-1) politinės partijos keliamam kandidatui mero rinkimuose, jeigu toje savivaldybėje organizuojami pirmalaikiai ar pakartotiniai mero rinkimai šio kodekso nustatyta tvarka ir prieš tai vykusiuose eiliniuose mero rinkimuose ši partija yra kėlusi merą, taip pat pakartotiniuose rinkimuose tiems Lietuvos Respublikos piliečiams, kurie prieš tai neįvykusiuose rinkimuose arba rinkimuose, kurie buvo pripažinti negaliojančiais, toje vienmandatėje rinkimų apygardoje buvo įregistruoti kandidatais;
+1) politinės organizacijos keliamam kandidatui mero rinkimuose, jeigu toje savivaldybėje organizuojami pirmalaikiai ar pakartotiniai mero rinkimai šio kodekso nustatyta tvarka ir prieš tai vykusiuose eiliniuose mero rinkimuose ši organizacija yra kėlusi kandidatą į merus, taip pat pakartotiniuose rinkimuose tiems Lietuvos Respublikos piliečiams, kurie prieš tai neįvykusiuose rinkimuose arba rinkimuose, kurie buvo pripažinti negaliojančiais, toje vienmandatėje rinkimų apygardoje buvo įregistruoti kandidatais;
 
-2) politinės partijos keliamam kandidatui mero rinkimuose ir kandidatų sąrašui savivaldybės tarybos rinkimuose, jeigu paskutiniuose merų ir savivaldybių tarybų rinkimuose toje savivaldybėje ši partija yra kėlusi kandidatą mero rinkimuose ir kandidatų sąrašą savivaldybės tarybos rinkimuose;
+2) politinės organizacijos keliamam kandidatui mero rinkimuose ir kandidatų sąrašui savivaldybės tarybos rinkimuose, jeigu paskutiniuose merų ir savivaldybių tarybų rinkimuose toje savivaldybėje ši organizacija yra kėlusi kandidatą mero rinkimuose ir kandidatų sąrašą savivaldybės tarybos rinkimuose;
 
 3) visiems kandidatams ir politinėms organizacijoms, kai visoje Lietuvos Respublikos teritorijoje arba jos dalyje įvesta nepaprastoji padėtis, įstatymų nustatyta tvarka paskelbta ekstremalioji situacija, įstatymų nustatytais atvejais ir tvarka paskelbtas karantinas, įstatymų nustatytais atvejais ir tvarka laikinai apribota asmenų judėjimo laisvė arba nustatyti kiti ribojimai ir tai trukdo rinkti rinkėjų parašus; reikalavimas netaikomas tik toje rinkimų apygardoje ar jos dalyje, kurioje taikomi rinkti rinkėjų parašus trukdantys ribojimai.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 73 straipsnis. Kandidatų į Europos Parlamento narius kėlimas
 
@@ -1431,7 +1466,9 @@ TEISĖS BŪTI KANDIDATU ĮGYVENDINIMO TVARKA
 
 3. Kandidatų sąrašą parašais turi paremti ne mažiau kaip 10 000 rinkėjų. Šis reikalavimas netaikomas:
 
-1) politinių partijų, kurios yra dalyvavusios paskutiniuose Europos Parlamento rinkimuose ir surinkusios daugiau rinkėjų balsų, negu šiame straipsnyje nustatytas reikiamas mažiausias sąrašą remiančių rinkėjų parašų skaičius, keliamiems sąrašams;
+1) politinių organizacijų keliamiems kandidatų sąrašams, jeigu paskutiniuose Europos Parlamento rinkimuose šios organizacijos yra kėlusios kandidatų sąrašus;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 2) visiems kandidatams ir politinėms organizacijoms, kai visoje Lietuvos Respublikos teritorijoje arba jos dalyje įvesta nepaprastoji padėtis, įstatymų nustatyta tvarka paskelbta ekstremalioji situacija, įstatymų nustatytais atvejais ir tvarka paskelbtas karantinas, įstatymų nustatytais atvejais ir tvarka laikinai apribota asmenų judėjimo laisvė arba nustatyti kiti ribojimai ir tai trukdo rinkti rinkėjų parašus.
 
@@ -1528,20 +1565,16 @@ TEISĖS BŪTI KANDIDATU ĮGYVENDINIMO TVARKA
 6) einamas pareigas (tarnybą);
 
 7) esamą ir buvusią narystę politinėse organizacijose, taip pat narystės laikotarpį;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2185](../pakeitimai/2023/XIV-2185.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20808
 
-8) ar asmuo, siekiantis tapti kandidatu į Seimo narius ar Respublikos Prezidentus nėra priesaika ar pasižadėjimu susijęs su užsienio valstybe, jeigu turėjo kitos (-ų) valstybės (-ių) pilietybę, turi pateikti dokumentą apie tos pilietybės atsisakymą ar netekimą, taip pat tam tikros formos ir turinio rašytinį patvirtinimą, kad yra susipažinęs su savo asmens duomenų tvarkymu ir supranta, kad Vyriausioji rinkimų komisija turi pareigą gauti duomenis iš Lietuvos Respublikos, kitos (-ų) valstybės (-ių) kompetentingų institucijų apie kandidatų į Seimo narius, Respublikos Prezidentus priesaiką ar pasižadėjimą užsienio valstybei, kitos (-ų) valstybės (-ių) pilietybę, jos atsisakymą ar netekimą;
+8) ar asmuo, siekiantis tapti kandidatu į Seimo narius ar Respublikos Prezidentus, nėra priesaika ar pasižadėjimu susijęs su užsienio valstybe; jeigu turėjo kitos (-ų) valstybės (-ių) pilietybę, turi pateikti dokumentą apie tos pilietybės atsisakymą ar netekimą, taip pat tam tikros formos ir turinio rašytinį patvirtinimą, kad yra susipažinęs su savo asmens duomenų tvarkymu ir supranta, kad Vyriausioji rinkimų komisija turi pareigą gauti duomenis iš Lietuvos Respublikos, kitos (-ų) valstybės (-ių) kompetentingų institucijų apie kandidatų į Seimo narius, Respublikos Prezidentus priesaiką ar pasižadėjimą užsienio valstybei, kitos (-ų) valstybės (-ių) pilietybę, jos atsisakymą ar netekimą;
 
 9) ar neturi nebaigtos atlikti teismo paskirtos bausmės ir (ar) baudžiamojo poveikio priemonės;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2186](../pakeitimai/2023/XIV-2185.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20810
 
 10) ar eina pareigas, kurios yra nesuderinamos su pareigomis, į kurias asmuo siekia kandidatuoti nustatyta tvarka, taip pat ar jis yra kitos valstybės renkamos valdžios institucijos narys;
 
-11) ar yra sąmoningai bendradarbiavęs su buvusios SSRS specialiosiomis tarnybomis – Vyriausioji rinkimų komisija privalo šiuos duomenis, taip pat asmens vardą, pavardę paskelbti savo interneto svetainėje per 24 valandas nuo anketos pateikimo;
+11) ar yra bendradarbiavęs su buvusios SSRS specialiosiomis tarnybomis, dirbęs SSRS valstybės saugumo komiteto ar kitų specialiųjų tarnybų kadriniu darbuotoju – Vyriausioji rinkimų komisija privalo šiuos duomenis, taip pat asmens vardą, pavardę paskelbti savo interneto svetainėje per 24 valandas nuo anketos pateikimo;
 
-12) ar jis po 1990 m. kovo 11 d. Lietuvos Respublikos ar užsienio valstybės teismo įsiteisėjusiu nuosprendžiu (sprendimu) buvo pripažintas kaltu dėl nusikalstamos veikos padarymo, nepaisant to, ar teistumas išnykęs, ar panaikintas. Pateikdamas šią informaciją asmuo privalo nurodyti apkaltinamojo nuosprendžio (sprendimo) priėmimo valstybę (vietą), šį nuosprendį (sprendimą) priėmusios institucijos pavadinimą, apkaltinamojo nuosprendžio (sprendimo) priėmimo datą ir nusikalstamos veikos, už kurią asmuo buvo nuteistas, rūšį (nusikaltimas ar baudžiamasis nusižengimas), kaltės formą (padaryta tyčia ar dėl neatsargumo), sunkumą (nesunkus, apysunkis, sunkus ar labai sunkus nusikaltimas), kėsinimosi objektą (Lietuvos Respublikos baudžiamojo kodekso skyriaus ir straipsnio, kuriame nurodyta ši nusikalstama veika, pavadinimus) arba nusikalstamos veikos pavadinimą pagal užsienio valstybės baudžiamąjį įstatymą, taip pat teistumo išnykimo ar panaikinimo faktą bei datą. Pateikiant šiame punkte nurodytą informaciją, kandidato anketoje taip pat pažymima, kad teismo nuosprendžiu (sprendimu) asmuo buvo pripažintas kaltu dėl nusikalstamos veikos, kuri vėliau dekriminalizuota, arba kad asmuo užsienio valstybės teismo buvo pripažintas kaltu dėl veikos, kuri pagal Lietuvos Respublikos teisę nelaikoma nusikalstama ar už kurią patraukimas baudžiamojon atsakomybėn laikomas politiniu persekiojimu;
+12) ar jis po 1990 m. kovo 11 d. Lietuvos Respublikos ar užsienio valstybės teismo įsiteisėjusiu nuosprendžiu (sprendimu) buvo pripažintas kaltu dėl nusikalstamos veikos padarymo, nesvarbu, ar teistumas išnykęs arba panaikintas. Pateikdamas šią informaciją asmuo privalo nurodyti apkaltinamojo nuosprendžio (sprendimo) priėmimo valstybę (vietą), šį nuosprendį (sprendimą) priėmusios institucijos pavadinimą, apkaltinamojo nuosprendžio (sprendimo) priėmimo datą ir nusikalstamos veikos, už kurią asmuo buvo nuteistas, rūšį (nusikaltimas ar baudžiamasis nusižengimas), kaltės formą (padaryta tyčia ar dėl neatsargumo), sunkumą (nesunkus, apysunkis, sunkus ar labai sunkus nusikaltimas), kėsinimosi objektą (Lietuvos Respublikos baudžiamojo kodekso skyriaus ir straipsnio, kuriame nurodyta ši nusikalstama veika, pavadinimus) arba nusikalstamos veikos pavadinimą pagal užsienio valstybės baudžiamąjį įstatymą, taip pat teistumo išnykimo ar panaikinimo faktą bei datą. Pateikiant šiame punkte nurodytą informaciją, kandidato anketoje taip pat pažymima, kad teismo nuosprendžiu (sprendimu) asmuo buvo pripažintas kaltu dėl nusikalstamos veikos, kuri vėliau dekriminalizuota, arba kad asmuo užsienio valstybės teismo buvo pripažintas kaltu dėl veikos, kuri pagal Lietuvos Respublikos teisę nelaikoma nusikalstama ar už kurią patraukimas baudžiamojon atsakomybėn laikomas politiniu persekiojimu;
 
 13) ar jis anksčiau buvo pašalintas iš Respublikos Prezidento pareigų arba neteko Seimo nario, savivaldybės tarybos nario, mero ar Europos Parlamento nario mandato (įgaliojimų) už priesaikos sulaužymą, šiurkštų Konstitucijos pažeidimą ar nusikaltimo padarymą arba už šiurkštų šio kodekso pažeidimą, nurodydamas sprendimą priėmusią instituciją ir šio sprendimo datą.
 
@@ -1557,15 +1590,16 @@ Straipsnio punkto pakeitimai:
 
 2) ar jo pasyvioji rinkimų teisė nėra apribota Europos Sąjungos valstybėje narėje, kurios pilietis jis yra.
 
-4. Kandidatas biografijoje privalo pateikti  informaciją apie gimimo datą ir vietą, išsilavinimą, užsienio kalbų mokėjimą, darbovietę, darbo patirtį, visuomeninę veiklą, pomėgius, šeiminę padėtį.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2185](../pakeitimai/2023/XIV-2185.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20808
+4. Kandidatas biografijoje privalo pateikti informaciją apie gimimo datą ir vietą, išsilavinimą, užsienio kalbų mokėjimą, darbovietę, darbo patirtį, visuomeninę veiklą, pomėgius, šeiminę padėtį.
 
-5. Jeigu kandidatas anketoje nurodo, kad buvo pripažintas kaltu dėl tyčinio nusikaltimo padarymo, rinkimų komisijos leidžiamame kandidato plakate, taip pat plakate su kandidatų sąrašu turi būti pažymėta, kad kandidatas teismo nuosprendžiu pripažintas kaltu dėl nesunkaus, apysunkio, sunkaus ar labai sunkaus tyčinio nusikaltimo padarymo, kartu nurodant pripažinimo kaltu datą, kėsinimosi objektą pagal Baudžiamojo kodekso skyriaus pavadinimą arba nusikalstamos veikos pavadinimą pagal užsienio valstybės baudžiamąjį įstatymą, o išnykus teistumui – jo išnykimo faktą, kai tokia informacija yra valstybės registruose, Europos nuosprendžių registrų informacinėje sistemoje arba, jos nesant šiuose registruose ir informacinėje sistemoje, yra pateikta kandidato, išskyrus tuos atvejus, jeigu asmuo buvo pripažintas kaltu dėl nusikalstamos veikos, kuri vėliau dekriminalizuota, arba jeigu asmuo užsienio valstybės teismo buvo pripažintas kaltu dėl veikos, kuri pagal Lietuvos Respublikos teisę nelaikoma nusikalstama arba už kurią patraukimas baudžiamojon atsakomybėn laikomas politiniu persekiojimu.
+5. Jeigu kandidatas anketoje nurodo, kad buvo pripažintas kaltu dėl tyčinio nusikaltimo padarymo, rinkimų komisijos leidžiamame kandidato plakate, taip pat plakate su kandidatų sąrašu, Vyriausiosios rinkimų komisijos interneto svetainėje skelbiamame kandidatų sąraše turi būti pažymėta, kad kandidatas teismo nuosprendžiu pripažintas kaltu dėl nesunkaus, apysunkio, sunkaus ar labai sunkaus tyčinio nusikaltimo padarymo, kartu nurodant pripažinimo kaltu datą, kėsinimosi objektą pagal Baudžiamojo kodekso skyriaus pavadinimą arba nusikalstamos veikos pavadinimą pagal užsienio valstybės baudžiamąjį įstatymą, o išnykus teistumui – jo išnykimo faktą, kai tokia informacija yra valstybės registruose, Europos nuosprendžių registrų informacinėje sistemoje arba, jos nesant šiuose registruose ir informacinėje sistemoje, yra pateikta kandidato, išskyrus tuos atvejus, kai asmuo buvo pripažintas kaltu dėl nusikalstamos veikos, kuri vėliau dekriminalizuota, arba kai asmuo užsienio valstybės teismo buvo pripažintas kaltu dėl veikos, kuri pagal Lietuvos Respublikos teisę nelaikoma nusikalstama arba už kurią patraukimas baudžiamojon atsakomybėn laikomas politiniu persekiojimu.
 
-6. Jeigu kandidatas anketoje nurodo, kad yra sąmoningai bendradarbiavęs su buvusios SSRS specialiosiomis tarnybomis, rinkimų komisijos leidžiamame kandidato plakate, taip pat plakate su kandidatų sąrašu turi būti pažymėta, kad kandidatas yra sąmoningai bendradarbiavęs su buvusios SSRS specialiosiomis tarnybomis.
+6. Jeigu kandidatas anketoje nurodo, kad yra bendradarbiavęs su buvusios SSRS specialiosiomis tarnybomis, dirbęs SSRS valstybės saugumo komiteto ar kitų specialiųjų tarnybų kadriniu darbuotoju, rinkimų komisijos leidžiamame kandidato plakate, taip pat plakate su kandidatų sąrašu, Vyriausiosios rinkimų komisijos interneto svetainėje skelbiamame kandidatų sąraše turi būti pažymėta, kad kandidatas yra bendradarbiavęs su buvusios SSRS specialiosiomis tarnybomis, dirbęs SSRS valstybės saugumo komiteto ar kitų specialiųjų tarnybų kadriniu darbuotoju.
 
-7. Jeigu kandidatas anketoje nurodo, kad anksčiau buvo pašalintas iš Respublikos Prezidento pareigų ar neteko Seimo nario, savivaldybės tarybos nario, mero ar Europos Parlamento nario mandato (įgaliojimų) už priesaikos sulaužymą, šiurkštų Konstitucijos pažeidimą ar nusikaltimo padarymą arba už šiurkštų šio kodekso pažeidimą, rinkimų komisijos leidžiamame kandidato plakate, taip pat plakate su kandidatų sąrašu turi būti pažymėta, kad kandidatas buvo pašalintas iš Respublikos Prezidento pareigų ar neteko Seimo nario, savivaldybės tarybos nario, mero ar Europos Parlamento nario mandato (įgaliojimų) už priesaikos sulaužymą, šiurkštų Konstitucijos pažeidimą ar nusikaltimo padarymą arba už šiurkštų šio kodekso pažeidimą, nurodant tokio sprendimo datą.
+7. Jeigu kandidatas anketoje nurodo, kad anksčiau buvo pašalintas iš Respublikos Prezidento pareigų ar neteko Seimo nario, savivaldybės tarybos nario, mero ar Europos Parlamento nario mandato (įgaliojimų) už priesaikos sulaužymą, šiurkštų Konstitucijos pažeidimą ar nusikaltimo padarymą arba už šiurkštų šio kodekso pažeidimą, rinkimų komisijos leidžiamame kandidato plakate, taip pat plakate su kandidatų sąrašu, Vyriausiosios rinkimų komisijos interneto svetainėje skelbiamame kandidatų sąraše turi būti pažymėta, kad kandidatas buvo pašalintas iš Respublikos Prezidento pareigų ar neteko Seimo nario, savivaldybės tarybos nario, mero ar Europos Parlamento nario mandato (įgaliojimų) už priesaikos sulaužymą, šiurkštų Konstitucijos pažeidimą ar nusikaltimo padarymą arba už šiurkštų šio kodekso pažeidimą, nurodant tokio sprendimo datą.
+
+Straipsnio pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 77 straipsnis. Kandidatų sąrašų sujungimas
 
@@ -1597,6 +1631,10 @@ Straipsnio dalies pakeitimai:
 
 7. Pareiškiniai dokumentai Vyriausiosios rinkimų komisijos nustatyta tvarka teikiami elektroniniu būdu ir nuolat saugomi šios komisijos informacinėje sistemoje. Vyriausiosios rinkimų komisijos nustatyta tvarka užtikrinama, kad informacinė sistema nedelsiant informuotų pareiškinius dokumentus teikiantį asmenį apie formalius pareiškinių dokumentų trūkumus.
 
+8. Pasibaigus pareiškinių dokumentų pateikimo terminui, kandidatas, patikslinęs metinę gyventojo (šeimos) turto deklaraciją ir (ar) metinę pajamų deklaraciją, ir (ar) privačių interesų deklaraciją, turi teisę kreiptis į Vyriausiąją rinkimų komisiją dėl pareiškinių dokumentų patikslinimo. Tokie prašymai gali būti pateikiami ne vėliau kaip likus vienai darbo dienai iki rinkimų dienos. Patikslinti deklaracijų duomenys skelbiami kartu su anksčiau paskelbtais duomenimis.
+Papildyta straipsnio dalimi:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
+
 Straipsnio pakeitimai:
 [Nr. XIV-2185](../pakeitimai/2023/XIV-2185.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20808
 
@@ -1610,7 +1648,10 @@ Straipsnio dalies pakeitimai:
 
 3. Rinkėjų parašų rinkimo lapų formą nustato Vyriausioji rinkimų komisija.
 
-4. Rinkėjų parašų rinkimo lapo apačioje turi būti nurodyta rinkėjų parašus rinkusio asmens vardas ir pavardė, paso arba asmens tapatybės kortelės, arba teisę nuolat gyventi Lietuvos Respublikoje patvirtinančio dokumento numeris, gyvenamosios vietos adresas, parašas ir parašo data.
+4. Rinkėjų parašų rinkimo lapo apačioje turi būti nurodyta rinkėjų parašus rinkusio asmens vardas ir pavardė, paso arba asmens tapatybės kortelės, arba teisę nuolat gyventi Lietuvos Respublikoje patvirtinančio dokumento numeris, parašas ir parašo data.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 5. Rinkėjų parašų rinkimo lape rinkėjas asmeniškai įrašo savo vardą, pavardę, gimimo datą, paso arba asmens tapatybės kortelės, arba teisę nuolat gyventi Lietuvos Respublikoje patvirtinančio dokumento numerį (per savivaldybių tarybų, merų rinkimus ir rinkimus į Europos Parlamentą), gyvenamosios vietos adresą, datą ir pasirašo.
 
@@ -1650,17 +1691,30 @@ Straipsnio dalies pakeitimai:
 
 4) jeigu įrašyti neteisingi duomenys;
 
-5) visi parašai rinkėjo, kuris už tą patį kandidatą ir (arba) kandidatų sąrašą pasirašė keletą kartų;
+5) Neteko galios nuo 2026-09-01
+Straipsnio punkto naikinimas:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 6) dėl neįgalumo ar kitų priežasčių negalėjusių duomenų įrašyti rinkėjų.
 
-5. Jeigu pateikti ne visi šiame kodekse nurodyti pareiškiniai dokumentai ar juose yra trūkumų, Vyriausioji rinkimų komisija apie tai turi nedelsdama pranešti atstovui rinkimams ir nustatyti ne vėlesnį kaip 70 dienų iki rinkimų dienos terminą trūkumams pašalinti. Pasibaigus šiam terminui, pareiškiniai dokumentai netaisomi ir nekeičiami.
+5. Jeigu nustatoma, kad rinkėjas už tą patį kandidatą ir (arba) kandidatų sąrašą pasirašė du ar daugiau kartų arba pasirašė ir popierinės, ir elektroninės formos rinkėjų parašų rinkimo lape, įskaičiuojamas vienas jo parašas.
+Papildyta straipsnio dalimi:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
+
+6. Jeigu pateikti ne visi šiame kodekse nurodyti pareiškiniai dokumentai ar juose yra trūkumų, Vyriausioji rinkimų komisija apie tai turi nedelsdama pranešti atstovui rinkimams ir nustatyti ne vėlesnį kaip 70 dienų iki rinkimų dienos terminą trūkumams pašalinti. Pasibaigus šiam terminui, pareiškiniai dokumentai netaisomi ir nekeičiami.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2185](../pakeitimai/2023/XIV-2185.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20808
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
-6. Jeigu rinkėjų parašų rinkimo lapuose, atmetus neįskaičiuojamus parašus, yra surinktas šiame kodekse nustatytas rinkėjų parašų skaičius ir pareiškiniai dokumentai atitinka šio kodekso ir kitų teisės aktų nustatytus reikalavimus, apygardos, savivaldybės rinkimų komisija Vyriausiajai rinkimų komisijai siūlo registruoti kandidatą ir (arba) kandidatų sąrašą.
+7. Jeigu rinkėjų parašų rinkimo lapuose, atmetus neįskaičiuojamus parašus, yra surinktas šiame kodekse nustatytas rinkėjų parašų skaičius ir pareiškiniai dokumentai atitinka šio kodekso ir kitų teisės aktų nustatytus reikalavimus, apygardos, savivaldybės rinkimų komisija Vyriausiajai rinkimų komisijai siūlo registruoti kandidatą ir (arba) kandidatų sąrašą.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
-7. Jeigu nustatoma, kad rinkėjų parašai suklastoti, renkant parašus buvo pažeista rinkėjų parašų rinkimo tvarka ar kiti šio kodekso nustatyti reikalavimai arba pareiškiniai dokumentai neatitinka šio kodekso ir kitų teisės aktų nustatytų reikalavimų, apygardos, savivaldybės rinkimų komisija Vyriausiajai rinkimų komisijai siūlo neregistruoti kandidato ir (arba) kandidatų sąrašo.
+8. Jeigu nustatoma, kad rinkėjų parašai suklastoti, renkant parašus buvo pažeista rinkėjų parašų rinkimo tvarka ar kiti šio kodekso nustatyti reikalavimai arba pareiškiniai dokumentai neatitinka šio kodekso ir kitų teisės aktų nustatytų reikalavimų, apygardos, savivaldybės rinkimų komisija Vyriausiajai rinkimų komisijai siūlo neregistruoti kandidato ir (arba) kandidatų sąrašo.
+
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 81 straipsnis. Kandidatų registravimas
 
@@ -1696,7 +1750,9 @@ Papildyta straipsnio punktu:
 
 5. Kandidatų sąrašas neregistruojamas arba jo registravimas panaikinamas, jeigu yra nustatoma bent viena iš šių aplinkybių:
 
-1) pateikti ne visi pareiškiniai dokumentai (nesumokėtas rinkimų užstatas);
+1) pateikti ne visi pareiškiniai dokumentai (nesumokėtas rinkimų užstatas) ar juose pateikiama tikrovės neatitinkanti informacija;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 2) kandidatų sąrašas neatitinka šio kodekso nustatytų reikalavimų;
 Papildyta straipsnio punktu:
@@ -1722,7 +1778,9 @@ Straipsnio punkto numeracijos pakeitimas:
 
 7. Panaikinus kandidatų sąrašo registravimą, už šį sąrašą paduoti rinkėjų balsai, o panaikinus kandidato registravimą, – už jį vienmandatėje rinkimų apygardoje paduoti rinkėjų balsai ir (arba) daugiamandatėje rinkimų apygardoje jo gauti rinkimų reitingo balsai pripažįstami negaliojančiais. Balsus pripažinus negaliojančiais, gali būti sprendžiama dėl rinkimų pripažinimo negaliojančiais šio kodekso 181 straipsnyje nustatyta tvarka.
 
-8. Jeigu asmuo, keliamas ar išsikėlęs kandidatu į Seimo narius, Respublikos Prezidentus, savivaldybės tarybos narius, merus, Europos Parlamento narius, kandidato anketoje nenurodo, kad yra sąmoningai bendradarbiavęs su buvusios SSRS specialiosiomis tarnybomis, Vyriausioji rinkimų komisija kreipiasi į valstybės instituciją, saugančią duomenis apie asmenų bendradarbiavimą su buvusios SSRS specialiosiomis tarnybomis, ir ne vėliau kaip likus 32 dienoms iki rinkimų dienos šiuo aspektu patikrina kandidato duomenis. Jeigu Vyriausioji rinkimų komisija iš kompetentingos institucijos gauna duomenų apie asmens bendradarbiavimą su buvusios SSRS specialiosiomis tarnybomis, neregistruoja jo kandidatu, o jeigu buvo jį įregistravusi, nedelsdama panaikina jo registravimą ir šį sprendimą paskelbia savo interneto svetainėje. Jeigu kandidatas to fakto nenurodo ir po rinkimų įstatymų nustatyta tvarka nustatoma, kad jis sąmoningai bendradarbiavo su buvusios SSRS specialiosiomis tarnybomis, tai laikoma šiurkščiu šio kodekso pažeidimu.
+8. Jeigu asmuo, keliamas ar išsikėlęs kandidatu į Seimo narius, Respublikos Prezidentus, savivaldybės tarybos narius, merus, Europos Parlamento narius, kandidato anketoje nenurodo, kad yra bendradarbiavęs su buvusios SSRS specialiosiomis tarnybomis, dirbęs SSRS valstybės saugumo komiteto ar kitų specialiųjų tarnybų kadriniu darbuotoju, Vyriausioji rinkimų komisija kreipiasi į kompetentingą valstybės instituciją, saugančią duomenis apie asmenų bendradarbiavimą su buvusios SSRS specialiosiomis tarnybomis ir darbą jose, ir ne vėliau kaip likus 32 dienoms iki rinkimų dienos šiuo aspektu patikrina kandidato duomenis. Jeigu Vyriausioji rinkimų komisija iš kompetentingos institucijos gauna duomenų apie asmens bendradarbiavimą su buvusios SSRS specialiosiomis tarnybomis ar darbą SSRS valstybės saugumo komiteto ar kitų specialiųjų tarnybų kadriniu darbuotoju, neregistruoja jo kandidatu, o jeigu buvo jį įregistravusi, nedelsdama panaikina jo registravimą ir šį sprendimą paskelbia savo interneto svetainėje. Jeigu kandidatas to fakto nenurodo ir po rinkimų įstatymų nustatyta tvarka nustatoma, kad jis bendradarbiavo su buvusios SSRS specialiosiomis tarnybomis, dirbo SSRS valstybės saugumo komiteto ar kitų specialiųjų tarnybų kadriniu darbuotoju, tai laikoma šiurkščiu šio kodekso pažeidimu.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 9. Vyriausioji rinkimų komisija, likus mažiau kaip 12 dienų iki rinkimų dienos nustačiusi pagrindą panaikinti kandidato ar kandidatų sąrašo registravimą, visuomenės informavimo priemonėmis informuoja rinkėjus apie tai, kad kandidato ar kandidatų sąrašo registravimas iki galutinių rezultatų patvirtinimo bus panaikintas, už tą kandidatą ar kandidatų sąrašą paduoti rinkėjų balsai bus pripažinti negaliojančiais ir gali būti sprendžiama dėl rinkimų pripažinimo negaliojančiais.
 
@@ -1738,7 +1796,9 @@ Jeigu pirmalaikiai Respublikos Prezidento rinkimai pagal Konstitucijos 87 straip
 
 3. Jungtinio kandidatų sąrašo rinkimų numerį politinės partijos – koalicijos dalyvės pasirenka bendru sutarimu iš joms nustatytų rinkimų numerių. Jeigu šios partijos – koalicijos dalyvės rinkimų numerio nepasirenka, Vyriausioji rinkimų komisija jų jungtiniam kandidatų sąrašui suteikia mažiausią iš politinėms partijoms – koalicijos dalyvėms burtais nustatytų numerių.
 
-4. Vyriausioji rinkimų komisija, o savivaldybių tarybų, merų rinkimuose – savivaldybės rinkimų komisija atstovams rinkimams perduoda kandidatų pažymėjimus su juose įrašytais kandidatų rinkimų numeriais. Kandidato rinkimų numeris yra tapatus kandidato eilės numeriui kandidatų sąraše. Kandidato rinkimų numeris nekeičiamas, iki paskelbiami galutiniai rinkimų rezultatai.
+4. Pasibaigus pareiškinių dokumentų pateikimo terminui, iki paskelbiami galutiniai rinkimų rezultatai, kandidato rinkimų numeris kandidatų sąraše nekeičiamas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 84 straipsnis. Kandidatų, kandidatų sąrašų ir pareiškinių dokumentų paskelbimas
 
@@ -1750,9 +1810,10 @@ Jeigu pirmalaikiai Respublikos Prezidento rinkimai pagal Konstitucijos 87 straip
 
 1. Pagal politinės partijos ar politinio komiteto, asmens, keliančio save kandidatu, pateiktus pareiškinius ir kitus dokumentus Vyriausiosios rinkimų komisijos interneto svetainėje neterminuotai skelbiama ši informacija:
 
-1) kandidato anketa, kurioje nurodomas kandidato vardas, pavardė, gimimo data, pilietybė, darbovietė, einamos pareigos (tarnyba), esama ir buvusi narystė politinėse organizacijose, taip pat narystės laikotarpis bei šiame kodekse nurodyti privalomi duomenys: ar kandidatas neturi nebaigtos atlikti teismo paskirtos bausmės ir (ar) baudžiamojo poveikio priemonės; ar įsiteisėjusiu teismo nuosprendžiu buvo pripažintas kaltu dėl nusikalstamos veikos; ar yra bendradarbiavęs su buvusios SSRS specialiosiomis tarnybomis;
+1) kandidato anketa, kurioje nurodomas kandidato vardas, pavardė, gimimo data, pilietybė, darbovietė, einamos pareigos (tarnyba), esama ir buvusi narystė politinėse organizacijose, taip pat narystės laikotarpis bei šiame kodekse nurodyti privalomi duomenys: ar kandidatas neturi nebaigtos atlikti teismo paskirtos bausmės ir (ar) baudžiamojo poveikio priemonės; ar įsiteisėjusiu teismo nuosprendžiu buvo pripažintas kaltu dėl nusikalstamos veikos; ar yra bendradarbiavęs su buvusios SSRS specialiosiomis tarnybomis, dirbęs SSRS valstybės saugumo komiteto ar kitų specialiųjų tarnybų kadriniu darbuotoju; ar buvo pašalintas iš Respublikos Prezidento pareigų, ar neteko Seimo nario, savivaldybės tarybos nario, mero ar Europos Parlamento nario mandato (įgaliojimų) už priesaikos sulaužymą, šiurkštų Konstitucijos pažeidimą ar nusikaltimo padarymą arba už šiurkštų šio kodekso pažeidimą;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2186](../pakeitimai/2023/XIV-2185.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20810
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 2) kandidato deklaracijų, pateiktų Valstybinei mokesčių inspekcijai, pagrindinių duomenų išrašai, patvirtinti to mokesčių inspekcijos padalinio, kuriam deklaracijos buvo pateiktos;
 
@@ -1794,19 +1855,20 @@ Straipsnio dalies pakeitimai:
 
 2. Rinkimų užstatas vienam kandidatų sąrašui įregistruoti Seimo, Europos Parlamento daugiamandatėje rinkimų apygardoje yra 5 rinkimuose taikomi VMDU dydžiai.
 
-3. Rinkimų užstatas vienam kandidatui į Seimo narius įregistruoti vienmandatėje rinkimų apygardoje yra lygus vienam rinkimuose taikomam VMDU dydžiui. Seimo rinkimuose registruojant vieną naują kandidatą vienmandatėje rinkimų apygardoje vietoj kandidato, kurio pareiškiniai dokumentai buvo atšaukti arba jis juos atšaukė pats, užstato dydis – vienas rinkimuose taikomas VMDU dydis.
+3. Rinkimų užstatas vienam kandidatui į Seimo narius įregistruoti vienmandatėje rinkimų apygardoje yra lygus 0,5 rinkimuose taikomo VMDU dydžio.
 
-4. Rinkimų užstatas vienam kandidatui Respublikos Prezidento rinkimuose įregistruoti yra lygus 5 rinkimuose taikomiems VMDU dydžiams ir turi būti sumokėtas iš tam kandidatui priklausančios sąskaitos.
+4. Rinkimų užstatas vienam kandidatui Respublikos Prezidento rinkimuose įregistruoti yra lygus 5 rinkimuose taikomiems VMDU dydžiams.
 
-5. Rinkimų užstatas vienam kandidatų į savivaldybės tarybos narius sąrašui kartu toje pačioje savivaldybėje keliant vieną kandidatą į merus, tik keliamam kandidatų sąrašui arba tik keliamam ar išsikeliančiam kandidatui į merus įregistruoti yra lygus vienam rinkimuose taikomam VMDU dydžiui.
+5. Rinkimų užstatas vienam kandidatų į savivaldybės tarybos narius sąrašui kartu toje pačioje savivaldybėje keliant vieną kandidatą į merus, tik keliamam kandidatų sąrašui arba tik keliamam ar išsikeliančiam kandidatui į merus įregistruoti yra lygus 0,5 rinkimuose taikomo VMDU dydžio.
 
-6. Jeigu savivaldybių tarybų rinkimuose kandidatų sąraše įrašyti kandidatai, einantys pareigas, nesuderinamas su savivaldybės tarybos nario pareigomis, rinkimų užstatas už kiekvieną tokį kandidatą – 2 rinkimuose taikomi VMDU dydžiai, išskyrus rinkimų užstatą už tuos kandidatus, kurių einamų pareigų įgaliojimai nutrūksta pasibaigus savivaldybės tarybos ir mero įgaliojimams.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2185](../pakeitimai/2023/XIV-2185.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20808
+6. Jeigu savivaldybių tarybų rinkimuose kandidatų sąraše įrašyti kandidatai, einantys pareigas, nesuderinamas su savivaldybės tarybos nario pareigomis, rinkimų užstatas už kiekvieną tokį kandidatą – 0,5  rinkimuose taikomo VMDU dydžio, išskyrus rinkimų užstatą už kandidatus, kurių einamų pareigų įgaliojimai nutrūksta pasibaigus savivaldybės tarybos ir mero įgaliojimams.
 
-7. Daugiamandatėje rinkimų apygardoje pakeičiant vieno kandidato vietą kandidatų sąraše, įrašant į kandidatų sąrašą naują kandidatą užstato dydis – vienas rinkimuose taikomas VMDU dydis, sujungiant kandidatų sąrašus – po 0,3 rinkimuose taikomo VMDU dydžio už kiekvieną sujungiamą sąrašą.
+7. Pateikus pareiškinius dokumentus ir ne vėliau kaip iki pareiškinių dokumentų pateikimo termino pabaigos, daugiamandatėje rinkimų apygardoje pakeičiant vieno kandidato vietą kandidatų sąraše, įrašant į kandidatų sąrašą naują kandidatą, pakeičiant kandidatą vienmandatėje rinkimų apygardoje užstato dydis – 0,5 rinkimuose taikomo VMDU dydžio, sujungiant kandidatų sąrašus daugiamandatėje rinkimų apygardoje – po 0,3 rinkimuose taikomo VMDU dydžio už kiekvieną sujungiamą sąrašą.
 
 8. Rinkimų užstatai kandidatų sąrašui įregistruoti nustatomi du kartus didesni tai politinei organizacijai, kuri paskutiniuose rinkimuose buvo iškėlusi kandidatus arba kandidatų sąrašą ir šiame kodekse nustatytu laiku nepateikė rinkimų politinės kampanijos finansavimo ataskaitos ir (ar) praėjusių kalendorinių metų politinės organizacijos finansinių ataskaitų rinkinio.
+
+Straipsnio pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 89 straipsnis. Rinkimų užstato grąžinimas
 
@@ -1820,9 +1882,10 @@ Straipsnio dalies pakeitimai:
 
 2. Rinkimų užstatas taip pat grąžinamas jį sumokėjusiai politinei organizacijai ar kandidatui šio kodekso nustatytais terminais atšaukus pareiškinius dokumentus ir įgyvendinus šio straipsnio 1 dalies 1 ir 2 punktuose nustatytus reikalavimus.
 
-3. Šio kodekso 88 straipsnio 6 dalyje nustatytas rinkimų užstatas už kiekvieną kandidatą atskirai grąžinamas jį sumokėjusiai politinei partijai, politiniam komitetui ar kandidatui, jeigu šis užstatas yra grąžintinas pagal šio straipsnio 1 dalyje nustatytus reikalavimus ir kandidatas nebuvo išrinktas, taip pat jeigu kandidatas buvo išrinktas arba buvo pripažintas išrinktu ir atsisakė pareigų, nesuderinamų su savivaldybės tarybos nario pareigomis ne vėliau kaip likus 10 dienų iki savivaldybės tarybos pirmojo posėdžio dienos.
+3. Šio kodekso 88 straipsnio 6 dalyje nustatytas rinkimų užstatas už kiekvieną kandidatą atskirai grąžinamas jį sumokėjusiai politinei partijai, politiniam komitetui ar kandidatui, jeigu šis užstatas yra grąžintinas pagal kandidatų sąrašo gautus balsus ir kandidatas nebuvo išrinktas, taip pat jeigu kandidatas buvo išrinktas arba buvo pripažintas išrinktu ir atsisakė pareigų, nesuderinamų su savivaldybės tarybos nario pareigomis ne vėliau kaip likus 10 dienų iki savivaldybės tarybos pirmojo posėdžio dienos. Šiuos rinkimų užstatus Vyriausioji rinkimų komisija grąžina ne vėliau kaip per 10 darbo dienų po visose savivaldybėse įvykusių savivaldybių tarybų pirmųjų posėdžių. Jeigu savivaldybėje skelbiami pakartotiniai rinkimai, joje rinkimų užstatai už kandidatus, einančius su savivaldybės tarybos nario pareigomis nesuderinamas pareigas, grąžinami ne vėliau kaip per 10 darbo dienų po pakartotiniuose rinkimuose išrinktos savivaldybės tarybos pirmojo posėdžio.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2185](../pakeitimai/2023/XIV-2185.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20808
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 4. Mirus kandidatui, jo sumokėtas užstatas grąžinamas mirusiojo asmens turto paveldėtojams, jeigu buvo įgyvendinti šio straipsnio 1 ar 2 dalyje nustatyti reikalavimai.
 
@@ -1884,86 +1947,105 @@ Straipsnio dalies pakeitimai:
 
 92 straipsnis. Rinkimų stebėtojai
 
-1. Rinkimų stebėtojais gali būti rinkėjai ir užsienio valstybėms ar tarptautinėms organizacijoms atstovaujančių subjektų pasiūlyti asmenys. Rinkimų stebėtoju rinkimų apygardoje negali būti tos savivaldybės, kurios teritorija patenka į rinkimų apygardą, kurioje stebėtojas turi teisę stebėti rinkimus, meras, savivaldybės administracijos direktorius, jų pavaduotojai, seniūnai ir jų pavaduotojai, taip pat asmenys, kurių statusas nesuderinamas su rinkimų stebėtojo statusu pagal šio kodekso 26 straipsnio 4 dalį.
+1. Rinkimų stebėtojais gali būti rinkėjai ir užsienio valstybėms ar tarptautinėms organizacijoms atstovaujančių subjektų pasiūlyti asmenys. Rinkimų stebėtoju (-ais) rinkimų apygardoje negali būti tos savivaldybės, kurios teritorija patenka į rinkimų apygardą, kurioje stebėtojas (-ai) turi teisę stebėti rinkimus, meras, vicemerai, savivaldybės administracijos direktorius, jų pavaduotojai, seniūnai ir jų pavaduotojai, taip pat asmenys, kurių statusas nesuderinamas su rinkimų stebėtojo statusu pagal šio kodekso 26 straipsnio 4 dalį.
 
 2. Rinkimų stebėtojus gali siūlyti:
 
 1) politinės organizacijos ir išsikėlę kandidatai;
 
-2) Lietuvos Respublikoje registruotos nevyriausybinės organizacijos, kurių veikla yra susijusi su rinkimais ar žmogaus teisių apsauga;
+2) Lietuvos Respublikoje registruotos nevyriausybinės organizacijos ir tarptautinės organizacijos, kurios vykdo veiklą, susijusią su rinkimais ar žmogaus teisių apsauga;
 
-3) tarptautinės organizacijos, kurių veikla yra susijusi su rinkimais ar žmogaus teisių apsauga;
+3) užsienio valstybėms atstovaujantys asmenys;
 
-4) užsienio valstybėms atstovaujantys asmenys;
+4) Vyriausioji rinkimų komisija pagal pateiktus prašymus.
 
-5) Vyriausioji rinkimų komisija pagal pateiktus prašymus.
-
-3. Politinės organizacijos ir išsikėlę kandidatai, nevyriausybinės organizacijos turi teisę siūlyti registruoti stebėtojais ne daugiau kaip po du rinkimų stebėtojus kiekvienoje rinkimų apylinkėje. Prašymai dėl rinkimų stebėtojų registravimo turi būti pateikti iki paskutinio pirmadienio iki rinkimų dienos, išskyrus atvejus, kai būtina pakeisti asmenį, dėl objektyvių priežasčių negalintį būti rinkimų stebėtoju.
+3. Politinės organizacijos ir išsikėlę kandidatai, nevyriausybinės organizacijos turi teisę siūlyti registruoti stebėtojais ne daugiau kaip po du rinkimų stebėtojus kiekvienoje rinkimų apylinkėje. Prašymai dėl rinkimų stebėtojų registravimo turi būti pateikti iki paskutinio pirmadienio iki rinkimų dienos (pakartotinio balsavimo atveju – iki paskutinio pirmadienio iki pakartotinio balsavimo dienos), išskyrus atvejus, kai būtina pakeisti asmenį, dėl objektyvių priežasčių negalintį būti rinkimų stebėtoju.
 
 4. Rinkimų stebėtojus registruoja ir jiems pažymėjimus išduoda:
 
-1) Vyriausioji rinkimų komisija – stebėti rinkimus visoje Lietuvos Respublikos teritorijoje, rinkimų apygardose, Lietuvos Respublikos diplomatinėse atstovybėse ir konsulinėse įstaigose, papildomose balsavimo vietose užsienyje prie Lietuvos Respublikos diplomatinės atstovybės ar konsulinės įstaigos, visoje savivaldybės teritorijoje, specialiuose balsavimo punktuose, rinkimų apylinkėse;
+1) Vyriausioji rinkimų komisija – stebėti rinkimus visoje Lietuvos Respublikos teritorijoje, rinkimų apygardose, visoje savivaldybės teritorijoje, specialiuose balsavimo punktuose, rinkimų apylinkėse;
 
-2) apygardos, savivaldybės rinkimų komisija – stebėti rinkimus visoje atitinkamos rinkimų apygardos, savivaldybės teritorijoje arba tos apygardos, savivaldybės konkrečiose rinkimų apylinkėse.
+2) apygardos, savivaldybės rinkimų komisija – stebėti rinkimus visoje atitinkamos rinkimų apygardos, savivaldybės teritorijoje arba tos apygardos, savivaldybės konkrečiose rinkimų apylinkėse;
+
+3) balsavimo komisija – Lietuvos Respublikos diplomatinėje atstovybėje ar konsulinėje įstaigoje, papildomose balsavimo vietose užsienyje prie Lietuvos Respublikos diplomatinės atstovybės ar konsulinės įstaigos.
 
 5. Rinkimų stebėtojai registruojami Vyriausiosios rinkimų komisijos nustatyta tvarka užtikrinant lygiateisiškumo tarp politinių organizacijų, kandidatų ir nevyriausybinių organizacijų siūlomų rinkimų stebėtojų principo laikymąsi.
 
-6. Rinkimų komisijos gali atsisakyti registruoti rinkimų stebėtoją, jeigu jis neatitinka šio kodekso reikalavimų ar jo veikla neatitinka Konstitucijos ar įstatymų, arba panaikinti rinkimų stebėtojo registravimą, jeigu jis pažeidžia Konstituciją ar įstatymus, nesilaiko Vyriausiosios rinkimų komisijos sprendimų. Rinkimų stebėtojo registravimas gali būti panaikintas jį įregistravusios rinkimų komisijos arba aukštesnės rinkimų komisijos pirmininko. Rinkimų stebėtoją pasiūliusiam asmeniui pranešama apie atsisakymą išduoti rinkimų stebėtojo pažymėjimą arba apie registravimo panaikinimą.
+6. Rinkimų komisijos gali atsisakyti registruoti rinkimų stebėtoją arba panaikinti rinkimų stebėtojo registravimą, jeigu jis pažeidžia Konstituciją, įstatymus, kyla įtarimų, kad užsienio valstybei ar tarptautinei organizacijai atstovaujančio subjekto pasiūlytas asmuo gali veikti užsienio valstybės, pripažintos kaip keliančios grėsmę Lietuvos Respublikos nacionaliniam saugumui, interesais, taip pat jeigu jis nesilaiko Vyriausiosios rinkimų komisijos sprendimų arba šio straipsnio 9 dalyje nustatytų reikalavimų. Rinkimų stebėtojo registravimas gali būti panaikintas jį įregistravusios rinkimų komisijos arba aukštesnės rinkimų komisijos pirmininko. Rinkimų stebėtoją pasiūliusiam asmeniui pranešama apie atsisakymą išduoti rinkimų stebėtojo pažymėjimą arba apie registravimo panaikinimą. Rinkimų stebėtojų įgaliojimai pasibaigia po 7 dienų, kai paskelbiami galutiniai rinkimų rezultatai.
 
 7. Rinkimų stebėtojams rinkimų apylinkės balsavimo patalpose turi būti sudaromos tinkamos sąlygos stebėti, kaip organizuojamas ir vyksta balsavimas, skaičiuojami rinkėjų balsai ir surašomi šiame kodekse nustatyti dokumentai.
 
 8. Rinkimų stebėtojai turi teisę:
 
-1) stebėti atitinkamos rinkimų komisijos veiklą, įskaitant rinkėjų ir kandidatų registravimą;
+1) stebėti atitinkamos rinkimų komisijos posėdžius;
 
-2) stebėti pasirengimą rinkimams ir dalyvauti vykstant balsavimui;
+2) stebėti pasirengimą balsavimui, balsavimo procesą, įskaitant biuletenių išdavimą, balsų skaičiavimą ir rezultatų nustatymą;
 
-3) stebėti balsavimo procesą, įskaitant biuletenių išdavimą, patį balsavimą, balsų skaičiavimą ir rezultatų nustatymą;
+3) susipažinti su tos rinkimų komisijos, į kurią atvyko stebėti rinkimų, balsų skaičiavimo protokolu;
 
-4) susipažinti su rinkimų komisijos veiklos dokumentais, užtikrinant asmens duomenų apsaugą;
+4) fotografuoti, daryti vaizdo ir garso įrašus, užtikrinant asmens duomenų apsaugą ir gavus asmenų sutikimą bei nepažeidžiant teisės į slaptą balsavimą;
 
-5) fotografuoti, daryti vaizdo ir garso įrašus, užtikrinant asmens duomenų apsaugą ir gavus asmenų sutikimą bei nepažeidžiant teisės į slaptą balsavimą;
+5) kreiptis į atitinkamą rinkimų komisiją, jos pirmininką, narius, darbuotojus dėl galimų šio kodekso pažeidimų su prašymu juos pašalinti, pateikti pastabas rinkėjų balsų skaičiavimo protokole ir gauti tokio protokolo kopiją.
 
-6) kreiptis į atitinkamą rinkimų komisiją, jos pirmininką, narius, darbuotojus dėl galimų šio kodekso pažeidimų su prašymu juos pašalinti, pateikti pastabas rinkėjų balsų skaičiavimo protokole ir gauti tokio protokolo kopiją.
+9. Rinkimų stebėtojai, įgyvendindami savo teises, negali daryti poveikio rinkimams ar jų rezultatams, piktnaudžiauti jiems suteiktomis teisėmis ar rinkimų stebėtojo statusu. Rinkimų stebėtojai neturi teisės daryti įtakos rinkimų komisijų ir atskirų komisijos narių darbui ir tuo trikdyti jų veiklą bei rinkimus, vykdyti rinkimų agitaciją, stebėdami rinkimus, ir viešai skleisti visuomenę klaidinančią ir (ar) melagingą (tikrovės neatitinkančią) informaciją. Už rinkimų stebėtojo pasirengimą vykdyti rinkimų stebėtojo veiklą atsako jį pasiūlęs subjektas.
 
-9. Rinkimų stebėtojai neturi teisės daryti įtakos rinkimų komisijų ir atskirų komisijos narių darbui ir tuo trikdyti jų veiklą bei rinkimus, vykdyti rinkimų agitaciją, stebėdami rinkimus. Už rinkimų stebėtojo pasirengimą vykdyti rinkimų stebėtojo veiklą atsako jį pasiūlęs subjektas.
+Straipsnio pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 X SKYRIUS
 RINKIMŲ AGITACIJA
 
 93 straipsnis. Rinkimų agitacijos pagrindai
 
-1. Rinkimų agitacija – politinei reklamai skleisti skirta veikla.
+1. Rinkimų agitacija – tai bet kokia forma ir būdu viešai skleidžiant politinę reklamą ar kitą informaciją atliekami veiksmai, kuriais siekiama  motyvuoti rinkėjus balsuoti už arba prieš tam tikrą kandidatą ar kandidatų sąrašą. Rinkimų agitacija apima tiek tiesioginius raginimus balsuoti, tiek kitus veiksmus, galinčius paveikti rinkėjų apsisprendimą.
 
-2. Rinkimų agitacija vykdoma laikantis Konstitucijos, šio kodekso ir kitų įstatymų, moralės, teisingumo, visuomenės darnos, sąžiningų ir garbingų rinkimų principų. Draudžiama vykdyti rinkimų agitaciją, neatitinkančią šioje dalyje nurodytų reikalavimų, naudoti manipuliavimo internetinių socialinių tinklų paslaugų platformos paskyromis priemones.
+2. Rinkimų agitacija vykdoma laikantis Konstitucijos, šio kodekso ir kitų įstatymų, moralės, teisingumo, visuomenės darnos, sąžiningų ir garbingų rinkimų principų. Draudžiama vykdyti rinkimų agitaciją, neatitinkančią šioje dalyje nurodytų reikalavimų, naudoti manipuliavimo internetinių socialinių tinklų paslaugų platformos paskyromis priemones, taip pat viešai skleisti visuomenę klaidinančią ir (ar) melagingą (tikrovės neatitinkančią) informaciją.
 
-3. Vyriausioji rinkimų komisija teikia rekomendacijas dėl šio kodekso reikalavimus atitinkančios rinkimų agitacijos vykdymo ir politinės reklamos skleidimo, sprendžia visus ginčus dėl rinkimų agitacijos, taip pat sprendžia, ar paskelbta informacija yra politinė reklama, ar vykstant rinkimų agitacijai visuomenės informavimo priemonėmis paskelbta informacija yra kompromituojanti.
+3. Rinkimų agitacija nelaikoma informacija apie vykstančius rinkimus, rinkimų svarbą valstybės gyvenimui, atvykusių balsuoti rinkėjų skaičių, dokumentus, kuriuos būtina turėti balsuojant, ar kita informacija, kuria nėra raginama nedalyvauti rinkimuose, balsuoti už arba prieš kandidatą ar kandidatų sąrašą, taip pat ne rinkimų politinės kampanijos dalyvio kvietimas dalyvauti rinkimuose.
+
+4. Tik rinkimų politinės kampanijos dalyviai ar jų vardu veikiantys asmenys ir suinteresuotieji asmenys, kaip jie apibrėžiami šio kodekso 103 straipsnyje, gali vykdyti rinkimų agitaciją, naudodami finansines lėšas arba gaudami paprastai už atlygį teikiamas paslaugas.
+
+5. Balsavimo iki rinkimų dienos metu ir rinkimų dieną rinkimų agitacija, įskaitant ir kitų tuo pačiu metu vykstančių rinkimų ar referendumų agitaciją, draudžiama balsavimo patalpoje ir 50 metrų atstumu aplink pastatą, kuriame yra balsuojama.
+
+6. Vyriausioji rinkimų komisija teikia rekomendacijas dėl šio kodekso reikalavimus atitinkančios rinkimų agitacijos vykdymo ir politinės reklamos skleidimo, sprendžia visus ginčus dėl rinkimų agitacijos, taip pat sprendžia, ar paskelbta informacija yra politinė reklama, ar vykstant rinkimų agitacijai visuomenės informavimo priemonėmis paskelbta informacija yra kompromituojanti.
 
 Straipsnio pakeitimai:
 [Nr. XIV-2185](../pakeitimai/2023/XIV-2185.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20808
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 94 straipsnis. Kandidatų teisė pasisakyti
 
-Vyriausiajai rinkimų komisijai paskelbus kandidatus ir kandidatų sąrašus, šie kandidatai turi teisę pasisakyti rinkėjų ir kitokiuose susirinkimuose, pasitarimuose, posėdžiuose, specialiose rinkimų agitacijos laidose ir skelbti savo ar juos iškėlusios politinės partijos arba politinio komiteto rinkimų programą.
+1. Vyriausiajai rinkimų komisijai paskelbus kandidatus ir kandidatų sąrašus, šie kandidatai turi teisę pasisakyti rinkėjų ir kitokiuose susirinkimuose, pasitarimuose, posėdžiuose, specialiose rinkimų agitacijos laidose ir skelbti savo ar juos iškėlusios politinės partijos arba politinio komiteto rinkimų programą.
+
+2. Visuomeninės paskirties patalpos susitikimams su rinkėjais kandidatams gali būti suteikiamos patalpų valdytojų ar savininkų nustatyta tvarka. Šios patalpos kandidatams turi būti suteikiamos vienodomis sąlygomis, laikantis visų rinkimų politinės kampanijos dalyvių lygiateisiškumo principo, neatlygintinai arba pagal patvirtintus įkainius.
+
+Straipsnio pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 95 straipsnis. Politinė reklama ir jos žymėjimas
 
 1. Politinės reklamos ir kitos su jos teisiniu reguliavimu susijusios sąvokos, taip pat tai, kas nelaikoma politine reklama, suprantama taip, kaip tai apibrėžiama Reglamente (ES) 2024/900.
 
-2. Už su rinkimų politine kampanija susijusią politinę reklamą gali sumokėti ar kitaip atsilyginti tik pats rinkimų politinės kampanijos dalyvis.
+2. Už su rinkimų politine kampanija susijusią politinę reklamą gali sumokėti ar kitaip atsilyginti tik patys rinkimų politinės kampanijos dalyviai, suinteresuotieji asmenys.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 3. Politinės reklamos žymėjimo ir skaidrumo reikalavimai nustatyti Reglamente (ES) 2024/900 ir jį įgyvendinančiuose teisės aktuose.
 
 4. Politinei reklamai, be Reglamente (ES) 2024/900 ir jį įgyvendinančiuose teisės aktuose nustatytų žymėjimo ir skaidrumo reikalavimų, taikomi ir šiame kodekse bei kituose įstatymuose nustatyti principai ir reikalavimai.
 
-5. Rinkimų politinės kampanijos dalyvis iki paskelbdamas politinę reklamą turi Vyriausiajai rinkimų komisijai jos nustatyta tvarka deklaruoti visas paskyras socialiniuose tinkluose, per kurias jis rengiasi skleisti politinę reklamą ir agitaciją, ir asmenis, kurie yra įgalioti administruoti ir sumokėti ar kitaip atsilyginti už politinės reklamos šiose paskyrose skleidimą.
+5. Rinkimų politinės kampanijos dalyvis, suinteresuotasis asmuo iki paskelbdamas politinę reklamą turi Vyriausiajai rinkimų komisijai jos nustatyta tvarka deklaruoti visas paskyras socialiniuose tinkluose, per kurias jis rengiasi skleisti politinę reklamą ir agitaciją, ir asmenis, kurie yra įgalioti administruoti ir sumokėti ar kitaip atsilyginti už politinės reklamos šiose paskyrose skleidimą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 Straipsnio pakeitimai:
 [Nr. XV-453](../pakeitimai/2025/XV-453.md), 2025-10-07, paskelbta TAR 2025-10-08, i. k. 2025-16924
 
 96 straipsnis. Politinės reklamos įkainiai ir sąlygos
 
-1. Nuo rinkimų politinės kampanijos pradžios iki paskelbiant galutinius rinkimų rezultatus viešosios informacijos rengėjai ar skleidėjai politinę reklamą gali skleisti tik pagal visiems rinkimų politinės kampanijos dalyviams vienodus politinės reklamos įkainius ir sąlygas, kurie skelbiami Vyriausiosios rinkimų komisijos interneto svetainėje.
+1. Nuo rinkimų politinės kampanijos pradžios iki paskelbiant galutinius rinkimų rezultatus viešosios informacijos rengėjai ar skleidėjai politinę reklamą gali skleisti tik pagal visiems rinkimų politinės kampanijos dalyviams, suinteresuotiesiems asmenims vienodus politinės reklamos įkainius ir sąlygas, kurie skelbiami Vyriausiosios rinkimų komisijos interneto svetainėje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 2. Viešosios informacijos rengėjai ar skleidėjai Vyriausiajai rinkimų komisijai ne vėliau kaip likus 30 dienų iki rinkimų pateikia politinei reklamai taikomus įkainius ir sąlygas. Ne vėliau kaip iki rinkimų politinės kampanijos laikotarpio pradžios politinei reklamai taikytini įkainiai ir sąlygos gali būti keičiami Vyriausiosios rinkimų komisijos nustatyta tvarka. Vyriausioji rinkimų komisija įkainius nedelsdama paskelbia savo interneto svetainėje.
 
@@ -2047,7 +2129,9 @@ Straipsnio dalies pakeitimai:
 
 6. Vyriausioji rinkimų komisija nustato specialių laidų dalyvių skaičių. Dėl didelio specialių laidų dalyvių skaičiaus juos skirstant į grupes, tokios grupės gali būti sudaromos pagal rašytinį dalyvių tarpusavio susitarimą, o kai susitarimo nėra, – burtais.
 
-7. Savo iniciatyva, užtikrindami nuomonių įvairovę ir laidoje dalyvaujančių rinkimų politinės kampanijos dalyvių ir jų atstovų lygiateisiškumą ir laikydamiesi šiame kodekse nustatytų rinkimų politinių kampanijų finansavimo reikalavimų, diskusijų laidas turi teisę rengti visi transliuotojai. Rengiant tokias laidas, netaikomos kitos šiame straipsnyje nustatytos sąlygos. Šiose laidose pagal pareigas gali dalyvauti valstybės politikai ir (ar) valstybės tarnautojai, jeigu jose nėra skelbiama politinė reklama.
+7. Savo iniciatyva, pagal objektyvius kriterijus užtikrindami nuomonių įvairovę ir laidoje dalyvaujančių rinkimų politinės kampanijos dalyvių ir jų atstovų lygiateisiškumą ir laikydamiesi šiame kodekse nustatytų rinkimų politinių kampanijų finansavimo reikalavimų, diskusijų laidas turi teisę rengti visi transliuotojai. Rengiant tokias laidas, netaikomos kitos šiame straipsnyje nustatytos sąlygos. Šiose laidose pagal pareigas gali dalyvauti valstybės politikai ir (ar) valstybės tarnautojai, jeigu jose nėra skelbiama politinė reklama.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 8. Vyriausioji rinkimų komisija sprendžia visus ginčus dėl šiame straipsnyje nurodytų laidų rengimo.
 
@@ -2086,13 +2170,30 @@ Straipsnio pakeitimai:
 
 4. Šį straipsnį pažeidę asmenys atsako įstatymų nustatyta tvarka, nepažeidžiant prie Europos Sąjungos sutarties, Sutarties dėl Europos Sąjungos veikimo ir Europos atominės energijos bendrijos steigimo sutarties pridėto protokolo Nr. 7 „Dėl Europos Sąjungos privilegijų ir imunitetų“.
 
-103 straipsnis. Rinkimų agitacijos draudimas
+103 straipsnis. Suinteresuotųjų asmenų vykdoma rinkimų agitacija
 
-1. Rinkimų agitacija, įskaitant ir kitų tuo metu vykstančių rinkimų ir referendumų agitaciją, neatsižvelgiant į jos būdus, formas ir priemones, draudžiama likus 7 valandoms iki balsavimo rinkimų dieną pradžios ir rinkimų dieną iki balsavimo pabaigos. Išimtys taikomos išorinei politinei reklamai, ne vėliau kaip paskutinę darbo dieną iki prasidedant šiam rinkimų agitacijos draudimui iškabintai ne arčiau kaip 50 metrų atstumu aplink pastatą, kuriame yra balsavimo patalpa, ir rinkimų politinės kampanijos dalyvių neatlygintinai skleidžiamai informacijai (pranešimams, įrašams), kuri nėra laikoma rinkimų agitacija, rinkimų politinės kampanijos dalyviams, jų iškeltiems kandidatams priklausančiose interneto svetainėse ir asmeninėse socialinių tinklų paskyrose.
+1. Suinteresuotasis asmuo – aktyviąją rinkimų teisę atitinkamuose rinkimuose turintis fizinis asmuo ar jų grupė, kuris (-ie) nėra rinkimų politinės kampanijos dalyvis (-iai) ir (ar) kandidatas (-ai), politinės organizacijos narys (-iai) ir kuris (-ie), siekdamas (-i) formuoti rinkėjų nuomonę, rinkimų politinės kampanijos metu savo lėšomis ar panaudodamas (-i) gautas aukas vykdo rinkimų agitaciją ir (ar) skleidžia politinę reklamą, skirtą kandidatams ar jų sąrašams remti arba jiems oponuoti.
 
-2. Balsavimo iš anksto metu rinkimų agitacija draudžiama balsavimo patalpoje ir 50 metrų atstumu aplink pastatą, kuriame yra balsuojama.
+2. Suinteresuotasis asmuo rinkimų agitaciją vykdo savo iniciatyva ir nuožiūra ir tik būdamas įregistruotas Vyriausiojoje rinkimų komisijoje jos nustatyta tvarka, jo vykdomoje rinkimų agitacijoje negali dalyvauti rinkimų politinės kampanijos dalyviai ir (ar) kandidatai, su jais susiję asmenys.
 
-3. Rinkimų agitacija nelaikoma informacija apie vykstančius rinkimus, rinkimų svarbą valstybės gyvenimui, atvykusių balsuoti rinkėjų skaičių, dokumentus, kuriuos būtina turėti balsuojant, ar kita informacija, kuria nėra raginama nedalyvauti rinkimuose, balsuoti už arba prieš kandidatą ar kandidatų sąrašą, taip pat ne rinkimų politinės kampanijos dalyvio kvietimas atvykti balsuoti.
+3. Suinteresuotasis asmuo, ketinantis vykdyti rinkimų agitaciją, privalo pateikti Vyriausiajai rinkimų komisijai šio kodekso 68 straipsnio 2 dalies 1–4 punktuose nurodytus dokumentus (iždininku gali būti pats suinteresuotasis asmuo arba vienas iš fizinių asmenų grupės, veikiančios kaip suinteresuotasis asmuo, narių) ir deklaraciją, patvirtinančią, kad suinteresuotasis asmuo nėra susijęs su rinkimų politinės kampanijos dalyviais ir (ar) kandidatais, ir būti įregistruotas Vyriausiojoje rinkimų komisijoje. Suinteresuotųjų asmenų registracija vykdoma nuo rinkimų politinės kampanijos pradžios ir baigiama likus 10 dienų iki rinkimų dienos. Vyriausioji rinkimų komisija suinteresuotąjį asmenį įregistruoja ir jo duomenis bei deklaraciją, patvirtinančią, kad suinteresuotasis asmuo nėra susijęs su rinkimų politinės kampanijos dalyviais ir (ar) kandidatais, paskelbia mutatis mutandis taikydama šio kodekso nuostatas dėl rinkimų politinės kampanijos dalyvių registravimo ir informacijos apie juos skelbimo.
+
+4. Suinteresuotųjų asmenų vykdoma rinkimų agitacijos ir politinės reklamos skleidimo veikla, šios veiklos finansavimas ir finansavimo kontrolė organizuojama ir atliekama mutatis mutandis taikant šio kodekso ir kitų teisės aktų nuostatas, susijusias su rinkimų politine kampanija, jos finansavimu ir finansavimo kontrolės organizavimu ir vykdymu, išskyrus nuostatas, susijusias su teise nemokamai naudotis Lietuvos nacionaliniu radiju ir televizija, tiek, kiek šiame straipsnyje nenustatyta kitaip.
+
+5. Nustačius, kad suinteresuotasis asmuo yra susijęs su rinkimų politinės kampanijos dalyviu (ir) ar kandidatu, Vyriausiosios rinkimų komisijos sprendimu jis išregistruojamas ir įpareigojamas stabdyti rinkimų agitaciją, jo vykdyta rinkimų agitacija pripažįstama atitinkamo rinkimų politinės kampanijos dalyvio rinkimų agitacija, o patirtos išlaidos apskaitomos kaip atitinkamo rinkimų politinės kampanijos dalyvio išlaidos. Suinteresuotasis asmuo laikomas susijusiu su rinkimų politinės kampanijos dalyviu, kai jį su politinės kampanijos dalyviu, kandidatu sieja šeiminiai, giminystės, darbo, verslo ar kiti ryšiai arba suinteresuotasis asmuo derina savo veiksmus su rinkimų politinės kampanijos dalyviu (politine organizacija, kandidatų sąrašu, kandidatu) arba veikia su jo žinia.
+
+6. Suinteresuotojo asmens veikla gali būti finansuojama pagal šį kodeksą turinčių teisę aukoti fizinių asmenų, įskaitant pačius suinteresuotuosius asmenis, aukomis. Kitomis lėšomis ar aukomis, neatitinkančiomis šio kodekso reikalavimų, suinteresuotojo asmens veiklą finansuoti draudžiama.
+
+7. Suinteresuotasis asmuo rinkimų agitacijai per rinkimų politinę kampaniją gali išleisti sumą, neviršijančią 5 rinkimuose taikomų VMDU dydžių. Kai du ar daugiau suinteresuotųjų asmenų veikia konkretaus politinės kampanijos dalyvio interesais ar prieš jį, šie suinteresuotieji asmenys, neviršydami jiems nustatyto išlaidų limito, iš viso gali išleisti iki 50 rinkimuose taikomų VMDU dydžių sumą, bet ne daugiau negu pusę rinkimų politinės kampanijos dalyvio išlaidų limito. Kai šio kodekso nustatytais atvejais vyksta pakartotinis balsavimas, suinteresuotojo asmens išlaidų limitas didinamas 25 procentais. Nustačius, kad išlaidos ir prisiimti skolos įsipareigojimai viršija išlaidų limitą, Vyriausiosios rinkimų komisijos sprendimu suinteresuotasis asmuo išregistruojamas ir įpareigojamas sustabdyti rinkimų agitacijos vykdymo ir (ar) politinės reklamos skleidimo veiklą.
+
+8. Jeigu nustatoma, kad suinteresuotasis asmuo yra priėmęs ir panaudojęs lėšas ar nepiniginę auką iš šiame kodekse nenurodytų finansavimo šaltinių arba priėmęs šio kodekso reikalavimų neatitinkančias aukas,  kurių bendra suma viršija mažos aukos dydį, arba rinkimų agitacijai ir (ar) politinei reklamai išleidęs daugiau lėšų, negu numatyta šiame kodekse, Vyriausioji rinkimų komisija priima sprendimą įpareigoti suinteresuotąjį asmenį per 20 darbo dienų į valstybės biudžetą pervesti dvigubai didesnę už panaudotas lėšas, nepiniginės aukos dydį sumą ar skirtumą tarp panaudotų lėšų ir suinteresuotojo asmens išlaidų limito.
+
+9. Visos suinteresuotojo asmens gautos aukos, turėtos išlaidos ar prisiimti finansiniai įsipareigojimai ne vėliau kaip per 3 darbo dienas nuo aukų gavimo, išlaidas pagrindžiančių dokumentų gavimo ar finansinių įsipareigojimų prisiėmimo dienos registruojami finansavimo apskaitos žiniaraštyje. Suinteresuotasis asmuo ne vėliau kaip per 10 dienų nuo galutinių rinkimų rezultatų paskelbimo dienos teikia Vyriausiajai rinkimų komisijai šio kodekso 119 straipsnio 4 dalies 1–3 punktuose nurodytus dokumentus.
+
+10. Jeigu suinteresuotasis asmuo surinko lėšų daugiau, negu jų buvo panaudota rinkimų politinės kampanijos išlaidoms apmokėti, nepanaudotos lėšos iki pateikiant finansavimo ataskaitą Vyriausiajai rinkimų komisijai turi būti pervestos į valstybės biudžetą. Politinės kampanijos metu prisiimtus skolos įsipareigojimus suinteresuotasis asmuo turi teisę padengti tik iš nuosavų (asmeninių) lėšų.
+
+Straipsnio pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 XI SKYRIUS
 RINKIMŲ POLITINĖS KAMPANIJOS FINANSAVIMAS
@@ -2131,15 +2232,28 @@ Politinės organizacijos turi teisę finansuoti savo keliamų kandidatų sąraš
 
 1. Aukotojo paaukotų piniginių aukų suma, per rinkimų politinę kampaniją vienam savarankiškam dalyviui neviršijanti 0,03 rinkimuose taikomo VMDU dydžio, suapvalinto iki artimiausios dešimties, yra laikoma maža auka.
 
-2. Mažas aukas savarankiški dalyviai gali rinkti tiesiogiai (banko pavedimu į rinkimų politinės kampanijos sąskaitą) ar kitomis priemonėmis, kuriomis galima nustatyti aukotojo tapatybę (telefonu, internetu ir kitomis informacijos ir ryšių priemonėmis).
+2. Mažas aukas savarankiški dalyviai gali rinkti tiesiogiai (banko pavedimu į rinkimų politinės kampanijos sąskaitą) ar kitomis priemonėmis, kuriomis galima nustatyti aukotojo tapatybę (telefonu, piniginėmis perlaidomis, internetu ir kitomis informacijos ir ryšių priemonėmis).
+Straipsnio dalies pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 3. Mažas aukas suteikti telefonu turi teisę tik paslaugų teikimo sutartį su informacijos ir ryšių bendrove sudarę fiziniai asmenys. Vyriausiosios rinkimų komisijos prašymu informacijos ir ryšių bendrovė privalo pateikti mažas aukas telefonu paaukojusių asmenų sąrašą su aukotojus nustatyti leidžiančiais duomenimis.
 
-4. Rinkimų politinės kampanijos dalyvis mažų aukų rinkimo kitomis priemonėmis tikslu turi sudaryti sutartį su paslaugų teikėju. Rinkimų politinės kampanijos dalyvis sutarties kopiją ne vėliau kaip per 3 darbo dienas nuo sutarties sudarymo turi perduoti Vyriausiajai rinkimų komisijai. Ši sutarties tekstą ne vėliau kaip kitą darbo dieną paskelbia savo interneto svetainėje.
+4. Piniginėmis perlaidomis į rinkimų politinės kampanijos sąskaitą gautos mažos aukos gali būti priimamos, jeigu jos buvo gautos iš paslaugų teikėjų, turinčių Lietuvos banko išduotą elektroninių pinigų įstaigos licenciją, ir rinkimų politinės kampanijos sąskaitos banko išraše nurodytas aukotojo vardas, pavardė, asmens kodas.
+Papildyta straipsnio dalimi:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
-5. Mažos aukos baigiamos rinkti paskutinę darbo dieną iki rinkimų agitacijos draudimo pradžios. Pasibaigus šiam laikotarpiui, ne vėliau kaip kitą darbo dieną kitomis priemonėmis rinktos mažos aukos turi būti pervestos į savarankiško dalyvio rinkimų politinės kampanijos sąskaitą.
+5. Rinkimų politinės kampanijos dalyvis mažų aukų rinkimo kitomis priemonėmis tikslu turi sudaryti sutartį su paslaugų teikėju. Rinkimų politinės kampanijos dalyvis sutarties kopiją ne vėliau kaip per 3 darbo dienas nuo sutarties sudarymo turi perduoti Vyriausiajai rinkimų komisijai. Ši sutarties tekstą ne vėliau kaip kitą darbo dieną paskelbia savo interneto svetainėje.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
-6. Mažų aukų rinkimo paslaugos negali būti teikiamos neatlygintinai.
+6. Mažos aukos baigiamos rinkti paskutinę darbo dieną iki rinkimų agitacijos draudimo pradžios. Pasibaigus šiam laikotarpiui, ne vėliau kaip kitą darbo dieną kitomis priemonėmis rinktos mažos aukos turi būti pervestos į savarankiško dalyvio rinkimų politinės kampanijos sąskaitą.
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
+
+7. Mažų aukų rinkimo paslaugos negali būti teikiamos neatlygintinai.
+
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 109 straipsnis. Nepiniginės aukos
 
@@ -2187,11 +2301,15 @@ Straipsnio dalies pakeitimai:
 
 1. Rinkimų politinėms kampanijoms draudžiama naudoti aukas, neatitinkančias šio kodekso reikalavimų. Jeigu gaunama tokių aukų ir aukotojas yra žinomas, iždininkas per 15 darbo dienų nuo tokios aukos gavimo dienos turi auką grąžinti aukotojui, nurodydamas atsisakymo priimti auką priežastis. Jeigu aukotojas nenustatomas, iždininkas per 20 darbo dienų auką perveda į valstybės biudžetą. Aukų grąžinimas aukotojui ar pervedimas į valstybės biudžetą sustabdomas Vyriausiosios rinkimų komisijos sprendimu, jeigu dėl neteisėto rinkimų politinių kampanijų finansavimo yra pradėtas (vykdomas) baudžiamasis procesas arba įstatymo nustatyta tvarka atliekamas politinės organizacijos veiklos tyrimas. Aukų grąžinimas aukotojui ar pervedimas į valstybės biudžetą tęsiamas Vyriausiosios rinkimų komisijos sprendimu, kai nutraukiamas ikiteisminis tyrimas, byla ar procesas arba politinės partijos veiklos tyrimas, taip pat kai įsiteisėja išteisinamasis nuosprendis arba įsiteisėja apkaltinamasis nuosprendis, tačiau šios lėšos nėra konfiskuojamos.
 
-2. Rinkimų politinių kampanijų dalyvius finansuoti per trečiuosius asmenis draudžiama. Šio kodekso 108 straipsnio 3 ir 4 dalyse nurodytos sutarties pagrindu surinktos ir savarankiškam dalyviui pervestos mažos aukos nelaikomos savarankiško dalyvio finansavimu per trečiuosius asmenis.
+2. Rinkimų politinių kampanijų dalyvius ir suinteresuotuosius asmenis finansuoti per trečiuosius asmenis draudžiama. Pagal šio kodekso 108 straipsnio 3–5 dalis surinktos ir savarankiškam dalyviui pervestos mažos aukos nelaikomos savarankiško dalyvio finansavimu per trečiuosius asmenis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 3. Nepriimtinomis aukomis nelaikomos ir gali būti naudojamos rinkimų politinei kampanijai finansuoti aukos, viršijančios šio kodekso 110 straipsnio 5 ir 6 dalyse nustatytą deklaruotų metinių pajamų ir turimų lėšų dalį, jeigu pagal iždininko užklausos metu Vyriausiosios rinkimų komisijos informacinės sistemos turimus duomenis bendra to aukotojo, kandidato ar referendumo iniciatoriaus aukų (įskaitant savarankiškam dalyviui siūlomą suteikti auką) savarankiškiems dalyviams ir politinei organizacijai sumokėtų nario mokesčių suma nurodyto dydžio neviršija.
 
-4. Asmenims, pagal šį kodeksą neturintiems teisės finansuoti rinkimų politinės kampanijos dalyvių, draudžiama bet kokia forma juos remti.
+4. Asmenims, pagal šį kodeksą neturintiems teisės finansuoti rinkimų politinės kampanijos dalyvių ir suinteresuotųjų asmenų, draudžiama bet kokia forma juos remti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 5. Jeigu nustatoma, kad rinkimų politinės kampanijos dalyvis yra priėmęs ir panaudojęs lėšas ar nepiniginę auką iš kitų, šiame kodekse nenurodytų, finansavimo šaltinių ar šio kodekso reikalavimų neatitinkančias aukas, kurių suma viršija mažos aukos sumą, Vyriausioji rinkimų komisija priima sprendimą įpareigoti rinkimų politinės kampanijos dalyvį panaudotų lėšų ar nepiniginės aukos dydžio sumą per 20 darbo dienų pervesti į valstybės biudžetą, išskyrus atvejus, kai dėl šiurkščių šio kodekso pažeidimų partijai nėra skirti valstybės biudžeto asignavimai.
 
@@ -2203,7 +2321,9 @@ Straipsnio dalies pakeitimai:
 
 3. Savarankiškas rinkimų politinės kampanijos dalyvis į savo rinkimų politinės kampanijos sąskaitą, atstovaujamasis rinkimų politinės kampanijos dalyvis į jam atstovaujančio savarankiško rinkimų politinės kampanijos dalyvio sąskaitą, laikydamiesi šio kodekso 110 straipsnyje nurodytų aukų dydžių, lėšas prisiimtiems įsipareigojimams padengti gali pervesti iki pateikdami rinkimų politinės kampanijos finansavimo ataskaitas Vyriausiajai rinkimų komisijai.
 
-4. Piniginės aukos gali būti renkamos tik banko pavedimu, elektroninėmis mokėjimo priemonėmis, kuriomis galima nustatyti aukotojo tapatybę. Pinigines aukas priimti grynaisiais pinigais yra draudžiama.
+4. Piniginės aukos gali būti renkamos tik banko pavedimu, elektroninėmis mokėjimo priemonėmis, kuriomis galima nustatyti aukotojo tapatybę. Mažos aukos gali būti renkamos piniginėmis perlaidomis, vadovaujantis šio kodekso 108 straipsnyje nustatyta tvarka. Pinigines aukas priimti grynaisiais pinigais yra draudžiama.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 5. Elektroninėmis mokėjimo priemonėmis gaunamos aukos į rinkimų politinės kampanijos sąskaitą turi būti pervedamos laikantis aukų registravimo terminų.
 
@@ -2357,7 +2477,9 @@ Straipsnio punkto pakeitimai:
 
 3) finansavimo apskaitos žiniaraštį ir jo priedą – atstovaujamųjų dalyvių finansavimo ataskaitą, jeigu turi atstovaujamųjų dalyvių;
 
-4) auditoriaus ataskaitą dėl pastebėtų faktų, jeigu dalyviui atsiranda šio kodekso 123 straipsnio 1 dalyje nustatyta prievolė sudaryti sutartį dėl nepriklausomo patikrinimo.
+4) sutartų procedūrų ataskaitą, jeigu dalyviui atsiranda šio kodekso 123 straipsnio 1 dalyje nustatyta prievolė sudaryti sutartį dėl nepriklausomo patikrinimo.
+Straipsnio punkto pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 5. Kartu su šio straipsnio 4 dalyje nurodytais dokumentais rinkimų politinės kampanijos dalyvis Vyriausiajai rinkimų komisijai teikia rinkimų politinės kampanijos sąskaitos išrašą, elektroninėmis mokėjimo priemonėmis, jeigu tokios naudotos, surinktų aukų sąskaitos išrašą, pagal sutartį surinktų mažų aukų, jeigu tokios aukos buvo rinktos, paaukojusių asmenų sąrašą su duomenimis, pagal kuriuos galima nustatyti aukotojų tapatybę, sudarytas sutartis, rinkimų politinės kampanijos pajamas ir išlaidas pagrindžiančius dokumentus.
 
@@ -2426,21 +2548,28 @@ Straipsnio punkto pakeitimai:
 
 4. Auditorius:
 
-1) turi atlikti savarankiško dalyvio nepriklausomą patikrinimą, vadovaudamasis Lietuvos Respublikos teisės aktais, tarptautiniais susijusių paslaugų standartais ir pagal Vyriausiosios rinkimų komisijos patvirtintą techninę užduotį, kurioje nustatytas auditoriui pavedamo atlikti darbo mastas, ir parengti auditoriaus ataskaitą dėl pastebėtų faktų;
+1) turi atlikti savarankiško dalyvio nepriklausomą patikrinimą, vadovaudamasis Lietuvos Respublikos teisės aktais, tarptautiniais susijusių paslaugų standartais ir pagal Vyriausiosios rinkimų komisijos patvirtintą techninę užduotį, kurioje nustatytas auditoriui pavedamo atlikti darbo mastas, ir parengti sutartų procedūrų ataskaitą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 2) turi teisę gauti iš rinkimų politinės kampanijos iždininko ir savarankiško dalyvio arba Vyriausiosios rinkimų komisijos visus savarankiško dalyvio nepriklausomam patikrinimui atlikti reikalingus dokumentus.
 
-5. Auditoriaus ataskaita dėl pastebėtų faktų – šio kodekso nustatyta tvarka vadovaujantis tarptautiniais susijusių paslaugų standartais ir pagal Vyriausiosios rinkimų komisijos patvirtintą techninę užduotį, kurioje nustatytas auditoriui pavedamo atlikti darbo mastas, parengtas dokumentas, kuriame auditorius pateikia savarankiško dalyvio nepriklausomo patikrinimo rezultatus.
+5. Sutartų procedūrų ataskaita – šio kodekso nustatyta tvarka, vadovaujantis tarptautiniais susijusių paslaugų standartais, pagal Vyriausiosios rinkimų komisijos su Lietuvos auditorių rūmais suderintą ir šios komisijos patvirtintą techninę užduotį auditoriaus rengiamas dokumentas, kuriame pateikiami savarankiško dalyvio nepriklausomo patikrinimo rezultatai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 6. Savarankiškas dalyvis privalo bendradarbiauti su savarankiško dalyvio nepriklausomą patikrinimą atliekančiu auditoriumi ir pateikti šiam patikrinimui atlikti reikalingus dokumentus, duomenis, informaciją.
 
 124 straipsnis. Finansavimo viešumas
 
-1. Vyriausiosios rinkimų komisijos interneto svetainėje, užtikrinant asmens duomenų apsaugą, skelbiami ir nuolat atnaujinami savarankiškų dalyvių finansavimo apskaitos žiniaraščiai ir jų priedai.
+1. Vyriausiosios rinkimų komisijos interneto svetainėje, užtikrinant asmens duomenų apsaugą, skelbiami ir nuolat atnaujinami savarankiškų dalyvių ir suinteresuotųjų asmenų finansavimo apskaitos žiniaraščiai ir jų priedai.
 
-2. Vyriausioji rinkimų komisija rinkimų politinės kampanijos finansavimo apskaitos žiniaraščius, sudarytas sutartis su paslaugų teikėjais, reklamos gamintojais, finansavimo ataskaitas kartu su auditorių ataskaitomis dėl pastebėtų faktų, jeigu jos privalomos, politinės reklamos ataskaitas, viešosios informacijos rengėjų ar skleidėjų deklaracijas paskelbia savo interneto svetainėje ne vėliau kaip per 10 darbo dienų nuo jų gavimo dienos.
+2. Vyriausioji rinkimų komisija rinkimų politinės kampanijos finansavimo apskaitos žiniaraščius, sudarytas sutartis su paslaugų teikėjais, reklamos gamintojais, finansavimo ataskaitas kartu su sutartų procedūrų ataskaitomis, jeigu jos privalomos, politinės reklamos ataskaitas, viešosios informacijos rengėjų ar skleidėjų deklaracijas paskelbia savo interneto svetainėje ne vėliau kaip per 10 darbo dienų nuo jų gavimo dienos.
 
-3. Viešosios informacijos rengėjų ar skleidėjų deklaracijos, finansavimo ataskaitos ir auditorių ataskaitos dėl pastebėtų faktų, aukų ir aukotojų sąrašai, politinės reklamos ataskaitos, politinės kampanijos finansavimo apskaitos žiniaraščiai, rinkimų politinės kampanijos dalyvių sutartys su paslaugų teikėjais, reklamos gamintojais, viešosios informacijos rengėjais ar skleidėjais, užtikrinant asmens duomenų apsaugą, yra vieši ir teikiami Vyriausiosios rinkimų komisijos nustatyta tvarka.
+3. Viešosios informacijos rengėjų ar skleidėjų deklaracijos, finansavimo ataskaitos ir sutartų procedūrų ataskaitos, aukų ir aukotojų sąrašai, politinės reklamos ataskaitos, politinės kampanijos finansavimo apskaitos žiniaraščiai, rinkimų politinės kampanijos dalyvių, suinteresuotųjų asmenų sutartys su paslaugų teikėjais, reklamos gamintojais, viešosios informacijos rengėjais ar skleidėjais, užtikrinant asmens duomenų apsaugą, yra vieši ir teikiami Vyriausiosios rinkimų komisijos nustatyta tvarka.
+
+Straipsnio pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 125 straipsnis. Politinės reklamos ir rinkimų politinių kampanijų finansavimo stebėsena
 
@@ -2513,7 +2642,9 @@ RINKIMŲ PARENGIAMOJI IR ORGANIZACINĖ VEIKLA
 
 6) vieta rinkimų ar balsavimo komisijos antspaudui.
 
-3. Vienmandatės rinkimų apygardos rinkimų biuletenyje abėcėlės tvarka, skiriant kiekvienam kandidatui po vienodą plotą, tuo pačiu šriftu išspausdinamas kiekvieno kandidato vardas, pavardė, jį iškėlusios politinės organizacijos, koalicijos pavadinimas arba nurodoma „Išsikėlė pats“.
+3. Vienmandatės rinkimų apygardos rinkimų biuletenyje abėcėlės tvarka, skiriant kiekvienam kandidatui po vienodą plotą, tuo pačiu šriftu išspausdinamas kiekvieno kandidato vardas, pavardė, jį iškėlusios politinės organizacijos, koalicijos pavadinimas arba nurodoma „Išsikėlė pats“. Balsavimui paštu užsienyje pakartotinio balsavimo metu gali būti naudojami biuleteniai su visų toje apygardoje dalyvaujančių kandidatų pavardėmis. Rinkėjas pakartotinio balsavimo metu balsuoja tik dėl tų kandidatų, kurie dalyvauja pakartotiniame balsavime.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 4. Daugiamandatės rinkimų apygardos rinkimų biuletenyje:
 
@@ -2531,7 +2662,9 @@ RINKIMŲ PARENGIAMOJI IR ORGANIZACINĖ VEIKLA
 
 2. Apygardų, savivaldybių rinkimų komisijos rinkimų biuletenius, balsavimo vokus ir specialius ženklus pateikia apylinkių rinkimų komisijoms ne vėliau kaip prieš 12 valandų iki balsavimo pradžios rinkimų dieną arba iki balsavimo specialiuose balsavimo punktuose ir namuose pradžios.
 
-3. Lietuvos Respublikos diplomatinėse atstovybėse ir konsulinėse įstaigose rinkimų biuleteniai ir balsavimo vokai turi būti laisvai prieinami rinkėjams likus ne mažiau kaip 20 dienų iki rinkimų dienos. Su Lietuvos valstybės vėliava plaukiojančiuose laivuose rinkimų biuletenių tekstas turi būti laisvai prieinamas rinkėjams likus ne mažiau kaip 15 dienų iki rinkimų dienos.
+3. Lietuvos Respublikos diplomatinėse atstovybėse ir konsulinėse įstaigose rinkimų biuleteniai ir balsavimo vokai kartu su pakartotiniam balsavimui skirtais rinkimų biuleteniais ir balsavimo vokais turi būti laisvai prieinami rinkėjams likus ne mažiau kaip 20 dienų iki rinkimų dienos. Su Lietuvos valstybės vėliava plaukiojančiuose laivuose rinkimų biuletenių tekstas turi būti laisvai prieinamas rinkėjams likus ne mažiau kaip 15 dienų iki rinkimų dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 4. Balsavimo vokų, specialių ženklų ir rinkimų biuletenių apskaitą, išdavimą ir priėmimą balsuojant namuose ir specialiuose balsavimo punktuose tvarko apylinkių rinkimų komisijų pirmininkai. Balsavimo vokų ir rinkimų biuletenių, naudojamų balsuojant užsienyje esančiuose kariniuose vienetuose, apskaitą, išdavimą ir priėmimą tvarko tų karinių vienetų vadai. Karinių vienetų vadai Vyriausiajai rinkimų komisijai perduoda rinkimų dokumentų apskaitos duomenis, nepanaudotus balsavimo vokus, rinkimų biuletenius ir balsavimo vokus su rinkėjų užpildytais rinkimų biuleteniais. Gautus balsavimo vokus su rinkėjų užpildytais rinkimų biuleteniais Vyriausioji rinkimų komisija ne vėliau kaip iki rinkimų dienos persiunčia apygardos, savivaldybės, į kurios rinkimų apylinkės rinkėjų sąrašą įrašytas rinkėjas, rinkimų komisijai.
 
@@ -2693,9 +2826,10 @@ Rinkėjų balsavimą savivaldybės pastate ar (ir) kitose balsavimui tinkamose i
 
 138 straipsnis. Balsavimo namuose organizavimas
 
-1. Balsuoti namuose gali tik šie rinkėjai: neįgalieji, neįgaliuosius namuose slaugantys ar juos prižiūrintys (jiems teikiantys pagalbą) asmenys, dėl ligos laikinai nedarbingi rinkėjai, sukakę 70 metų ir vyresni rinkėjai, jeigu jie dėl sveikatos būklės patys negali atvykti rinkimų dieną į rinkimų apylinkę, yra pateikę Vyriausiosios rinkimų komisijos nustatytos formos rinkėjo prašymą balsuoti namuose ir yra įrašyti į namuose balsuojančių rinkėjų sąrašus. Taip pat balsuoti namuose gali dėl 139 straipsnio 3 dalyje nurodytų aplinkybių saviizoliacijoje esantys rinkėjai, pateikę Vyriausiosios rinkimų komisijos nustatytos formos rinkėjo prašymą balsuoti namuose. Rinkimų komisijų nariai, platindami pranešimus apie rinkimus, privalo juos įteikti asmeniškai tiems rinkėjams, kurie turi teisę balsuoti namuose, išskyrus saviizoliacijoje esančius rinkėjus.
+1. Balsuoti namuose gali tik šie rinkėjai: asmenys su negalia, asmenis su negalia namuose slaugantys ar juos prižiūrintys (jiems teikiantys pagalbą) asmenys, dėl ligos laikinai nedarbingi rinkėjai, 70 metų amžių sukakę rinkėjai arba gebėjimų savarankiškai rūpintis asmeniniu (šeimos) gyvenimu ir dalyvauti visuomenės gyvenime iš dalies ar visiškai netekę socialinio draudimo senatvės pensijos amžių sukakę rinkėjai, jeigu jie dėl sveikatos būklės patys negali atvykti rinkimų dieną į rinkimų apylinkę, yra pateikę Vyriausiosios rinkimų komisijos nustatytos formos rinkėjo prašymą balsuoti namuose ir yra įrašyti į namuose balsuojančių rinkėjų sąrašus. Balsuoti namuose gali ir dėl šio kodekso 139 straipsnio 3 dalyje nurodytų aplinkybių saviizoliacijoje esantys rinkėjai, pateikę Vyriausiosios rinkimų komisijos nustatytos formos rinkėjo prašymą balsuoti namuose. Rinkimų komisijų nariai, platindami pranešimus apie rinkimus, privalo juos įteikti asmeniškai tiems rinkėjams, kurie turi teisę balsuoti namuose, išskyrus saviizoliacijoje esančius rinkėjus.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2185](../pakeitimai/2023/XIV-2185.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20808
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 2. Rinkėjų, išskyrus saviizoliacijoje esančius rinkėjus, prašymai balsuoti namuose pateikiami rinkimų apylinkių rinkimų komisijoms. Rinkėjų, įrašytų į rinkimų apylinkės rinkėjų sąrašą, prašymai balsuoti namuose telefonu, elektroniniu paštu ir pateikiant rašytinį prašymą pradedami priimti įteikiant jiems pranešimus apie rinkimus ir baigiami priimti paskutinį trečiadienį iki rinkimų dienos. Rinkėjų, kurie yra laikinai apsistoję tam tikros rinkimų apylinkės teritorijoje, bet nėra įrašyti į šios rinkimų apylinkės rinkėjų sąrašą, prašymai balsuoti namuose baigiami priimti paskutinį antradienį iki rinkimų dienos. Rinkėjas, kuris dėl neįgalumo pats negali užpildyti prašymo balsuoti namuose ar jo įteikti apylinkės rinkimų komisijai, gali pavesti šiuos veiksmus už jį atlikti savo šeimos nariui, kaimynui ar juo besirūpinančiam asmeniui arba rinkimų komisijos nariui. Šie asmenys rinkėjo prašymą pasirašo ir nurodo savo vardą, pavardę ir asmens kodą.
 
@@ -2977,7 +3111,11 @@ BALSAVUSIŲ IKI RINKIMŲ DIENOS RINKIMŲ APYLINKĖS RINKĖJŲ BALSŲ SKAIČIAVIM
 
 6) ne tos vienmandatės rinkimų apygardos rinkimų biuleteniai;
 
-7) ne tos daugiamandatės rinkimų apygardos rinkimų biuleteniai.
+7) ne tos daugiamandatės rinkimų apygardos rinkimų biuleteniai;
+
+8) balsavimo paštu užsienyje pakartotinio balsavimo biuleteniai, kuriuose pažymėtas pakartotiniame balsavime nedalyvaujantis kandidatas.
+Papildyta straipsnio punktu:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 2. Daugiamandatės rinkimų apygardos rinkimų biuleteniai negali būti pripažįstami negaliojančiais vien dėl to, kad negalima nustatyti, kam rinkėjas atidavė pirmumo balsą ar balsus.
 
@@ -3237,7 +3375,7 @@ NESUDERINAMOS PAREIGOS. ĮGALIOJIMŲ NUTRŪKIMAS. LAISVOS VIETOS UŽĖMIMAS
 
 4. Europos Parlamento nario pareigų nesuderinamumą su kitomis pareigomis nustato Lietuvos Respublikos Lietuvos Respublikoje išrinktų Europos Parlamento narių statuso ir darbo sąlygų įstatymas.
 
-5. Savivaldybės tarybos nario, mero pareigos nesuderinamos su šiomis pareigomis:
+5. Savivaldybės tarybos nario pareigos nesuderinamos su šiomis pareigomis (šios dalies 9–21 punktuose nurodytų pareigų asmuo negali eiti toje savivaldybėje, kurios tarybos narys jis yra):
 
 1) Respublikos Prezidento;
 
@@ -3253,40 +3391,45 @@ NESUDERINAMOS PAREIGOS. ĮGALIOJIMŲ NUTRŪKIMAS. LAISVOS VIETOS UŽĖMIMAS
 
 7) valstybės kontrolieriaus ir jo pavaduotojo;
 
-8) regiono plėtros tarybos, kurios viena iš dalyvių yra ši savivaldybė, administracijos direktoriaus.
+8) regiono plėtros tarybos, kurios viena iš dalyvių yra ši savivaldybė, administracijos direktoriaus;
+
+9) mero pareigomis;
+
+10) mero politinio (asmeninio) pasitikėjimo valstybės tarnautojo pareigomis;
+
+11) savivaldybės kontrolieriaus ar savivaldybės kontrolieriaus tarnybos valstybės tarnautojo pareigomis;
+
+12) savivaldybės administracijos direktoriaus ir jo pavaduotojo pareigomis;
+
+13) savivaldybės administracijos valstybės tarnautojo ir darbuotojo, dirbančio pagal darbo sutartį, pareigomis;
+
+14) savivaldybės tarybos sekretoriato karjeros valstybės tarnautojo ar darbuotojo, dirbančio pagal darbo sutartį, pareigomis;
+
+15) biudžetinės įstaigos, kurios savininkė ar viena iš savininkų yra savivaldybė, vadovo pareigomis arba laikinai einančio vadovo pareigas darbuotojo, kai šios funkcijos trunka ilgiau kaip 35 darbo dienas per metus, pareigomis;
+
+16) viešosios įstaigos, kurios savininkė ar viena iš dalininkų yra savivaldybė, vadovo pareigomis arba laikinai atliekančio vadovo funkcijas darbuotojo, kai šios funkcijos trunka ilgiau kaip 35 darbo dienas per metus, pareigomis;
+
+17) viešosios įstaigos, kurios savininkė ar viena iš dalininkų yra savivaldybė, kolegialaus valdymo ar kito organo nario pareigomis;
+
+18) savivaldybės įmonės vadovo arba laikinai atliekančio vadovo funkcijas darbuotojo, kai šios funkcijos trunka ilgiau kaip 35 darbo dienas per metus, pareigomis;
+
+19) savivaldybės įmonės kolegialaus valdymo ar kito organo nario pareigomis;
+
+20) savivaldybės valdomos akcinės bendrovės ar uždarosios akcinės bendrovės vadovo arba laikinai atliekančio vadovo funkcijas darbuotojo, kai šios funkcijos trunka ilgiau kaip 35 darbo dienas per metus, pareigomis;
+
+21) savivaldybės valdomos akcinės bendrovės, uždarosios akcinės bendrovės kolegialaus valdymo ar kito organo nario pareigomis.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2189](../pakeitimai/2023/XIV-2185.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20812
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
-6. Savivaldybės tarybos nario pareigos taip pat nesuderinamos su tos savivaldybės, kurios tarybos narys asmuo yra:
+6. Neteko galios nuo 2026-09-01
+Straipsnio dalies naikinimas:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
-1) mero pareigomis;
-
-2) mero politinio (asmeninio) pasitikėjimo valstybės tarnautojo pareigomis;
-
-3) savivaldybės kontrolieriaus ar savivaldybės kontrolieriaus tarnybos valstybės tarnautojo pareigomis;
-
-4) savivaldybės administracijos direktoriaus ir jo pavaduotojo pareigomis;
-
-5) savivaldybės administracijos valstybės tarnautojo ir darbuotojo, dirbančio pagal darbo sutartį, pareigomis;
-
-6) savivaldybės tarybos sekretoriato karjeros valstybės tarnautojo ar darbuotojo, dirbančio pagal darbo sutartį, pareigomis;
-
-7) biudžetinės įstaigos, kurios savininkė ar viena iš savininkų yra savivaldybė, vadovo pareigomis arba laikinai einančio vadovo pareigas darbuotojo, kai šios funkcijos trunka ilgiau kaip 3 mėnesius, pareigomis;
-
-8) viešosios įstaigos, kurios savininkė ar viena iš dalininkų yra savivaldybė, vadovo pareigomis arba laikinai atliekančio vadovo funkcijas darbuotojo, kai šios funkcijos trunka ilgiau kaip 3 mėnesius, pareigomis;
-
-9) viešosios įstaigos, kurios savininkė ar viena iš dalininkų yra savivaldybė, kolegialaus valdymo ar kito organo nario pareigomis;
-
-10) savivaldybės įmonės vadovo arba laikinai atliekančio vadovo funkcijas darbuotojo, kai šios funkcijos trunka ilgiau kaip 3 mėnesius, pareigomis;
-
-11) savivaldybės įmonės kolegialaus valdymo ar kito organo nario pareigomis;
-
-12) savivaldybės valdomos akcinės bendrovės ar uždarosios akcinės bendrovės vadovo arba laikinai atliekančio vadovo funkcijas darbuotojo, kai šios funkcijos trunka ilgiau kaip 3 mėnesius, pareigomis;
-
-13) savivaldybės valdomos akcinės bendrovės, uždarosios akcinės bendrovės kolegialaus valdymo ar kito organo nario pareigomis.
-
-7. Mero pareigos nesuderinamos su šio straipsnio 6 dalies 2–13 punktuose nurodytomis pareigomis.
+7. Mero pareigos nesuderinamos su jokiomis kitomis pareigomis valstybės ar savivaldybių institucijose, įstaigose ir organizacijose, taip pat su darbu verslo, komercijos ir kitose privačiose įstaigose ar įmonėse.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 8. Asmuo, išrinktas Europos Parlamento nariu ar savivaldybės tarybos nariu ir einantis pareigas, nesuderinamas su šiais mandatais, turi dėl to apsispręsti ir atsisakyti arba pareigų, arba mandato šio kodekso nustatyta tvarka ir terminais.
 
@@ -3392,7 +3535,9 @@ Skundai dėl Europos Parlamento ar savivaldybės tarybos nario, mero mandato net
 
 6) jis Vyriausiosios rinkimų komisijos sprendimu pripažįstamas padariusiu šiurkštų šio kodekso pažeidimą tos politinės kampanijos, kurios metu įgytas Europos Parlamento nario mandatas, laikotarpiu.
 
-6. Jeigu nustačius galutinius rinkimų rezultatus paaiškėja, kad asmuo, išrinktas Seimo nariu, Respublikos Prezidentu, savivaldybės tarybos nariu, meru, Europos Parlamento nariu, yra pažeidęs draudimą papirkti rinkėjus ar politinių kampanijų finansavimo tvarką arba kandidato anketoje pateikęs žinomai neteisingą (tikrovės neatitinkančią) informaciją (įskaitant atvejus, kai paaiškėja, kad jis yra priesaika ar pasižadėjimu susijęs su užsienio valstybe ar turi kitos valstybės pilietybę, yra sąmoningai bendradarbiavęs su buvusios SSRS specialiosiomis tarnybomis arba įsiteisėjusiu Lietuvos Respublikos ar užsienio valstybės teismo nuosprendžiu po 1990 m. kovo 11 d. yra pripažintas kaltu dėl nusikalstamos veikos padarymo arba jis anksčiau buvo pašalintas iš Respublikos Prezidento pareigų ar neteko Seimo nario, savivaldybės tarybos nario, mero ar Europos Parlamento nario mandato (įgaliojimų) už priesaikos sulaužymą, šiurkštų Konstitucijos pažeidimą ar nusikaltimo padarymą arba už šiurkštų šio kodekso pažeidimą (atitinkamai pažeidė šio kodekso 76 straipsnio 1 dalies 8, 11, 12 arba 13 punkte nurodytus reikalavimus)), Vyriausioji rinkimų komisija per 5 darbo dienas:
+6. Jeigu nustačius galutinius rinkimų rezultatus paaiškėja, kad asmuo, išrinktas Seimo nariu, Respublikos Prezidentu, savivaldybės tarybos nariu, meru, Europos Parlamento nariu, yra pažeidęs draudimą papirkti rinkėjus ar politinių kampanijų finansavimo tvarką arba kandidato anketoje pateikęs žinomai neteisingą (tikrovės neatitinkančią) informaciją (įskaitant atvejus, kai paaiškėja, kad jis yra priesaika ar pasižadėjimu susijęs su užsienio valstybe ar turi kitos valstybės pilietybę, yra bendradarbiavęs su buvusios SSRS specialiosiomis tarnybomis, dirbęs SSRS valstybės saugumo komiteto ar kitų specialiųjų tarnybų kadriniu darbuotoju arba įsiteisėjusiu Lietuvos Respublikos ar užsienio valstybės teismo nuosprendžiu po 1990 m. kovo 11 d. yra pripažintas kaltu dėl nusikalstamos veikos padarymo arba jis anksčiau buvo pašalintas iš Respublikos Prezidento pareigų ar neteko Seimo nario, savivaldybės tarybos nario, mero ar Europos Parlamento nario mandato (įgaliojimų) už priesaikos sulaužymą, šiurkštų Konstitucijos pažeidimą ar nusikaltimo padarymą arba už šiurkštų šio kodekso pažeidimą (atitinkamai pažeidė šio kodekso 76 straipsnio 1 dalies 8, 11, 12 arba 13 punkte nurodytus reikalavimus)), Vyriausioji rinkimų komisija per 5 darbo dienas:
+Straipsnio dalies pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 
 1) priima sprendimą dėl tokio savivaldybės tarybos nario, mero, Europos Parlamento nario pripažinimo padariusiu šiurkštų šio kodekso pažeidimą ir netekusiu mandato ir apie tai paskelbia savo interneto svetainėje bei Teisės aktų registre;
 
@@ -3668,11 +3813,15 @@ Straipsnio punkto numeracijos pakeitimas:
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2185](../pakeitimai/2023/XIV-2185.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20808
 
-14) jeigu kandidatas kandidato anketoje nenurodo, kad yra sąmoningai bendradarbiavęs su buvusios SSRS specialiosiomis tarnybomis ir įstatymų nustatyta tvarka įrodoma, kad jis tą darė;
+14) jeigu kandidatas kandidato anketoje nenurodo, kad yra bendradarbiavęs su buvusios SSRS specialiosiomis tarnybomis, dirbęs SSRS valstybės saugumo komiteto ar kitų specialiųjų tarnybų kadriniu darbuotoju, ir įstatymų nustatyta tvarka įrodoma, kad jis tą darė;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2185](../pakeitimai/2023/XIV-2185.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20808
 
-15) jeigu kandidatas kandidato anketoje nenurodo, kad jis po 1990 m. kovo 11 d. Lietuvos Respublikos ar užsienio valstybės teismo įsiteisėjusiu nuosprendžiu (sprendimu) buvo pripažintas kaltu dėl nusikalstamos veikos padarymo, nepaisant to, ar teistumas išnykęs, ar panaikintas;
+15) jeigu kandidatas kandidato anketoje nenurodo, kad jis po 1990 m. kovo 11 d. Lietuvos Respublikos ar užsienio valstybės teismo įsiteisėjusiu nuosprendžiu (sprendimu) buvo pripažintas kaltu dėl nusikalstamos veikos padarymo, nesvarbu, ar teistumas išnykęs arba panaikintas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-2185](../pakeitimai/2023/XIV-2185.md), 2023-10-10, paskelbta TAR 2023-10-25, i. k. 2023-20808
 
@@ -3825,3 +3974,8 @@ Lietuvos Respublikos rinkimų kodekso 168 ir 170 straipsnių pakeitimo konstituc
 Lietuvos Respublikos Seimas, Konstitucinis įstatymas
 [Nr. XV-453](../pakeitimai/2025/XV-453.md), 2025-10-07, paskelbta TAR 2025-10-08, i. k. 2025-16924
 Lietuvos Respublikos rinkimų kodekso 30, 31, 32, 95, 97, 99, 122, 193 ir 196 straipsnių bei priedo pakeitimo ir Kodekso papildymo naujais 194, 195 ir 196 straipsniais konstitucinis įstatymas
+
+8.
+Lietuvos Respublikos Seimas, Konstitucinis įstatymas
+[Nr. XV-1128](../pakeitimai/2026/XV-1128.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11985
+Lietuvos Respublikos rinkimų kodekso 10, 16, 26, 33, 34, 45, 46, 48, 72, 73, 76, 78, 79, 80, 81, 83, 85, 88, 89, 92, 93, 94, 95, 96, 99, 103, 108, 111, 112, 119, 123, 124, 129, 130, 138, 156, 172, 176 ir 193 straipsnių pakeitimo konstitucinis įstatymas
