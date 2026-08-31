@@ -75,6 +75,10 @@ Straipsnio dalies pakeitimai:
 
 26. Žmogiškieji ištekliai – darbo jėgos, žinių, įgūdžių ir kompetencijų visuma.
 
+27. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos įstatyme „Dėl užsieniečių teisinės padėties“ ir Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatyme.
+Papildyta straipsnio dalimi:
+[Nr. XV-772](../../pakeitimai/2026/XV-772.md), 2026-03-19, paskelbta TAR 2026-03-25, i. k. 2026-04632
+
 3 straipsnis. Profesinio mokymo sistemos tikslai
 
 Profesinio mokymo sistemos tikslai:
@@ -201,7 +205,9 @@ Straipsnio dalies pakeitimai:
 [Nr. XIII-2369](../../pakeitimai/2019/XIII-2369.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12449
 [Nr. XIV-1732](../../pakeitimai/2022/XIV-1732.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00147
 
-3. Profesinio mokymo programų ar jų modulių rengimą ir tobulinimą turi teisę inicijuoti ir (arba) rengti profesinio mokymo teikėjas, Lietuvos Respublikos ar kitos valstybės narės pilietis, kitas fizinis asmuo, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo valstybėse narėse teisėmis, Lietuvos Respublikos ar kitos valstybės narės juridinis asmuo (toliau – fizinis ir juridinis asmuo) arba kita juridinio asmens statuso neturinti organizacija ir jų padaliniai. Profesinio mokymo programų ar jų modulių rengimą ir atnaujinimą koordinuoja ir (arba) vykdo kvalifikacijų tvarkymo institucija, derindama su sektoriniu profesiniu komitetu.
+3. Profesinio mokymo programų ar jų modulių rengimą ir tobulinimą turi teisę inicijuoti ir (arba) šias programas ar jų modulius rengti profesinio mokymo teikėjas, Lietuvos Respublikos pilietis, Europos Sąjungos ir Europos laisvosios prekybos asociacijos valstybių narių piliečiai, jų šeimos nariai ir kiti asmenys, kurie pagal Europos Sąjungos teisės aktus naudojasi laisvo asmenų judėjimo teise, Lietuvos Respublikos ar kitos valstybės narės juridinis asmuo (toliau – fizinis ar juridinis asmuo) arba kita juridinio asmens statuso neturinti organizacija ir jų padaliniai. Profesinio mokymo programų ar jų modulių rengimą ir atnaujinimą koordinuoja ir (arba) vykdo kvalifikacijų tvarkymo institucija, derindama su sektoriniu profesiniu komitetu.
+Straipsnio dalies pakeitimai:
+[Nr. XV-772](../../pakeitimai/2026/XV-772.md), 2026-03-19, paskelbta TAR 2026-03-25, i. k. 2026-04632
 
 4. Profesinio mokymo programa yra skirta kvalifikacijai, įregistruotai Studijų, mokymo programų ir kvalifikacijų registro informacinėje sistemoje, įgyti.
 Straipsnio dalies pakeitimai:
@@ -241,111 +247,129 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2369](../../pakeitimai/2019/XIII-2369.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12449
 
+131 straipsnis. Mokomoji kalba
+
+Profesinis mokymas pagal formaliojo profesinio mokymo programas ar jų modulius vykdomas lietuvių kalba. Pagal formaliojo profesinio mokymo programas pirmajai kvalifikacijai įgyti besimokantiems lietuvių kalbos nemokantiems užsieniečiams garantuojamas lietuvių kalbos mokymasis, taip pat jiems mokymosi laikotarpiu švietimo, mokslo ir sporto ministro nustatyta tvarka gali būti taikomos priemonės – dvikalbis (lietuvių kalba ir kita kalba) mokymas ar kita pagalba. Šios priemonės taikomos tol, kol besimokantysis pasiekia profesinei veiklai reikalingą lietuvių kalbos mokėjimo lygį. Kai pagal tęstinio profesinio mokymo programas mokosi mokiniai užsieniečiai, profesinis mokymas jų pasirinkimu gali būti vykdomas lietuvių kalba arba švietimo, mokslo ir sporto ministro nustatyta tvarka taikant dvikalbį (lietuvių kalba ir kita kalba) mokymą.
+
+Papildyta straipsniu:
+[Nr. XV-772](../../pakeitimai/2026/XV-772.md), 2026-03-19, paskelbta TAR 2026-03-25, i. k. 2026-04632
+
 14 straipsnis. Licencija vykdyti formalųjį profesinį mokymą
 
-1. Formalųjį profesinį mokymą ir su profesiniu mokymu susijusią veiklą gali vykdyti juridiniai asmenys, kitos juridinio asmens statuso neturinčios kitos valstybės narės organizacijos ir jų padaliniai, įsteigti Lietuvos Respublikoje, arba fiziniai asmenys, kurie naudojasi Europos Sąjungos teisės aktuose jiems suteiktomis judėjimo valstybėse narėse teisėmis, turintys formaliojo profesinio mokymo licenciją (toliau – licencija), kuri suteikia teisę vykdyti Licencijų registro informacinėje sistemoje juridiniam ar fiziniam asmeniui įrašytas formaliojo profesinio mokymo programas ar jų modulius.
-Straipsnio dalies pakeitimai:
-[Nr. XV-607](../../pakeitimai/2025/XV-607.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20819
+1. Formalųjį profesinį mokymą ir su profesiniu mokymu susijusią veiklą gali vykdyti juridiniai asmenys, kitos juridinio asmens statuso neturinčios kitos valstybės narės organizacijos ir jų padaliniai, įsteigti Lietuvos Respublikoje, arba Europos Sąjungos ir Europos laisvosios prekybos asociacijos valstybių narių piliečiai, jų šeimos nariai ir kiti asmenys, kurie pagal Europos Sąjungos teisės aktus naudojasi laisvo asmenų judėjimo teise, turintys formaliojo profesinio mokymo licenciją (toliau – licencija), kuri suteikia teisę vykdyti Licencijų registro informacinėje sistemoje įregistruotas formaliojo profesinio mokymo programas ar jų modulius.
 
-2. Licencijas išduoda, papildo, atsisako jas išduoti, licencijų duomenis patikslina, licencijų galiojimą sustabdo, galiojimo sustabdymą panaikina ir galiojimą panaikina švietimo, mokslo ir sporto ministro įgaliota įstaiga, vadovaudamasi šiuo įstatymu ir švietimo, mokslo ir sporto ministro tvirtinamomis formaliojo profesinio mokymo licencijavimo taisyklėmis. Duomenys apie licencijų išdavimą, papildymą, patikslinimą, galiojimo sustabdymą, galiojimo sustabdymo panaikinimą ir galiojimo panaikinimą perduodami Licencijų registro informacinei sistemai šios informacinės sistemos nuostatuose nustatyta tvarka.
-Straipsnio dalies pakeitimai:
-[Nr. XV-607](../../pakeitimai/2025/XV-607.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20819
+2. Licencijas išduoda, papildo, atsisako jas išduoti, papildyti, licencijų duomenis patikslina, licencijų galiojimą sustabdo, galiojimo sustabdymą panaikina ir galiojimą panaikina švietimo, mokslo ir sporto ministro įgaliota įstaiga, vadovaudamasi šiuo įstatymu ir švietimo, mokslo ir sporto ministro tvirtinamomis formaliojo profesinio mokymo licencijavimo taisyklėmis. Duomenys apie licencijų išdavimą, papildymą, patikslinimą, galiojimo sustabdymą, galiojimo sustabdymo panaikinimą ir galiojimo panaikinimą perduodami Licencijų registro informacinei sistemai šios informacinės sistemos nuostatuose nustatyta tvarka.
 
-3. Fiziniams ir juridiniams asmenims, kitoms juridinio asmens statuso neturinčioms kitos valstybės narės organizacijoms ir jų padaliniams, įsteigtiems Lietuvos Respublikoje, norintiems gauti licenciją vykdyti formalųjį profesinį mokymą, keliami šie reikalavimai:
+3. Fiziniams ir juridiniams asmenims, kitoms juridinio asmens statuso neturinčioms kitos valstybės narės organizacijoms ir jų padaliniams, įsteigtiems Lietuvos Respublikoje, siekiantiems gauti licenciją vykdyti formalųjį profesinį mokymą, keliami šie reikalavimai:
 
-1) profesijos mokytojai arba kandidatai į profesijos mokytojus turi atitikti profesinio mokymo programose ir Švietimo įstatyme nustatytus kvalifikacinius ir kompetencijų reikalavimus; kvalifikuotas personalas turi būti tinkamas planuojamam profesiniam mokymui vykdyti ir profesinio mokymo kokybei užtikrinti;
+1) profesijos mokytojai arba kandidatai į profesijos mokytojus turi atitikti formaliojo profesinio mokymo programoje ar jos modulyje ir Švietimo įstatyme nustatytus kvalifikacinius ir kompetencijų reikalavimus;
 
-2) teorinio ir praktinio mokymo vietos, mokymui skirti materialieji ir metodiniai ištekliai turi atitikti numatomą mokyti mokinių skaičių ir profesinio mokymo programoje nustatytus reikalavimus;
+2) teorinio ir praktinio mokymo vietos, mokymui skirti materialieji ir metodiniai ištekliai turi atitikti numatomą mokyti mokinių skaičių ir formaliojo profesinio mokymo programoje ar jos modulyje nustatytus reikalavimus;
 
 3) turėti mokymo patalpas, aprūpintas materialiaisiais ištekliais, būtinais profesinio mokymo kokybei užtikrinti. Asmenims su negalia arba asmenims, turintiems specialiųjų ugdymosi poreikių dėl negalios, patalpos, kuriose vykdomas profesinis mokymas, turi būti pritaikytos pagal jų negalios pobūdį.
 
 4. Atitikties nustatytiems reikalavimams vertinimą organizuoja ir atlieka, ekspertizės aktą dėl pasirengimo vykdyti formalųjį profesinį mokymą išduoda kvalifikacijų tvarkymo institucija.
+TAR pastaba. 14 straipsnio 14 dalies nuostatos taikomos profesinio mokymo teikėjams, kurių licencijos galiojimas panaikinamas šio įstatymo 4 straipsnyje išdėstyto Profesinio mokymo įstatymo 14 straipsnio 14 dalyje nurodytais pagrindais po 2026-09-01.
 
-5. Atitikties vertinimas neorganizuojamas ir neatliekamas, jeigu licencija papildoma naujomis formaliojo profesinio mokymo programomis ar jų moduliais, įrašytais į švietimo, mokslo ir sporto ministro tvirtinamą formaliojo profesinio mokymo programų, pagal kurias gali būti suteikiama teisė vykdyti profesinį mokymą tuo pačiu mokymo vietos adresu neatliekant ekspertizės, sąrašą.
+5. Atitikties vertinimas neorganizuojamas ir neatliekamas, jeigu licencija papildoma naujomis formaliojo profesinio mokymo programomis ar jų moduliais, įrašytais į švietimo, mokslo ir sporto ministro tvirtinamą formaliojo profesinio mokymo programų ar jų modulių, pagal kuriuos gali būti suteikiama teisė vykdyti profesinį mokymą tuo pačiu mokymo vietos adresu neatliekant ekspertizės, sąrašą.
+TAR pastaba. 14 straipsnio 12 dalies 5 punkto nuostatos taikomos profesinio mokymo teikėjams, kuriems licencijos išduodamos po 2026 m. rugsėjo 1 d. Profesinio mokymo teikėjams, kuriems licencijos išduodamos iki 2026-08-31, taikomos iki 2026-08-31 galiojančios Profesinio mokymo įstatymo 14 straipsnio 12 dalies 5 punkto nuostatos.
 
-6. Sprendimas dėl licencijos išdavimo ar motyvuotas atsisakymas ją išduoti turi būti pateikiamas fiziniam ar juridiniam asmeniui, kitoms juridinio asmens statuso neturinčioms kitos valstybės narės organizacijoms ir jų padaliniams, įsteigtiems Lietuvos Respublikoje, ne vėliau kaip per 20 darbo dienų nuo paraiškos (prašymo) gavimo dienos. Švietimo, mokslo ir sporto ministro įgaliota įstaiga švietimo, mokslo ir sporto ministro tvirtinamose formaliojo profesinio mokymo licencijavimo taisyklėse nustatyta tvarka ir terminais per atstumą, elektroninėmis priemonėmis per kontaktinį centrą arba kreipdamasi tiesiogiai per 5 darbo dienas nuo dokumentų gavimo dienos informuoja fizinį ar juridinį asmenį, siekiantį gauti (papildyti, patikslinti) licenciją, apie švietimo, mokslo ir sporto ministro įgaliotoje įstaigoje gautus dokumentus ir, jeigu reikia, apie reikalingumą patikslinti ar pateikti trūkstamus dokumentus. Patikslintų ar trūkstamų dokumentų pateikimo terminas negali būti ilgesnis kaip 20 darbo dienų nuo informavimo apie nustatytus trūkumus dienos.
+6. Sprendimas dėl licencijos išdavimo ar motyvuotas atsisakymas ją išduoti turi būti priimamas ne vėliau kaip per 2 mėnesius nuo paraiškos gavimo dienos. Sprendimas dėl licencijos papildymo ar motyvuotas atsisakymas ją papildyti turi būti priimamas ne vėliau kaip per 20 darbo dienų nuo paraiškos gavimo dienos, kai atitikties nustatytiems kriterijams vertinimas pagal šio straipsnio 5 dalį neorganizuojamas ir neatliekamas, arba ne vėliau kaip per 2 mėnesius nuo paraiškos gavimo dienos, kai turi būti atliekamas atitikties šio straipsnio 3 dalyje nustatytiems reikalavimams vertinimas ir išduodamas ekspertizės aktas dėl pasirengimo vykdyti papildomą formaliojo profesinio mokymo programą ar jos modulį. Švietimo, mokslo ir sporto ministro įgaliota įstaiga švietimo, mokslo ir sporto ministro tvirtinamose formaliojo profesinio mokymo licencijavimo taisyklėse nustatyta tvarka ir terminais per atstumą, elektroninėmis priemonėmis per kontaktinį centrą arba kreipdamasi tiesiogiai per 5 darbo dienas nuo dokumentų gavimo dienos informuoja fizinį ar juridinį asmenį arba kitą juridinio asmens statuso neturinčią organizaciją ar jų padalinį, siekiantį gauti, papildyti ar patikslinti licenciją, apie švietimo, mokslo ir sporto ministro įgaliotoje įstaigoje gautus dokumentus ir, jeigu reikia, apie reikalingumą patikslinti pateiktus ar pateikti trūkstamus dokumentus. Patikslintų ar trūkstamų dokumentų pateikimo terminas negali būti trumpesnis kaip 5 darbo dienos ir ilgesnis kaip 20 darbo dienų nuo informavimo apie nustatytus trūkumus dienos. Laikas, per kurį pateikiami patikslinti ar trūkstami dokumentai, į šioje dalyje nustatytus terminus sprendimui dėl licencijos išdavimo, papildymo ar motyvuoto atsisakymo ją išduoti ar papildyti priimti neįskaitomas.
 
 7. Už licencijos išdavimą, papildymą ar patikslinimą turi būti sumokėta Vyriausybės nustatyto dydžio valstybės rinkliava. Valstybės rinkliava sumokama iki švietimo, mokslo ir sporto ministro įgaliotos įstaigos sprendimo dėl licencijos išdavimo, papildymo ar patikslinimo priėmimo.
 
-8. Licencija neišduodama, jeigu:
+8. Sprendimas atsisakyti išduoti ar papildyti licenciją priimamas, jeigu:
 
-1) fizinis ar juridinis asmuo, kita juridinio asmens statuso neturinti kitos valstybės narės organizacija ir jos padalinys, įsteigtas Lietuvos Respublikoje, arba fizinis asmuo, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo valstybėse narėse teisėmis, neatitinka bent vieno reikalavimo, nurodyto šio straipsnio 3 dalyje;
+1) fizinis ar juridinis asmuo, kita juridinio asmens statuso neturinti kitos valstybės narės organizacija ar jos padalinys, įsteigtas Lietuvos Respublikoje, neatitinka bent vieno reikalavimo, nurodyto šio straipsnio 3 dalyje;
 
-2) pateikti dokumentai ir paraiška neatitinka švietimo, mokslo ir sporto ministro tvirtinamose formaliojo profesinio mokymo licencijavimo taisyklėse nustatytų reikalavimų;
+2) pateikti dokumentai ir paraiška neatitinka švietimo, mokslo ir sporto ministro tvirtinamose formaliojo profesinio mokymo licencijavimo taisyklėse nustatytų reikalavimų ir pareiškėjas per švietimo, mokslo ir sporto ministro įgaliotos įstaigos nustatytą terminą nepateikia patikslintų ar trūkstamų dokumentų;
 
-3) fiziniam ar juridiniam asmeniui, juridinio asmens statuso neturinčioms kitos valstybės narės organizacijoms ir jų padaliniams, įsteigtiems Lietuvos Respublikoje, licencijos galiojimas buvo panaikintas dėl nustatytų pažeidimų, kurie per nustatytą laikotarpį nebuvo pašalinti, ir nuo licencijos galiojimo panaikinimo dienos nepraėjo 6 mėnesiai;
+3) fiziniam ar juridiniam asmeniui, juridinio asmens statuso neturinčioms kitos valstybės narės organizacijoms ar jų padaliniams, įsteigtiems Lietuvos Respublikoje, licencijos galiojimas buvo panaikintas dėl nustatytų pažeidimų, kurie per nustatytą laikotarpį nebuvo pašalinti, ir nuo licencijos galiojimo panaikinimo dienos nėra praėję vieni metai;
 
-4) fizinis ar juridinis asmuo, kita juridinio asmens statuso neturinti kitos valstybės narės organizacija ir jos padalinys, įsteigtas Lietuvos Respublikoje, arba fizinis asmuo, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo valstybėse narėse teisėmis, verčiasi įstatymų draudžiama veikla;
+4) fizinis ar juridinis asmuo, kita juridinio asmens statuso neturinti kitos valstybės narės organizacija ar jos padalinys, įsteigtas Lietuvos Respublikoje, verčiasi įstatymų draudžiama veikla;
 
-5) nesumokėta valstybės rinkliava.
+5) nesumokėta valstybės rinkliava;
 
-9. Švietimo, mokslo ir sporto ministro įgaliota įstaiga raštu įspėja licencijos turėtoją ir nustato ne ilgesnį kaip 20 darbo dienų terminą trūkumams pašalinti šiais atvejais:
+6) dėl licencijos išdavimo kreipiasi juridinis asmuo, kurio naudos gavėjas arba vadovas yra tas pats asmuo, kuris buvo naudos gavėjas ar vadovas juridinio asmens, kuriam licencijos galiojimas buvo panaikintas šio straipsnio 12 dalies 3, 4, 6 ar 8–10 punktuose nurodytu pagrindu, ir nuo sprendimo dėl licencijos galiojimo panaikinimo nėra praėję vieni metai.
 
-1) nustatoma, kad profesijos mokytojai neatitinka profesinio mokymo programoje (programose) ir Švietimo įstatyme nustatytų reikalavimų;
+9. Švietimo, mokslo ir sporto ministro įgaliota įstaiga raštu įspėja licencijos turėtoją ir nustato ne trumpesnį kaip 10 darbo dienų, bet ne ilgesnį kaip 20 darbo dienų terminą trūkumams pašalinti šiais atvejais:
 
-2) teorinio ir praktinio mokymo vietos, mokymui skirti materialieji ir metodiniai ištekliai neatitinka numatomo mokyti mokinių skaičiaus ir mokymo programoje nustatytų reikalavimų;
+1) nustatoma, kad profesijos mokytojai neatitinka formaliojo profesinio mokymo programoje ar jos modulyje ir (ar) Švietimo įstatyme nustatytų reikalavimų;
 
-3) mokymo proceso organizavimas, mokinių priėmimas ir jų apskaita, mokymosi pasiekimus įteisinančių dokumentų išdavimas ir jų apskaita vykdomi nesilaikant teisės aktų nustatytų reikalavimų;
+2) teorinio ir praktinio mokymo vietos, mokymui skirti materialieji ir metodiniai ištekliai neatitinka numatomo mokyti mokinių skaičiaus ir formaliojo profesinio mokymo programoje ar jos modulyje nustatytų reikalavimų;
 
-4) nustatoma, kad juridinis asmuo, kita juridinio asmens statuso neturinti kitos valstybės narės organizacija ir jos padalinys, įsteigtas Lietuvos Respublikoje, arba fizinis asmuo, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo valstybėse narėse teisėmis, neužtikrina profesinio mokymo ir su profesiniu mokymu susijusios veiklos kokybės.
+3) mokinių priėmimas ir jų apskaita, mokymo proceso organizavimas, asmens įgytų kompetencijų vertinimas, mokymosi pasiekimus įteisinančių dokumentų išdavimas ir jų apskaita vykdomi nesilaikant teisės aktų nustatytų reikalavimų;
 
-10. Jeigu šio straipsnio 9 dalyje išvardyti trūkumai nėra pašalinami per nustatytą terminą, švietimo, mokslo ir sporto ministro įgaliota įstaiga priima sprendimą sustabdyti licencijos galiojimą iki 20 darbo dienų. Šis terminas gali būti pratęsiamas dar iki 20 darbo dienų nustatytiems pažeidimams ištaisyti.
+4) nustatoma, kad licencijos turėtojas neužtikrina profesinio mokymo ir su profesiniu mokymu susijusios veiklos kokybės.
 
-11. Licencijos galiojimo sustabdymas švietimo, mokslo ir sporto ministro įgaliotos įstaigos sprendimu panaikinamas nedelsiant, ne vėliau kaip per 5 darbo dienas, jeigu nustatyti pažeidimai pašalinami.
+10. Jeigu šio straipsnio 9 dalyje išvardyti trūkumai nėra pašalinami per nustatytą terminą, švietimo, mokslo ir sporto ministro įgaliota įstaiga priima sprendimą sustabdyti licencijos vykdyti atitinkamą formaliojo profesinio mokymo programą ar jos modulį galiojimą, o jeigu neužtikrinama visų formaliojo profesinio mokymo programų ir su profesiniu mokymu susijusios veiklos kokybė, licencijos vykdyti formalųjį profesinį mokymą ir su profesiniu mokymu susijusias veiklas galiojimas sustabdomas iki 20 darbo dienų. Šis terminas gali būti pratęsiamas dar iki 20 darbo dienų nustatytiems pažeidimams ištaisyti, jeigu licencijos turėtojas per nustatytą laikotarpį imasi priemonių trūkumams ištaisyti, tačiau dėl objektyvių priežasčių jų pašalinti per nustatytą terminą nėra įmanoma. Sprendimą dėl termino pratęsimo priima švietimo, mokslo ir sporto ministro įgaliota įstaiga, atsižvelgdama į motyvuotą profesinio mokymo teikėjo prašymą.
+
+11. Licencijos galiojimo sustabdymas švietimo, mokslo ir sporto ministro įgaliotos įstaigos sprendimu panaikinamas nedelsiant, ne vėliau kaip per 5 darbo dienas, kai gaunama informacija, kuria patvirtinama, kad nustatyti pažeidimai pašalinti.
 
 12. Švietimo, mokslo ir sporto ministro įgaliota įstaiga priima sprendimą licencijos galiojimą panaikinti šiais atvejais:
 
-1) juridinio asmens, kitos juridinio asmens statuso neturinčios kitos valstybės narės organizacijos ir jos padalinio, įsteigto Lietuvos Respublikoje, arba fizinio asmens, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo valstybėse narėse teisėmis, prašymu;
+1) licencijos vykdyti atitinkamą (-as) formaliojo profesinio mokymo programą (-as) ar jos (jų) modulį (-ius) arba vykdyti formalųjį profesinį mokymą ir su profesiniu mokymu susijusias veiklas – juridinio asmens, kitos juridinio asmens statuso neturinčios kitos valstybės narės organizacijos ir jos padalinio, įsteigto Lietuvos Respublikoje, arba fizinio asmens, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo valstybėse narėse teisėmis, prašymu;
 
-2) juridinis asmuo, kita juridinio asmens statuso neturinti kitos valstybės narės organizacija ir jos padalinys, įsteigtas Lietuvos Respublikoje, pasibaigia;
+2) licencijos vykdyti formalųjį profesinį mokymą ir su profesiniu mokymu susijusias veiklas – kai juridinis asmuo, kita juridinio asmens statuso neturinti kitos valstybės narės organizacija ar jos padalinys, įsteigtas Lietuvos Respublikoje, pasibaigia;
 
-3) paaiškėja, kad juridinis asmuo, kita juridinio asmens statuso neturinti kitos valstybės narės organizacija ir jos padalinys, įsteigtas Lietuvos Respublikoje, arba fizinis asmuo, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo valstybėse narėse teisėmis, licencijai gauti pateiktuose dokumentuose nurodė klaidingus duomenis;
+3) licencijos vykdyti formalųjį profesinį mokymą ir su profesiniu mokymu susijusias veiklas – kai paaiškėja, kad licencijos turėtojas licencijai gauti pateiktuose dokumentuose nurodė klaidingus ar tikrovės neatitinkančius duomenis, kurie, jeigu būtų buvę žinomi licencijos išdavimo metu, būtų pagrindas atsisakyti išduoti licenciją;
 
-4) juridinis asmuo, kita juridinio asmens statuso neturinti kitos valstybės narės organizacija ir jos padalinys, įsteigtas Lietuvos Respublikoje, arba fizinis asmuo, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo valstybėse narėse teisėmis, kuriems licencijos galiojimas buvo sustabdytas, per nustatytą terminą nepašalina pažeidimų, dėl kurių licencijos galiojimas buvo sustabdytas;
+4) licencijos turėtojas, kuriam licencijos galiojimas buvo sustabdytas, per nustatytą terminą nepašalina pažeidimų, dėl kurių buvo sustabdytas licencijos vykdyti atitinkamą formaliojo profesinio mokymo programą ar jos modulį arba vykdyti formalųjį profesinį mokymą ir su profesiniu mokymu susijusias veiklas galiojimas;
 
-5) fizinis ar juridinis asmuo, kita juridinio asmens statuso neturinti kitos valstybės narės organizacija ir jos padalinys, įsteigtas Lietuvos Respublikoje, arba fizinis asmuo, kuris naudojasi Europos Sąjungos teisės aktuose jam suteiktomis judėjimo valstybėse narėse teisėmis, nepradėjo vykdyti formaliojo profesinio mokymo ir su profesiniu mokymu susijusios veiklos per 2 metus nuo sprendimo dėl licencijos vykdyti formalųjį profesinį mokymą išdavimo priėmimo dienos arba nevykdo formaliojo profesinio mokymo ir su profesiniu mokymu susijusios veiklos ilgiau kaip 2 metus nuo sprendimo dėl licencijos vykdyti formalųjį profesinį mokymą išdavimo priėmimo dienos;
+5) fizinis ar juridinis asmuo, kita juridinio asmens statuso neturinti kitos valstybės narės organizacija ar jos padalinys, įsteigtas Lietuvos Respublikoje, nepradėjo vykdyti formaliojo profesinio mokymo programos (-ų) ar jos (jų) modulio (-ių) ir su profesiniu mokymu susijusios veiklos per metus nuo sprendimo dėl licencijos vykdyti formalųjį profesinį mokymą išdavimo priėmimo dienos arba nevykdo formaliojo profesinio mokymo ir su profesiniu mokymu susijusios veiklos ilgiau kaip 2 metus;
+TAR pastaba. 14 straipsnio 12 dalies 5 punkto nuostatos taikomos profesinio mokymo teikėjams, kuriems licencijos išduodamos po 2026-09-01. Profesinio mokymo teikėjams, kuriems licencijos išduodamos iki 2026 2026-08-31, taikomos iki 2026-08-31 galiojančios Profesinio mokymo įstatymo 14 straipsnio 12 dalies 5 punkto nuostatos.
 
-6) pakartotinio išorinio institucijos vertinimo metu profesinio mokymo įstaigos ar kito profesinio mokymo teikėjo veikla įvertinama neigiamai, kai po išorinio institucijos įvertinimo profesinio mokymo įstaiga ar kitas profesinio mokymo teikėjas, bendradarbiaudami su kvalifikacijos tvarkymo institucija ar kita švietimo, mokslo ir sporto ministro įgaliota institucija, neįgyvendino išorinio vertinimo metu pateiktų rekomendacijų;
+6) licencijos vykdyti formalųjį profesinį mokymą ir su profesiniu mokymu susijusias veiklas – kai pakartotinio išorinio institucijos vertinimo metu profesinio mokymo įstaigos ar kito profesinio mokymo teikėjo veikla įvertinama neigiamai, kai po išorinio institucijos įvertinimo profesinio mokymo įstaiga ar kitas profesinio mokymo teikėjas, bendradarbiaudami su kvalifikacijos tvarkymo institucija ar kita švietimo, mokslo ir sporto ministro įgaliota institucija, per nustatytą laikotarpį neįgyvendino išorinio vertinimo metu pateiktų rekomendacijų;
 
-7) nelikus licencijoje nė vienos formaliojo profesinio mokymo programos ar jos modulio, kai formaliojo profesinio mokymo programa išregistruota iš Studijų, mokymo programų ir kvalifikacijų registro informacinės sistemos kaip neatitinkanti reikalavimų;
-Straipsnio punkto pakeitimai:
-[Nr. XV-607](../../pakeitimai/2025/XV-607.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20819
+7) kai licencijoje nelieka nė vienos formaliojo profesinio mokymo programos ar jos modulio, kai formaliojo profesinio mokymo programa išregistruojama iš Studijų, mokymo programų ir kvalifikacijų registro informacinės sistemos kaip neatitinkanti reikalavimų;
 
-8) mirus licencijos turėtojui – fiziniam asmeniui.
+8) licencijos vykdyti formalųjį profesinį mokymą ir su profesiniu mokymu susijusias veiklas – kai įsiteisėjusiu teismo nuosprendžiu pripažįstama, jog kvalifikacijos ir mokymosi pasiekimų dokumentai išduoti neteisėtai;
+TAR pastaba. 14 straipsnio 12 dalies 8 punkto nuostatos taikomos ir tais atvejais, kai kvalifikacijos ar mokymosi pasiekimų dokumentai yra neteisėtai išduoti iki 2026-08-31 ir jų neteisėto išdavimo faktas nustatomas po 2026-08-31.
 
-13. Švietimo, mokslo ir sporto ministro įgaliota įstaiga per 20 darbo dienų nuo bent vienos iš šio straipsnio 12 dalyje nurodytų aplinkybių paaiškėjimo dienos priima sprendimą panaikinti licencijos vykdyti formalųjį profesinį mokymą galiojimą.
+9) licencijos vykdyti formaliojo profesinio mokymo programą ar jos modulį – kai tris kartus per metus nustatomas tas pats šio straipsnio 9 dalyje nurodytas tos formaliojo profesinio mokymo programos ar jos modulio trūkumas;
+TAR pastaba. 14 straipsnio 12 dalies 9 punkto nuostatos taikomos vertinant nuo 2026-09-01 nustatytus šio įstatymo 4 straipsnyje išdėstyto Profesinio mokymo įstatymo 14 straipsnio 9 dalyje nurodytus trūkumus.
 
-14. Gavęs licenciją vykdyti formalųjį profesinį mokymą profesinio mokymo teikėjas švietimo, mokslo ir sporto ministro įgaliotoms institucijoms šio įstatymo ir kitų teisės aktų nustatyta tvarka privalo teikti ir leisti tikrinti informaciją, susijusią su išduota licencija vykdyti profesinį mokymą ir su profesiniu mokymu susijusią veiklą. Licencijos turėtojų licencijuojamos veiklos sąlygų laikymosi priežiūrą organizuoja ir vykdo švietimo, mokslo ir sporto ministro įgaliota įstaiga Lietuvos Respublikos viešojo administravimo įstatymo IV skyriuje nustatyta tvarka.
+10) licencijos vykdyti formalųjį profesinį mokymą ir su profesiniu mokymu susijusias veiklas – kai įsiteisėjusiu teismo nuosprendžiu pripažįstama, jog licencijos turėtojas verčiasi įstatymų draudžiama veikla ir (ar) savo neteisėtais veiksmais kelia grėsmę mokinių teisėtiems interesams;
 
-15. Pasikeitus licencijoje vykdyti formalųjį profesinį mokymą nurodytiems duomenims, profesinio mokymo teikėjas per 5 darbo dienas nuo duomenų pasikeitimo informuoja švietimo, mokslo ir sporto ministro įgaliotą įstaigą, kuri per 5 darbo dienas nuo kreipimosi gavimo dienos patikslina licenciją.
+11) licencijos turėtojui mirus.
 
-16. Licenciją gavęs profesinio mokymo teikėjas Lietuvos Respublikoje įgyja teisę vykdyti formalųjį profesinį mokymą ir su profesiniu mokymu susijusią veiklą nuo sprendimo dėl licencijos vykdyti formalųjį profesinį mokymą išdavimo priėmimo dienos.
+13. Švietimo, mokslo ir sporto ministro įgaliota įstaiga per 20 darbo dienų nuo bent vienos iš šio straipsnio 12 dalyje nurodytų aplinkybių paaiškėjimo dienos priima sprendimą panaikinti licencijos vykdyti atitinkamą (-as) formaliojo profesinio mokymo programą (-as) ar jos (jų) modulį (-ius) arba vykdyti formalųjį profesinį mokymą ir su profesiniu mokymu susijusias veiklas galiojimą.
 
-17. Profesinio mokymo teikėjams, turintiems licenciją vykdyti formalųjį profesinį mokymą, draudžiama įgalioti kitus asmenis ar pagal sutartį perduoti kitiems asmenims teisę verstis licencijoje nurodyta veikla.
+14. Fizinis ar juridinis asmuo, kita juridinio asmens statuso neturinti kitos valstybės narės organizacija ar jos padalinys, įsteigtas Lietuvos Respublikoje, kuriems licencijos galiojimas buvo panaikintas šio straipsnio 12 dalies 3, 4, 6 ar 8–10 punktuose nurodytu pagrindu, ne anksčiau kaip po vienų metų gali kreiptis į švietimo, mokslo ir sporto ministro įgaliotą įstaigą dėl naujos licencijos išdavimo.
+TAR pastaba. 14 straipsnio 14 dalies nuostatos taikomos profesinio mokymo teikėjams, kurių licencijos galiojimas panaikinamas šio įstatymo 4 straipsnyje išdėstyto Profesinio mokymo įstatymo 14 straipsnio 14 dalyje nurodytais pagrindais po 2026-09-01.
 
-18. Informacija ir dokumentai, susiję su licencijos vykdyti formalųjį profesinį mokymą ir (ar) su profesiniu mokymu susijusią veiklą išdavimu, papildymu, patikslinimu, atsisakymu ją išduoti ar jos panaikinimu (išskyrus konfidencialią informaciją, dokumentus ar jų dalį), sprendimai, susiję ir su licencijos galiojimo sustabdymu, skelbiami viešai Atviroje informavimo, konsultavimo ir orientavimo sistemoje ir Licencijų informacinėje sistemoje.
+15. Gavęs licenciją vykdyti formalųjį profesinį mokymą profesinio mokymo teikėjas švietimo, mokslo ir sporto ministro įgaliotoms įstaigoms šio įstatymo ir kitų teisės aktų nustatyta tvarka privalo teikti ir leisti tikrinti informaciją, susijusią su išduota licencija vykdyti profesinį mokymą ir su profesiniu mokymu susijusią veiklą. Licencijos turėtojų licencijuojamos veiklos sąlygų laikymosi priežiūrą organizuoja ir vykdo švietimo, mokslo ir sporto ministro įgaliota įstaiga Lietuvos Respublikos viešojo administravimo įstatymo IV skyriuje nustatyta tvarka.
 
-19. Licencijos turėtojas turi teisę:
+16. Pasikeitus licencijoje vykdyti formalųjį profesinį mokymą nurodytiems duomenims, profesinio mokymo teikėjas per 5 darbo dienas nuo duomenų pasikeitimo informuoja švietimo, mokslo ir sporto ministro įgaliotą įstaigą, kuri per 5 darbo dienas nuo kreipimosi gavimo dienos patikslina licenciją.
+
+17. Licenciją gavęs profesinio mokymo teikėjas Lietuvos Respublikoje įgyja teisę vykdyti formalųjį profesinį mokymą ir su profesiniu mokymu susijusią veiklą nuo sprendimo dėl licencijos vykdyti formalųjį profesinį mokymą išdavimo priėmimo dienos.
+
+18. Profesinio mokymo teikėjams, turintiems licenciją vykdyti formalųjį profesinį mokymą, draudžiama įgalioti kitus asmenis ar pagal sutartį perduoti kitiems asmenims teisę verstis licencijoje nurodyta veikla.
+
+19. Informacija ir dokumentai, susiję su licencijos vykdyti formalųjį profesinį mokymą ir su profesiniu mokymu susijusią veiklą išdavimu, papildymu, patikslinimu, atsisakymu ją išduoti ar jos galiojimo panaikinimu (išskyrus konfidencialią informaciją, dokumentus ar jų dalį), sprendimai, taip pat ir dėl licencijos galiojimo sustabdymo, ir jų duomenys, įskaitant profesinio mokymo teikėjo pavadinimą arba, kai profesinio mokymo teikėjas yra fizinis asmuo (laisvasis mokytojas), jo vardą ir pavardę, skelbiami viešai Atviroje informavimo, konsultavimo ir orientavimo sistemoje ir Licencijų informacinėje sistemoje. Viešo skelbimo tikslas – užtikrinti profesinio mokymo veiklos skaidrumą ir informacijos prieinamumą visuomenei.
+
+20. Licencijos turėtojas turi teisę:
 
 1) vykdyti Licencijų registro informacinėje sistemoje įregistruotas formaliojo profesinio mokymo programas ar jų modulius;
-Straipsnio punkto pakeitimai:
-[Nr. XV-607](../../pakeitimai/2025/XV-607.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20819
 
 2) vykdyti su profesiniu mokymu susijusią veiklą;
 
-3) apskųsti sprendimus dėl licencijos galiojimo sustabdymo, licencijos galiojimo panaikinimo, atsisakymo išduoti licenciją.
+3) apskųsti sprendimus dėl licencijos papildymo ar patikslinimo, licencijos galiojimo sustabdymo, licencijos galiojimo panaikinimo, atsisakymo išduoti licenciją.
 
-20. Licencijos turėtojas privalo:
+21. Licencijos turėtojas privalo:
 
 1) teikti ir leisti švietimo, mokslo ir sporto ministro įgaliotai įstaigai tikrinti informaciją, susijusią su išduota licencija vykdyti formalųjį profesinį mokymą ir su profesiniu mokymu susijusią veiklą;
 
 2) užtikrinti profesinio mokymo ir su profesiniu mokymu susijusios veiklos kokybę;
 
-3) tobulinti veiklą, atsižvelgiant į išorinio vertinimo rezultatus.
+3) tobulinti veiklą, atsižvelgdamas į išorinio vertinimo rezultatus;
+
+4) pradėti vykdyti formaliojo profesinio mokymo programą ar jos modulį per vienus metus nuo licencijos išdavimo dienos.
 
 Straipsnio pakeitimai:
 [Nr. XIII-2369](../../pakeitimai/2019/XIII-2369.md), 2019-07-16, paskelbta TAR 2019-07-29, i. k. 2019-12449
 [Nr. XIV-1732](../../pakeitimai/2022/XIV-1732.md), 2022-12-22, paskelbta TAR 2023-01-04, i. k. 2023-00147
+[Nr. XV-772](../../pakeitimai/2026/XV-772.md), 2026-03-19, paskelbta TAR 2026-03-25, i. k. 2026-04632
 
 15 straipsnis. Profesinio mokymo įstaigų steigimas, teisinė forma, pabaiga ir pertvarkymas, profesinio mokymo įstaigų tinklo kūrimas
 
@@ -423,7 +447,9 @@ Straipsnio punkto numeracijos pakeitimas:
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-1000](../../pakeitimai/2022/XIV-1000.md), 2022-03-31, paskelbta TAR 2022-04-06, i. k. 2022-07165
 
-3. Tais atvejais, kai profesinio mokymo įstaigos savininkas arba dalininkai yra valstybė arba savivaldybė, profesinio mokymo įstaigos direktoriaus parengtą profesinio mokymo įstaigos strateginį veiklos planą, profesinio mokymo įstaigos darbuotojų darbo apmokėjimo ir skatinimo taisykles tvirtina taryba, o kai savininkas arba vienas iš dalininkų yra ne valstybė arba savivaldybė, – savininkas (dalininkų susirinkimas).
+3. Kai profesinio mokymo įstaigos savininkas arba vienas iš dalininkų yra valstybė arba savivaldybė, profesinio mokymo įstaigos direktoriaus parengtą profesinio mokymo įstaigos strateginį veiklos planą tvirtina taryba, o kai nei savininkas, nei vienas iš dalininkų nėra nei valstybė, nei savivaldybė, – savininkas (dalininkų susirinkimas).
+Straipsnio dalies pakeitimai:
+[Nr. XV-772](../../pakeitimai/2026/XV-772.md), 2026-03-19, paskelbta TAR 2026-03-25, i. k. 2026-04632
 
 4. Profesinio mokymo įstaigos savininkas (dalininkų susirinkimas) tvirtina tarybos sudėtį iš 9 deleguotų narių. Tarybą sudaro vienas mokinių atstovas, vienas profesinio mokymo įstaigos mokytojų atstovas, vienas profesinio mokymo įstaigos kitų darbuotojų atstovas, vienas Švietimo, mokslo ir sporto ministerijos atstovas, 4 socialinių partnerių atstovai, vienas regiono plėtros tarybos atstovas.
 Straipsnio dalies pakeitimai:
@@ -469,7 +495,9 @@ Straipsnio dalies pakeitimai:
 
 18. Profesinio mokymo įstaigos direktorius užtikrina tarybos veiklai reikiamas organizacines sąlygas.
 
-19. Profesinio mokymo įstaigos dalininkas gali būti fizinis arba juridinis asmuo ar juridinio asmens statuso neturinti valstybės narės organizacija. Reikalavimus valstybės ir savivaldybės profesinio mokymo įstaigos dalininkams tvirtina Vyriausybė.
+19. Profesinio mokymo įstaigos dalininkas gali būti fizinis arba juridinis asmuo ar juridinio asmens statuso neturinti valstybės narės organizacija.
+Straipsnio dalies pakeitimai:
+[Nr. XV-772](../../pakeitimai/2026/XV-772.md), 2026-03-19, paskelbta TAR 2026-03-25, i. k. 2026-04632
 
 20. Tas pats fizinis arba juridinis asmuo, taip pat juridinio asmens statuso neturinti valstybės narės organizacija, išskyrus savininko teises ir pareigas įgyvendinančias valstybės ar savivaldybės institucijas ir įstaigas, negali būti daugiau kaip dviejų valstybės ar savivaldybės profesinio mokymo įstaigų dalininku, turinčiu daugiau kaip pusę balsų dalininkų susirinkime.
 
@@ -947,7 +975,9 @@ Straipsnio pakeitimai:
 
 2. Savivaldybių biudžetų lėšos profesinio mokymo įstaigoms skiriamos Švietimo įstatymo ir Lietuvos Respublikos vietos savivaldos įstatymo nustatyta tvarka.
 
-3. Valstybės finansuojamose profesinio mokymo vietose mokęsi asmenys švietimo, mokslo ir sporto ministro nustatyta tvarka privalo į valstybės biudžetą grąžinti profesiniam mokymui valstybės finansuojamose profesinio mokymo vietose apmokėti skirtas lėšas arba jų dalį, jeigu šie asmenys nutraukia profesinį mokymą savo noru (išskyrus atvejus, kai pirminis profesinis mokymas profesinei kvalifikacijai įgyti nutraukiamas per pirmuosius 6 mokymo mėnesius arba kai asmuo kvalifikacijos siekia šio įstatymo 11 straipsnio 1–4 punktuose nurodytais atvejais), taip pat kai asmenys pašalinami iš profesinio mokymo įstaigos švietimo, mokslo ir sporto ministro nustatyta tvarka.
+3. Valstybės finansuojamose profesinio mokymo vietose pagal tęstinio profesinio mokymo programas mokęsi asmenys, kai profesinį mokymą jie nutraukė savo noru arba su jais profesinio mokymo sutartis buvo nutraukta ją pažeidus, švietimo, mokslo ir sporto ministro nustatyta tvarka privalo į valstybės biudžetą grąžinti profesiniam mokymui skirtas lėšas arba jų dalį.
+Straipsnio dalies pakeitimai:
+[Nr. XV-772](../../pakeitimai/2026/XV-772.md), 2026-03-19, paskelbta TAR 2026-03-25, i. k. 2026-04632
 
 4. Asmuo atleidžiamas nuo šio straipsnio 3 dalyje nurodytų lėšų grąžinimo, jeigu:
 
@@ -1276,3 +1306,8 @@ Lietuvos Respublikos profesinio mokymo įstatymo Nr. VIII-450 15, 18, 28 ir 37 s
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-607](../../pakeitimai/2025/XV-607.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20819
 Lietuvos Respublikos profesinio mokymo įstatymo Nr. VIII-450 13, 14, 25 ir 26 straipsnių pakeitimo įstatymas
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-772](../../pakeitimai/2026/XV-772.md), 2026-03-19, paskelbta TAR 2026-03-25, i. k. 2026-04632
+Lietuvos Respublikos profesinio mokymo įstatymo Nr. VIII-450 2, 13, 14, 17, 36 straipsnių pakeitimo ir Įstatymo papildymo 13-1 straipsniu įstatymas
