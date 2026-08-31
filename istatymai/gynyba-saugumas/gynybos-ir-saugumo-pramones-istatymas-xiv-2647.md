@@ -26,7 +26,9 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XV-476](../../pakeitimai/2025/XV-476.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17630
 
-3. Pramoninis bendradarbiavimas – visuma Lietuvos Respublikos krašto apsaugos ministerijos ar krašto apsaugos ministro įgaliotos institucijos, Lietuvos Respublikos ekonomikos ir inovacijų ministerijos ar ekonomikos ir inovacijų ministro įgaliotos institucijos ir karinės įrangos tiekėjo sutartimi nustatomų bendradarbiavimo priemonių, kuriomis įgyvendinami karinės įrangos tiekėjo įsipareigojimai dėl ginkluotės, karinės technikos ir kitos įrangos bei technologijų, svarbių prioritetiniams Lietuvos kariuomenės pajėgumams, vystymo Lietuvos Respublikos teritorijoje ir (arba) pasitelkiant Lietuvos Respublikoje veikiančius fizinius asmenis, juridinius asmenis ir kitas organizacijas ar jų padalinius.
+3. Pramoninis bendradarbiavimas – visuma Lietuvos Respublikos krašto apsaugos ministerijos ar krašto apsaugos ministro įgaliotos institucijos ir karinės įrangos tiekėjo sutartimi nustatomų bendradarbiavimo priemonių, kuriomis įgyvendinami karinės įrangos tiekėjo įsipareigojimai dėl ginkluotės, karinės technikos ir kitos įrangos bei technologijų, svarbių prioritetiniams Lietuvos kariuomenės pajėgumams, vystymo Lietuvos Respublikos teritorijoje ir (arba) pasitelkiant Lietuvos Respublikoje veikiančius fizinius asmenis, juridinius asmenis ir kitas organizacijas ar jų padalinius.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1109](../../pakeitimai/2026/XV-1109.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11776
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XV-476](../../pakeitimai/2025/XV-476.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17630
 
@@ -34,8 +36,9 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XV-476](../../pakeitimai/2025/XV-476.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17630
 
-5. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžiamos Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatyme, Lietuvos Respublikos investicijų įstatyme, Lietuvos Respublikos mokslo ir studijų įstatyme, Lietuvos Respublikos nacionalinės plėtros įstaigos įstatyme, Lietuvos Respublikos strateginių prekių kontrolės įstatyme ir Lietuvos Respublikos technologijų ir inovacijų įstatyme.
-
+5. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatyme, Lietuvos Respublikos investicijų įstatyme, Lietuvos Respublikos mokslo ir studijų įstatyme, Lietuvos Respublikos nacionalinio plėtros banko įstatyme, Lietuvos Respublikos strateginių prekių kontrolės įstatyme ir Lietuvos Respublikos technologijų ir inovacijų įstatyme.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1109](../../pakeitimai/2026/XV-1109.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11776
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XV-476](../../pakeitimai/2025/XV-476.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17630
 
@@ -55,7 +58,9 @@ GYNYBOS IR SAUGUMO PRAMONĖS POLITIKOS FORMAVIMAS IR ĮGYVENDINIMAS
 
 2. Už gynybos ir saugumo pramonės politikos formavimą, jos įgyvendinimą, organizavimą ir koordinavimą yra atsakingos Krašto apsaugos ministerija ir Ekonomikos ir inovacijų ministerija. Lietuvos Respublikos užsienio reikalų ministerija ir Lietuvos Respublikos vidaus reikalų ministerija, krašto apsaugos sistemos gynybai reikalingos ginkluotės ir kitų prekių, paslaugų ir darbų įsigijimo ir valdymo institucija dalyvauja formuojant gynybos ir saugumo pramonės politiką pagal šiame ir kituose įstatymuose bei teisės aktuose nustatytą su karine įranga (įskaitant jai priskiriamus ginklus, ginklų priedėlius ir šaudmenis, jų dalis) ar dvejopo naudojimo prekėmis (toliau – pramonės produktai) susijusios veiklos kontrolės kompetenciją.
 
-3. Gynybos ir saugumo pramonės politiką pagal kompetenciją įgyvendina valstybės technologijų ir inovacijų politiką įgyvendinanti institucija, krašto apsaugos ministro įgaliotos institucijos, Nacionalinė plėtros įstaiga.
+3. Gynybos ir saugumo pramonės politiką pagal kompetenciją įgyvendina valstybės technologijų ir inovacijų politiką įgyvendinanti institucija, krašto apsaugos ministro įgaliotos institucijos, nacionalinis plėtros bankas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1109](../../pakeitimai/2026/XV-1109.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11776
 
 4. Šio straipsnio 2 dalyje nurodytos institucijos sprendimus, susijusius su ginkluotės, karinės technikos ir kitos įrangos bei technologijų, nurodytų Vyriausybės tvirtinamame ginkluotės, karinės technikos ir kitos įrangos bei technologijų, svarbių prioritetiniams Lietuvos kariuomenės pajėgumams vystyti, sąraše (toliau – Sąrašas), vystymu, priima suderinusios su Krašto apsaugos ministerija. Sąrašas tvirtinamas atsižvelgiant į Krašto apsaugos sistemos stiprinimo ir plėtros programoje numatytus prioritetus ir uždavinius bei uždavinių įgyvendinimo kryptis.
 
@@ -151,7 +156,10 @@ Straipsnio punkto pakeitimai:
 
 4) atlieka kitas šiame įstatyme nustatytas funkcijas.
 
-3. Nacionalinė plėtros įstaiga:
+3. Nacionalinis plėtros bankas:
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-1109](../../pakeitimai/2026/XV-1109.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11776
 
 1) įgyvendina skatinamojo finansavimo veiklą gynybos ir saugumo pramonės srityje;
 
@@ -167,7 +175,9 @@ Straipsnio punkto pakeitimai:
 
 2. Taryba sudaroma iš gynybos ir saugumo pramonės srityje veikiančių asociacijų, kurių nariai yra gynybos ir saugumo pramonės srityje veikiantys subjektai, atstovų bei gynybos ir saugumo pramonės politiką formuojančių, ją formuojant dalyvaujančių ir įgyvendinančių institucijų ir įstaigų atstovų. Gynybos ir saugumo pramonės politiką formuojančios institucijos į Tarybą deleguoja viceministrus. Tarybos nariai turi būti nepriekaištingos reputacijos. Tarybos nariams taikomi Lietuvos Respublikos valstybės tarnybos įstatyme valstybės tarnautojams nustatyti nepriekaištingos reputacijos reikalavimai.
 
-3. Krašto apsaugos ministras nustato institucinę ir personalinę Tarybos sudėtį, sudaro Tarybą ir tvirtina jos darbo reglamentą.
+3. Krašto apsaugos ministras nustato institucinę Tarybos sudėtį, sudaro Tarybą ir tvirtina jos darbo reglamentą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1109](../../pakeitimai/2026/XV-1109.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11776
 
 4. Tarybą ūkiškai ir techniškai aptarnauja Krašto apsaugos ministerija ar krašto apsaugos ministro įgaliota institucija.
 
@@ -198,9 +208,9 @@ PRAMONINIS BENDRADARBIAVIMAS
 
 8 straipsnis. Pramoninio bendradarbiavimo taikymo sąlygos
 
-1. Perkančiosios organizacijos, veikiančios gynybos ir saugumo srityje, ketindamos įsigyti karinę įrangą, turi teisę taikyti pramoninį bendradarbiavimą, kai yra visos šios sąlygos:
+Perkančiosios organizacijos, veikiančios gynybos ir saugumo srityje, ketindamos įsigyti karinę įrangą, turi teisę taikyti pramoninį bendradarbiavimą, kai yra visos šios sąlygos:
 
-1) ketinamos sudaryti sutarties vertė viršija 5 000 000 eurų be pridėtinės vertės mokesčio;
+1) ketinamos sudaryti sutarties vertė viršija 20 000 000 eurų be pridėtinės vertės mokesčio;
 
 2) siekiama įsigyti karinė įranga yra susijusi su Sąraše nurodyta ginkluote, karine technika ir kita įranga bei technologijomis;
 
@@ -214,27 +224,31 @@ PRAMONINIS BENDRADARBIAVIMAS
 
 7) jeigu tai nėra pakartotinis pirkimas, kai vykdant ankstesnį pirkimą iš viso nebuvo gauta pasiūlymų ar paraiškų arba nebuvo gauta nė vieno tinkamo pasiūlymo ar paraiškos, arba pasiūlymuose buvo nurodytos perkančiajai organizacijai nepriimtinos kainos.
 
-2. Pramoninis bendradarbiavimas netaikomas, kai pirkimas atliekamas vadovaujantis Viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įstatymo 3 straipsnio 1 dalyje nurodytomis išimtimis, 11 straipsniu arba 19 straipsnio 4 dalies 3 ir 4 punktais.
+Straipsnio pakeitimai:
+[Nr. XV-1109](../../pakeitimai/2026/XV-1109.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11776
 
 9 straipsnis. Sprendimo taikyti pramoninį bendradarbiavimą priėmimo tvarka
 
-1. Perkančioji organizacija, ketindama taikyti pramoninį bendradarbiavimą, privalo preliminariai įvertinti, ar yra šio įstatymo 8 straipsnio 1 dalies 1–4, 6 ir 7 punktuose nurodytos sąlygos.
+1. Perkančioji organizacija, ketindama taikyti pramoninį bendradarbiavimą, privalo preliminariai įvertinti, ar yra šio įstatymo 8 straipsnio 1–4, 6 ir 7 punktuose nurodytos sąlygos.
 
-2. Perkančioji organizacija, vertindama šio įstatymo 8 straipsnio 1 dalies 1 punkte nurodytą sąlygą, ketinamos sudaryti sutarties vertę nustato vadovaudamasi Viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įstatymo nustatyta tvarka ir kriterijais.
+2. Perkančioji organizacija, vertindama šio įstatymo 8 straipsnio 1 punkte nurodytą sąlygą, ketinamos sudaryti sutarties vertę nustato vadovaudamasi Viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įstatymo nustatyta tvarka ir kriterijais.
 
-3. Perkančioji organizacija, vertindama šio įstatymo 8 straipsnio 1 dalies 2 punkte nurodytą sąlygą, privalo vadovautis Sąrašu.
+3. Perkančioji organizacija, vertindama šio įstatymo 8 straipsnio 2 punkte nurodytą sąlygą, privalo vadovautis Sąrašu.
 
-4. Perkančioji organizacija, vertindama šio įstatymo 8 straipsnio 1 dalies 3 ir 4 punktuose nurodytas sąlygas, privalo nurodyti ginkluotę, karinę techniką ir kitą įrangą ar technologijas, vystytinas Lietuvos Respublikos teritorijoje ir (arba) Lietuvos Respublikoje veikiančių fizinių asmenų, juridinių asmenų ir kitų organizacijų ar jų padalinių, ir pagrįsti, kodėl yra būtina taikyti pramoninį bendradarbiavimą, siekiant užtikrinti esminio nacionalinio saugumo intereso apsaugą, ir to negalima pasiekti kitomis, mažiau ribojančiomis, priemonėmis.
+4. Perkančioji organizacija, vertindama šio įstatymo 8 straipsnio 3 ir 4 punktuose nurodytas sąlygas, privalo nurodyti ginkluotę, karinę techniką ir kitą įrangą ar technologijas, vystytinas Lietuvos Respublikos teritorijoje ir (arba) Lietuvos Respublikoje veikiančių fizinių asmenų, juridinių asmenų ir kitų organizacijų ar jų padalinių, ir pagrįsti, kodėl yra būtina taikyti pramoninį bendradarbiavimą, siekiant užtikrinti esminio nacionalinio saugumo intereso apsaugą, ir to negalima pasiekti kitomis, mažiau ribojančiomis, priemonėmis.
 
-5. Perkančioji organizacija, preliminariai įvertinusi, kad yra šio įstatymo 8 straipsnio 1 dalies 1–4, 6 ir 7 punktuose nurodytos sąlygos, kreipiasi į Krašto apsaugos ministeriją dėl sprendimo taikyti pramoninį bendradarbiavimą priėmimo ir krašto apsaugos ministro nustatyta tvarka pateikia preliminarų atitikties šio įstatymo 8 straipsnio 1 dalies 1–4, 6 ir 7 punktuose nurodytoms sąlygoms vertinimą.
+5. Perkančioji organizacija, preliminariai įvertinusi, kad yra šio įstatymo 8 straipsnio 1–4, 6 ir 7 punktuose nurodytos sąlygos, kreipiasi į Krašto apsaugos ministeriją dėl sprendimo taikyti pramoninį bendradarbiavimą priėmimo ir krašto apsaugos ministro nustatyta tvarka pateikia preliminarų atitikties šio įstatymo 8 straipsnio 1–4, 6 ir 7 punktuose nurodytoms sąlygoms vertinimą.
 
-6. Krašto apsaugos ministerija, gavusi perkančiosios organizacijos kreipimąsi dėl sprendimo taikyti pramoninį bendradarbiavimą, įvertina perkančiosios organizacijos siūlomo pramoninio bendradarbiavimo atitiktį šio įstatymo 8 straipsnio 1 dalies 1–4, 6 ir 7 punktuose nurodytoms sąlygoms, taip pat Vyriausybės nustatyta tvarka atitiktį šio įstatymo 8 straipsnio 1 dalies 5 punkte nurodytai sąlygai.
+6. Krašto apsaugos ministerija, gavusi perkančiosios organizacijos kreipimąsi dėl sprendimo taikyti pramoninį bendradarbiavimą, įvertina perkančiosios organizacijos siūlomo pramoninio bendradarbiavimo atitiktį šio įstatymo 8 straipsnio 1–4, 6 ir 7 punktuose nurodytoms sąlygoms, taip pat Vyriausybės nustatyta tvarka atitiktį šio įstatymo 8 straipsnio 5 punkte nurodytai sąlygai.
 
-7. Krašto apsaugos ministerija, įsitikinusi, kad pramoninio bendradarbiavimo taikymas atitinka šio įstatymo 8 straipsnio 1 dalyje nurodytas sąlygas, nustato, kuri ginkluotė, karinė technika ir kita įranga bei technologijos, svarbios prioritetiniams Lietuvos kariuomenės pajėgumams vystyti, gali būti vystomos taikant pramoninį bendradarbiavimą, taip pat pramoninio bendradarbiavimo įsipareigojimų vertę procentais nuo karinės įrangos pirkimo–pardavimo sutarties vertės. Pramoninio bendradarbiavimo įsipareigojimų vertė nustatoma ne didesnė negu 30 procentų nuo karinės įrangos pirkimo–pardavimo sutarties vertės.
+7. Krašto apsaugos ministerija, įsitikinusi, kad pramoninio bendradarbiavimo taikymas atitinka šio įstatymo 8 straipsnyje nurodytas sąlygas, nustato, kuri ginkluotė, karinė technika ir kita įranga bei technologijos, svarbios prioritetiniams Lietuvos kariuomenės pajėgumams vystyti, gali būti vystomos taikant pramoninį bendradarbiavimą, taip pat pramoninio bendradarbiavimo įsipareigojimų vertę. Pramoninio bendradarbiavimo įsipareigojimų vertė nustatoma ne didesnė negu 30 procentų nuo karinės įrangos pirkimo–pardavimo sutartyje įsipareigotos nupirkti karinės įrangos ir su ja susijusių paslaugų vertės.
 
-8. Krašto apsaugos ministerija, prieš priimdama sprendimą taikyti pramoninį bendradarbiavimą, privalo kreiptis į Ekonomikos ir inovacijų ministeriją ir į Užsienio reikalų ministeriją dėl galimybių taikyti pramoninį bendradarbiavimą įvertinimo, nurodydama šio straipsnio 7 dalyje nurodytas sąlygas. Ekonomikos ir inovacijų ministerija ir Užsienio reikalų ministerija vertinimą dėl galimybių taikyti pramoninį bendradarbiavimą Krašto apsaugos ministerijai pateikia per 10 darbo dienų nuo Krašto apsaugos ministerijos kreipimosi dienos.
+8. Krašto apsaugos ministerija, prieš priimdama sprendimą taikyti pramoninį bendradarbiavimą, privalo kreiptis į Ekonomikos ir inovacijų ministeriją dėl galimybių taikyti pramoninį bendradarbiavimą įvertinimo, nurodydama šio straipsnio 7 dalyje nurodytas sąlygas. Ekonomikos ir inovacijų ministerija vertinimą dėl galimybių taikyti pramoninį bendradarbiavimą Krašto apsaugos ministerijai pateikia per 10 darbo dienų nuo Krašto apsaugos ministerijos kreipimosi dienos.
 
-9. Krašto apsaugos ministerija, įvertinusi Ekonomikos ir inovacijų ministerijos ir Užsienio reikalų ministerijos vertinimą dėl galimybių taikyti pramoninį bendradarbiavimą, priima sprendimą dėl pramoninio bendradarbiavimo taikymo ir apie šį sprendimą informuoja perkančiąją organizaciją. Sprendime dėl pramoninio bendradarbiavimo taikymo nurodomos šio straipsnio 7 dalyje nurodytos sąlygos.
+9. Krašto apsaugos ministerija, įvertinusi Ekonomikos ir inovacijų ministerijos vertinimą dėl galimybių taikyti pramoninį bendradarbiavimą, priima sprendimą dėl pramoninio bendradarbiavimo taikymo ir apie šį sprendimą informuoja perkančiąją organizaciją. Sprendime dėl pramoninio bendradarbiavimo taikymo nurodomos šio straipsnio 7 dalyje nurodytos sąlygos.
+
+Straipsnio pakeitimai:
+[Nr. XV-1109](../../pakeitimai/2026/XV-1109.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11776
 
 10 straipsnis. Karinės įrangos įsigijimas ir pramoninio bendradarbiavimo taikymas
 
@@ -244,13 +258,17 @@ PRAMONINIS BENDRADARBIAVIMAS
 
 3. Perkančiosios organizacijos, siekiančios taikyti pramoninį bendradarbiavimą, privalo inicijuoti tiekėjo, jo subtiekėjų, gamintojų, pasitelkiamų kitų ūkio subjektų ir juos kontroliuojančių asmenų atitikties nacionalinio saugumo interesams patikrą. Pramoninis bendradarbiavimas gali būti vykdomas tik su tais asmenimis, dėl kurių Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo nustatyta tvarka yra priimtas sprendimas, kad asmenys atitinka nacionalinio saugumo interesus.
 
-4. Pirkimo dalyvis, kuris įgyja teisę pasirašyti karinės įrangos pirkimo–pardavimo sutartį, pramoninio bendradarbiavimo sutartį pasirašo su Krašto apsaugos ministerija arba krašto apsaugos ministro įgaliota institucija ir Ekonomikos ir inovacijų ministerija arba ekonomikos ir inovacijų ministro įgaliota institucija iki karinės įrangos pirkimo–pardavimo sutarties pasirašymo. Jeigu karinės įrangos pirkimo–pardavimo sutartį ketinama sudaryti su Lietuvos Respublikoje registruotu tiekėju, kuris Lietuvos Respublikoje atstovauja gamintojui, įsigyjamą karinę įrangą gaminančiam užsienio valstybėje, pramoninio bendradarbiavimo sutartis pasirašoma ir su atstovaujamu gamintoju.
+4. Pirkimo dalyvis, kuris įgyja teisę pasirašyti karinės įrangos pirkimo–pardavimo sutartį, pramoninio bendradarbiavimo sutartį pasirašo su Krašto apsaugos ministerija arba krašto apsaugos ministro įgaliota institucija iki karinės įrangos pirkimo–pardavimo sutarties pasirašymo. Jeigu karinės įrangos pirkimo–pardavimo sutartį ketinama sudaryti su Lietuvos Respublikoje registruotu tiekėju, kuris Lietuvos Respublikoje atstovauja gamintojui, įsigyjamą karinę įrangą gaminančiam užsienio valstybėje, pramoninio bendradarbiavimo sutartis pasirašoma ir su atstovaujamu gamintoju.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1109](../../pakeitimai/2026/XV-1109.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11776
 
 5. Pramoninio bendradarbiavimo sutartyje nurodoma:
 
 1) ginkluotė, karinė technika ar kita įranga bei technologijos, svarbios prioritetiniams Lietuvos kariuomenės pajėgumams vystyti;
 
-2) pramoninio bendradarbiavimo įsipareigojimų vertė procentais nuo karinės įrangos pirkimo–pardavimo sutarties vertės;
+2) pramoninio bendradarbiavimo įsipareigojimų vertė procentais nuo karinės įrangos pirkimo–pardavimo sutartyje įsipareigotos nupirkti karinės įrangos ir su ja susijusių paslaugų vertės;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1109](../../pakeitimai/2026/XV-1109.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11776
 
 3) šio straipsnio 7 dalyje nurodytos pramoninio bendradarbiavimo priemonės;
 
@@ -321,7 +339,9 @@ GYNYBOS IR SAUGUMO PRAMONĖS SKATINIMAS, GYNYBOS IR SAUGUMO TECHNOLOGIJŲ VYSTYM
 
 5. Gynybos ir saugumo technologijų vystymas ir (ar) inovacinė veikla finansuojami iš valstybės biudžeto, Europos Sąjungos ir NATO fondų ir kitų teisėtų lėšų šaltinių. Europos gynybos fondo finansuojamų gynybos ir saugumo technologijų vystymo bendrasis finansavimas valstybės biudžeto lėšomis vykdomas krašto apsaugos ministro nustatyta tvarka.
 
-6. Šio straipsnio 3 ir 4 dalyse nurodytais atvejais skiriamas finansavimas turi atitikti valstybės pagalbą reguliuojančių teisės aktų reikalavimus.
+6. Šio straipsnio 3 ir 4 dalyse nurodytais atvejais skiriamas finansavimas turi atitikti valstybės pagalbą reguliuojančių teisės aktų reikalavimus, išskyrus finansavimą, atitinkantį Sutarties dėl Europos Sąjungos veikimo 346 straipsnio 1 dalies b punkte nurodytas sąlygas ir skirtą Nacionalinio saugumo strategijoje nustatytiems esminiams nacionalinio saugumo interesams užtikrinti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1109](../../pakeitimai/2026/XV-1109.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11776
 
 131 straipsnis. Gynybos ir saugumo pramonės produktų gamybos vystymo projektas
 
@@ -420,3 +440,8 @@ Lietuvos Respublikos gynybos ir saugumo pramonės įstatymo Nr. XIV-2647 1 ir 2 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-484](../../pakeitimai/2025/XV-484.md), 2025-10-16, paskelbta TAR 2025-10-23, i. k. 2025-17643
 Lietuvos Respublikos gynybos ir saugumo pramonės įstatymo Nr. XIV-2647 3 ir 5 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1109](../../pakeitimai/2026/XV-1109.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11776
+Lietuvos Respublikos gynybos ir saugumo pramonės įstatymo Nr. XIV-2647 2, 4, 6, 7, 8, 9, 10 ir 13 straipsnių pakeitimo įstatymas
