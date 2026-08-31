@@ -444,11 +444,20 @@ Straipsnio pakeitimai:
 
 24 straipsnis. Senatvės pensijos atidėtas skyrimas ir mokėjimas
 
-1. Jei asmuo įgyja teisę gauti senatvės pensiją pagal šį įstatymą, bet kreipiasi su prašymu atidėti senatvės pensijos skyrimą ar mokėjimą, senatvės pensija jam skiriama arba pradedama mokėti pasibaigus atidėjimo laikotarpiui. Atidėto mokėjimo laikotarpiu senatvės pensija naujinama šio įstatymo 19 straipsnyje nustatyta tvarka.
+1. Jei asmuo įgyja teisę gauti senatvės pensiją pagal šį įstatymą, bet dėl jos skyrimo kreipiasi praėjus 12 ar daugiau mėnesių nuo teisės gauti senatvės pensiją atsiradimo dienos, laikoma, kad senatvės pensijos skyrimas atidėtas, išskyrus laikotarpius, už kuriuos asmeniui jo prašymu senatvės pensija skiriama ir mokama šio įstatymo 41 straipsnio 2 dalyje nustatyta tvarka.
 
-2. Pasibaigus atidėjimo laikotarpiui, senatvės pensija padidinama 8 procentais už kiekvienus pilnus atidėjimo metus.
+2. Dėl atidėto senatvės pensijos skyrimo senatvės pensijos dydis apskaičiuojamas šio įstatymo 17, 18 ir 23 straipsniuose nustatyta tvarka ir padidinamas 8 procentais už kiekvienus atidėtus 12 mėnesių, bet ne daugiau kaip 40 procentų, išskyrus atvejus, nustatytus šio straipsnio 4 ir 5 dalyse.
 
-3. Atidėti senatvės pensijos skyrimą galima tik pilniems metams, bet ne ilgiau kaip 5 metams.
+3. Asmeniui mokamos senatvės pensijos mokėjimas jo prašymu gali būti atidedamas. Šiuo atveju senatvės pensijos mokėjimas stabdomas nuo kito mėnesio, einančio po mėnesio, kurį asmuo yra pateikęs prašymą, pirmos dienos arba nuo ankstesnio šio asmens prašyme nurodyto mėnesio pirmos dienos, jeigu senatvės pensija už tą mėnesį dar neišmokėta. Pasibaigus senatvės pensijos mokėjimo atidėjimo laikotarpiui, senatvės pensijos dydis padidinamas 8 procentais už kiekvienus 12 mėnesių, bet ne daugiau kaip 40 procentų, išskyrus atvejus, nustatytus šio straipsnio 4 ir 5 dalyse. Atidėto senatvės pensijos mokėjimo laikotarpiu senatvės pensijos dydis naujinamas šio įstatymo 19 straipsnyje nustatyta tvarka.
+
+4. Jei senatvės pensijos atidėto skyrimo ar mokėjimo laikotarpiu asmuo gavo negalios, netekto darbingumo (invalidumo), maitintojo netekimo ar ištarnauto laiko pensiją ar šalpos išmoką, išskyrus šalpos našlaičių pensiją, taip pat jei asmuo senatvės pensijos atidėto skyrimo ar mokėjimo laikotarpiu buvo praradęs teisę gauti senatvės pensiją, senatvės pensija šio straipsnio 2 ir 3 dalyse nustatyta tvarka už laikotarpius, kai asmuo gavo negalios, netekto darbingumo (invalidumo), maitintojo netekimo ar ištarnauto laiko pensiją ar šalpos išmoką, išskyrus šalpos našlaičių pensiją, ar buvo praradęs teisę gauti senatvės pensiją, nedidinama.
+
+5. Jei senatvės pensijos atidėto skyrimo laikotarpis nesutampa su 12 mėnesių terminu, už papildomus laikotarpius senatvės pensija išmokama, neviršijant šio įstatymo 41 straipsnio 2 dalyje nustatyto 12 mėnesių termino, bet nedidinama. Asmens prašymu senatvės pensija gali būti skiriama nuo ankstesnės datos negu prašymo pateikimo data, neviršijant šio įstatymo 41 straipsnio 2 dalyje nustatyto 12 mėnesių termino, o už likusius kiekvienus 12 mėnesių, už kuriuos senatvės pensija nebuvo išmokėta, ji didinama šio straipsnio 2 dalyje nustatyta tvarka.
+
+6. Asmens prašymu senatvės pensijos mokėjimas gali būti atnaujintas nepasibaigus asmens nurodytam jos mokėjimo atidėjimo laikotarpiui. Senatvės pensijos mokėjimas atnaujinamas nuo prašyme dėl senatvės pensijos mokėjimo atnaujinimo nurodytos datos, didinant senatvės pensiją pagal šio straipsnio 3 dalį už kiekvienus 12 mėnesių, už kuriuos senatvės pensija nebuvo išmokėta, o už likusį 12 mėnesių neviršijantį laikotarpį senatvės pensija išmokama, bet nedidinama.
+
+Straipsnio pakeitimai:
+[Nr. XV-802](../../pakeitimai/2026/XV-802.md), 2026-04-09, paskelbta TAR 2026-04-16, i. k. 2026-06197
 
 III SKYRIUS
 SOCIALINIO DRAUDIMO PENSIJOS, SKIRIAMOS ASMENIMS SU NEGALIA
@@ -711,7 +720,9 @@ Straipsnio dalies pakeitimai:
 
 3. Išankstinė senatvės pensija skiriama ir mokama nuo dienos, kurią turintis teisę gauti šią pensiją asmuo kreipėsi dėl jos paskyrimo. Išankstinė senatvės pensija mokama iki senatvės pensijos amžiaus sukakties dienos.
 
-4. Asmens prašymu atidėjus senatvės pensijos skyrimą ar mokėjimą, taikoma šio įstatymo 24 straipsnyje nustatyta senatvės pensijos skyrimo ir mokėjimo tvarka.
+4. Jei senatvės pensijos skyrimas ir (ar) mokėjimas atidedamas, taikoma šio įstatymo 24 straipsnyje nustatyta senatvės pensijos skyrimo ir mokėjimo tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-802](../../pakeitimai/2026/XV-802.md), 2026-04-09, paskelbta TAR 2026-04-16, i. k. 2026-06197
 
 5. Pensijos skiriamos iki gyvos galvos arba laikotarpiui, kuriam pensijos gavėjui pagal šį įstatymą išlieka teisė gauti paskirtą pensiją, išskyrus šio straipsnio 6 dalyje numatytus atvejus. Valstybinio socialinio draudimo fondo administravimo įstaiga, mokanti pensiją, privalo prieš mėnesį raštu ar kitomis informavimo priemonėmis informuoti pensijos gavėją apie pensijos skyrimo termino pasibaigimą.
 
@@ -725,9 +736,10 @@ Straipsnio dalies pakeitimai:
 
 8. Jei pensijos gavėjas pavėluotai kreipiasi dėl pensijos mokėjimo pratęsimo, pensija nepriskaičiuojant palūkanų išmokama už visą laiką, bet ne ilgiau kaip už 3 metus nuo kreipimosi dienos, jeigu pensijos gavėjui teisė gauti pensiją buvo išlikusi.
 
-9. Pensijos ar kompensacijos už ypatingas darbo sąlygas gavėjui mirus (jį paskelbus mirusiu), jį laidojančiam asmeniui išmokama pensija ar (ir) kompensacija už mirties (paskelbimo mirusiu) mėnesį, jeigu ji dar nebuvo išmokėta, ir paskirtos pensijos ar (ir) kompensacijos vieno mėnesio dydžio suma. Pensija ar (ir) kompensacija išmokama ne vėliau kaip per 3 darbo dienas nuo kreipimosi dienos. Pensijos gavėjui apskaičiuotos kitos pensijų sumos, kurios jam priklausė ir kurių jis dėl mirties (paskelbimo mirusiu) negavo, išmokamos mirusio (paskelbto mirusiu) pensijos gavėjo įpėdiniams, kuriems paveldėjimo tvarka pereina mirusio (paskelbto mirusiu) asmens turtas, pateikusiems paveldėjimo teisės liudijimą, arba (ir) mirusį (paskelbtą mirusiu) pensijos gavėją pergyvenusiam sutuoktiniui, pateikusiam nuosavybės teisės į sutuoktinių bendro turto dalį liudijimą.
+9. Pensijos ar kompensacijos už ypatingas darbo sąlygas gavėjui mirus (jį paskelbus mirusiu), jį laidojančiam asmeniui išmokama pensija ar (ir) kompensacija už mirties (paskelbimo mirusiu) mėnesį, jeigu ji dar nebuvo išmokėta, ir paskirtos pensijos ar (ir) kompensacijos vieno mėnesio dydžio suma. Asmeniui mirus senatvės pensijos atidėto mokėjimo laikotarpiu, jį laidojančiam asmeniui išmokama už mirties mėnesį pagal šį įstatymą indeksuotos ir atnaujinto pagal šio įstatymo 19 straipsnį galėjusio priklausyti senatvės pensijos dydžio ir dar vieno mėnesio šios pensijos dydžio suma. Pensija ar (ir) kompensacija išmokama ne vėliau kaip per 3 darbo dienas nuo kreipimosi dienos. Pensijos gavėjui apskaičiuotos kitos pensijų sumos, kurios jam priklausė ir kurių jis dėl mirties (paskelbimo mirusiu) negavo, išmokamos mirusio (paskelbto mirusiu) pensijos gavėjo įpėdiniams, kuriems paveldėjimo tvarka pereina mirusio (paskelbto mirusiu) asmens turtas ir kurie yra pateikę paveldėjimo teisės liudijimą, arba (ir) mirusį (paskelbtą mirusiu) pensijos gavėją pergyvenusiam sutuoktiniui, pateikusiam nuosavybės teisės į sutuoktinių bendro turto dalį liudijimą.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-881](../../pakeitimai/2017/XII-2512.md), 2017-12-12, paskelbta TAR 2017-12-19, i. k. 2017-20433
+[Nr. XV-802](../../pakeitimai/2026/XV-802.md), 2026-04-09, paskelbta TAR 2026-04-16, i. k. 2026-06197
 
 10. Jeigu senatvės, senatvės pensijos asmeniui su negalia, negalios ar netekto darbingumo pensijos bendrosios ir (ar) individualiosios dalių dydžiai pasikeičia atsižvelgus į naujai pateiktus duomenis (šio įstatymo 40 straipsnio 5 dalis), naujo dydžio senatvės, senatvės pensijos asmeniui su negalia, negalios ar netekto darbingumo pensijos bendroji ir (ar) individualioji dalys (dalis) pradedamos (pradedama) mokėti nuo mėnesio, einančio po to mėnesio, kurį duomenys (visi būtini dokumentai) buvo pateikti, pirmos dienos.
 Straipsnio dalies pakeitimai:
@@ -2383,3 +2395,8 @@ Lietuvos Respublikos socialinio draudimo pensijų įstatymo Nr. I-549 58 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-349](../../pakeitimai/2025/XV-349.md), 2025-06-26, paskelbta TAR 2025-06-27, i. k. 2025-11764
 Lietuvos Respublikos socialinio draudimo pensijų įstatymo Nr. I-549 11 ir 12 straipsnių pakeitimo įstatymas
+
+25.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-802](../../pakeitimai/2026/XV-802.md), 2026-04-09, paskelbta TAR 2026-04-16, i. k. 2026-06197
+Lietuvos Respublikos socialinio draudimo pensijų įstatymo Nr. I-549 24 ir 41 straipsnių pakeitimo įstatymas
