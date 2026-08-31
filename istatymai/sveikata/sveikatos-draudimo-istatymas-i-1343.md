@@ -176,11 +176,12 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIII-2081](../../pakeitimai/2019/XIII-2081.md), 2019-04-26, paskelbta TAR 2019-05-06, i. k. 2019-07320
 
-7) užsieniečiai, kuriems suteikta laikinoji apsauga Lietuvos Respublikoje ir kurie yra asmenys iki 18 metų arba asmenys, gaunantys Lietuvos Respublikos įstatymų nustatytą senatvės pensiją, netekto darbingumo pensiją ar šalpos neįgalumo pensiją, arba asmenys, gaunantys šalpos kompensaciją, jiems sukakus Lietuvos Respublikos socialinio draudimo pensijų įstatyme nustatytą senatvės pensijos amžių ar juos pripažinus netekusiais 60 procentų ar daugiau dalyvumo (iki 2023 m. gruodžio 31 d. netekusiais 60 procentų ar daugiau darbingumo), arba senatvės ar negalios pensiją pagal šalies, iš kurios pasitraukusiems asmenims suteikta laikinoji apsauga, teisės aktus, arba Lietuvos Respublikos arba šalies, iš kurios pasitraukusiems asmenims suteikta laikinoji apsauga, teisės aktų nustatyta tvarka yra pripažinti asmenimis su negalia;
+7) užsieniečiai, kuriems suteikta laikinoji apsauga Lietuvos Respublikoje ir kurie yra asmenys iki 18 metų, arba vyresni negu 18 metų asmenys, jeigu jie mokosi pagal bendrojo ugdymo programą (įskaitant asmenis, kurių mokymą pagal bendrojo ugdymo programą ir pagal bendrojo ugdymo programą kartu su profesinio mokymo programa vykdo profesinio mokymo teikėjai, iki šie asmenys baigs bendrojo ugdymo programą), išskyrus pilnamečius asmenis, kurie mokosi pagal suaugusiųjų pradinio, pagrindinio, vidurinio ugdymo programas, arba asmenys, gaunantys Lietuvos Respublikos įstatymų nustatytą socialinio draudimo senatvės pensiją, negalios (netekto darbingumo) pensiją ar šalpos negalios pensiją, arba asmenys, gaunantys šalpos kompensaciją, jiems sukakus Lietuvos Respublikos socialinio draudimo pensijų įstatyme nustatytą senatvės pensijos amžių ar juos pripažinus netekusiais 60 procentų ar daugiau dalyvumo (iki 2023 m. gruodžio 31 d. netekusiais 60 procentų ar daugiau darbingumo), arba senatvės ar negalios pensiją pagal šalies, iš kurios pasitraukusiems asmenims suteikta laikinoji apsauga, teisės aktus, arba Lietuvos Respublikos arba šalies, iš kurios pasitraukusiems asmenims suteikta laikinoji apsauga, teisės aktų nustatyta tvarka yra pripažinti asmenimis su negalia;
 Papildyta straipsnio punktu:
 [Nr. XIV-1636](../../pakeitimai/2022/XIV-1636.md), 2022-12-08, paskelbta TAR 2022-12-13, i. k. 2022-25403
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1942](../../pakeitimai/2023/XIV-1942.md), 2023-05-11, paskelbta TAR 2023-05-23, i. k. 2023-09693
+[Nr. XV-960](../../pakeitimai/2026/XV-960.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08552
 
 8) asmenų, nurodytų šios dalies 1 ir 2 punktuose, sutuoktiniai arba asmenys, su kuriais yra sudaryta registruotos partnerystės sutartis, ir (arba) nepilnamečiai jų šeimos nariai, turintys leidimą laikinai gyventi Lietuvos Respublikoje arba Sąjungos piliečio šeimos nario leidimo gyventi šalyje kortelę, patvirtinančią jo teisę laikinai gyventi Lietuvos Respublikoje.
 Papildyta straipsnio punktu:
@@ -575,7 +576,9 @@ Papildyta straipsniu:
 
 1) gaunantiems socialinio draudimo senatvės pensiją;
 
-2) senatvės pensijos amžių sukakusiems asmenims, kurie gauna šalpos neįgalumo pensiją, socialinę pensiją ar šalpos kompensaciją, arba asmenims, gaunantiems šalpos senatvės pensiją;
+2) senatvės pensijos amžių sukakusiems asmenims, kurie gauna šalpos negalios pensiją, socialinę pensiją ar šalpos kompensaciją, arba asmenims, gaunantiems šalpos senatvės pensiją;
+Straipsnio punkto pakeitimai:
+[Nr. XV-960](../../pakeitimai/2026/XV-960.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08552
 
 3) asmenims, kuriems nustatytas 30–40 procentų dalyvumo lygis (iki 2023 m. gruodžio 31 d. nustatytas 30–40 procentų darbingumo lygis ar iki 2005 m. liepos 1 d. pripažintiems II grupės invalidais).
 
@@ -2085,3 +2088,8 @@ Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 6 straipsnio ir pri
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-824](../../pakeitimai/2026/XV-824.md), 2026-04-16, paskelbta TAR 2026-04-21, i. k. 2026-06395
 Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 8 straipsnio pakeitimo įstatymas
+
+64.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-960](../../pakeitimai/2026/XV-960.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08552
+Lietuvos Respublikos sveikatos draudimo įstatymo Nr. I-1343 6 ir 10 straipsnių pakeitimo įstatymas
