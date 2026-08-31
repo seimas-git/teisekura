@@ -1,3 +1,10 @@
+Konstitucinis įstatymas paskelbtas: TAR 2022-07-11, i. k. 2022-15209
+
+TAR pastaba. 2026 m. liepos 7 d. įstatymo Nr. XV-1129 nuostatos taikomos referendumams, kurių politinė kampanija pradedama nuo 2026 m. rugsėjo 1 d.
+Lietuvos Respublikos Seimas, Konstitucinis įstatymas
+[Nr. XV-1129](../pakeitimai/2026/XV-1129.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11968
+Lietuvos Respublikos referendumo konstitucinio įstatymo Nr. XIV-1163 12 straipsnio ir priedo pakeitimo konstitucinis įstatymas
+
 LIETUVOS RESPUBLIKOS
 REFERENDUMO KONSTITUCINIS
 ĮSTATYMAS
@@ -145,7 +152,9 @@ REFERENDUMO INICIJAVIMAS IR PASKELBIMAS
 
 1. Vyriausiosios rinkimų komisijos išduodamas piliečių parašų rinkimo lapas turi atitikti šio įstatymo priede nustatytą formą. Piliečių parašų rinkimo lape gali būti papildoma informacija, reikalinga šiame įstatyme nustatytiems reikalavimams užtikrinti.
 
-2. Piliečių parašų rinkimo lapo pabaigoje turi būti nurodomi parašus rinkusio piliečio vardas ir pavardė, jo paso arba asmens tapatybės kortelės numeris, gyvenamoji vieta, parašas.
+2. Piliečių parašų rinkimo lapo pabaigoje turi būti nurodomi parašus rinkusio piliečio vardas ir pavardė, jo paso arba asmens tapatybės kortelės numeris, parašas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1129](../pakeitimai/2026/XV-1129.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11968
 
 3. Grupė, remdamasi Vyriausiosios rinkimų komisijos sprendimu įregistruoti grupę, turi teisę organizuoti piliečių parašų rinkimą ir apie tai daryti pranešimus visuomenės informavimo priemonėse. Grupės įgalioti atstovai, užtikrindami piliečių parašų rinkimo lape pasirašančių piliečių duomenų apsaugą, turi teisę rinkti piliečių parašus viešose vietose, piliečių sutikimu – jų gyvenamosiose patalpose.
 
@@ -532,7 +541,17 @@ Aš, Lietuvos Respublikos pilietis (-ė), patvirtinu, kad remiu reikalavimą pas
  Parašas
  Data
 
-Parašus surinko _____________________________________________________________________________
-(piliečio vardas ir pavardė, paso ar asmens tapatybės kortelės numeris, gyvenamoji vieta, parašas)
+Parašus surinko___________________________________________________________________
+(piliečio vardas ir pavardė, paso ar asmens tapatybės kortelės numeris, parašas)
 
 ______________________
+
+Priedo pakeitimai:
+[Nr. XV-1129](../pakeitimai/2026/XV-1129.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11968
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Konstitucinis įstatymas
+[Nr. XV-1129](../pakeitimai/2026/XV-1129.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11968
+Lietuvos Respublikos referendumo konstitucinio įstatymo Nr. XIV-1163 12 straipsnio ir priedo pakeitimo konstitucinis įstatymas
