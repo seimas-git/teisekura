@@ -271,7 +271,13 @@ Straipsnio pakeitimai:
 
 3) pagalbai kitoms valstybėms suteikti pagal galiojančias Lietuvos Respublikos tarptautines sutartis arba kai kitos valstybės ar tarptautinės organizacijos pateikia prašymą suteikti pagalbą materialiniais ištekliais arba pagalbai Lietuvos Respublikos piliečiams užsienyje krizės ar ekstremaliosios situacijos atvejais.
 
-2. Šio straipsnio 1 dalyje nustatytais atvejais Vyriausybė priima sprendimą panaudoti valstybės rezervo lėšas, valstybės rezervo materialinių išteklių atsargas, valstybės rezervo paslaugas, naftos produktų ir naftos valstybės atsargas, išskyrus šio straipsnio 4 dalyje nurodytą išimtį. Valstybės rezervo lėšos skiriamos ir naudojamos Vyriausybės nustatyta tvarka.
+11. Lietuvos Respublikos karinės jėgos naudojimo statuto 18 straipsnyje nustatytoms kompensacijoms išmokėti ar žalai atlyginti gali būti naudojamos valstybės rezervo lėšos.
+Papildyta straipsnio dalimi:
+[Nr. XV-1108](../../pakeitimai/2026/XV-1108.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11775
+
+2. Šio straipsnio 1 ir 11 dalyse nustatytais atvejais Vyriausybė priima sprendimą panaudoti valstybės rezervo lėšas, valstybės rezervo materialinių išteklių atsargas, valstybės rezervo paslaugas, naftos produktų ir naftos valstybės atsargas, išskyrus šio straipsnio 4 dalyje nurodytą išimtį. Valstybės rezervo lėšos skiriamos ir naudojamos Vyriausybės nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1108](../../pakeitimai/2026/XV-1108.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11775
 
 3. Vyriausybė ar jos pavedimu valstybės rezervo tvarkytojas nustato valstybės, savivaldybių institucijas ir įstaigas, kitas įstaigas ir ūkio subjektus, gyventojus, Lietuvos Respublikos piliečius užsienyje, kuriems paskirstomos valstybės rezervo lėšos ir valstybės rezervo materialinių išteklių atsargos, naftos produktų ir naftos valstybės atsargos ir teikiamos valstybės rezervo paslaugos.
 
@@ -481,3 +487,8 @@ Lietuvos Respublikos valstybės rezervo įstatymo Nr. VIII-1908 6, 9, 10, 11, 12
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-876](../../pakeitimai/2026/XV-876.md), 2026-05-07, paskelbta TAR 2026-05-12, i. k. 2026-07969
 Lietuvos Respublikos valstybės rezervo įstatymo Nr. VIII-1908 2, 4, 6, 8, 9, 10, 11, 13, 16, 17, 18-1 ir 19 straipsnių pakeitimo ir Įstatymo papildymo 11-1 straipsniu įstatymas
+
+11.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1108](../../pakeitimai/2026/XV-1108.md), 2026-06-30, paskelbta TAR 2026-07-10, i. k. 2026-11775
+Lietuvos Respublikos valstybės rezervo įstatymo Nr. VIII-1908 13 straipsnio pakeitimo įstatymas
