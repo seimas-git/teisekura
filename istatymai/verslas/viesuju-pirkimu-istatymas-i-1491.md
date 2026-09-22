@@ -240,13 +240,14 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIII-2158](../../pakeitimai/2019/XIII-2158.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09411
 
-49. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos baudžiamajame kodekse, Pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatyme, Lietuvos Respublikos visuomenės informavimo įstatyme, Lietuvos Respublikos finansinių priemonių rinkų įstatyme, Lietuvos Respublikos elektroninių ryšių įstatyme, Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme, Lietuvos Respublikos viešojo administravimo įstatyme, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme, Lietuvos Respublikos konkurencijos įstatyme, Lietuvos Respublikos koncesijų įstatyme, Lietuvos Respublikos vidaus kontrolės ir vidaus audito įstatyme, Lietuvos Respublikos socialinių paslaugų įstatyme, Lietuvos Respublikos juridinių asmenų nemokumo įstatyme, Lietuvos Respublikos žemės ūkio, maisto ūkio ir kaimo plėtros įstatyme, Lietuvos Respublikos atsiskaitymo už žemės ūkio produkciją įstatyme, Lietuvos Respublikos nesąžiningos prekybos praktikos žemės ūkio ir maisto produktų tiekimo grandinėje draudimo įstatyme, Lietuvos Respublikos kibernetinio saugumo įstatyme.
+49. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos atsiskaitymo už žemės ūkio produkciją įstatyme, Lietuvos Respublikos baudžiamajame kodekse, Lietuvos Respublikos elektroninių ryšių įstatyme, Lietuvos Respublikos finansinių priemonių rinkų įstatyme, Lietuvos Respublikos juridinių asmenų nemokumo įstatyme, Lietuvos Respublikos kibernetinio saugumo įstatyme, Lietuvos Respublikos koncesijų įstatyme, Lietuvos Respublikos konkurencijos įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme, Lietuvos Respublikos nesąžiningos prekybos praktikos žemės ūkio ir maisto produktų tiekimo grandinėje draudimo įstatyme, Pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatyme, Lietuvos Respublikos socialinių paslaugų įstatyme, Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme, Lietuvos Respublikos vidaus kontrolės ir vidaus audito įstatyme, Lietuvos Respublikos viešojo administravimo įstatyme, Lietuvos Respublikos visuomenės informavimo įstatyme, Lietuvos Respublikos žemės ūkio, maisto ūkio ir kaimo plėtros įstatyme.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2158](../../pakeitimai/2019/XIII-2158.md), 2019-05-30, paskelbta TAR 2019-06-10, i. k. 2019-09411
 [Nr. XIV-954](../../pakeitimai/2022/XIV-954.md), 2022-03-17, paskelbta TAR 2022-03-23, i. k. 2022-05371
 [Nr. XIV-1669](../../pakeitimai/2022/XIV-1392.md), 2022-12-13, paskelbta TAR 2022-12-29, i. k. 2022-27253
 [Nr. XIV-2441](../../pakeitimai/2023/XIV-2002.md), 2023-12-21, paskelbta TAR 2023-12-29, i. k. 2023-25934
 [Nr. XIV-2909](../../pakeitimai/2024/XIV-2909.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13544
+[Nr. XV-1197](../../pakeitimai/2026/XV-1197.md), 2026-09-22, paskelbta TAR 2026-10-01, i. k. 2026-15045
 
 3 straipsnis. Klasifikacija
 
@@ -469,7 +470,7 @@ Papildyta straipsnio dalimi:
 
 101 straipsnis. Bendradarbiavimo sutartys
 
-Šio įstatymo reikalavimai netaikomi bendradarbiavimo sutartims, kurias sudaro dvi ar daugiau perkančiųjų organizacijų, kai yra visos šios sąlygos kartu:
+1. Šio įstatymo reikalavimai netaikomi bendradarbiavimo sutartims, kurias sudaro dvi ar daugiau perkančiųjų organizacijų, kai yra visos šios sąlygos kartu:
 
 1) sutartimi nustatomas ar įgyvendinamas dalyvaujančių perkančiųjų organizacijų bendradarbiavimas, siekiant užtikrinti, kad, teikiant viešąsias paslaugas, būtų siekiama Vyriausybės patvirtintų bendrų jų tikslų;
 
@@ -477,8 +478,10 @@ Papildyta straipsnio dalimi:
 
 3) dalyvaujančios perkančiosios organizacijos rinkoje vykdo mažiau kaip 20 procentų tos veiklos, kurią apima bendradarbiavimas. Vertinant, ar perkančioji organizacija atitinka šią sąlygą, atsižvelgiama į 3 metų iki sutarties sudarymo duomenis apie šios perkančiosios organizacijos vidutinę bendrąją apyvartą iš tos veiklos arba į kitą perkančiosios organizacijos ta veikla grindžiamą rodiklį. Jeigu bendradarbiavimo sutartį sudaranti perkančioji organizacija veiklą vykdo trumpiau kaip 3 finansinius metus ar dėl jos reorganizavimo šioje dalyje nurodyti duomenys yra nebeaktualūs, vertinant, ar ji atitinka šią sąlygą, gali būti remiamasi jos veiklos planais.
 
-Papildyta straipsniu:
-[Nr. XIV-1186](../../pakeitimai/2022/XIV-1186.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15171
+2. Šio straipsnio 1 dalies 1 punkte numatytas reikalavimas Vyriausybei patvirtinti bendrus tikslus netaikomas bendradarbiavimo sutartims, kurias sudaro dvi ar daugiau perkančiųjų organizacijų, kai toks bendradarbiavimas skirtas ypatingos svarbos infrastruktūros viešosios paslaugos nepertraukiamumo užtikrinimui avarijų, sutrikimų, gedimų ir (ar) ekstremaliųjų įvykių atveju.
+
+Straipsnio pakeitimai:
+[Nr. XV-1197](../../pakeitimai/2026/XV-1197.md), 2026-09-22, paskelbta TAR 2026-10-01, i. k. 2026-15045
 
 KETVIRTASIS SKIRSNIS
 PIRKIMŲ YPATUMAI
@@ -4504,3 +4507,8 @@ Lietuvos Respublikos viešųjų pirkimų įstatymo Nr. I-1491 7 priedo pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-933](../../pakeitimai/2026/XV-933.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08541
 Lietuvos Respublikos viešųjų pirkimų įstatymo Nr. I-1491 95 straipsnio pakeitimo įstatymas
+
+35.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1197](../../pakeitimai/2026/XV-1197.md), 2026-09-22, paskelbta TAR 2026-10-01, i. k. 2026-15045
+Lietuvos Respublikos viešųjų pirkimų įstatymo Nr. I-1491 2 ir 10-1 straipsnių pakeitimo įstatymas
