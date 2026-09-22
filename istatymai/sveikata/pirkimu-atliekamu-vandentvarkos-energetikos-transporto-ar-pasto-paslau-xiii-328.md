@@ -138,12 +138,12 @@ Papildyta straipsnio dalimi:
 
 2) perkant prekes ar paslaugas – pirkimo dokumentuose nustatyti produktui ar paslaugai apibūdinti reikalingi duomenys: kokybės lygis, poveikio aplinkai ir klimatui rodikliai, tinkamumo visiems naudotojams reikalavimai (taip pat galimybės naudotis neįgaliesiems) ir jų atitikties įvertinimas, eksploatacinės ypatybės, produkto vartojimas (naudojimas), saugumo reikalavimai arba duomenys, apimantys produkto reikalavimus: pavadinimas, kuriuo produktas parduodamas, terminija, simboliai, bandymai ir bandymų metodai, pakavimas, žymėjimas ir ženklinimas, vartojimo (naudojimo) instrukcijos, gamybos procesai ir metodai bet kuriuo prekės ar paslaugos gyvavimo ciklo etapu, taip pat atitikties įvertinimo tvarka.
 
-28. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Viešųjų pirkimų įstatyme, Lietuvos Respublikos visuomenės informavimo įstatyme, Lietuvos Respublikos finansinių priemonių rinkų įstatyme, Lietuvos Respublikos elektroninių ryšių įstatyme, Lietuvos Respublikos pašto įstatyme, Lietuvos Respublikos šilumos ūkio įstatyme, Lietuvos Respublikos elektros energetikos įstatyme, Lietuvos Respublikos gamtinių dujų įstatyme, Lietuvos Respublikos geriamojo vandens tiekimo ir nuotekų tvarkymo įstatyme, Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme, Lietuvos Respublikos viešojo administravimo įstatyme, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme, Lietuvos Respublikos konkurencijos įstatyme, Lietuvos Respublikos vidaus kontrolės ir vidaus audito įstatyme, Lietuvos Respublikos koncesijų įstatyme, Lietuvos Respublikos kibernetinio saugumo įstatyme.
-
+28. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos elektroninių ryšių įstatyme, Lietuvos Respublikos elektros energetikos įstatyme, Lietuvos Respublikos finansinių priemonių rinkų įstatyme, Lietuvos Respublikos gamtinių dujų įstatyme, Lietuvos Respublikos geriamojo vandens tiekimo ir nuotekų tvarkymo įstatyme, Lietuvos Respublikos kibernetinio saugumo įstatyme, Lietuvos Respublikos koncesijų įstatyme, Lietuvos Respublikos konkurencijos įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme, Lietuvos Respublikos pašto įstatyme, Lietuvos Respublikos šilumos ūkio įstatyme, Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme, Lietuvos Respublikos vidaus kontrolės ir vidaus audito įstatyme, Lietuvos Respublikos viešojo administravimo įstatyme, Lietuvos Respublikos viešųjų pirkimų įstatyme, Lietuvos Respublikos visuomenės informavimo įstatyme.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-955](../../pakeitimai/2022/XIV-955.md), 2022-03-17, paskelbta TAR 2022-03-23, i. k. 2022-05374
 [Nr. XIV-1672](../../pakeitimai/2022/XIV-1394.md), 2022-12-13, paskelbta TAR 2022-12-29, i. k. 2022-27262
 [Nr. XIV-2910](../../pakeitimai/2024/XIV-2910.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13545
+[Nr. XV-1196](../../pakeitimai/2026/XV-1196.md), 2026-09-22, paskelbta TAR 2026-10-01, i. k. 2026-15044
 
 3 straipsnis. Klasifikacija
 
@@ -508,6 +508,19 @@ Papildyta straipsnio dalimi:
 
 Papildyta straipsniu:
 [Nr. XIV-1672](../../pakeitimai/2022/XIV-1394.md), 2022-12-13, paskelbta TAR 2022-12-29, i. k. 2022-27262
+
+192 straipsnis. Bendradarbiavimo sutartys
+
+Šio įstatymo reikalavimai netaikomi bendradarbiavimo sutartims, kurias sudaro dvi ar daugiau perkančiųjų organizacijų, kai yra visos šios sąlygos kartu:
+
+1) sutartimi nustatomas ar įgyvendinamas dalyvaujančių perkančiųjų organizacijų bendradarbiavimas siekiant bendrų tikslų viešųjų paslaugų teikimo nepertraukiamumo užtikrinimui ypatingos svarbos infrastruktūros avarijų, sutrikimų, gedimų ir (ar) ekstremaliųjų įvykių atveju;
+
+2) bendradarbiavimas įgyvendinamas vadovaujantis vien su viešuoju interesu susijusiais motyvais;
+
+3) dalyvaujančios perkančiosios organizacijos rinkoje vykdo mažiau kaip 20 procentų tos veiklos, kurią apima bendradarbiavimas. Vertinant, ar perkančioji organizacija atitinka šią sąlygą, atsižvelgiama į 3 metų iki sutarties sudarymo duomenis apie šios perkančiosios organizacijos vidutinę bendrąją apyvartą iš tos veiklos arba į kitą perkančiosios organizacijos ta veikla grindžiamą rodiklį. Jeigu bendradarbiavimo sutartį sudaranti perkančioji organizacija veiklą vykdo trumpiau kaip 3 finansinius metus ar dėl jos reorganizavimo šioje dalyje nurodyti duomenys yra nebeaktualūs, vertinant, ar ji atitinka šią sąlygą, gali būti remiamasi jos veiklos planais.
+
+Papildyta straipsniu:
+[Nr. XV-1196](../../pakeitimai/2026/XV-1196.md), 2026-09-22, paskelbta TAR 2026-10-01, i. k. 2026-15044
 
 PENKTASIS SKIRSNIS
 PIRKIMŲ YPATUMAI
@@ -3656,3 +3669,8 @@ Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-934](../../pakeitimai/2026/XV-934.md), 2026-05-14, paskelbta TAR 2026-05-21, i. k. 2026-08542
 Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymo Nr. XIII-328 16 ir 101 straipsnių pakeitimo įstatymas
+
+17.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1196](../../pakeitimai/2026/XV-1196.md), 2026-09-22, paskelbta TAR 2026-10-01, i. k. 2026-15044
+Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymo Nr. XIII-328 2 straipsnio pakeitimo ir įstatymo papildymo 19-2 straipsniu įstatymas
