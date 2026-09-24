@@ -548,7 +548,9 @@ Straipsnio punkto pakeitimai:
 
 5. Tarybos pirmininkas ir nariai yra valstybės pareigūnai. Jų statuso ypatumus nustato šis įstatymas. Tarybos pirmininkui ir nariams Lietuvos Respublikos darbo kodeksas taikomas tiek, kiek jų statuso nereglamentuoja šis įstatymas.
 
-6. Tarybos pirmininko darbo užmokestis yra lygus 5 (penkiems) šalies ūkio darbuotojų praėjusių kalendorinių metų vidutinių mėnesinių bruto darbo užmokesčių, kuriuos apskaičiuoja ir skelbia Lietuvos statistikos departamentas, vidurkio dydžiams. Tarybos pirmininko pavaduotojo darbo užmokestis yra lygus 95 procentams Tarybos pirmininko darbo užmokesčio dydžio. Tarybos narių darbo užmokestis yra lygus 90 procentų Tarybos pirmininko darbo užmokesčio dydžio. Jeigu nėra apskaičiuotas ir paskelbtas praėjusių kalendorinių metų šalies ūkio darbuotojų vidutinių mėnesinių bruto darbo užmokesčio vidurkis, Tarybos pirmininko atlyginimo dydis skaičiuojamas pagal užpraeitų kalendorinių metų duomenis tol, kol Lietuvos statistikos departamentas apskaičiuoja ir paskelbia praėjusių kalendorinių metų duomenis.
+6. Tarybos pirmininko darbo užmokestis yra lygus 5 (penkiems) šalies ūkio darbuotojų praėjusių kalendorinių metų vidutinių mėnesinių bruto darbo užmokesčių, kuriuos apskaičiuoja ir skelbia Valstybės duomenų agentūra, vidurkio dydžiams. Tarybos pirmininko pavaduotojo darbo užmokestis yra lygus 95 procentams Tarybos pirmininko darbo užmokesčio dydžio. Tarybos narių darbo užmokestis yra lygus 90 procentų Tarybos pirmininko darbo užmokesčio dydžio. Jeigu nėra apskaičiuotas ir paskelbtas praėjusių kalendorinių metų vidutinių mėnesinių bruto darbo užmokesčių šalies ūkyje vidurkis, Tarybos pirmininko atlyginimo dydis skaičiuojamas pagal užpraeitų kalendorinių metų duomenis tol, kol Valstybės duomenų agentūra apskaičiuoja ir paskelbia praėjusių kalendorinių metų duomenis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1204](../../pakeitimai/2026/XV-1204.md), 2026-09-24, paskelbta TAR 2026-10-01, i. k. 2026-15065
 
 7. Tarybos pirmininkas ir jos nariai atleidžiami iš pareigų tik:
 
@@ -639,14 +641,17 @@ Straipsnio punkto pakeitimai:
 
 19) skiria šio įstatymo 36 straipsnyje nustatytas sankcijas;
 
-20) tiria Reglamento (ES) Nr. 1227/2011 pažeidimus ir atlieka energetikos įmonių veiklos, didmeninės energijos rinkos dalyvių, profesionaliai sandorius organizuojančių ar vykdančių asmenų, energetikos objektų, energetikos įrenginių ir vartotojų energetikos įrenginių patikrinimus;
+20) tiria Reglamento (ES) Nr. 1227/2011 pažeidimus ir atlieka energetikos įmonių veiklos, didmeninės energijos rinkos dalyvių, profesionaliai sandorius organizuojančių ar vykdančių asmenų, energetikos objektų, energetikos įrenginių ir vartotojų energetikos įrenginių patikrinimus, įskaitant gamtinių dujų perdavimo sistemos operatoriaus, gamtinių dujų skirstymo sistemos operatoriaus planinius ir neplaninius patikrinimus, kuriuos Taryba turi teisę atlikti kartu su kitomis paskirtomis kompetentingomis institucijomis pagal Reglamentą (ES) 2024/1787, dėl reikalavimų, numatytų Reglamento (ES) 2024/1787 14 straipsnyje, laikymosi, vadovaudamasi Reglamento (ES) Nr. 2024/1787 6 straipsnio 1–5 dalimis, kiek tai susiję su atitiktimi techniniams reikalavimams;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2840](../../pakeitimai/2024/XIV-2840.md), 2024-06-25, paskelbta TAR 2024-07-05, i. k. 2024-12635
 [Nr. XV-310](../../pakeitimai/2025/XV-310.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11979
+[Nr. XV-1204](../../pakeitimai/2026/XV-1204.md), 2026-09-24, paskelbta TAR 2026-10-01, i. k. 2026-15065
 
 21) išduoda energetikos įrenginių įrengimo ir eksploatavimo veiklos atestatus, juos keičia, sustabdo atestatų galiojimą, panaikina galiojimo sustabdymą, panaikina atestatų galiojimą ir kontroliuoja energetikos įrenginių įrengimo ir eksploatavimo reguliuojamąją veiklą;
 
-22) nustatyta tvarka kontroliuoja energetikos objektų, energetikos įrenginių techninę saugą, eksploatavimą, energijos ir energijos išteklių gamybos, perdavimo, skirstymo, tiekimo patikimumą ir vartojimo efektyvumą;
+22) nustatyta tvarka kontroliuoja energetikos objektų, energetikos įrenginių techninę saugą, eksploatavimą, energijos ir energijos išteklių gamybos, perdavimo, skirstymo, tiekimo patikimumą ir vartojimo efektyvumą, įskaitant Reglamento (ES) Nr. 2024/1787 14 straipsnyje numatytų reikalavimų gamtinių dujų perdavimo sistemos operatoriui, gamtinių dujų skirstymo sistemos operatoriui dėl išmetamo metano kiekio nuotėkių aptikimo ir remonto laikymąsi;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1204](../../pakeitimai/2026/XV-1204.md), 2026-09-24, paskelbta TAR 2026-10-01, i. k. 2026-15065
 
 23) tiria energetikos objektų, įrenginių avarijas ir darbo sutrikimus, dalyvauja tiriant nelaimingus atsitikimus darbe ir buityje, susijusius su energijos vartojimu;
 
@@ -1607,7 +1612,9 @@ Papildyta straipsnio dalimi:
 
 241 straipsnis. Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimai, energetikos įmonių reguliuojamosios veiklos, energetikos objektų, energetikos įrenginių ir vartotojų energetikos įrenginių patikrinimai
 
-1. Taryba, vadovaudamasi šio įstatymo ir Lietuvos Respublikos viešojo administravimo įstatymo nuostatomis, prižiūrėdama, kaip asmenys laikosi Reglamente (ES) Nr. 1227/2011 nustatytų draudimų ir įpareigojimų, energetikos įmonės ir didmeninės energijos rinkos dalyviai vykdo veiklą, atlikdama Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimus, energetikos valstybinę kontrolę ir priežiūrą, atlieka energetikos įmonių veiklos, didmeninės energijos rinkos dalyvių, energetikos objektų, energetikos įrenginių ir vartotojų energetikos įrenginių patikrinimus. Atlikdama patikrinimus, įskaitant Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimus, Taryba turi teisę:
+1. Taryba, vadovaudamasi šio įstatymo ir Lietuvos Respublikos viešojo administravimo įstatymo nuostatomis prižiūrėdama, kaip asmenys laikosi Reglamente (ES) Nr. 1227/2011 nustatytų draudimų ir įpareigojimų, energetikos įmonės ir didmeninės energijos rinkos dalyviai vykdo veiklą, atlikdama Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimus, energetikos valstybinę kontrolę ir priežiūrą, energetikos ministro nustatyta tvarka vykdydama kompetentingos institucijos funkcijas, nustatytas Reglamento (ES) Nr. 2024/1787 27 straipsnio 1 dalyje, 28 straipsnio 1 ir 2 dalyse, 29 straipsnio 1 ir 2 dalyse, ir Reglamente (ES) Nr. 2024/1787 nustatytų įpareigojimų įgyvendinimo priežiūrą, atlieka energetikos įmonių veiklos, didmeninės energijos rinkos dalyvių, energetikos objektų, energetikos įrenginių ir vartotojų energetikos įrenginių patikrinimus. Atlikdama patikrinimus, įskaitant Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimus, Taryba turi teisę:
+Straipsnio dalies pakeitimai:
+[Nr. XV-1204](../../pakeitimai/2026/XV-1204.md), 2026-09-24, paskelbta TAR 2026-10-01, i. k. 2026-15065
 
 1) šio ir kitų įstatymų nustatyta tvarka neatlygintinai gauti visą patikrinimui atlikti būtiną ir reikalingą informaciją, duomenis, dokumentus (neatsižvelgiant į tai, kokioje laikmenoje jie saugomi), jų kopijas ir išrašus;
 
@@ -1700,9 +1707,10 @@ Straipsnio pakeitimai:
 
 242 straipsnis. Privalomieji nurodymai
 
-1. Tarybos įgalioti Tarybos administracijos valstybės tarnautojai, atlikdami Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimus, nustatę energetikos veiklą, energetikos objektų, energetikos įrenginių ar vartotojų energetikos įrenginių eksploatavimą reglamentuojančių teisės aktų reikalavimų nesilaikymo ar netinkamo vykdymo faktą, Tarybos nustatyta tvarka turi teisę asmeniui duoti privalomąjį nurodymą.
+1. Tarybos įgalioti Tarybos administracijos valstybės tarnautojai, atlikdami Energetikos įstatymo 241 straipsnio 1 dalyje nurodytus patikrinimus, įskaitant Reglamento (ES) Nr. 1227/2011 pažeidimo tyrimus, ir nustatę energetikos veiklą, energetikos objektų, energetikos įrenginių ar vartotojų energetikos įrenginių eksploatavimą reglamentuojančių teisės aktų reikalavimų nesilaikymo ar netinkamo vykdymo faktą, Tarybos nustatyta tvarka turi teisę asmeniui duoti privalomąjį nurodymą.
 Straipsnio dalies pakeitimai:
 [Nr. XV-310](../../pakeitimai/2025/XV-310.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11979
+[Nr. XV-1204](../../pakeitimai/2026/XV-1204.md), 2026-09-24, paskelbta TAR 2026-10-01, i. k. 2026-15065
 
 2. Privalomasis nurodymas gali būti duodamas šiais atvejais:
 
@@ -1986,7 +1994,9 @@ Straipsnio pakeitimai:
 
 32 straipsnis. Energijos tranzitas
 
-1. Energijos ar energijos išteklių tranzitas vyksta pagal energijos ar energijos išteklių siuntėjo, gavėjo ir perdavimo energetikos objektus valdančių energetikos įmonių sudarytas sutartis, vadovaujantis Energetikos chartijos sutarties nuostatomis ir atsižvelgiant į esamų perdavimo objektų pajėgumą ir šalies poreikių tenkinimo prioritetus.
+1. Energijos ar energijos išteklių tranzitas vyksta pagal energijos ar energijos išteklių siuntėjo, gavėjo ir perdavimo energetikos objektus valdančių energetikos įmonių sudarytas sutartis ir atsižvelgiant į esamų perdavimo objektų pajėgumus ir šalies poreikių tenkinimo prioritetus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1204](../../pakeitimai/2026/XV-1204.md), 2026-09-24, paskelbta TAR 2026-10-01, i. k. 2026-15065
 
 2. Perdavimo objektus valdančios energetikos įmonės teikia Tarybai informaciją apie kiekvieną energijos tranzito pareikalavimą, sudarytas energijos tranzito sutartis ir atsisakymus jas sudaryti. Atsisakymas sudaryti energijos tranzito sutartį turi būti tinkamai motyvuotas.
 Straipsnio dalies pakeitimai:
@@ -2115,6 +2125,38 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XV-310](../../pakeitimai/2025/XV-310.md), 2025-06-19, paskelbta TAR 2025-06-30, i. k. 2025-11979
 
+22. Už Reglamento (ES) Nr. 2024/1787 pažeidimus Taryba skiria sankcijas:
+
+1) gamtinių dujų sistemų operatoriams už Reglamento (ES) Nr. 2024/1787 6 straipsnio 6 dalies, 14 straipsnio 1, 2, 5, 6, 8–14 dalių pažeidimus piniginę baudą iki 10 procentų praėjusių finansinių metų metinės apyvartos;
+
+2) už Reglamento (ES) Nr. 2024/1787 27 straipsnio 1 dalies, 28 straipsnio 1 ir 2 dalių, 29 straipsnio 1 ir 2 dalių pažeidimus:
+
+a) juridiniams asmenims skiria piniginę baudą iki 10 procentų praėjusių finansinių metų metinės apyvartos;
+
+b) fiziniams asmenims skiria piniginę baudą iki 10 procentų praėjusių kalendorinių metų metinių pajamų
+TAR pastaba. 22 dalies 2 punktas įsigalioja 2030 m. sausio 1 d. arba dieną, kai nustoja galioti Europos Komisijos oficialiai paskelbtomis rekomendacijomis nustatytas Reglamento (ES) 2024/1787 nuostatų dėl sankcijų taikymo atidėjimo mechanizmas.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-1204](../../pakeitimai/2026/XV-1204.md), 2026-09-24, paskelbta TAR 2026-10-01, i. k. 2026-15065
+
+23. Taryba, vykdydama sankcijų už Reglamento (ES) Nr. 2024/1787 14 straipsnio 14 dalies, 27 straipsnio 1 dalies, 28 straipsnio 1 ir 2 dalių bei 29 straipsnio 1 ir 2 dalių pažeidimus skyrimo procedūrą, turi teisę:
+
+1) įpareigoti asmenį nutraukti pažeidimą;
+
+2) skelbti viešus įspėjimus arba pranešimus
+TAR pastaba. 23 dalis įsigalioja 2030 m. sausio 1 d. arba dieną, kai nustoja galioti Europos Komisijos oficialiai paskelbtomis rekomendacijomis nustatytas Reglamento (ES) 2024/1787 nuostatų dėl sankcijų taikymo atidėjimo mechanizmas
+
+Papildyta straipsnio dalimi:
+[Nr. XV-1204](../../pakeitimai/2026/XV-1204.md), 2026-09-24, paskelbta TAR 2026-10-01, i. k. 2026-15065
+
+24. Už Tarybos įpareigojimų nutraukti Reglamento (ES) Nr. 2024/1787 pažeidimus, pateikti informaciją, kitų Tarybos teisėtų įpareigojimų ir (ar) nurodymų nevykdymą, taip pat už trukdymą atlikti patikrinimą Taryba turi teisę Reglamente (ES) Nr. 2024/1787 nurodytiems asmenims skirti periodinę baudą, kurios dydis juridiniam asmeniui yra 3 procentai praėjusių finansinių metų vidutinių dienos pajamų už kiekvieną pažeidimo vykdymo (tęsimo) dieną, fiziniam asmeniui – 2 procentai praėjusių kalendorinių metų vidutinių dienos pajamų už kiekvieną pažeidimo vykdymo (tęsimo) dieną. Šioje dalyje nurodyta periodinė bauda skiriama už laikotarpį, kuris prasideda nuo Tarybos nutarimo skirti baudą priėmimo dienos ir baigiasi tą dieną, kai baigiasi pažeidimo vykdymas (tęsimas). Periodinė bauda gali būti skiriama ne ilgesniam kaip šešių mėnesių laikotarpiui nuo Tarybos sprendimo paskirti tokią baudą priėmimo dienos
+Papildyta straipsnio dalimi:
+[Nr. XV-1204](../../pakeitimai/2026/XV-1204.md), 2026-09-24, paskelbta TAR 2026-10-01, i. k. 2026-15065
+
+25. Už Reglamento (ES) 2026/261 3, 4 ir 5 straipsnių pažeidimus Taryba skiria baudas, numatytas Reglamento (ES) 2026/261 8 straipsnyje. Apie galimus šių nuostatų pažeidimus Tarybą informuoja kompetentingos valstybės institucijos, vykdydamos joms pavestas funkcijas, susijusias su gamtinių dujų importu ar tranzitu, energetikos įmonės, vykdančios gamtinių dujų importo, tranzito ir energetikos infrastruktūros eksploatavimo veiklą, arba kiti asmenys.
+Papildyta straipsnio dalimi:
+[Nr. XV-1204](../../pakeitimai/2026/XV-1204.md), 2026-09-24, paskelbta TAR 2026-10-01, i. k. 2026-15065
+
 3. Energetikos įmonėms už Tarybos, jos įgaliotų Tarybos administracijos valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis, ar asmenų, nurodytų šio įstatymo 241 straipsnio 1 dalies 5 ir 6 punktuose, reikalavimų, duotų atliekant šio įstatymo 241 straipsnyje nurodytus veiksmus, nevykdymą Taryba skiria baudą iki 0,5 procento energetikos įmonės metinių pajamų, gautų praėjusiais finansiniais metais. Kitiems juridiniams ir fiziniams asmenims už šioje dalyje nurodytus pažeidimus Taryba skiria baudą iki šešių tūkstančių eurų.
 
 4. Jeigu dėl šio straipsnio 2 dalyje išvardytų pažeidimų asmuo gavo pajamų, kitokios turtinės naudos, išvengė nuostolių ir (ar) padarė žalos ir tokių pajamų, kitokios turtinės naudos, išvengtų nuostolių ir (ar) žalos dydis viršijo šio straipsnio 2 dalyje nurodytų baudų dydžius, Taryba turi teisę skirti baudą iki dvigubo asmens dėl šio straipsnio 2 dalyje išvardytų pažeidimų gautų pajamų, kitokios turtinės naudos, išvengtų nuostolių ir (ar) padarytos žalos dydžio. Jeigu asmuo dėl pažeidimo gavo pajamų, kitokios turtinės naudos, išvengė nuostolių ir (arba) padarė žalos, sankcijos dydis turi būti ne mažesnis, nei  gautos pajamos, kitokia turtinė nauda, išvengti nuostoliai ir (ar) padaryta žala, išskyrus atvejus, kai šiame straipsnyje nustatyta tvarka šiam asmeniui skirtos sankcijos dydis viršija pažeidimą padariusio:
@@ -2237,6 +2279,14 @@ priedas
 13. 2023 m. spalio 18 d. Europos Parlamento ir Tarybos direktyva (ES) 2023/2413, kuria iš dalies keičiami Direktyva (ES) 2018/2001, Reglamentas (ES) 2018/1999 ir Direktyva 98/70/EB, kiek tai susiję su skatinimu naudoti atsinaujinančiųjų išteklių energiją, ir panaikinama Tarybos direktyva (ES) 2015/652.
 Papildyta punktu:
 [Nr. XV-332](../../pakeitimai/2025/XV-332.md), 2025-06-25, paskelbta TAR 2025-06-30, i. k. 2025-11992
+
+14. 2024 m. birželio 13 d. Europos Parlamento ir Tarybos reglamentas (ES) Nr. 2024/1787 dėl energetikos sektoriuje išmetamo metano kiekio mažinimo, kuriuo iš dalies keičiamas Reglamentas (ES) 2019/942
+Papildyta straipsnio dalimi:
+[Nr. XV-1204](../../pakeitimai/2026/XV-1204.md), 2026-09-24, paskelbta TAR 2026-10-01, i. k. 2026-15065
+
+15. 2026 m. sausio 26 d. Europos Parlamento ir Tarybos reglamentas (ES) 2026/261 dėl laipsniško gamtinių dujų importo iš Rusijos nutraukimo ir pasirengimo laipsniškam Rusijos naftos importo nutraukimui bei galimos energetinės priklausomybės stebėsenos gerinimo, kuriuo iš dalies keičiamas Reglamentas (ES) 2017/1938.
+Papildyta straipsnio dalimi:
+[Nr. XV-1204](../../pakeitimai/2026/XV-1204.md), 2026-09-24, paskelbta TAR 2026-10-01, i. k. 2026-15065
 
 ____________________
 
@@ -2525,3 +2575,8 @@ Lietuvos Respublikos energetikos įstatymo Nr. IX-884 16-1 ir 34 straipsnių pak
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-688](../../pakeitimai/2025/XV-513.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22578
 Lietuvos Respublikos energetikos įstatymo Nr. IX-884 22, 23, 24 ir 28 straipsnių pakeitimo įstatymas
+
+42.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1204](../../pakeitimai/2026/XV-1204.md), 2026-09-24, paskelbta TAR 2026-10-01, i. k. 2026-15065
+Lietuvos Respublikos energetikos įstatymo Nr. IX-884 8, 21, 24-1, 24-2, 27, 32, 36 straipsnių, priedo pakeitimo ir Įstatymo papildymo 29-1 straipsniu įstatymas
