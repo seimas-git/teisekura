@@ -147,6 +147,10 @@ Straipsnio dalies pakeitimai:
 
 31. Profesinė sveikata – darbuotojų sveikata, kuriai išsaugoti ir stiprinti vykdoma darbo aplinkos kenksmingų veiksnių, lemiančių sveikatos pakenkimus, prevencija, darbo aplinkos pritaikymas darbuotojų fiziologinėms ir psichologinėms galimybėms, darbuotojų sveikatos priežiūra, įgyvendinamos sveikatos stiprinimo priemonės.
 
+131. Ekspozicija – organizmo sąlytis (per odą, įkvepiant ar kitu būdu) su kenksmingu veiksniu.
+Papildyta straipsnio dalimi:
+[Nr. XV-982](../../pakeitimai/2026/XV-982.md), 2026-06-02, paskelbta TAR 2026-06-10, i. k. 2026-10157
+
 32. Vaikas – asmuo iki 16 metų.
 
 33. Kitos šiame Įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos 2006 m. gruodžio 18 d. Europos Parlamento ir Tarybos reglamente (EB) Nr. 1907/2006 dėl cheminių medžiagų registracijos, įvertinimo, autorizacijos ir apribojimų (REACH), įsteigiančiame Europos cheminių medžiagų agentūrą, iš dalies keičiančiame Direktyvą 1999/45/EB bei panaikinančiame Tarybos reglamentą (EEB) Nr. 793/93, Komisijos reglamentą (EB) Nr. 1488/94, Tarybos direktyvą 76/769/EEB ir Komisijos direktyvas 91/155/EEB, 93/67/EEB, 93/105/EB bei 2000/21/EB, su visais pakeitimais, Lietuvos Respublikos statybos įstatyme ir Lietuvos Respublikos užimtumo įstatyme.
@@ -465,8 +469,104 @@ Straipsnio pakeitimai:
 
 9. Šiame straipsnyje nustatyti bendrieji darbuotojų apsaugos nuo pavojingų cheminių medžiagų bei cheminių mišinių ir biologinių medžiagų poveikio reikalavimai taikomi bet kuriai veiklai, susijusiai su pavojingų cheminių medžiagų bei cheminių mišinių ir biologinių medžiagų naudojimu.
 
+10. Jeigu darbuotojai darbe yra ar gali būti veikiami asbesto pluoštinių silikatų, kurių sąrašą tvirtina socialinės apsaugos ir darbo ministras ir sveikatos apsaugos ministras, (toliau – asbestas), darbdavys užtikrina darbuotojų apsaugą nuo asbesto poveikio. Darbuotojų apsaugos nuo asbesto poveikio darbe reikalavimai, jų įgyvendinimo sąlygos ir tvarka nustatomi socialinės apsaugos ir darbo ministro ir sveikatos apsaugos ministro tvirtinamuose darbuotojų apsaugos nuo asbesto keliamos rizikos nuostatuose (toliau – Darbuotojų apsaugos nuo asbesto keliamos rizikos nuostatai).
+Papildyta straipsnio dalimi:
+[Nr. XV-982](../../pakeitimai/2026/XV-982.md), 2026-06-02, paskelbta TAR 2026-06-10, i. k. 2026-10157
+
+11. Statybos darbams, kuriuos atliekant ardomos ar pertvarkomos statinio konstrukcijos, kuriose yra asbesto ar asbesto turinčių medžiagų, ir (ar) pašalinamas asbestas ar asbesto turinčios medžiagos, (toliau – su asbesto poveikiu susiję statybos darbai) vykdyti darbdavys turi turėti galiojantį Lietuvos Respublikoje ar kitoje Europos Sąjungos valstybėje narėje arba kitoje Europos ekonominės erdvės valstybėje išduotą leidimą vykdyti statybos darbus veikiant asbestui (toliau – leidimas), patvirtinantį darbuotojų apsaugą nuo asbesto poveikio.
+Papildyta straipsnio dalimi:
+[Nr. XV-982](../../pakeitimai/2026/XV-982.md), 2026-06-02, paskelbta TAR 2026-06-10, i. k. 2026-10157
+
 Straipsnio pakeitimai:
 [Nr. XIV-2703](../../pakeitimai/2024/XIV-2703.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11223
+
+181 straipsnis. Leidimo išdavimas, galiojimo sustabdymas, galiojimo sustabdymo panaikinimas, galiojimo panaikinimas ir išdavimo sąlygų laikymosi priežiūra
+
+1. Leidimą išduoda, leidimo galiojimą sustabdo, leidimo galiojimo sustabdymą ar leidimo galiojimą panaikina, taip pat leidimo išdavimo sąlygų laikymosi priežiūrą atlieka Valstybinė darbo inspekcija, vadovaudamasi šiuo Įstatymu ir socialinės apsaugos ir darbo ministro tvirtinamu leidimo išdavimo, galiojimo sustabdymo, galiojimo sustabdymo panaikinimo, galiojimo panaikinimo ir išdavimo sąlygų laikymosi priežiūros tvarkos aprašu (toliau – Leidimo išdavimo tvarkos aprašas).
+
+2. Leidimas išduodamas, jeigu darbdavys atitinka šiuos reikalavimus:
+
+1) įsipareigoja įgyvendinti Darbuotojų apsaugos nuo asbesto keliamos rizikos nuostatuose nustatytus darbuotojų patiriamos asbesto ekspozicijos darbo vietoje mažinimo reikalavimus dėl asbesto ekspoziciją patiriančių arba galinčių patirti darbuotojų skaičiaus mažinimo, darbo procesų organizavimo, darbuotojų švarinimo, apsaugos priemonių, kai darbai atliekami uždarose patalpose, patalpų ir įrenginių priežiūros, asbesto bei asbesto turinčių medžiagų laikymo ir transportavimo ir atliekų tvarkymo;
+
+2) pagrindžia, kad darbuotojai, patiriantys ar galintys patirti asbesto ekspoziciją, yra apmokyti, taip pat įsipareigoja tęsti darbuotojų mokymą pagal Darbuotojų apsaugos nuo asbesto keliamos rizikos nuostatuose nustatytus reikalavimus.
+
+3. Leidimas išduodamas arba motyvuotai atsisakoma jį išduoti ne vėliau kaip per 10 darbo dienų nuo darbdavio prašymo išduoti leidimą ir visos Leidimo išdavimo tvarkos apraše nurodytos informacijos ir (ar) dokumentų, reikalingų leidimui išduoti, gavimo Valstybinėje darbo inspekcijoje dienos. Leidimo neišdavimas ar motyvuoto atsisakymo išduoti leidimą nepateikimas per nustatytą terminą nelaikomas leidimo išdavimu.
+
+4. Leidimas neišduodamas bet kuriuo iš toliau nurodytų atvejų, jeigu:
+
+1) Valstybinė darbo inspekcija, įvertinusi informaciją ir (ar) dokumentus, reikalingus leidimui išduoti, ir (ar) atlikdama patikrinimą, nustato, kad darbdavys neatitinka bent vieno iš šio straipsnio 2 dalyje nurodytų reikalavimų;
+
+2) leidimo galiojimas buvo panaikintas pagal šio straipsnio 11 dalies 4 punktą ir nuo leidimo galiojimo panaikinimo dienos nepraėjo 6 mėnesiai.
+
+5. Administracinis sprendimas dėl leidimo priimamas ir išduoto leidimo duomenys skelbiami Licencijų informacinėje sistemoje (toliau – LIS). Valstybinė darbo inspekcija apie priimtą sprendimą dėl leidimo informuoja darbdavį per 3 darbo dienas nuo sprendimo priėmimo dienos.
+
+6. Siekiant informacinių technologijų priemonėmis centralizuotai pateikti informaciją apie leidimų išdavimą ir (ar) jų galiojimo būseną, LIS asmens duomenys yra viešai prieinami (skelbiami darbdavio fizinio asmens vardas, pavardė, adresas, elektroninio pašto adresas ir telefono ryšio numeris).
+
+7. Leidimas išduodamas neterminuotam laikui.
+
+8. Jeigu nustatoma, kad darbdavys nesilaiko Darbuotojų apsaugos nuo asbesto keliamos rizikos nuostatuose nustatytų reikalavimų, išskyrus šio straipsnio 2 dalyje nurodytus reikalavimus, Valstybinė darbo inspekcija nedelsdama, bet ne vėliau kaip per 3 darbo dienas nuo nurodytų aplinkybių paaiškėjimo dienos įspėja darbdavį apie galimą leidimo galiojimo sustabdymą, įspėjime nurodo terminą pažeidimams pašalinti ir įpareigoja darbdavį pranešti apie pažeidimų pašalinimą Valstybinei darbo inspekcijai ir kartu pateikti tai įrodančią Leidimo išdavimo tvarkos apraše nurodytą informaciją ir (ar) dokumentus. Šioje dalyje nurodytas terminas nustatomas atsižvelgiant į pažeidimų pobūdį ir atitinka terminą, nurodytą darbo inspektoriaus reikalavime, ir negali būti ilgesnis kaip 5 darbo dienos. Šioje dalyje nurodytas įspėjimas netaikomas šio straipsnio 9 dalies 3 punkte nurodytu atveju.
+
+9. Leidimo galiojimas sustabdomas bet kuriuo iš toliau nurodytų atvejų, jeigu:
+
+1) nustatoma, kad darbdavys nebeatitinka bent vieno iš šio straipsnio 2 dalyje nurodytų reikalavimų ir tokios neatitikties negalima pašalinti iš karto. Šiame punkte nurodytu atveju darbo inspektorius reikalavime nurodo terminą nustatytiems pažeidimams arba neatitikčiai pašalinti, kuris nustatomas atsižvelgiant į pažeidimų pobūdį ir negali būti ilgesnis kaip 20 darbo dienų, ir įpareigoja darbdavį pranešti apie pažeidimų pašalinimą Valstybinei darbo inspekcijai ir kartu pateikti tai įrodančią Leidimo išdavimo tvarkos apraše nurodytą informaciją ir (ar) dokumentus;
+
+2) darbdavys buvo įspėtas apie galimą leidimo galiojimo sustabdymą pagal šio straipsnio 8 dalį, per įspėjime nurodytą terminą nepašalino nurodytų pažeidimų, raštu nepranešė apie pažeidimų pašalinimą Valstybinei darbo inspekcijai ir kartu nepateikė tai įrodančios Leidimo išdavimo tvarkos apraše nurodytos informacijos ir (ar) dokumentų;
+
+3) nustatoma, kad darbdavys antrą kartą per 12 mėnesių laikotarpį padarė tokio pat pobūdžio pažeidimus, nurodytus šio straipsnio 8 dalyje. Šiame punkte nurodytu atveju darbo inspektorius reikalavime nurodo terminą nustatytiems pažeidimams pašalinti, kuris nustatomas atsižvelgiant į pažeidimų pobūdį ir negali būti ilgesnis kaip 5 darbo dienos, ir įpareigoja darbdavį pranešti apie pažeidimų pašalinimą Valstybinei darbo inspekcijai ir kartu pateikti tai įrodančią Leidimo išdavimo tvarkos apraše nurodytą informaciją ir (ar) dokumentus;
+
+4) darbdavys pateikia prašymą sustabdyti leidimo galiojimą.
+
+10. Leidimo galiojimo sustabdymas panaikinamas, jeigu darbdavys, kuriam išduoto leidimo galiojimas buvo sustabdytas:
+
+1) per darbo inspektoriaus reikalavime nurodytą terminą pašalino nurodytus pažeidimus arba neatitiktį, dėl kurių buvo sustabdytas leidimo galiojimas pagal šio straipsnio 9 dalies 1 punktą, raštu pranešė apie pažeidimų pašalinimą arba apie atitiktį šio straipsnio 2 dalyje nurodytiems reikalavimams Valstybinei darbo inspekcijai ir kartu pateikė tai įrodančią Leidimo išdavimo tvarkos apraše nurodytą informaciją ir (ar) dokumentus;
+
+2) per 6 mėnesius nuo leidimo galiojimo sustabdymo pašalino nurodytus pažeidimus ir raštu pranešė apie pažeidimų pašalinimą Valstybinei darbo inspekcijai ir kartu pateikė tai įrodančią Leidimo išdavimo tvarkos apraše nurodytą informaciją ir (ar) dokumentus, jeigu leidimo galiojimas buvo sustabdytas pagal šio straipsnio 9 dalies 2 punktą;
+
+3) per darbo inspektoriaus reikalavime nurodytą terminą pašalino nurodytus pažeidimus, dėl kurių buvo sustabdytas leidimo galiojimas pagal šio straipsnio 9 dalies 3 punktą, raštu pranešė apie pažeidimų pašalinimą Valstybinei darbo inspekcijai ir kartu pateikė tai įrodančią Leidimo išdavimo tvarkos apraše nurodytą informaciją ir (ar) dokumentus;
+
+4) pateikė prašymą panaikinti leidimo galiojimo sustabdymą, jeigu leidimo galiojimas buvo sustabdytas šio straipsnio 9 dalies 4 punkte nurodytu pagrindu.
+
+11. Leidimo galiojimas panaikinamas bet kuriuo iš toliau nurodytų atvejų, jeigu:
+
+1) darbdavys, kuriam išduoto leidimo galiojimas buvo sustabdytas pagal šio straipsnio 9 dalies 1 punktą, per darbo inspektoriaus reikalavime nurodytą terminą nepašalino nurodytų pažeidimų arba neatitikties šio straipsnio 2 dalyje nurodytiems reikalavimams, apie pažeidimų pašalinimą arba apie atitiktį šio straipsnio 2 dalyje nurodytiems reikalavimams raštu nepranešė Valstybinei darbo inspekcijai ir kartu nepateikė Leidimo išdavimo tvarkos apraše nurodytos pažeidimų pašalinimą arba atitiktį šio straipsnio 2 dalyje nurodytiems reikalavimams įrodančios informacijos ir (ar) dokumentų;
+
+2) darbdavys, kuriam išduoto leidimo galiojimas buvo sustabdytas pagal šio straipsnio 9 dalies 2 punktą, per 6 mėnesius nuo leidimo galiojimo sustabdymo dienos nepašalino nurodytų pažeidimų, apie pažeidimų pašalinimą raštu nepranešė Valstybinei darbo inspekcijai ir kartu nepateikė tai įrodančios Leidimo išdavimo tvarkos apraše nurodytos informacijos ir (ar) dokumentų;
+
+3) darbdavys, kuriam išduoto leidimo galiojimas buvo sustabdytas pagal šio straipsnio 9 dalies 3 punktą, per darbo inspektoriaus reikalavime nurodytą terminą nepašalino nurodytų pažeidimų, apie pažeidimų pašalinimą raštu nepranešė Valstybinei darbo inspekcijai ir kartu nepateikė Leidimo išdavimo tvarkos apraše nurodytos pažeidimų pašalinimą įrodančios informacijos ir (ar) dokumentų;
+
+4) darbdavys vykdo su asbesto poveikiu susijusius statybos darbus, kai yra sustabdytas leidimo galiojimas;
+
+5) darbdavys nutraukia veiklą, kurią vykdydamas atliko su asbesto poveikiu susijusius statybos darbus;
+
+6) darbdavys pateikia prašymą panaikinti leidimo galiojimą;
+
+7) darbdavys juridinis asmuo pasibaigia;
+
+8) darbdavys fizinis asmuo miršta arba paskelbiamas mirusiu.
+
+12. Valstybinė darbo inspekcija sustabdo leidimo galiojimą, panaikina leidimo galiojimo sustabdymą ar leidimo galiojimą ir praneša apie leidimo galiojimo sustabdymą, leidimo galiojimo sustabdymo panaikinimą ar leidimo galiojimo panaikinimą darbdaviui ne vėliau kaip per 3 darbo dienas nuo šio straipsnio 9, 10 ar 11 dalyje, išskyrus šios dalies 7 ir 8 punktus, nurodytų aplinkybių paaiškėjimo dienos.
+
+13. Valstybinė darbo inspekcija, nustačiusi, kad darbdavys vykdo su asbesto poveikiu susijusius statybos darbus neturėdamas leidimo arba esant sustabdytam leidimo galiojimui, vyriausiojo valstybinio darbo inspektoriaus nustatyta tvarka turi teisę reikalauti, kad darbdavys sustabdytų šiuos darbus, iki jam bus išduotas leidimas.
+
+Papildyta straipsniu:
+[Nr. XV-982](../../pakeitimai/2026/XV-982.md), 2026-06-02, paskelbta TAR 2026-06-10, i. k. 2026-10157
+
+182 straipsnis. Darbdavio, kuriam išduotas leidimas, teisės ir pareigos
+
+1. Darbdavys, kuriam išduotas leidimas, vykdydamas su asbesto poveikiu susijusius statybos darbus, privalo:
+
+1) užtikrinti, kad būtų laikomasi šio Įstatymo 181 straipsnio 2 dalyje nurodytų reikalavimų;
+
+2) vykdyti kitus šiame Įstatyme, Darbuotojų apsaugos nuo asbesto keliamos rizikos nuostatuose ir kituose darbuotojų saugos ir sveikatos norminiuose teisės aktuose nustatytus reikalavimus;
+
+3) leisti Valstybinei darbo inspekcijai tikrinti, kaip laikomasi leidimo išdavimo sąlygų.
+
+2. Darbdavys, kuriam išduotas leidimas, turi teisę vykdyti su asbesto poveikiu susijusius statybos darbus ir gali turėti kitų teisių, nustatytų įstatymuose, reglamentuojančiuose veiklas, kurioms vykdyti reikalingas leidimas.
+
+3. Vykdyti su asbesto poveikiu susijusius statybos darbus gali tik tas darbdavys, kuriam išduotas leidimas.
+
+Papildyta straipsniu:
+[Nr. XV-982](../../pakeitimai/2026/XV-982.md), 2026-06-02, paskelbta TAR 2026-06-10, i. k. 2026-10157
 
 19 straipsnis. Darbuotojų saugos ir sveikatos vidinė kontrolė įmonėje
 
@@ -1243,6 +1343,10 @@ priedas
 
 6. 2009 m. vasario 16 d. Tarybos direktyva 2009/13/EB, įgyvendinanti Europos bendrijos laivų savininkų asociacijų (ECSA) ir Europos transporto darbuotojų federacijos (ETF) sudarytą susitarimą dėl 2006 m. Konvencijos dėl darbo jūrų laivyboje ir iš dalies keičianti Direktyvą 1999/63/EB, su paskutiniais pakeitimais, padarytais 2018 m. sausio 23 d. Tarybos direktyva (ES) 2018/131.
 
+7. 2009 m. lapkričio 30 d. Europos Parlamento ir Tarybos direktyva 2009/148/EB dėl darbuotojų apsaugos nuo rizikos, susijusios su asbesto veikimu darbe, su paskutiniais pakeitimais, padarytais 2023 m. lapkričio 22 d. Europos Parlamento ir Tarybos direktyva (ES) 2023/2668.
+Papildyta punktu:
+[Nr. XV-982](../../pakeitimai/2026/XV-982.md), 2026-06-02, paskelbta TAR 2026-06-10, i. k. 2026-10157
+
 Priedo pakeitimai:
 [Nr. XIV-551](../../pakeitimai/2021/XIV-551.md), 2021-09-30, paskelbta TAR 2021-10-08, i. k. 2021-21218
 
@@ -1375,3 +1479,8 @@ Lietuvos Respublikos darbuotojų saugos ir sveikatos įstatymo Nr. IX-1672 4, 15
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2703](../../pakeitimai/2024/XIV-2703.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11223
 Lietuvos Respublikos darbuotojų saugos ir sveikatos įstatymo Nr. IX-1672 1, 2, 4, 10, 13, 15, 18, 21, 23, 28, 33, 44, 46 straipsnių, V skyriaus pavadinimo pakeitimo ir 38 straipsnio pripažinimo netekusiu galios įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-982](../../pakeitimai/2026/XV-982.md), 2026-06-02, paskelbta TAR 2026-06-10, i. k. 2026-10157
+Lietuvos Respublikos darbuotojų saugos ir sveikatos įstatymo Nr. IX-1672 2, 18 straipsnių, priedo pakeitimo ir Įstatymo papildymo 18-1, 18-2 straipsniais įstatymas
