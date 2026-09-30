@@ -137,6 +137,10 @@ Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2705](../../pakeitimai/2016/XII-2705.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26486
 [Nr. XIII-1062](../../pakeitimai/2018/XIII-1062.md), 2018-03-29, paskelbta TAR 2018-04-11, i. k. 2018-05880
 
+171. Modernizuotas (automatizuotas) šilumos punktas – prie šilumos perdavimo tinklo pagal nepriklausomą schemą prijungtas pastato šilumos įrenginių kompleksas, kuriame atliekant modernizaciją buvo įdiegta valdymo įranga, pagal lauko temperatūrą ir vartotojų poreikius automatiškai reguliuojanti pastato vidaus šildymo parametrus.
+Papildyta straipsnio dalimi:
+[Nr. XV-1075](../../pakeitimai/2026/XV-685.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11528
+
 18. Mokėjimo už šilumą pranešimas – pagal Vyriausybės ar jos įgaliotos institucijos nustatytą formą šilumos tiekėjo parengta ir privalomus apskaitos dokumentų rekvizitus turinti išsami, tiksli, aiški ir visus mokesčiams apskaičiuoti reikalingus išeities duomenis turinti informacija buitiniam šilumos vartotojui apie jam už atsiskaitymo laikotarpį apskaičiuotas mokėtinas už patiektą šilumą šildymui ir (ar) karštam vandeniui ruošti sumas.
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2705](../../pakeitimai/2016/XII-2705.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26486
@@ -205,17 +209,28 @@ Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2705](../../pakeitimai/2016/XII-2705.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26486
 [Nr. XIII-1062](../../pakeitimai/2018/XIII-1062.md), 2018-03-29, paskelbta TAR 2018-04-11, i. k. 2018-05880
 
-28. Sąskaita už šilumą – Lietuvos Respublikos buhalterinės apskaitos įstatymo reikalavimus atitinkantis dokumentas, kuriame nurodytas atsiskaitymo laikotarpiu vartotojui patiektos šilumos ar karšto vandens kiekis, jų kaina ir suma, kurią turi sumokėti vartotojas.
+28. Sąskaita už šilumą – Lietuvos Respublikos finansinės apskaitos įstatymo reikalavimus atitinkantis dokumentas, kuriame nurodytas atsiskaitymo laikotarpiu vartotojui patiektos šilumos ar karšto vandens kiekis, jų kaina ir suma, kurią turi sumokėti vartotojas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1075](../../pakeitimai/2026/XV-685.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11528
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2705](../../pakeitimai/2016/XII-2705.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26486
 [Nr. XIII-1062](../../pakeitimai/2018/XIII-1062.md), 2018-03-29, paskelbta TAR 2018-04-11, i. k. 2018-05880
 
-29. Šildymo sezonas – laikotarpis, kuriuo užtikrinama pagal higienos normas reglamentuota vidutinė vidaus patalpų temperatūra šildomuose pastatuose ir kurio pradžia ir pabaiga nustatoma savivaldybės institucijos sprendimu pagal statybos techniniais reglamentais apibrėžtą lauko oro temperatūrą, kuriai esant privaloma pradėti ir galima baigti nustatytos paskirties savivaldybių pastatų šildymą.
+281. Šaltasis metų laikotarpis – metų laikotarpis, kurio trijų parų iš eilės lauko oro vidutinė paros temperatūra yra ne aukštesnė kaip 10 °C šilumos.
+Papildyta straipsnio dalimi:
+[Nr. XV-1075](../../pakeitimai/2026/XV-685.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11528
+
+29. Šildymo sezonas – laikotarpis nuo spalio 1 dienos iki balandžio 30 dienos, kuriuo šilumos tiekėjas turi būti pasirengęs tiekti šilumą, kad būtų užtikrinama pagal higienos normas reglamentuota vidaus patalpų temperatūra šildomuose pastatuose. Kai šaltasis metų laikotarpis viršija šildymo sezono ribas, tas laikotarpis taip pat priskiriamas prie šildymo sezono.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1876](../../pakeitimai/2023/XIV-1876.md), 2023-04-06, paskelbta TAR 2023-04-19, i. k. 2023-07541
+[Nr. XV-1075](../../pakeitimai/2026/XV-685.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11528
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2705](../../pakeitimai/2016/XII-2705.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26486
 [Nr. XIII-1062](../../pakeitimai/2018/XIII-1062.md), 2018-03-29, paskelbta TAR 2018-04-11, i. k. 2018-05880
+
+291. Šiltasis metų laikotarpis – metų laikotarpis, kurio trijų parų iš eilės lauko oro vidutinė paros temperatūra yra aukštesnė negu 10 °C šilumos.
+Papildyta straipsnio dalimi:
+[Nr. XV-1075](../../pakeitimai/2026/XV-685.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11528
 
 30. Šilumnešis – specialiai paruoštas vanduo, karštas vanduo, garas, kondensatas, kitas skystis ar dujos, naudojami šilumai pristatyti.
 Straipsnio dalies numeracijos pakeitimas:
@@ -375,9 +390,11 @@ Straipsnio dalies numeracijos pakeitimas:
 [Nr. XII-2705](../../pakeitimai/2016/XII-2705.md), 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26486
 [Nr. XIII-1062](../../pakeitimai/2018/XIII-1062.md), 2018-03-29, paskelbta TAR 2018-04-11, i. k. 2018-05880
 
-57. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos aplinkos oro apsaugos įstatyme, Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatyme, Lietuvos Respublikos elektros energetikos įstatyme, Lietuvos Respublikos energetikos įstatyme, Lietuvos Respublikos energijos išteklių rinkos įstatyme, Lietuvos Respublikos geriamojo vandens tiekimo ir nuotekų tvarkymo įstatyme, Lietuvos Respublikos koncesijų įstatyme, Lietuvos Respublikos konkurencijos įstatyme, Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatyme, Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos teritorijų planavimo įstatyme, Lietuvos Respublikos vietos savivaldos įstatyme ir Lietuvos Respublikos viešųjų pirkimų įstatyme.
+57. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos aplinkos oro apsaugos įstatyme, Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatyme, Lietuvos Respublikos elektros energetikos įstatyme, Lietuvos Respublikos energetikos įstatyme, Lietuvos Respublikos energijos išteklių rinkos įstatyme, Finansinės apskaitos įstatyme, Lietuvos Respublikos geriamojo vandens tiekimo ir nuotekų tvarkymo įstatyme, Lietuvos Respublikos koncesijų įstatyme, Lietuvos Respublikos konkurencijos įstatyme, Lietuvos Respublikos pelno mokesčio įstatyme, Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatyme, Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos teritorijų planavimo įstatyme, Lietuvos Respublikos vietos savivaldos įstatyme ir Lietuvos Respublikos viešųjų pirkimų įstatyme.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1876](../../pakeitimai/2023/XIV-1876.md), 2023-04-06, paskelbta TAR 2023-04-19, i. k. 2023-07541
+Straipsnio dalies pakeitimai:
+[Nr. XV-1075](../../pakeitimai/2026/XV-685.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11528
 
 ANTRASIS SKIRSNIS
 ŠILUMOS ŪKIO VALDYMAS
@@ -724,14 +741,18 @@ Straipsnio pakeitimai:
 
 13 straipsnis. Šilumos tiekimo sezoniškumas
 
-1. Šilumos vartotojai turi teisę nuspręsti dėl savo pastatų šildymo pradžios ir pabaigos nepažeidžiant nustatytų higienos normų, išskyrus savivaldybių institucijų nustatytas įstaigas, kurioms šildymo sezono pradžia ir pabaiga nustatoma savivaldybių institucijų sprendimais.
+1. Savivaldybių institucijų sprendimais šildymo sezono pradžia ir pabaiga nustatoma savivaldybių institucijų nustatytoms įstaigoms ir šilumos vartotojams, kurių šilumos punktai nėra modernizuoti (automatizuoti).
 
-2. Jeigu šilumos vartotojai, turintys teisę nuspręsti dėl savo pastatų šildymo pradžios ir pabaigos, nusprendė pradėti arba baigti savo pastatų šildymą kitu laiku, negu savivaldybių institucijų nustatyta šildymo sezono pradžia ar pabaiga, jie apie savo sprendimą energetikos ministro patvirtintose Šilumos tiekimo ir vartojimo taisyklėse nustatyta tvarka praneša šilumos tiekėjui, o šis ne vėliau kaip per 2 darbo dienas sprendimą įgyvendina.
+2. Šilumos tiekėjai šilumą privalo tiekti šilumos vartotojams šaltuoju metų laikotarpiu, išskyrus šio straipsnio 3 ir 4 dalyse nustatytas sąlygas.
 
-3. Šildymo sezono laikotarpiu šilumnešis privalo būti tiekiamas daugiabučio namo butams ir kitoms patalpoms šildyti. Butai ir kitos patalpos daugiabučiame name privalo būti šildomi, jeigu tam neprieštarauja dauguma to namo butų savininkų, neturinčių įsiskolinimų šilumos tiekėjui.
+3. Šilumos vartotojai, kurių šilumos punktai yra modernizuoti (automatizuoti), turi teisę šildymo sezono laikotarpiu, atsižvelgiant į šio straipsnio 4 dalyje nurodytas sąlygas, Civilinio kodekso 4.85 straipsnyje nustatyta sprendimų priėmimo tvarka nuspręsti dėl savo pastatų šildymo sezono pradžios ir pabaigos. Šilumos vartotojų, kurių šilumos punktai nėra modernizuoti (automatizuoti), pastatų šildymas, savivaldybių institucijų sprendimu turi būti užtikrinamas šaltuoju metų laikotarpiu ir pasibaigti šiltuoju metų laikotarpiu, atsižvelgiant į šio straipsnio 4 dalyje nurodytas sąlygas.
+
+4. Šilumos tiekėjas neprivalo užtikrinti šilumos tiekimo šildymo sezono metu šiltuoju metų laikotarpiu. Ne šildymo sezono metu šilumos tiekėjas šilumos tiekimą privalo užtikrinti šaltuoju metų laikotarpiu.
+
+5. Jeigu šilumos vartotojai, turintys teisę nuspręsti dėl savo pastatų šildymo sezono pradžios ir pabaigos, Civilinio kodekso 4.85 straipsnyje nustatyta sprendimų priėmimo tvarka nusprendė pradėti arba baigti savo pastatų šildymą kitu laiku negu šildymo sezono pradžia ar pabaiga, jie apie savo sprendimą energetikos ministro tvirtinamose Šilumos tiekimo ir vartojimo taisyklėse nustatyta tvarka praneša šilumos tiekėjui, o šis ne vėliau kaip per 2 darbo dienas sprendimą įgyvendina.
 
 Straipsnio pakeitimai:
-[Nr. XI-133](../../pakeitimai/2009/XI-133.md), 2009-01-12, Žin., 2009, Nr. 10-355 (2009-01-27)
+[Nr. XV-1075](../../pakeitimai/2026/XV-685.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11528
 
 14 straipsnis. Šilumos ir (ar) karšto vandens pristatymo sustabdymas įsiskolinusiems šilumos vartotojams
 
@@ -844,7 +865,21 @@ Straipsnio pakeitimai:
 
 4. Jeigu butų savininkai nenusprendžia, kokį šildymo ir karšto vandens sistemos prižiūrėtoją pasirinkti, ir dėl to nesudaroma šios sistemos priežiūros sutartis, laikinai, kol toks prižiūrėtojas bus pasirinktas, šildymo ir karšto vandens sistemą prižiūri esamas prižiūrėtojas. Daugiabučio namo šildymo ir karšto vandens sistemos priežiūros sutartys ir šilumos ir (ar) karšto vandens vartojimo pirkimo–pardavimo sutartys sudaromos atskirai.
 
-5. Pastato šildymo ir karšto vandens sistemų priežiūra atliekama Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka. Daugiabučio namo šildymo ir karšto vandens sistemų periodinius patikrinimus dėl jų atitikties teisės aktuose nustatytiems reikalavimams atlieka Taryba. Daugiabučio namo šildymo ir karšto vandens sistemų tikrinimų dėl jų atitikties teisės aktuose nustatytiems reikalavimams tvarką ir formą nustato Taryba. Gavusi skundą dėl daugiabučio namo šildymo ir karšto vandens sistemų netinkamo eksploatavimo ir (ar) parengimo šildymo sezonui, Taryba savo nustatyta tvarka gali atlikti daugiabučio namo šildymo ir karšto vandens sistemų patikrinimą dėl jų atitikties teisės aktuose nustatytiems reikalavimams. Nustačiusi neatitikčių teisės aktuose nustatytiems reikalavimams, Taryba įpareigoja pastato šildymo ir karšto vandens sistemos prižiūrėtoją (eksploatuotoją) pašalinti jos nustatytų daugiabučio namo šildymo ir karšto vandens sistemų reikalavimų neatitiktis. Už šių įpareigojimų nevykdymą Taryba pastato šildymo ir karšto vandens sistemos prižiūrėtojui (eksploatuotojui) gali taikyti sankcijas Energetikos įstatymo nustatyta tvarka, išskyrus atvejus, kai dėl įpareigojimų vykdymo nebuvo gautas daugiabučio namo butų ir kitų patalpų savininkų pritarimas dėl reikalingų veiksmų atlikimo ir finansavimo.
+5. Pastato šildymo ir karšto vandens sistemų priežiūra atliekama Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka. Daugiabučio namo šildymo ir karšto vandens sistemų periodinius patikrinimus dėl jų atitikties teisės aktuose nustatytiems pastato šildymo ir karšto vandens sistemų privalomiesiems ir eksploatavimo reikalavimams atlieka Taryba. Daugiabučio namo šildymo ir karšto vandens sistemų tikrinimų dėl jų atitikties teisės aktuose nustatytiems pastato šildymo ir karšto vandens sistemų privalomiesiems ir eksploatavimo reikalavimams tvarką ir formą nustato Taryba. Gavusi skundą dėl daugiabučio namo šildymo ir karšto vandens sistemų netinkamo eksploatavimo ir (ar) parengimo šildymo sezonui, Taryba savo nustatyta tvarka gali atlikti daugiabučio namo šildymo ir karšto vandens sistemų patikrinimą dėl jų atitikties teisės aktuose nustatytiems pastato šildymo ir karšto vandens sistemų privalomiesiems ir eksploatavimo reikalavimams. Nustačiusi neatitikčių teisės aktuose nustatytiems pastato šildymo ir karšto vandens sistemų privalomiesiems ir eksploatavimo reikalavimams, Taryba įpareigoja pastato šildymo ir karšto vandens sistemos prižiūrėtoją (eksploatuotoją) pašalinti jos nustatytų daugiabučio namo šildymo ir karšto vandens sistemų reikalavimų neatitiktis. Už šių įpareigojimų nevykdymą Taryba pastato šildymo ir karšto vandens sistemos prižiūrėtojui (eksploatuotojui) gali taikyti sankcijas Energetikos įstatymo nustatyta tvarka, išskyrus atvejus, kai įpareigojimai nebuvo įvykdyti, nes nebuvo gautas daugiabučio namo butų ir kitų patalpų savininkų pritarimas dėl reikalingų veiksmų atlikimo ir finansavimo, kai toks pritarimas būtinas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1075](../../pakeitimai/2026/XV-685.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11528
+
+51. Šilumos punkto įrenginiai turi atitikti šilumos tiekėjo išduotas prisijungimo prie šilumos perdavimo tinklo sąlygas, šio įstatymo 23 straipsnio 1 dalyje nustatytus reikalavimus. Šilumos tiekėjas, nustatęs, kad šilumos punkto įrenginiai neatitinka šių reikalavimų, raštu per 10 darbo dienų nuo neatitikčių nustatymo dienos informuoja butų ir kitų patalpų savininkus ir (arba) daugiabučio namo bendrojo naudojimo objektų valdytoją apie nustatytas neatitiktis, jų pobūdį ir būtinybę atlikti šilumos punkto įrenginių remonto ar modernizavimo darbus.
+Papildyta straipsnio dalimi:
+[Nr. XV-1075](../../pakeitimai/2026/XV-685.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11528
+
+52. Jeigu butų ir patalpų savininkas ir (arba) daugiabučio namo bendrojo naudojimo objektų valdytojas neatlieka šio straipsnio 51 dalyje nurodytų šilumos punkto įrenginių remonto ar modernizavimo darbų ilgiau kaip 12 mėnesių nuo šio straipsnio 51 dalyje nurodyto pranešimo gavimo dienos, šilumos tiekėjas turi teisę pats organizuoti ir atlikti būtinus šilumos punkto remonto ar modernizavimo darbus. Šilumos tiekėjo išlaidos šiems darbams atlikti kompensuojamos butų ir patalpų savininkų sąskaita šio įstatymo 12 straipsnio 5 dalyje nustatytais pagrindais. Šioms išlaidoms kompensuoti gali būti numatytas iki 24 mėnesių laikotarpis ir išlaidų kompensavimas nurodomas atskira eilute sąskaitose (mokėjimo pranešimuose). Šioms priemonėms įgyvendinti gali būti naudojamos daugiabučio namo bendraturčių kaupiamosios lėšos pagal Civilinio kodekso 4.82 straipsnio 3, 4 dalių ir 4.83 straipsnio 4 dalies nuostatas.
+Papildyta straipsnio dalimi:
+[Nr. XV-1075](../../pakeitimai/2026/XV-685.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11528
+
+53. Pastato bendrojo naudojimo objektų valdytojas užtikrina, kad nustatyti ir faktiniai momentiniai šilumos punkto šildymo ir karšto vandens temperatūriniai darbo režimo duomenys būtų neatlyginamai pateikiami šilumos tiekėjui arba šilumos tiekėjui sudaroma neatlyginama prieiga prie šių duomenų, jeigu tai leidžia techninės priemonės. Duomenų perdavimo, nuskaitymo, integravimo, suderinamumo, ryšio, techninių sprendimų diegimo, eksploatavimo, palaikymo ir kitos su šių duomenų gavimu susijusios išlaidos apmokamos šilumos tiekėjo lėšomis. Pastato butų ir patalpų savininkas ir (arba) daugiabučio namo bendrojo naudojimo objektų valdytojas suteikia teisę šilumos tiekėjui patekti į šilumos punktą ir prireikus šilumos punkte įrengti technines priemones nustatytiems ir faktiniams momentiniams šilumos punkto šildymo ir karšto vandens temperatūriniams darbo režimo duomenims nuskaityti. Jeigu patekimo į šilumos punktą organizavimas, techninių sąlygų sudarymas ar fizinis aptarnavimas sukelia papildomas pagrįstas sąnaudas, tokios sąnaudos kompensuojamos šilumos tiekėjo lėšomis. Šilumos tiekėjas privalo neatlyginamai perduoti šiuos nuskaitomus duomenis į pastato šildymo ir karšto vandens sistemų prižiūrėtojo (eksploatuotojo) įrenginius, jeigu tai leidžia techninės priemonės. Šilumos tiekėjo įrengiamos techninės priemonės nustatytiems ir faktiniams momentiniams šilumos punkto šildymo ir karšto vandens temperatūriniams darbo režimo duomenims nuskaityti yra būtinosios šilumos, karšto vandens ruošimo (pirkimo) ir perdavimo sąnaudos.
+Papildyta straipsnio dalimi:
+[Nr. XV-1075](../../pakeitimai/2026/XV-685.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11528
 
 6. Daugiabučių namų bendrojo naudojimo objektų valdytojų veiklą įgyvendinant organizacines ir technines priemones, taikomas siekiant užtikrinti daugiabučio namo šildymo ir karšto vandens sistemų privalomuosius reikalavimus, kontroliuoja savivaldybių institucijos teisės aktų nustatyta tvarka.
 
@@ -893,9 +928,13 @@ DAUGIABUČIŲ NAMŲ ŠILDYMAS
 
 23 straipsnis. Daugiabučio namo šildymo ir karšto vandens sistemos privalomieji reikalavimai
 
-1. Daugiabučių namų šildymo ir karšto vandens tiekimo sistemos privalo atitikti Vyriausybės ar jos įgaliotos institucijos nustatytus daugiabučio namo šildymo ir karšto vandens sistemų privalomuosius reikalavimus.
+1. Daugiabučių namų šildymo ir karšto vandens tiekimo sistemos privalo atitikti Vyriausybės ar jos įgaliotos institucijos nustatytus daugiabučio namo šildymo ir karšto vandens sistemų privalomuosius reikalavimus, šilumos punkto įrenginiai turi atitikti šilumos tiekėjo išduotas prisijungimo prie šilumos perdavimo tinklo sąlygas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1075](../../pakeitimai/2026/XV-685.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11528
 
-2. Šilumos tiekėjas ir (arba) daugiabučio namo šildymo ir karšto vandens sistemų prižiūrėtojas (eksploatuotojas) pagal kompetenciją raštu informuoja daugiabučio namo savininkus, daugiabučio namo bendrojo naudojimo objektų valdytoją ir Tarybą apie daugiabučius namus, kurių šildymo ir karšto vandens sistemos neatitinka daugiabučio namo šildymo ir karšto vandens sistemų privalomųjų reikalavimų. Pagal gautą informaciją darbus šiems reikalavimams užtikrinti pagal kompetenciją atlieka daugiabučio namo šildymo ir karšto vandens sistemų prižiūrėtojas (eksploatuotojas), o kitų darbų atitiktį daugiabučio namo šildymo ir (ar) karšto vandens sistemų privalomiesiems reikalavimams užtikrina daugiabučio namo bendrojo naudojimo objektų valdytojas ne vėliau kaip per ketverius metus nuo pranešimo apie daugiabučio namo šildymo ir (ar) karšto vandens sistemų privalomųjų reikalavimų neatitiktį gavimo dienos. Šių darbų išlaidas apmoka daugiabučio namo butų ir kitų patalpų savininkai pagal Civilinio kodekso 4.82 straipsnio 3 dalies nuostatas. Šių darbų išlaidoms kompensuoti teikiama valstybės parama pagal Lietuvos Respublikos valstybės paramos daugiabučiams namams atnaujinti (modernizuoti) įstatymą.
+2. Šilumos tiekėjas ir (arba) daugiabučio namo šildymo ir karšto vandens sistemų prižiūrėtojas (eksploatuotojas) pagal kompetenciją raštu per 10 darbo dienų nuo neatitikčių nustatymo dienos informuoja daugiabučio namo savininkus, daugiabučio namo bendrojo naudojimo objektų valdytoją ir Tarybą apie daugiabučius namus, kurių šildymo ir karšto vandens sistemos neatitinka daugiabučio namo šildymo ir karšto vandens sistemų privalomųjų reikalavimų. Pagal gautą informaciją darbus šiems reikalavimams užtikrinti pagal kompetenciją atlieka daugiabučio namo šildymo ir karšto vandens sistemų prižiūrėtojas (eksploatuotojas), o kitų darbų atitiktį daugiabučio namo šildymo ir (ar) karšto vandens sistemų privalomiesiems reikalavimams užtikrina daugiabučio namo bendrojo naudojimo objektų valdytojas ne vėliau kaip per ketverius metus nuo pranešimo apie daugiabučio namo šildymo ir (ar) karšto vandens sistemų privalomųjų reikalavimų neatitiktį gavimo dienos, išskyrus šio įstatymo 20 straipsnio 51 ir 52 dalyse nustatytus atvejus. Šildymo ir karšto vandens sistemos atitikčiai daugiabučio namo šildymo ir karšto vandens sistemų privalomiesiems reikalavimams užtikrinti reikalingiems veiksmams atlikti nereikia gauti daugiabučio namo butų ir kitų patalpų savininkų pritarimo dėl reikalingų veiksmų atlikimo ir finansavimo. Šių darbų išlaidas apmoka daugiabučio namo butų ir kitų patalpų savininkai pagal Civilinio kodekso 4.82 straipsnio 3 dalies nuostatas. Šių darbų išlaidoms kompensuoti gali būti naudojamos daugiabučio namo bendraturčių kaupiamosios lėšos pagal Civilinio kodekso 4.82 straipsnio 4 dalies nuostatas. Jeigu sukauptų kaupiamųjų lėšų nėra, jų nepakanka arba jos pagal patvirtintą ilgalaikį planą ar jų paskirtį yra numatytos kitiems darbams atlikti, šios išlaidos kompensuojamos butų ir patalpų savininkų sąskaita šio įstatymo 12 straipsnio 5 dalyje nustatytais pagrindais. Šioms išlaidoms kompensuoti gali būti numatytas iki 24 mėnesių laikotarpis, o išlaidų kompensavimas nurodomas atskira eilute sąskaitose (mokėjimo pranešimuose). Šių darbų išlaidoms kompensuoti teikiama valstybės parama pagal Lietuvos Respublikos valstybės paramos daugiabučiams namams atnaujinti (modernizuoti) įstatymą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1075](../../pakeitimai/2026/XV-685.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11528
 
 3. Kai šilumos punkto savininkas yra šilumos tiekėjas, darbus daugiabučio namo šildymo ir (ar) karšto vandens sistemų privalomiesiems reikalavimams užtikrinti, už kurių atlikimą teisės aktų nustatyta tvarka nėra atsakingas daugiabučio namo šildymo ir karšto vandens sistemų prižiūrėtojas (eksploatuotojas), atlieka šilumos tiekėjas šio įstatymo 24 straipsnio 3 dalyje nustatytomis sąlygomis. Darbų išlaidas apmoka butų ir kitų patalpų savininkai pagal Civilinio kodekso 4.82 straipsnio 3 dalies nuostatas. Šių darbų išlaidoms kompensuoti teikiama valstybės parama pagal Valstybės paramos daugiabučiams namams atnaujinti (modernizuoti) įstatymą.
 
@@ -1474,3 +1513,13 @@ Lietuvos Respublikos šilumos ūkio įstatymo Nr. IX-1565 2 straipsnio pakeitimo
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-241](../../pakeitimai/2025/XV-241.md), 2025-06-05, paskelbta TAR 2025-06-18, i. k. 2025-11010
 Lietuvos Respublikos šilumos ūkio įstatymo Nr. IX-1565 2, 7, 8, 8-2, 10-2, 29 straipsnių, priedo pakeitimo ir Įstatymo papildymo 8-3 straipsniu įstatymas
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-685](../../pakeitimai/2026/XV-685.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22575
+Lietuvos Respublikos šilumos ūkio įstatymo Nr. IX-1565 32 straipsnio pakeitimo įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1075](../../pakeitimai/2026/XV-685.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11528
+Lietuvos Respublikos šilumos ūkio įstatymo Nr. IX-1565 2, 10, 12, 13, 20, 23 ir 32 straipsnių pakeitimo įstatymas
