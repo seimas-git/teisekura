@@ -123,7 +123,7 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIV-2660](../../pakeitimai/2024/XIV-2660.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09701
 
-38) kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos aplinkos apsaugos valstybinės priežiūros įstatyme, Lietuvos Respublikos atliekų tvarkymo įstatyme, Lietuvos Respublikos energetikos įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme, Lietuvos Respublikos teritorijų planavimo įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos vietos savivaldos įstatyme, Lietuvos Respublikos želdynų įstatyme, Reglamente (ES) 2023/956, Reglamente (ES) 2023/1115, Reglamente (ES) 2023/1805, Reglamente (ES) 2024/590, Reglamente (ES) 2024/1157.
+38) kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Reglamente (ES) 2023/956, Reglamente (ES) 2023/1115, Reglamente (ES) 2023/1542, Reglamente (ES) 2023/1805, Reglamente (ES) 2024/590, Reglamente (ES) 2024/1157, Lietuvos Respublikos aplinkos apsaugos valstybinės priežiūros įstatyme, Lietuvos Respublikos atliekų tvarkymo įstatyme, Lietuvos Respublikos energetikos įstatyme, Lietuvos Respublikos krizių valdymo ir civilinės saugos įstatyme, Lietuvos Respublikos planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme, Lietuvos Respublikos teritorijų planavimo įstatyme, Lietuvos Respublikos statybos įstatyme, Lietuvos Respublikos vietos savivaldos įstatyme, Lietuvos Respublikos želdynų įstatyme.
 Papildyta straipsnio punktu:
 [Nr. XIV-1433](../../pakeitimai/2022/XIV-1267.md), 2022-09-29, paskelbta TAR 2022-10-04, i. k. 2022-20225
 Straipsnio punkto pakeitimai:
@@ -131,6 +131,7 @@ Straipsnio punkto pakeitimai:
 [Nr. XIV-2788](../../pakeitimai/2024/XIV-2788.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11787
 [Nr. XIV-2660](../../pakeitimai/2024/XIV-2660.md), 2024-05-16, paskelbta TAR 2024-05-30, i. k. 2024-09701
 [Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
+[Nr. XV-1141](../../pakeitimai/2026/XV-1141.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11906
 
 Straipsnio pakeitimai:
 Nr. I-1352, 96.05.28, Žin., 1996, Nr.57-1335 (96.06.19)
@@ -1751,7 +1752,9 @@ Nagrinėjant bylas dėl ekonominių sankcijų skyrimo dalyvauja:
 
 47 straipsnis. Rašytinis įspėjimas
 
-Nustačius šio įstatymo 55 straipsnio septintojoje dalyje, 57 straipsnio pirmojoje, trečiojoje, penktojoje dalyse, 581 straipsnio trečiojoje dalyje, 76 straipsnio pirmojoje dalyje, 93 straipsnio pirmojoje, ketvirtojoje dalyse, 931 straipsnio pirmojoje dalyje, 94 straipsnio pirmojoje, antrojoje dalyse, 941 straipsnio pirmojoje, ketvirtojoje dalyse, 107 straipsnio pirmojoje, antrojoje dalyse, 109 straipsnio trečiojoje, ketvirtojoje, šeštojoje, devintojoje, dešimtojoje, vienuoliktojoje, dvyliktojoje, tryliktojoje, penkioliktojoje, devynioliktojoje, dvidešimtojoje dalyse, 112 straipsnio pirmojoje dalyje, 1182 straipsnio pirmojoje, trečiojoje dalyse numatytus pažeidimus, juridinis asmuo įspėjamas raštu ir jam nustatomas terminas nustatytiems pažeidimams pašalinti, kuris negali būti trumpesnis kaip 7 kalendorinės dienos ir ilgesnis kaip 30 kalendorinių dienų. Išimtiniais atvejais pagal motyvuotą juridinio asmens prašymą, atsižvelgiant į objektyvias aplinkybes, terminas nustatytam pažeidimui pašalinti gali būti vieną kartą pratęstas, tačiau ne daugiau kaip 15 kalendorinių dienų.
+Nustačius šio įstatymo 55 straipsnio septintojoje dalyje, 57 straipsnio pirmojoje, trečiojoje ir penktojoje dalyse, 581 straipsnio trečiojoje dalyje, 76 straipsnio pirmojoje dalyje, 93 straipsnio pirmojoje ir ketvirtojoje dalyse, 931 straipsnio pirmojoje dalyje, 94 straipsnio pirmojoje ir antrojoje dalyse, 941 straipsnio pirmojoje ir ketvirtojoje dalyse, 1002 straipsnio septintojoje ir dešimtojoje–penkioliktojoje dalyse, 107 straipsnio pirmojoje ir antrojoje dalyse, 109 straipsnio trečiojoje, ketvirtojoje, šeštojoje, devintojoje–tryliktojoje, penkioliktojoje, devynioliktojoje ir dvidešimtojoje dalyse, 112 straipsnio pirmojoje dalyje, 1182 straipsnio pirmojoje ir trečiojoje dalyse numatytus pažeidimus, juridinis asmuo įspėjamas raštu ir jam nustatomas protingas terminas nustatytiems pažeidimams pašalinti, kuris negali būti trumpesnis kaip 7 kalendorinės dienos ir ilgesnis kaip 30 kalendorinių dienų. Išimtiniais atvejais pagal motyvuotą juridinio asmens prašymą, atsižvelgiant į objektyvias aplinkybes, terminas nustatytam pažeidimui pašalinti gali būti vieną kartą pratęstas, tačiau ne daugiau kaip 15 kalendorinių dienų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1141](../../pakeitimai/2026/XV-1141.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11906
 
 Kai šio straipsnio pirmojoje dalyje nurodytuose straipsniuose numatyti pažeidimai nustatomi juridinio asmens įgalioto atstovo akivaizdoje, šio straipsnio pirmojoje dalyje nurodytas įspėjimas įteikiamas jam pasirašytinai, kitais atvejais – siunčiamas registruotu laišku Juridinių asmenų registre nurodytu buveinės adresu, išskyrus atvejus, kai juridinis asmuo nurodo kitą korespondencijos įteikimo adresą, arba elektroniniu paštu Juridinių asmenų registre nurodytu elektroninių siuntų pristatymo adresu.
 
@@ -2871,15 +2874,23 @@ Atliekų tvarkymo įstatyme nustatyto reikalavimo – parengti ir paskelbti mais
 Papildyta straipsniu:
 [Nr. XIV-2507](../../pakeitimai/2024/XIV-2507.md), 2024-03-21, paskelbta TAR 2024-03-27, i. k. 2024-05468
 
-94 straipsnis. Juridinių asmenų atsakomybė už gaminių (alyvos, apmokestinamųjų gaminių, į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių, elektros ir elektroninės įrangos, transporto priemonių) apskaitos tvarkymo, šių gaminių apskaitos ataskaitos, atliekų tvarkymo organizavimo veiklos ataskaitos ir mokesčio už aplinkos teršimą apmokestinamųjų gaminių atliekomis deklaracijos teikimo reikalavimų nevykdymą
+94 straipsnis. Juridinių asmenų atsakomybė už gaminių (alyvos, apmokestinamųjų gaminių, elektros ir elektroninės įrangos, transporto priemonių) apskaitos tvarkymo, šių gaminių apskaitos ataskaitos, atliekų tvarkymo organizavimo ataskaitos ir mokesčio už aplinkos teršimą apmokestinamųjų gaminių atliekomis deklaracijos teikimo reikalavimų nevykdymą
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-1141](../../pakeitimai/2026/XV-1141.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11906
 
-Gaminių (alyvos, apmokestinamųjų gaminių, į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių, elektros ir elektroninės įrangos, transporto priemonių) apskaitos ataskaitos, šių gaminių atliekų tvarkymo organizavimo veiklos ataskaitos ir (ar) mokesčio už aplinkos teršimą apmokestinamųjų gaminių atliekomis deklaracijos nepateikimas, kai raštu buvo įspėta apie šių dokumentų pateikimo terminus, užtraukia baudą nuo penkių šimtų iki aštuonių šimtų penkiasdešimt eurų.
+Gaminių (alyvos, apmokestinamųjų gaminių, elektros ir elektroninės įrangos, transporto priemonių) apskaitos ataskaitos, šių gaminių atliekų tvarkymo organizavimo veiklos ataskaitos ir (ar) mokesčio už aplinkos teršimą apmokestinamųjų gaminių atliekomis deklaracijos nepateikimas, kai raštu buvo įspėta apie šių dokumentų pateikimo terminus, užtraukia baudą nuo penkių šimtų iki aštuonių šimtų penkiasdešimt eurų.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1141](../../pakeitimai/2026/XV-1141.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11906
 
-Alyvos, apmokestinamųjų gaminių, į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių, elektros ir elektroninės įrangos, transporto priemonių apskaitos tvarkymas nesilaikant teisės aktuose nustatytų reikalavimų ir (ar) neteisingų duomenų pateikimas apmokestinamųjų gaminių, į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių apskaitoje ir (ar) apskaitos ataskaitoje, kai juridinis asmuo apie pažeidimą buvo įspėtas raštu, užtraukia baudą nuo devynių šimtų iki vieno tūkstančio septynių šimtų eurų. Apmokestinamųjų gaminių atveju atsakomybė netaikoma, jeigu pagal Mokesčio už aplinkos teršimą įstatymą apskaičiuotas mokestis už nuslėptą taršą.
+Alyvos, apmokestinamųjų gaminių, elektros ir elektroninės įrangos, transporto priemonių apskaitos tvarkymas nesilaikant šių gaminių apskaitą reglamentuojančiuose teisės aktuose nustatytų reikalavimų ir (ar) neteisingų duomenų pateikimas apmokestinamųjų gaminių apskaitoje ir (ar) apskaitos ataskaitoje, kai juridinis asmuo apie pažeidimą buvo įspėtas raštu, užtraukia baudą nuo devynių šimtų iki vieno tūkstančio septynių šimtų eurų. Apmokestinamųjų gaminių atveju atsakomybė netaikoma, jeigu pagal Mokesčio už aplinkos teršimą įstatymą apskaičiuotas mokestis už nuslėptą taršą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1141](../../pakeitimai/2026/XV-1141.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11906
 
 Šio straipsnio 2 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo vieno tūkstančio aštuonių šimtų iki trijų tūkstančių keturių šimtų eurų.
 
-Į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių apskaitos nevykdymas užtraukia baudą nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
+4. Neteko galios nuo 2026-10-01
+Straipsnio dalies naikinimas:
+[Nr. XV-1141](../../pakeitimai/2026/XV-1141.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11906
 
 Neteisingų duomenų transporto priemonių apskaitoje ir (ar) apskaitos ataskaitoje pateikimas užtraukia baudą nuo vieno šimto dešimties iki vieno tūkstančio vieno šimto eurų už kiekvieną neapskaitytą tiektą Lietuvos Respublikos vidaus rinkai verslo tikslais transporto priemonę.
 
@@ -2911,14 +2922,27 @@ Vienkartinių plastikinių gaminių (tabako gaminių su filtrais, filtrų, pardu
 Straipsnio pakeitimai:
 [Nr. XIV-597](../../pakeitimai/2021/XIV-597.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23518
 
-95 straipsnis. Juridinių asmenų atsakomybė už gaminių (alyvos, į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių, elektros ir elektroninės įrangos, transporto priemonių) tiekimą Lietuvos Respublikos vidaus rinkai verslo tikslais ir (ar) apmokestinamųjų gaminių, pakuočių tiekimą Lietuvos Respublikos vidaus rinkai neužsiregistravus teisės aktų nustatyta tvarka
+95 straipsnis. Juridinių asmenų atsakomybė už gaminių (alyvos, elektros ir elektroninės įrangos, transporto priemonių) tiekimą Lietuvos Respublikos vidaus rinkai verslo tikslais ir (ar) apmokestinamųjų gaminių, pakuočių tiekimą Lietuvos Respublikos vidaus rinkai, ir (ar) baterijų tiekimą Lietuvos Respublikos rinkai neįsiregistravus teisės aktų nustatyta tvarka
 
-Gaminių (alyvos, į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių, elektros ir elektroninės įrangos, transporto priemonių) tiekimas Lietuvos Respublikos vidaus rinkai verslo tikslais ir (ar) apmokestinamųjų gaminių, pakuočių tiekimas Lietuvos Respublikos vidaus rinkai neįsiregistravus Atliekų tvarkymo įstatyme ar Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatyme nustatyta tvarka užtraukia baudą nuo septynių šimtų iki vieno tūkstančio keturių šimtų eurų.
+Gaminių (alyvos, elektros ir elektroninės įrangos, transporto priemonių) tiekimas Lietuvos Respublikos vidaus rinkai verslo tikslais ir (ar) apmokestinamųjų gaminių, pakuočių tiekimas Lietuvos Respublikos vidaus rinkai neįsiregistravus Atliekų tvarkymo įstatymo ar Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatymo nustatyta tvarka užtraukia baudą nuo septynių šimtų iki vieno tūkstančio keturių šimtų eurų.
 
-Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
+Šio straipsnio pirmojoje dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
+
+Automobilių baterijų ir (ar) pramoninių baterijų tiekimas Lietuvos Respublikos rinkai neįsiregistravus Atliekų tvarkymo įstatymo nustatyta tvarka užtraukia baudą nuo trijų šimtų septyniasdešimt penkių iki septynių šimtų penkiasdešimt eurų už kiekvieną toną automobilių baterijų ir (ar) pramoninių baterijų, patiektų Lietuvos Respublikos rinkai neįsiregistravus nurodyto įstatymo nustatyta tvarka.
+
+Šio straipsnio trečiojoje dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo septynių šimtų penkiasdešimt iki vieno tūkstančio penkių šimtų eurų už kiekvieną toną automobilių baterijų ir (ar) pramoninių baterijų, patiektų Lietuvos Respublikos rinkai neįsiregistravus Atliekų tvarkymo įstatymo nustatyta tvarka.
+
+Elektrinių transporto priemonių baterijų tiekimas Lietuvos Respublikos rinkai neįsiregistravus Atliekų tvarkymo įstatymo nustatyta tvarka užtraukia baudą nuo šešių tūkstančių iki dvylikos tūkstančių eurų už kiekvieną toną elektrinių transporto priemonių baterijų, patiektų Lietuvos Respublikos rinkai neįsiregistravus nurodyto įstatymo nustatyta tvarka.
+
+Šio straipsnio penktojoje dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo dvylikos tūkstančių iki dvidešimt keturių tūkstančių eurų už kiekvieną toną elektrinių transporto priemonių baterijų, patiektų Lietuvos Respublikos rinkai neįsiregistravus Atliekų tvarkymo įstatymo nustatyta tvarka.
+
+Nešiojamųjų baterijų ir (ar) mažųjų transporto priemonių baterijų tiekimas Lietuvos Respublikos rinkai neįsiregistravus Atliekų tvarkymo įstatymo nustatyta tvarka užtraukia baudą nuo trylikos tūkstančių septynių šimtų penkiasdešimt iki dvidešimt septynių tūkstančių penkių šimtų eurų už kiekvieną toną nešiojamųjų baterijų ir (ar) mažųjų transporto priemonių baterijų, patiektų Lietuvos Respublikos rinkai neįsiregistravus nurodyto įstatymo nustatyta tvarka.
+
+Šio straipsnio septintojoje dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo dvidešimt septynių tūkstančių penkių šimtų iki penkiasdešimt penkių tūkstančių eurų už kiekvieną toną nešiojamųjų baterijų ir (ar) mažųjų transporto priemonių baterijų, patiektų Lietuvos Respublikos rinkai neįsiregistravus Atliekų tvarkymo įstatymo nustatyta tvarka.
 
 Straipsnio pakeitimai:
 [Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
+[Nr. XV-1141](../../pakeitimai/2026/XV-1141.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11906
 
 951 straipsnis. Juridinių asmenų atsakomybė už vienkartinių plastikinių gaminių (tabako gaminių su filtrais, filtrų, parduodamų naudoti kartu su tabako gaminiais, drėgnųjų servetėlių, oro balionėlių) ir (ar) žvejybos įrankių, kurių sudėtyje yra plastiko, pateikimą Lietuvos Respublikos rinkai neįsiregistravus teisės aktų nustatyta tvarka
 
@@ -2946,15 +2970,19 @@ Platinimas elektros ir elektroninės įrangos, kurios gamintojas ar importuotoja
 
 Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
 
-97 straipsnis. Juridinių asmenų atsakomybė už atsisakymą priimti gaminių atliekas
+97 straipsnis. Juridinių asmenų atsakomybė už atsisakymą priimti gaminių, išskyrus baterijas, atliekas
 
-Įstatymų nustatytos pareigos nustatyta tvarka priimti gaminių atliekas nevykdymas užtraukia baudą nuo keturių šimtų penkiasdešimt iki aštuonių šimtų penkiasdešimt eurų.
+Įstatymų nustatytos pareigos nustatyta tvarka priimti gaminių, išskyrus baterijas, atliekas nevykdymas užtraukia baudą nuo keturių šimtų penkiasdešimt iki aštuonių šimtų penkiasdešimt eurų.
 
-Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo aštuonių šimtų penkiasdešimt iki vieno tūkstančio septynių šimtų eurų.
+Šio straipsnio pirmojoje dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo aštuonių šimtų penkiasdešimt iki vieno tūkstančio septynių šimtų eurų.
 
-98 straipsnis. Juridinių asmenų atsakomybė už nustatyta tvarka nepaženklintos elektros ir elektroninės įrangos tiekimą Lietuvos Respublikos vidaus rinkai verslo tikslais ar platinimą, už nustatyta tvarka nepaženklintų apmokestinamiesiems gaminiams priskiriamų baterijų ir (ar) akumuliatorių tiekimą Lietuvos Respublikos vidaus rinkai ir už nustatyta tvarka nepaženklintų, į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių tiekimą Lietuvos Respublikos vidaus rinkai verslo tikslais
+Straipsnio pakeitimai:
+[Nr. XV-1141](../../pakeitimai/2026/XV-1141.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11906
+
+98 straipsnis. Juridinių asmenų atsakomybė už nustatyta tvarka nepaženklintos elektros ir elektroninės įrangos tiekimą Lietuvos Respublikos vidaus rinkai verslo tikslais ar platinimą, už nustatyta tvarka nepaženklintų baterijų tiekimą Lietuvos Respublikos rinkai
 Pakeistas straipsnio pavadinimas:
 [Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
+[Nr. XV-1141](../../pakeitimai/2026/XV-1141.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11906
 
 Pagal nustatytus reikalavimus nepaženklintos elektros ir elektroninės įrangos tiekimas Lietuvos Respublikos vidaus rinkai verslo tikslais užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
 Straipsnio dalies pakeitimai:
@@ -2966,29 +2994,32 @@ Pagal nustatytus reikalavimus nepaženklintos elektros ir elektroninės įrangos
 
 Šio straipsnio 3 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
 
-Pagal nustatytus reikalavimus nepaženklintų apmokestinamiesiems gaminiams priskiriamų baterijų ir (ar) akumuliatorių tiekimas Lietuvos Respublikos vidaus rinkai ir (ar) nepaženklintų, į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių tiekimas Lietuvos Respublikos vidaus rinkai verslo tikslais užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
+Pagal nustatytus reikalavimus nepaženklintų baterijų tiekimas Lietuvos Respublikos rinkai užtraukia baudą nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
 Straipsnio dalies pakeitimai:
 [Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
+[Nr. XV-1141](../../pakeitimai/2026/XV-1141.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11906
 
 Šio straipsnio 5 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo vieno tūkstančio dviejų šimtų iki dviejų tūkstančių trijų šimtų eurų.
 
-99 straipsnis. Juridinių asmenų atsakomybė už visuomenės neinformavimą gaminių atliekų prevencijos ir tvarkymo klausimais
+99 straipsnis. Juridinių asmenų atsakomybė už visuomenės neinformavimą gaminių, išskyrus baterijas, atliekų prevencijos ir tvarkymo klausimais
 
-Atliekų tvarkymo įstatyme nustatytos pareigos šviesti ir informuoti visuomenę gaminių atliekų prevencijos ir tvarkymo klausimais nevykdymas arba netinkamas vykdymas užtraukia baudą platintojui nuo trijų šimtų iki šešių šimtų eurų, gamintojui ir importuotojui, individualiai organizuojančiam gaminių atliekų tvarkymą, – nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
+Atliekų tvarkymo įstatyme nustatytos pareigos šviesti ir (ar) informuoti visuomenę gaminių, išskyrus baterijas, atliekų prevencijos ir tvarkymo klausimais nevykdymas arba netinkamas vykdymas užtraukia baudą platintojui nuo trijų šimtų iki šešių šimtų eurų, gamintojui ir (ar) importuotojui, individualiai organizuojančiam gaminių, išskyrus baterijas, atliekų tvarkymą, – nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
 
-Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą platintojui nuo aštuonių šimtų penkiasdešimt iki vieno tūkstančio dviejų šimtų eurų, gamintojui ir importuotojui, individualiai organizuojančiam gaminių atliekų tvarkymą, – nuo trijų tūkstančių iki šešių tūkstančių eurų.
-
-Straipsnio pakeitimai:
-[Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
-
-100 straipsnis. Juridinių asmenų atsakomybė už apmokestinamiesiems gaminiams priskiriamų baterijų ir (ar) akumuliatorių, kuriuose viršijamas nustatytas gyvsidabrio ir kadmio kiekis, tiekimą Lietuvos Respublikos vidaus rinkai ir už į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių, kuriuose viršijamas nustatytas gyvsidabrio ir kadmio kiekis, tiekimą Lietuvos Respublikos vidaus rinkai verslo tikslais
-
-Apmokestinamiesiems gaminiams priskiriamų baterijų ir (ar) akumuliatorių, kuriuose viršijamas teisės aktų nustatytas gyvsidabrio ir kadmio kiekis, tiekimas Lietuvos Respublikos vidaus rinkai ir (ar) į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių, kuriuose viršijamas nustatytas gyvsidabrio ir kadmio kiekis, tiekimas Lietuvos Respublikos vidaus rinkai verslo tikslais užtraukia baudą nuo vieno tūkstančio septynių šimtų iki keturių tūkstančių eurų.
-
-Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo trijų tūkstančių iki šešių tūkstančių eurų.
+Šio straipsnio pirmojoje dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą platintojui nuo aštuonių šimtų penkiasdešimt iki vieno tūkstančio dviejų šimtų eurų, gamintojui ir (ar) importuotojui, individualiai organizuojančiam gaminių, išskyrus baterijas, atliekų tvarkymą, – nuo trijų tūkstančių iki šešių tūkstančių eurų.
 
 Straipsnio pakeitimai:
 [Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
+[Nr. XV-1141](../../pakeitimai/2026/XV-1141.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11906
+
+100 straipsnis. Juridinių asmenų atsakomybė už baterijų, kuriose viršijamas nustatytas gyvsidabrio, kadmio ir (ar) švino kiekis, tiekimą Lietuvos Respublikos rinkai
+
+Baterijų, kuriose viršijamas Reglamente (ES) 2023/1542 nustatytas gyvsidabrio, kadmio ir (ar) švino kiekis, tiekimas Lietuvos Respublikos rinkai užtraukia baudą nuo vieno tūkstančio septynių šimtų iki keturių tūkstančių eurų.
+
+Šio straipsnio pirmojoje dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo keturių tūkstančių iki šešių tūkstančių eurų.
+
+Straipsnio pakeitimai:
+[Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
+[Nr. XV-1141](../../pakeitimai/2026/XV-1141.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11906
 
 1001 straipsnis. Juridinių asmenų atsakomybė už iš aerobiškai skaidaus plastiko pagamintų gaminių ir draudžiamų pateikti rinkai vienkartinių plastikinių gaminių pateikimą Lietuvos Respublikos rinkai
 
@@ -3041,6 +3072,53 @@ TAR pastaba. 1001 straipsnio  22 dalis įsigalioja 2024-07-03.
 Papildyta straipsniu:
 [Nr. XIV-597](../../pakeitimai/2021/XIV-597.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23518
 
+1002 straipsnis. Juridinių asmenų atsakomybė už baterijų atliekų tvarkymo reikalavimų nevykdymą
+
+Reglamente (ES) 2023/1542 nustatytų baterijų atliekų rūšiavimo reikalavimų nevykdymas arba netinkamas vykdymas užtraukia baudą nuo dviejų šimtų iki aštuonių šimtų eurų.
+
+Šio straipsnio pirmojoje dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo aštuonių šimtų iki vieno tūkstančio šešių šimtų eurų.
+
+Reglamente (ES) 2023/1542 nustatytos pareigos vykdant nuotolinę prekybą informuoti galutinius naudotojus baterijų atliekų priėmimo klausimais nevykdymas arba netinkamas vykdymas užtraukia baudą platintojui nuo trijų šimtų iki šešių šimtų eurų.
+
+Šio straipsnio trečiojoje dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą platintojui nuo šešių šimtų iki vieno tūkstančio dviejų šimtų eurų.
+
+Reglamente (ES) 2023/1542 platintojams numatytos pareigos Reglamento (ES) 2023/1542 62 straipsnyje nustatyta tvarka iš galutinių naudotojų priimti baterijų atliekas nevykdymas užtraukia baudą nuo keturių šimtų penkiasdešimt iki aštuonių šimtų penkiasdešimt eurų.
+
+Šio straipsnio penktojoje dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo aštuonių šimtų penkiasdešimt iki vieno tūkstančio septynių šimtų eurų.
+
+Baterijų apskaitos tvarkymas nesilaikant baterijų apskaitą reglamentuojančiuose teisės aktuose nustatytų reikalavimų ar neteisingų duomenų pateikimas įsiregistravus Atliekų tvarkymo įstatymo nustatyta tvarka, kai juridinis asmuo apie pažeidimą buvo įspėtas raštu, užtraukia baudą nuo devynių šimtų iki vieno tūkstančio septynių šimtų eurų.
+
+Šio straipsnio septintojoje dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo vieno tūkstančio septynių šimtų iki trijų tūkstančių keturių šimtų eurų.
+
+Reglamente (ES) 2023/1542 nustatytų baterijų atliekų perdirbimo veiksmingumo užduoties ir (ar) medžiagų regeneravimo užduoties neįvykdymas užtraukia baudą baterijų atliekų perdirbėjui nuo penkių tūkstančių keturių šimtų iki dvylikos tūkstančių eurų.
+
+Neteisingų duomenų baterijų apskaitoje ir (ar) apskaitos ataskaitoje pateikimas, kai neapskaityta iki 0,5 tonos patiektų Lietuvos Respublikos rinkai baterijų ir juridinis asmuo apie pažeidimą buvo įspėtas raštu, užtraukia baudą nuo šešių tūkstančių iki dvylikos tūkstančių eurų.
+
+Neteisingų duomenų baterijų apskaitoje ir (ar) apskaitos ataskaitoje pateikimas, kai neapskaityta 0,5 tonos ar daugiau, bet mažiau kaip 5 tonos patiektų Lietuvos Respublikos rinkai baterijų ir juridinis asmuo apie pažeidimą buvo įspėtas raštu, užtraukia baudą nuo dvylikos tūkstančių iki trisdešimt tūkstančių penkių šimtų eurų.
+
+Neteisingų duomenų baterijų apskaitoje ir (ar) apskaitos ataskaitoje pateikimas, kai neapskaityta 5 tonos ar daugiau, bet mažiau kaip 10 tonų patiektų Lietuvos Respublikos rinkai baterijų ir juridinis asmuo apie pažeidimą buvo įspėtas raštu, užtraukia baudą nuo trisdešimt tūkstančių penkių šimtų iki šešiasdešimt vieno tūkstančio eurų.
+
+Neteisingų duomenų baterijų apskaitoje ir (ar) apskaitos ataskaitoje pateikimas, kai neapskaityta 10 ar daugiau tonų, bet mažiau kaip 20 tonų patiektų Lietuvos Respublikos rinkai baterijų ir juridinis asmuo apie pažeidimą buvo įspėtas raštu, užtraukia baudą nuo šešiasdešimt vieno tūkstančio iki vieno šimto dvidešimt dviejų tūkstančių eurų.
+
+Neteisingų duomenų baterijų apskaitoje ir (ar) apskaitos ataskaitoje pateikimas, kai neapskaityta 20 ar daugiau tonų, bet mažiau kaip 30 tonų patiektų Lietuvos Respublikos rinkai baterijų ir juridinis asmuo apie pažeidimą buvo įspėtas raštu, užtraukia baudą nuo vieno šimto dvidešimt dviejų tūkstančių iki vieno šimto aštuoniasdešimt trijų tūkstančių eurų.
+
+Neteisingų duomenų baterijų apskaitoje ir (ar) apskaitos ataskaitoje pateikimas, kai neapskaityta 30 ar daugiau tonų patiektų Lietuvos Respublikos rinkai baterijų ir juridinis asmuo apie pažeidimą buvo įspėtas raštu, užtraukia baudą nuo vieno šimto aštuoniasdešimt trijų tūkstančių iki trijų šimtų šešiasdešimt šešių tūkstančių eurų.
+
+Atsisakymas neimant atlygio priimti automobilių baterijų ir (ar) pramoninių baterijų atliekas iš galutinių naudotojų ar Reglamento (ES) 2023/1542 61 straipsnio 1 dalyje nurodytų surinkimo punktų užtraukia baudą nuo vieno šimto penkiasdešimt iki trijų šimtų eurų už kiekvieną nepriimtą automobilių baterijų ir (ar) pramoninių baterijų atliekų toną.
+
+Atsisakymas neimant atlygio priimti elektrinių transporto priemonių baterijų atliekas iš galutinių naudotojų ar Reglamento (ES) 2023/1542 61 straipsnio 1 dalyje nurodytų surinkimo punktų užtraukia baudą nuo dviejų tūkstančių keturių šimtų iki keturių tūkstančių aštuonių šimtų eurų už kiekvieną nepriimtą elektrinių transporto priemonių baterijų atliekų toną.
+
+Reglamento (ES) 2023/1542 59 straipsnio 3 dalyje nurodytos nešiojamųjų baterijų atliekų surinkimo užduoties ir (ar) Reglamento (ES) 2023/1542 60 straipsnio 3 dalyje nurodytos mažųjų transporto priemonių baterijų atliekų surinkimo užduoties neįvykdymas užtraukia baudą nuo penkių tūkstančių penkių šimtų iki trylikos tūkstančių septynių šimtų penkiasdešimt eurų už kiekvieną pagal Reglamento (ES) 2023/1542 59 straipsnio 3 dalyje nurodytą nešiojamųjų baterijų atliekų surinkimo užduotį ir (ar) Reglamento (ES) 2023/1542 60 straipsnio 3 dalyje nurodytą mažųjų transporto priemonių baterijų atliekų surinkimo užduotį ataskaitiniais metais, kuriais neįvykdyta nurodyta baterijų atliekų surinkimo užduotis, nesurinktą nešiojamųjų baterijų ir (ar) mažųjų transporto priemonių baterijų atliekų toną.
+
+Automobilių baterijų ir (ar) pramoninių baterijų, tiekiamų Lietuvos Respublikos rinkai, apskaitos nevykdymas ir (ar) Reglamento (ES) 2023/1542 61 straipsnyje nurodytos automobilių baterijų ir (ar) pramoninių baterijų atliekų priėmimo ir surinkimo sistemos nesukūrimas užtraukia baudą nuo trijų šimtų septyniasdešimt penkių iki septynių šimtų penkiasdešimt eurų už kiekvieną toną automobilių baterijų ir (ar) pramoninių baterijų, patiektų Lietuvos Respublikos rinkai ataskaitiniais metais, kuriais nevykdyta nurodyta automobilių baterijų ir (ar) pramoninių baterijų apskaita ir (ar) nesukurta nurodyta automobilių baterijų ir (ar) pramoninių baterijų atliekų priėmimo ir surinkimo sistema.
+
+Elektrinių transporto priemonių baterijų, tiekiamų Lietuvos Respublikos rinkai, apskaitos nevykdymas ir (ar) Reglamento (ES) 2023/1542 61 straipsnyje nurodytos elektrinių transporto priemonių baterijų atliekų priėmimo ir surinkimo sistemos nesukūrimas užtraukia baudą nuo šešių tūkstančių iki dvylikos tūkstančių eurų už kiekvieną toną elektrinių transporto priemonių baterijų, patiektų Lietuvos Respublikos rinkai ataskaitiniais metais, kuriais nevykdyta nurodyta elektrinių transporto priemonių baterijų apskaita ir (ar) nesukurta nurodyta elektrinių transporto priemonių baterijų atliekų priėmimo ir surinkimo sistema.
+
+Nešiojamųjų baterijų ir (ar) mažųjų transporto priemonių baterijų, tiekiamų Lietuvos Respublikos rinkai, apskaitos nevykdymas ir (ar) Reglamento (ES) 2023/1542 59 straipsnyje nurodytos nešiojamųjų baterijų atliekų priėmimo ir surinkimo sistemos ir (ar) Reglamento (ES) 2023/1542 60 straipsnyje nurodytos mažųjų transporto priemonių baterijų atliekų priėmimo ir surinkimo sistemos nesukūrimas užtraukia baudą nuo trylikos tūkstančių septynių šimtų penkiasdešimt iki dvidešimt septynių tūkstančių penkių šimtų eurų už kiekvieną toną nešiojamųjų baterijų ir (ar) mažųjų transporto priemonių baterijų, patiektų Lietuvos Respublikos rinkai ataskaitiniais metais, kuriais nevykdyta nurodyta nešiojamųjų baterijų ir (ar) mažųjų transporto priemonių baterijų apskaita ir (ar) nesukurta nurodyta nešiojamųjų baterijų ir (ar) mažųjų transporto priemonių baterijų atliekų priėmimo ir surinkimo sistema.
+
+Papildyta straipsniu:
+[Nr. XV-1141](../../pakeitimai/2026/XV-1141.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11906
+
 101 straipsnis. Juridinių asmenų atsakomybė už elektros ir elektroninės įrangos tiekimą Lietuvos Respublikos vidaus rinkai verslo tikslais neturint dokumento, įrodančio, kad elektros ir elektroninės įrangos atliekų tvarkymas bus finansuojamas
 
 Lietuvos Respublikos atliekų tvarkymo įstatymo nustatytos pareigos vykdant elektros ir elektroninės įrangos tiekimą Lietuvos Respublikos vidaus rinkai verslo tikslais turėti dokumentą, įrodantį, kad elektros ir elektroninės įrangos atliekų tvarkymas bus finansuojamas, nevykdymas užtraukia baudą nuo vieno tūkstančio keturių šimtų iki trijų tūkstančių eurų.
@@ -3056,9 +3134,10 @@ Straipsnio pakeitimai:
 
 Šio straipsnio 1 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo šešių tūkstančių iki dešimt tūkstančių eurų.
 
-Atliekų tvarkymo įstatyme numatytos pareigos organizuoti surinkimą, vežimą, paruošimą naudoti, naudojimą atliekų, kurios susidarė naudojant gamintojų ir importuotojų tiektus Lietuvos Respublikos vidaus rinkai verslo tikslais elektros ir elektroninę įrangą, transporto priemones ir (ar) į prietaisus ar transporto priemones įmontuotas baterijas ir (ar) akumuliatorius ir (ar) tiektus Lietuvos Respublikos vidaus rinkai apmokestinamuosius gaminius, arba sudaryti sutartis nevykdymas užtraukia baudą nuo šešių tūkstančių iki keturiolikos tūkstančių eurų.
+Atliekų tvarkymo įstatyme numatytos pareigos organizuoti surinkimą, vežimą, paruošimą naudoti, naudojimą atliekų, kurios susidarė naudojant gamintojų ir importuotojų tiektas Lietuvos Respublikos vidaus rinkai verslo tikslais elektros ir elektroninę įrangą, transporto priemones ir (ar) tiektus Lietuvos Respublikos vidaus rinkai apmokestinamuosius gaminius, arba sudaryti elektros ir elektroninės įrangos, apmokestinamųjų gaminių atliekų ir (ar) eksploatuoti netinkamų transporto priemonių tvarkymo sutartis nevykdymas užtraukia baudą nuo šešių tūkstančių iki keturiolikos tūkstančių eurų.
 Straipsnio dalies pakeitimai:
 [Nr. XV-447](../../pakeitimai/2025/XV-447.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16800
+[Nr. XV-1141](../../pakeitimai/2026/XV-1141.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11906
 
 Šio straipsnio 3 dalyje numatytas pažeidimas, padarytas pakartotinai, užtraukia baudą nuo keturiolikos tūkstančių iki dvidešimt trijų tūkstančių eurų.
 
@@ -4130,13 +4209,21 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
 
-163. 2023 m. rugpjūčio 17 d. Komisijos įgyvendinimo reglamentas (ES) 2023/1773, kuriuo nustatomos Europos Parlamento ir Tarybos reglamento (ES) 2023/956 taikymo taisyklės, pagal kurias pereinamuoju laikotarpiu vykdoma pareiga teikti pasienio anglies dioksido korekcinio mechanizmo ataskaitas.“
-Papildyta straipsnio dalimi:
-[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
+163. 2023 m. liepos 12 d. Europos Parlamento ir Tarybos reglamentas (ES) 2023/1542 dėl baterijų ir baterijų atliekų, kuriuo iš dalies keičiama Direktyva 2008/98/EB bei Reglamentas (ES) 2019/1020 ir panaikinama Direktyva 2006/66/EB.
+Papildyta punktu:
+[Nr. XV-1141](../../pakeitimai/2026/XV-1141.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11906
 
-164. 2023 m. rugsėjo 13 d.  Europos Parlamento ir Tarybos reglamentas (ES) 2023/1805 dėl atsinaujinančiųjų energijos išteklių ir mažo anglies dioksido pėdsako kuro naudojimo jūrų transporto sektoriuje, kuriuo iš dalies keičiama Direktyva 2009/16/EB.
+164. 2023 m. rugpjūčio 17 d. Komisijos įgyvendinimo reglamentas (ES) 2023/1773, kuriuo nustatomos Europos Parlamento ir Tarybos reglamento (ES) 2023/956 taikymo taisyklės, pagal kurias pereinamuoju laikotarpiu vykdoma pareiga teikti pasienio anglies dioksido korekcinio mechanizmo ataskaitas.“
 Papildyta straipsnio dalimi:
 [Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1141](../../pakeitimai/2026/XV-1141.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11906
+
+165. 2023 m. rugsėjo 13 d.  Europos Parlamento ir Tarybos reglamentas (ES) 2023/1805 dėl atsinaujinančiųjų energijos išteklių ir mažo anglies dioksido pėdsako kuro naudojimo jūrų transporto sektoriuje, kuriuo iš dalies keičiama Direktyva 2009/16/EB.
+Papildyta straipsnio dalimi:
+[Nr. XV-731](../../pakeitimai/2025/XV-731.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23025
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1141](../../pakeitimai/2026/XV-1141.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11906
 
 17. 2024 m. vasario 7 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/573 dėl fluorintų šiltnamio efektą sukeliančių dujų, kuriuo iš dalies keičiama Direktyva (ES) 2019/1937 ir panaikinamas Reglamentas (ES) Nr. 517/2014.
 Papildyta punktu:
@@ -4448,3 +4535,8 @@ Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 43, 50 ir 53 straips
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-1033](../../pakeitimai/2026/XV-1033.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11110
 Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 102-3 straipsnio pakeitimo įstatymas
+
+41.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1141](../../pakeitimai/2026/XV-1141.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11906
+Lietuvos Respublikos aplinkos apsaugos įstatymo Nr. I-2223 1, 47, 94, 95, 97, 98, 99, 100, 102 straipsnių ir priedo pakeitimo, Įstatymo papildymo 100-2 straipsniu įstatymas
