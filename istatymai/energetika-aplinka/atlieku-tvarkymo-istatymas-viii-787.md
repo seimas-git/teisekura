@@ -54,7 +54,9 @@ Straipsnio dalies pakeitimai:
 
 5. Specifinių atliekų srautų tvarkymo reikalavimus ar specialius atliekų tvarkymo reikalavimus, taikomus atskirais atvejais, gali nustatyti kiti įstatymai ir kiti teisės aktai.
 
-6. Šiuo Įstatymu siekiama užtikrinti Europos Sąjungos teisės aktų, nurodytų šio Įstatymo 5 priede, taikymą.
+6. Šio Įstatymo nuostatos suderintos su Europos Sąjungos teisės aktais, nurodytais šio Įstatymo 5 priede.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 Straipsnio pakeitimai:
 [Nr. IX-2214](../../pakeitimai/2004/IX-2214.md), 2004-04-29, Žin., 2004, Nr. 73-2544 (2004-04-30)
@@ -103,6 +105,10 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
+112. Atliekų naudojimo įrenginys – stacionarus arba mobilus įrenginys ar įrenginių kompleksas, kuriame vykdomos atliekų naudojimo veiklos.
+Papildyta straipsnio dalimi:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
+
 12. Atliekų perdirbimas – atliekų naudojimo veikla, kai atliekas sudarančios medžiagos perdirbamos į tos pačios ar kitos paskirties produktus ar medžiagas. Ši veikla apima organinių medžiagų perdirbimą, tačiau neapima naudojimo energijai gauti ir perdirbimo į medžiagas, kurios turi būti naudojamos atliekant užpildymą atliekomis ar kaip kuras.
 Straipsnio dalies pakeitimai:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
@@ -139,9 +145,13 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
-23. Baterija (galvaninis elementas) ar akumuliatorius (toliau – baterija ar akumuliatorius) – vykstant cheminės energijos tiesioginei konversijai elektros energiją gaminantis šaltinis, susidedantis iš vieno ar kelių pirminių (vienkartinių) ar antrinių (pakartotinai įkraunamų) elementų.
+23. Neteko galios nuo 2026-10-01
+Straipsnio dalies naikinimas:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
-24. Baterijų ar akumuliatorių atliekos – baterijos ar akumuliatoriai, kurie pagal šio straipsnio 6 dalį yra atliekos.
+24. Neteko galios nuo 2026-10-01
+Straipsnio dalies naikinimas:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 241. Bendro atliekų deginimo įrenginio ir (ar) atliekų deginimo įrenginio valdytojas – juridinis asmuo, eksploatuojantis bendro atliekų deginimo įrenginį (ir) ar atliekų deginimo įrenginį, skirtą deginti kaip įprastinį ar papildomą kurą po rūšiavimo likusias netinkamas perdirbti ar kitaip panaudoti energinę vertę turinčias komunalines atliekas siekiant gauti energiją arba jas pašalinti.
 Papildyta straipsnio dalimi:
@@ -185,10 +195,11 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-29. Gaminių atliekos – atliekos, kurios susidaro pasibaigus alyvos, elektros ir elektroninės įrangos, apmokestinamųjų gaminių, vienkartinių plastikinių gaminių (drėgnųjų servetėlių, oro balionėlių, tabako gaminių su filtrais, filtrų, parduodamų naudoti kartu su tabako gaminiais), žvejybos įrankių, kurių sudėtyje yra plastiko, naudojimo laikui, ir eksploatuoti netinkamos transporto priemonės.
+29. Gaminių atliekos – atliekos, kurios susidaro pasibaigus alyvos, elektros ir elektroninės įrangos, apmokestinamųjų gaminių, vienkartinių plastikinių gaminių (drėgnųjų servetėlių, oro balionėlių, tabako gaminių su filtrais, filtrų, parduodamų naudoti kartu su tabako gaminiais), žvejybos įrankių, kurių sudėtyje yra plastiko, naudojimo laikui, baterijų atliekos ir eksploatuoti netinkamos transporto priemonės.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-595](../../pakeitimai/2021/XIV-595.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23515
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 30. Gaminių ir (ar) pakuočių atliekų sutvarkymą įrodantys dokumentai – Vyriausybės ar jos įgaliotos institucijos nustatyti dokumentai, patvirtinantys gaminių ir (ar) pakuočių atliekų sutvarkymą.
 
@@ -212,11 +223,15 @@ Straipsnio dalies pakeitimai:
 
 36. Gamintojas – teisės aktų nustatyta tvarka savo veiklą privalantis įregistruoti asmuo, kuris:
 
-1) Lietuvos Respublikos teritorijoje gamina apmokestinamuosius gaminius (išskyrus baterijas ir akumuliatorius) ir (ar) pakuoja (net jeigu pakavimo operacijas sutartiniais pagrindais atlieka kitas asmuo) bet kokius gaminius ar produktus arba
+1) Lietuvos Respublikos teritorijoje gamina apmokestinamuosius gaminius ir (ar) pakuoja, net jeigu pakavimo operacijas sutartiniais pagrindais atlieka kitas asmuo, bet kokius gaminius ar produktus arba
+Straipsnio punkto pakeitimai:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 2) Lietuvos Respublikos teritorijoje gamina ir tiekia Lietuvos Respublikos vidaus rinkai verslo tikslais alyvą, arba
 
-3) gamina ir pirmą kartą tiekia Lietuvos Respublikos vidaus rinkai verslo tikslais baterijas ir (ar) akumuliatorius (įskaitant į prietaisus ar transporto priemones įmontuotas baterijas ir (ar) akumuliatorius), naudodamas bet kokias, taip pat nuotolinio ryšio, priemones, arba
+3) Neteko galios nuo 2026-10-01
+Straipsnio punkto naikinimas:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 4) gamina arba užsako projektuoti ar pagaminti elektros ir elektroninę įrangą ir savo vardu ar paženklintą savo ženklu atlygintinai perleidžia kitam asmeniui, naudodamas bet kokias, taip pat nuotolinio ryšio, priemones; arba iš kitų tiekėjų gautą ir savo vardu ar paženklintą savo ženklu įrangą atlygintinai perleidžia kitam asmeniui naudodamas bet kokias, taip pat nuotolinio ryšio, priemones (perpardavėjas nėra laikomas gamintoju, jeigu atlygintinai perleidžia kitam asmeniui įrangą, paženklintą kito gamintojo ženklu), arba
 
@@ -245,11 +260,15 @@ Straipsnio dalies numeracijos pakeitimas:
 
 38. Importuotojas – teisės aktų nustatyta tvarka savo veiklą privalantis įregistruoti asmuo, kuris:
 
-1) iš kitos valstybės narės ar trečiosios šalies įveža apmokestinamuosius gaminius (išskyrus baterijas ir akumuliatorius) ir (ar) bet kokių gaminių ar produktų pripildytas pakuotes į Lietuvos Respublikos teritoriją arba
+1) iš kitos valstybės narės ar trečiosios šalies įveža apmokestinamuosius gaminius ir (ar) bet kokių gaminių ar produktų pripildytas pakuotes į Lietuvos Respublikos teritoriją arba
+Straipsnio punkto pakeitimai:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 2) iš kitos valstybės narės ar trečiosios šalies įveža ir tiekia Lietuvos Respublikos vidaus rinkai verslo tikslais alyvą, arba
 
-3) iš kitos valstybės narės ar trečiosios šalies įveža ir pirmą kartą tiekia Lietuvos Respublikos vidaus rinkai verslo tikslais baterijas ir (ar) akumuliatorius (įskaitant į prietaisus ar transporto priemones įmontuotas baterijas ir (ar) akumuliatorius), naudodamas bet kokias, taip pat nuotolinio ryšio, priemones, arba
+3) Neteko galios nuo 2026-10-01
+Straipsnio punkto naikinimas:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 4) iš kitos valstybės narės ar trečiosios šalies įveža ir pirmą kartą tiekia Lietuvos Respublikos vidaus rinkai verslo tikslais elektros ir elektroninę įrangą, naudodamas bet kokias, taip pat nuotolinio ryšio, priemones, arba
 
@@ -266,13 +285,20 @@ Straipsnio dalies numeracijos pakeitimas:
 Straipsnio dalies pakeitimai:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-381. Komunalinėms atliekoms nepriskiriamos buityje susidarančios atliekos – fizinių asmenų kasdienėje buities veikloje (išskyrus jų vykdomą ūkinę komercinę veiklą, verslą ir profesinę veiklą) susidarančios ir savivaldybių organizuojamose komunalinių atliekų tvarkymo sistemose tvarkomos atliekos, neįskaitant buityje susidarančių atliekų, kurios pagal šį Įstatymą priskiriamos komunalinėms atliekoms, ir atliekų, už kurių tvarkymą pagal gamintojo ir importuotojo atsakomybės principą atsakingi gamintojai ir (ar) importuotojai. Komunalinėms atliekoms nepriskiriamoms buityje susidarančioms atliekoms nepriskiriamos gamybos, sveikatos priežiūros veikloje susidarančios atliekos, žemės ūkio, miškininkystės, žvejybos, septikų, taip pat kanalizacijos ir nuotekų valymo atliekos, įskaitant nuotekų dumblą, eksploatuoti netinkamos transporto priemonės.
+381. Išankstinis sutikimas dėl atliekų naudojimo įrenginio (toliau – išankstinis sutikimas) – pagal Reglamento (ES) 2024/1157 14 straipsnį atliekų tvarkytojui iš anksto duodamas sutikimas naudoti atitinkamame atliekų naudojimo įrenginyje iš valstybių narių, Ekonominio bendradarbiavimo ir plėtros organizacijos valstybių ir (arba) Bazelio konvencijos dėl pavojingų atliekų tarpvalstybinių pervežimų bei jų tvarkymo kontrolės šalių įvežamas, importuojamas atliekas.
+Papildyta straipsnio dalimi:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
+
+382. Komunalinėms atliekoms nepriskiriamos buityje susidarančios atliekos – fizinių asmenų kasdienėje buities veikloje (išskyrus jų vykdomą ūkinę komercinę veiklą, verslą ir profesinę veiklą) susidarančios ir savivaldybių organizuojamose komunalinių atliekų tvarkymo sistemose tvarkomos atliekos, neįskaitant buityje susidarančių atliekų, kurios pagal šį Įstatymą priskiriamos komunalinėms atliekoms, ir atliekų, už kurių tvarkymą pagal gamintojo ir importuotojo atsakomybės principą atsakingi gamintojai ir (ar) importuotojai. Komunalinėms atliekoms nepriskiriamoms buityje susidarančioms atliekoms nepriskiriamos gamybos, sveikatos priežiūros veikloje susidarančios atliekos, žemės ūkio, miškininkystės, žvejybos, septikų, taip pat kanalizacijos ir nuotekų valymo atliekos, įskaitant nuotekų dumblą, eksploatuoti netinkamos transporto priemonės.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2961](../../pakeitimai/2024/XIV-2508.md), 2024-07-18, paskelbta TAR 2024-07-25, i. k. 2024-13622
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
-39. Komunalinės atliekos – mišrios ir atskirai surinktos buitinės (buityje susidarančios) atliekos, įskaitant popieriaus ir kartono, stiklo, metalų, plastiko, biologines, medienos, tekstilės, pakuočių, elektros ir elektroninės įrangos, baterijų ir akumuliatorių, taip pat stambiąsias atliekas, įskaitant čiužinius ir baldus, ir atliekos, surinktos iš kitų šaltinių, kai jos savo pobūdžiu ar sudėtimi yra panašios į buitines atliekas. Prie komunalinių atliekų nepriskiriamos gamybos, sveikatos priežiūros veikloje susidarančios atliekos, žemės ūkio, miškininkystės, žvejybos, septikų, taip pat kanalizacijos ir nuotekų valymo atliekos, įskaitant nuotekų dumblą, eksploatuoti netinkamos transporto priemonės ir statybinės atliekos.
+39. Komunalinės atliekos – mišrios ir atskirai surinktos buitinės (buityje susidarančios) atliekos, įskaitant popieriaus ir kartono, stiklo, metalų, plastiko, biologines, medienos, tekstilės, pakuočių, elektros ir elektroninės įrangos, baterijų, taip pat stambiąsias atliekas, įskaitant čiužinius ir baldus, ir atliekos, surinktos iš kitų šaltinių, kai jos savo pobūdžiu ar sudėtimi yra panašios į buitines atliekas. Prie komunalinių atliekų nepriskiriamos gamybos, sveikatos priežiūros veikloje susidarančios atliekos, žemės ūkio, miškininkystės, žvejybos, septikų, taip pat kanalizacijos ir nuotekų valymo atliekos, įskaitant nuotekų dumblą, eksploatuoti netinkamos transporto priemonės ir statybinės atliekos.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 391. Komunalinių atliekų tvarkymo lėšų administravimas – Lietuvos Respublikos vietos savivaldos įstatyme nustatyta tvarka savivaldybės ar savivaldybės pavedimu Lietuvos Respublikos vietos savivaldos įstatyme nurodyto juridinio asmens atliekamas vietinės rinkliavos už komunalinių atliekų ir komunalinėms atliekoms nepriskiriamų buityje susidarančių atliekų tvarkymą ar kitos įmokos už komunalinių atliekų ir komunalinėms atliekoms nepriskiriamų buityje susidarančių atliekų tvarkymą lėšų surinkimas iš atliekų turėtojų ir kitos funkcijos, nurodytos šiame įstatyme.
 Papildyta straipsnio dalimi:
@@ -294,11 +320,12 @@ Straipsnio dalies pakeitimai:
 
 43. Komunalinių atliekų tvarkymo sistema – organizacinių, techninių ir teisinių priemonių visuma, susijusi su savivaldybių funkcijų įgyvendinimu atliekų tvarkymo srityje.
 
-431. Komunalinių atliekų tvarkymo sistemą papildanti atliekų surinkimo sistema (toliau − papildanti atliekų surinkimo sistema) − atliekoms, kurios susidarė naudojant gamintojų ir importuotojų tiektus Lietuvos Respublikos vidaus rinkai verslo tikslais gaminius (elektros ir elektroninę įrangą, baterijas ir akumuliatorius, apmokestinamuosius gaminius, išskyrus baterijas ir akumuliatorius, supakuotus gaminius), tvarkyti ir Vyriausybės ar jos įgaliotos institucijos nustatytoms elektros ir elektroninės įrangos, baterijų ir akumuliatorių, apmokestinamųjų gaminių ir (ar) pakuočių atliekų tvarkymo užduotims įvykdyti gamintojų ir importuotojų ar licencijuotos organizacijos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka diegiama atliekų surinkimo sistema, kuria, taikant gaminių ir (ar) pakuotės atliekų surinkimo būdus ir priemones, papildoma savivaldybių organizuojama komunalinių atliekų tvarkymo sistema.
+431. Komunalinių atliekų tvarkymo sistemą papildanti atliekų surinkimo sistema (toliau − papildanti atliekų surinkimo sistema) − atliekoms, kurios susidarė naudojant gamintojų ir importuotojų tiektus Lietuvos Respublikos vidaus rinkai verslo tikslais gaminius (elektros ir elektroninę įrangą, apmokestinamuosius gaminius, supakuotus gaminius) ar Lietuvos Respublikos rinkai patiektas baterijas, tvarkyti ir Vyriausybės ar jos įgaliotos institucijos nustatytoms elektros ir elektroninės įrangos, apmokestinamųjų gaminių ir (ar) pakuočių atliekų tvarkymo užduotims ar Reglamente (ES) 2023/1542 nustatytoms baterijų atliekų surinkimo užduotims įvykdyti gamintojų ir importuotojų ar licencijuotos organizacijos Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka diegiama atliekų surinkimo sistema, kuria, taikant gaminių, baterijų ir (ar) pakuočių atliekų surinkimo būdus ir priemones, papildoma savivaldybių organizuojama komunalinių atliekų tvarkymo sistema.
 Papildyta straipsnio dalimi:
 [Nr. XIII-615](../../pakeitimai/2018/XIII-615.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12339
 Straipsnio dalies pakeitimai:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 44. Komunalinių atliekų tvarkymo sistemos administratorius – vienos, kelių ar visų į komunalinių atliekų tvarkymo regioną įeinančių savivaldybių įsteigtas juridinis asmuo, šios ar šių savivaldybių pavedimu atliekantis komunalinių atliekų tvarkymo sistemos organizavimo ir (ar) administravimo funkcijas ir (ar) valdantis regioninius komunalinių atliekų tvarkymo įrenginius, ir (ar) teikiantis komunalinių atliekų tvarkymo paslaugas.
 Straipsnio dalies pakeitimai:
@@ -463,9 +490,10 @@ Papildyta straipsnio dalimi:
 Papildyta straipsnio dalimi:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-64. Tiekimas Lietuvos Respublikos vidaus rinkai verslo tikslais – teisės aktų nustatyta tvarka savo veiklą privalančio įregistruoti asmens atliekamas į Lietuvos Respublikos teritoriją įvežtų, Lietuvos Respublikos teritorijoje pagamintų baterijų ir (ar) akumuliatorių, transporto priemonių, elektros ir elektroninės įrangos, alyvos perleidimas už atlygį ar nemokamai kitam asmeniui Lietuvos Respublikos teritorijoje arba naudoti savo reikmėms skirtų daugiau kaip 25 litrų alyvos, daugiau kaip 5 baterijų ir (ar) akumuliatorių, transporto priemonių, elektros ir elektroninės įrangos vienetų įvežimas į Lietuvos Respublikos teritoriją, pagaminimas Lietuvos Respublikos teritorijoje per vienus kalendorinius metus.
+64. Tiekimas Lietuvos Respublikos vidaus rinkai verslo tikslais – teisės aktų nustatyta tvarka savo veiklą privalančio įregistruoti asmens atliekamas į Lietuvos Respublikos teritoriją įvežtų, Lietuvos Respublikos teritorijoje pagamintų transporto priemonių, elektros ir elektroninės įrangos, alyvos perleidimas už atlygį ar nemokamai kitam asmeniui Lietuvos Respublikos teritorijoje arba naudoti savo reikmėms skirtų daugiau kaip 25 litrų alyvos, daugiau kaip 2 transporto priemonių vienetų, daugiau kaip 5 elektros ir elektroninės įrangos vienetų įvežimas į Lietuvos Respublikos teritoriją, pagaminimas Lietuvos Respublikos teritorijoje per vienus kalendorinius metus.
 Straipsnio dalies pakeitimai:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 641. Tiekimas rinkai – vienkartinio plastikinio gaminio, žvejybos įrankio, kurio sudėtyje yra plastiko, ir (ar) iš aerobiškai skaidaus plastiko pagaminto gaminio, skirto platinti, vartoti ar naudoti valstybės narės rinkoje, tiekimas vykdant komercinę veiklą už atlygį arba be jo.
 Papildyta straipsnio dalimi:
@@ -519,6 +547,14 @@ Straipsnio dalies naikinimas:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 Papildyta straipsnio dalimi:
 [Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+
+681. Sąvokos „baterija“, „baterijų atliekos“, „gamintojo atsakomybę perimanti organizacija“, „nešiojamoji baterija“, „mažųjų transporto priemonių baterija“, „automobilių baterija“, „elektrinių transporto priemonių baterija“, „pramoninė baterija“, „atliekų tvarkymo operatorius“, „perdirbėjas“, „savanoriško surinkimo punktas“ suprantamos taip, kaip apibrėžiamos Reglamente (ES) 2023/1542.
+Papildyta straipsnio dalimi:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
+
+682. Sąvoka „baterijų gamintojas“ suprantama kaip sąvoka „gamintojas“, kuri apibrėžiama Reglamento (ES) 2023/1542 3 straipsnio 1 dalies 47 punkte, o sąvoka „baterijų tiekimas rinkai“ suprantama kaip sąvoka „tiekimas rinkai“, kuri apibrėžiama Reglamento (ES) 2023/1542 3 straipsnio 1 dalies 17 punkte.
+Papildyta straipsnio dalimi:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 69. Sąvoka „medicinos prietaisas“ suprantama kaip „medicinos prietaisas“ arba „priedas“, kuris atitinkamai apibrėžtas 1993 m. birželio 14 d. Tarybos direktyvos 93/42/EEB dėl medicinos prietaisų 1 straipsnio 2 dalies a arba b punkte ir kuris yra elektros ir elektroninė įranga. Sąvoka „in vitro diagnostikos medicinos prietaisas“ suprantama kaip „in vitro diagnostikos prietaisas“ arba „priedas“, kuris atitinkamai apibrėžtas 1998 m. spalio 27 d. Europos Parlamento ir Tarybos direktyvos 98/79/EB dėl in vitro diagnostikos medicinos prietaisų 1 straipsnio 2 dalies b arba c punkte ir kuris yra elektros ir elektroninė įranga. Sąvoka „aktyvusis implantuojamasis medicinos prietaisas“ suprantama kaip „aktyvusis implantuojamasis medicinos prietaisas“, kuris apibrėžtas 1990 m. birželio 20 d. Tarybos direktyvos 90/385/EEB dėl valstybių narių įstatymų, reglamentuojančių aktyviuosius implantuojamuosius medicinos prietaisus, suderinimo 1 straipsnio 2 dalies c punkte ir kuris yra elektros ir elektroninė įranga.
 Straipsnio dalies numeracijos pakeitimas:
@@ -773,9 +809,10 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 [Nr. XIII-3157](../../pakeitimai/2020/XIII-3157.md), 2020-06-25, paskelbta TAR 2020-07-07, i. k. 2020-15135
 
-5. Atliekų vežimą tranzitu, išvežimą iš Lietuvos Respublikos ir įvežimą į Lietuvos Respubliką reglamentuoja Lietuvos Respublikos, Europos Sąjungos teisės aktai ir tarptautinės sutartys. Aplinkos ministro įgaliota institucija pagal kompetenciją kontroliuoja atliekų vežimo tranzitu, išvežimo iš Lietuvos Respublikos ir įvežimo į Lietuvos Respubliką reikalavimų vykdymą pagal 2006 m. birželio 14 d. Europos Parlamento ir Tarybos reglamentą (EB) Nr. 1013/2006 dėl atliekų vežimo su paskutiniais pakeitimais, padarytais 2010 m. gegužės 12 d. Komisijos reglamentu (ES) Nr. 413/2010, ir kitų Lietuvos Respublikos, Europos Sąjungos teisės aktų ir tarptautinių sutarčių nuostatas.
+5. Atliekų vežimą tranzitu, išvežimą, eksportą iš Lietuvos Respublikos, įvežimą, importą į Lietuvos Respubliką (toliau kartu – atliekų tarpvalstybiniai vežimai) ir išankstinių sutikimų išdavimą, atnaujinimą, galiojimo panaikinimą reglamentuoja Lietuvos Respublikos, Europos Sąjungos teisės aktai ir tarptautinės sutartys, reglamentuojančios atliekų tarpvalstybinius vežimus. Aplinkos ministro įgaliota institucija atlieka kompetentingos institucijos, korespondento, bendradarbiavimo funkcijas ir prižiūri atliekų vežimo tranzitu, išvežimo, eksporto iš Lietuvos Respublikos ir įvežimo, importo į Lietuvos Respubliką reikalavimų vykdymą pagal Reglamentą (ES) 2024/1157 ir kitų Lietuvos Respublikos, Europos Sąjungos teisės aktų ir tarptautinių sutarčių nuostatas, reglamentuojančias atliekų tarpvalstybinius vežimus. Atliekų tarpvalstybinių vežimų tvarką nustato aplinkos ministras. Atliekų tarpvalstybinių vežimų procedūros vykdomos vadovaujantis Reglamentu (ES) 2024/1157. Informacija ir dokumentai, nurodyti Reglamento (ES) 2024/1157 27 straipsnio 1 dalyje, teikiami per Reglamento (ES) 2024/1157 27 straipsnio 3 dalyje numatytą Europos Komisijos valdomą centrinę sistemą.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 6. Kaip kuras energijai gaminti gali būti naudojamos tik išrūšiavus likusios pakartotinai naudoti ir perdirbti netinkamos energinę vertę turinčios atliekos.
 Straipsnio dalies pakeitimai:
@@ -875,6 +912,33 @@ Straipsnio pakeitimai:
 
 Straipsnio pakeitimai:
 [Nr. XIV-1097](../../pakeitimai/2022/IX-2214--2022-05-28.md), 2022-05-12, paskelbta TAR 2022-05-27, i. k. 2022-11332
+
+43 straipsnis. Išankstinio sutikimo išdavimas, atnaujinimas, galiojimo panaikinimas
+
+1. Išankstinis sutikimas išduodamas pagal Reglamento (ES) 2024/1157 14 straipsnio 6 dalį, jeigu atliekų tvarkytojas atitinka visas šias sąlygas:
+
+1) turi leidimą naudoti ketinamas įvežti, importuoti atliekas;
+
+2) yra įsidiegęs aplinkosaugos vadybos sistemą pagal 2009 m. lapkričio 25 d. Europos Parlamento ir Tarybos reglamentą (EB) Nr. 1221/2009 dėl organizacijų savanoriško Bendrijos aplinkosaugos vadybos ir audito sistemos (EMAS) taikymo, panaikinantį Reglamentą (EB) Nr. 761/2001 ir Komisijos sprendimus 2001/681/EB bei 2006/193/EB, su visais pakeitimais, ar atitinkamą tarptautinį standartą ISO 14001;
+
+3) įvežtas, importuotas atliekas, dėl kurių prašoma išduoti išankstinį sutikimą, ketina naudoti, išskyrus atvejus, kai įvežtas, importuotas atliekas ketina tik laikyti, kaip nustatyta Reglamento (ES) Nr. 2024/1157 14 straipsnio 1 dalyje, ir (ar) naudoti, kaip numatyta šio Įstatymo 4 straipsnio 41 dalyje;
+
+4) aplinkos ministro nustatyta tvarka yra parengęs atliekų naudojimo įrenginyje vykdomos atliekų naudojimo veiklos aprašymą, kuriame nurodyti per paskutinius trejus metus apdorotų atliekų kiekiai ir rūšys;
+
+5) per penkerius metus iki prašymo išduoti išankstinį sutikimą pateikimo dienos atliekų tvarkytojas, naudojantis atliekų naudojimo įrenginį, dėl savo veiksmų įstatymų nustatyta tvarka nebuvo pripažintas kaltu dėl neteisėto atliekų vežimo, kaip apibrėžiama Reglamento (ES) Nr. 2024/1157 3 straipsnio 1 dalies 26 punkte.
+
+2. Išankstinis sutikimas išduodamas per Reglamento (ES) 2024/1157 14 straipsnio 5 dalyje nurodytą terminą Reglamento (ES) 2024/1157 14 straipsnio 9 dalyje nurodytam laikotarpiui arba atliekų tvarkytojo nurodytam trumpesniam laikotarpiui.
+
+3. Išankstinių sutikimų išdavimo, atnaujinimo ir galiojimo panaikinimo tvarką nustato aplinkos ministras. Išankstinius sutikimus išduoda, atsisako juos išduoti, juos atnaujina ir jų galiojimą panaikina aplinkos ministro įgaliota institucija.
+
+4. Išankstiniame sutikime turi būti Reglamento (ES) 2024/1157 14 straipsnio 13 dalies a–e punktuose nurodyta informacija.
+
+5. Išankstinis sutikimas atnaujinamas per 10 darbo dienų nuo pranešimo, nurodyto Reglamento (ES) 2024/1157 14 straipsnio 11 dalyje, gavimo dienos.
+
+6. Išankstinio sutikimo galiojimas panaikinamas per 10 darbo dienų nuo išankstinio sutikimo turėtojo prašymo panaikinti išankstinį sutikimą gavimo dienos arba nuo dienos, kai paaiškėja bent viena iš Reglamento (ES) 2024/1157 14 straipsnio 10 ar 11 dalyje nurodytų sąlygų.
+
+Papildyta straipsniu:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 5 straipsnis. Neteko galios nuo 2013-06-01.
 Straipsnio pakeitimai:
@@ -1587,7 +1651,9 @@ Straipsnio dalies pakeitimai:
 
 4) užtikrinta galimybė atiduoti kitas buityje susidarančias atliekas (medienos, mineralines atliekas (betono, plytų, plytelių, keramikos ir kitas), metalų, stiklo, plastiko, gipso ir kitas atliekas, susidariusias gyventojui atliekant statybos darbus ūkio būdu, buityje susidarančias padangų, nepriskiriamų apmokestinamiesiems gaminiams, atliekas ir kitas);
 
-5) užtikrinta galimybė atiduoti baldų, buityje susidarančias elektros ir elektroninės įrangos, baterijų, akumuliatorių ir kitas komunalines atliekas;
+5) užtikrinta galimybė atiduoti baldų, buityje susidarančias elektros ir elektroninės įrangos, baterijų ir kitas komunalines atliekas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 6) užtikrinta galimybė atiduoti buityje susidarančias pavojingąsias atliekas;
 
@@ -1614,10 +1680,11 @@ Straipsnio dalies pakeitimai:
 
 14. Savivaldybė ar savivaldybės pavedimu komunalinių atliekų tvarkymo sistemos administratorius registruoja komunalinių atliekų turėtojus Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
 
-15. Šiame Įstatyme gamintojams ir importuotojams nustatytai pareigai organizuoti atliekų, kurios susidarė naudojant gamintojų ir importuotojų tiektus Lietuvos Respublikos vidaus rinkai verslo tikslais gaminius (elektros ir elektroninę įrangą, į prietaisus ar transporto priemones įmontuotas baterijas ir (ar) akumuliatorius, apmokestinamuosius gaminius, supakuotus gaminius), tvarkymą ir Vyriausybės ar jos įgaliotos institucijos nustatytoms elektros ir elektroninės įrangos, apmokestinamųjų gaminių ir (ar) pakuočių atliekų tvarkymo užduotims įvykdyti, sudarydami sutartis su savivaldybėmis, gamintojai ir importuotojai ar licencijuotos organizacijos gali diegti papildančias atliekų surinkimo sistemas, prioritetą teikdami savivaldybių organizuojamoms komunalinių atliekų tvarkymo sistemoms. Šiuo atveju atliekų surinkimo sistemos diegimo sąlygos turi būti suderintos su savivaldybe Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
+15. Šiame Įstatyme gamintojams ir importuotojams nustatytai pareigai organizuoti atliekų, kurios susidarė naudojant gamintojų ir importuotojų tiektus Lietuvos Respublikos vidaus rinkai verslo tikslais gaminius (elektros ir elektroninę įrangą, apmokestinamuosius gaminius, supakuotus gaminius) ar Lietuvos Respublikos rinkai tiektas baterijas, tvarkymą ir Vyriausybės ar jos įgaliotos institucijos nustatytoms elektros ir elektroninės įrangos, apmokestinamųjų gaminių ir (ar) pakuočių atliekų tvarkymo užduotims ar Reglamente (ES) 2023/1542 nustatytoms baterijų atliekų surinkimo užduotims įvykdyti, sudarydami sutartis su savivaldybėmis gamintojai ir importuotojai ar licencijuotos gamintojų ir importuotojų organizacijos, ar gamintojo atsakomybę perimančios organizacijos gali diegti papildančias atliekų surinkimo sistemas, prioritetą teikdami savivaldybių organizuojamoms komunalinių atliekų tvarkymo sistemoms. Šiuo atveju atliekų surinkimo sistemos diegimo sąlygos turi būti suderintos su savivaldybe Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-615](../../pakeitimai/2018/XIII-615.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12339
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 16. Organizuodamos komunalinių atliekų sraute susidarančių elektros ir elektroninės įrangos, motociklų ir lengvųjų automobilių padangų ir pakuočių atliekų tvarkymą, savivaldybės (arba savivaldybių pavedimu – komunalinių atliekų tvarkymo sistemos administratoriai, arba savivaldybių įsteigtas juridinis asmuo, kuriam savivaldybės paveda valdyti komunalinių atliekų tvarkymo sistemai priklausančias didelių gabaritų atliekų surinkimo aikšteles) privalo su gamintojais ir importuotojais, jų įsteigtomis organizacijomis sudaryti šias sutartis:
 
@@ -1658,7 +1725,9 @@ Papildyta straipsnio dalimi:
 
 7) užtikrinti buityje susidarančių medienos, mineralinių atliekų (betono, plytų, plytelių, keramikos ir kitų), metalų, stiklo, plastiko, gipso ir kitų atliekų, susidariusių gyventojui atliekant statybos darbus ūkio būdu, baldų, elektros ir elektroninės įrangos, padangų ir kitų atliekų rūšiavimo galimybę, organizuoti šių atliekų, išskyrus padangų, priskiriamų apmokestinamiesiems gaminiams, elektros ir elektroninės įrangos atliekas, surinkimą apvažiuojant atliekų turėtojus pagal aplinkos ministro tvirtinamus minimalius komunalinių atliekų tvarkymo paslaugos kokybės reikalavimus (toliau – atliekų surinkimas apvažiuojant) ir įrengti šių atliekų surinkimo aikšteles (toliau – didelių gabaritų atliekų surinkimo aikštelės), taip pat gali organizuoti šių atliekų surinkimą kitais būdais savivaldybės nustatyta tvarka;
 
-8) užtikrinti buityje susidarančių pavojingųjų atliekų (išskyrus elektros ir elektroninės įrangos, baterijų ir akumuliatorių atliekas) atskirą surinkimą, organizuoti šių atliekų surinkimą apvažiuojant ir didelių gabaritų atliekų surinkimo aikštelėse. Taip pat gali organizuoti šių atliekų surinkimą kitais būdais savivaldybės nustatyta tvarka. Užtikrinti, kad savivaldybių organizuojamose komunalinių atliekų tvarkymo sistemose nebūtų atsisakoma iš gyventojų priimti baterijų ir akumuliatorių atliekas;
+8) užtikrinti buityje susidarančių pavojingųjų atliekų, išskyrus elektros ir elektroninės įrangos, baterijų atliekas, atskirą surinkimą, organizuoti šių atliekų surinkimą apvažiuojant ir didelių gabaritų atliekų surinkimo aikštelėse. Taip pat gali organizuoti šių atliekų surinkimą kitais būdais savivaldybės nustatyta tvarka. Užtikrinti, kad savivaldybių organizuojamose komunalinių atliekų tvarkymo sistemose nebūtų atsisakoma iš gyventojų priimti baterijų atliekas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 9) mažinti šalinamų savivaldybės teritorijoje susidariusių komunalinių atliekų ir kitų buityje susidarančių atliekų kiekį;
 
@@ -2134,17 +2203,20 @@ Straipsnio pakeitimai:
 
 321 straipsnis. Gamintojo atsakomybės principo taikymas
 
-1. Šio Įstatymo aštuntajame1–aštuntajame6 ir aštuntajame11 skirsniuose nurodytiems gaminiams ir pakuotėms yra taikomas gamintojo atsakomybės principas. Tai apima gaminių ar pakuočių atliekų surinkimo, vežimo, atliekų apdorojimo sistemos organizavimą ir (ar) dalyvavimą organizuojant gaminių ar pakuočių atliekų tvarkymą savivaldybių organizuojamose komunalinių atliekų tvarkymo sistemose, įskaitant šioms veikloms tenkančių išlaidų finansavimą, Vyriausybės ar jos įgaliotos institucijos nustatytų gaminių ar pakuočių atliekų tvarkymo užduočių vykdymą, Mokesčio už aplinkos teršimą įstatymo nustatyta tvarka nustatyto mokesčio mokėjimą už aplinkos teršimą gaminių ar pakuočių atliekomis, visuomenės švietimą atliekų prevencijos ir tvarkymo klausimais, informacijos apie gaminius, pakuotes ir jų atliekų tvarkymą šių gaminių naudotojams ir atliekų tvarkytojams teikimą, grąžinamų produktų ir juos panaudojus susidarančių atliekų priėmimą, tvarkymą ir finansinę atsakomybę už tokią veiklą.
+1. Šio Įstatymo aštuntajame1–aštuntajame6 ir aštuntajame11 skirsniuose nurodytiems gaminiams ir pakuotėms yra taikomas gamintojo atsakomybės principas. Tai apima gaminių ar pakuočių atliekų surinkimo, vežimo, atliekų apdorojimo sistemos organizavimą ir (ar) dalyvavimą organizuojant gaminių ar pakuočių atliekų tvarkymą savivaldybių organizuojamose komunalinių atliekų tvarkymo sistemose, įskaitant šioms veikloms tenkančių išlaidų finansavimą, Vyriausybės ar jos įgaliotos institucijos nustatytų gaminių, išskyrus baterijas, ar pakuočių atliekų tvarkymo užduočių vykdymą, Mokesčio už aplinkos teršimą įstatymo nustatyta tvarka nustatyto mokesčio mokėjimą už aplinkos teršimą gaminių ar pakuočių atliekomis, Reglamente (ES) 2023/1542 nustatytų baterijų atliekų surinkimo užduočių vykdymą, visuomenės švietimą atliekų prevencijos ir tvarkymo klausimais, informacijos apie gaminius, pakuotes ir jų atliekų tvarkymą šių gaminių naudotojams ir atliekų tvarkytojams teikimą, grąžinamų produktų ir juos panaudojus susidarančių atliekų priėmimą, tvarkymą ir finansinę atsakomybę už tokią veiklą.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-595](../../pakeitimai/2021/XIV-595.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23515
 [Nr. XIV-2175](../../pakeitimai/2023/XIV-2175.md), 2023-09-21, paskelbta TAR 2023-10-03, i. k. 2023-19348
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 2. Gamintojai ir importuotojai, be pareigų, nurodytų šio Įstatymo 341 straipsnio 1 dalyje, 344 straipsnio 1 dalyje, 347 straipsnio 1 dalyje, 3415 straipsnio 1 dalyje, 3418 straipsnio 1 dalyje, 3421 straipsnio 2 dalyje, 3432 straipsnio 1 dalyje, 3435 straipsnio 1 dalyje, 3438 straipsnio 1 dalyje, papildomai pagal kompetenciją turi prisidėti prie Valstybiniame atliekų prevencijos ir tvarkymo plane numatytų atliekų prevencijos ir (ar) tvarkymo kiekybinių ar kokybinių tikslų ir užduočių (pavyzdžiui, atliekų prevencijos, komunalinių atliekų paruošimo pakartotinai naudoti ir (ar) perdirbti, naudojimo, šalinimo sąvartyne) vykdymo ir priemonių, numatytų šiems tikslams ir užduotims pasiekti, įgyvendinimo, jeigu gaminiai ar pakuotės, virtę atliekomis, daro įtaką nustatytų atliekų prevencijos ir (ar) tvarkymo tikslų ir užduočių siekimui.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-595](../../pakeitimai/2021/XIV-595.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23515
 
-3. Gamintojų ir importuotojų organizacija, nurodyta šio Įstatymo 3422 straipsnyje, nustatydama įmokų už gaminių atliekų tvarkymą, kurias organizacijai turi mokėti organizacijos nariai ir pavedimo davėjai (toliau – organizacijos įkainiai), dydžius, turi juos diferencijuoti, jeigu įmanoma, atsižvelgdama į gaminio ar gaminių grupės savybes (pavyzdžiui, patvarumą, pataisomumą, tinkamumą pakartotinai naudoti ar perdirbti, pavojingųjų medžiagų kiekį gaminio sudėtyje ir pan.). Aplinkos ministras nustato pagrindinius kriterijus, kuriais remiantis organizacijų įkainių dydžiai diferencijuojami atsižvelgiant į gaminio ar gaminių grupės savybes.
+3. Gamintojų ir importuotojų organizacija, nurodyta šio Įstatymo 3422 straipsnyje, nustatydama įmokų už gaminių atliekų tvarkymą, kurias organizacijai turi mokėti organizacijos nariai ir pavedimo davėjai, (toliau – organizacijos įkainiai) dydžius, turi juos diferencijuoti, jeigu įmanoma, atsižvelgdama į gaminio ar gaminių grupės patvarumą, pataisomumą, tinkamumą pakartotinai naudoti, perdirbti, pavojingųjų medžiagų kiekį gaminio sudėtyje, gamintojo atsakomybę perimanti organizacija – vadovaudamasi Reglamento (ES) 2023/1542 57 straipsnio 2 dalyje nustatytais gamintojų mokamų finansinių įnašų moduliavimo kriterijais.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 Papildyta straipsniu:
 [Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
@@ -2175,9 +2247,10 @@ Straipsnio pakeitimai:
 
 1. Atliekų prevencijos ir tvarkymo programa (toliau – Programa) sudaroma atliekų prevencijos ir tvarkymo sistemos finansavimo galimybėms padidinti.
 
-2. Programos lėšas sudaro Mokesčio už aplinkos teršimą įstatyme nustatytas mokestis už aplinkos teršimą gaminių ir pakuočių atliekomis ir mokestis už aplinkos teršimą sąvartyne šalinamomis atliekomis, taip pat lėšos, gaunamos pagal šio Įstatymo 341 straipsnio 7 dalyje, 342 straipsnio 3 dalyje, 345 straipsnio 3 dalyje, 3412 straipsnio 2 dalyje, 3416 straipsnio 2 dalyje nurodytus dokumentus, kuriais užtikrinamas atliekų tvarkymo finansavimas.
+2. Programos lėšas sudaro Mokesčio už aplinkos teršimą įstatyme nustatytas mokestis už aplinkos teršimą gaminių ir pakuočių atliekomis ir mokestis už aplinkos teršimą sąvartyne šalinamomis atliekomis, taip pat lėšos, gaunamos pagal šio Įstatymo 341 straipsnio 7 dalyje, 342 straipsnio 3 dalyje, 345 straipsnio 3 dalyje, 3412 straipsnio 2 dalyje nurodytus dokumentus, kuriais užtikrinamas atliekų tvarkymo finansavimas.
 Straipsnio dalies pakeitimai:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 3. Programos lėšos skiriamos finansuoti:
 
@@ -2724,122 +2797,120 @@ Papildyta straipsnio dalimi:
 [Nr. XI-1892](../../pakeitimai/2011/XI-1889.md), 2011-12-22, Žin., 2012, Nr. 6-190 (2012-01-10)
 
 AŠTUNTASIS4 SKIRSNIS
-BATERIJŲ IR AKUMULIATORIŲ ATLIEKŲ TVARKYMO YPATUMAI
+BATERIJŲ ATLIEKŲ TVARKYMO YPATUMAI
 
-3415 straipsnis. Baterijų ir akumuliatorių atliekų tvarkymo sistemos dalyvių teisės ir pareigos
+3415 straipsnis. Baterijų atliekų tvarkymo sistemos dalyvių pareigos
 
-1. Baterijų ir akumuliatorių gamintojų ir importuotojų pareigos:
+1. Baterijų atliekų tvarkymo sistemos dalyvių pareigos nustatytos Reglamento (ES) 2023/1542 VIII skyriuje.
 
-1) registruotis aplinkos ministro nustatyta tvarka;
+2. Įgyvendindami Reglamento (ES) 2023/1542 55 straipsnio 2 dalyje nurodytus reikalavimus, baterijų gamintojai privalo registruotis aplinkos ministro ar jo įgaliotos institucijos nustatyta tvarka. Baterijų gamintojai neregistruojami arba jų registracija panaikinama Reglamento (ES) 2023/1542 55 straipsnio 11 dalyje nurodytais atvejais.
 
-2) organizuoti surinkimą, vežimą, paruošimą naudoti, naudojimą atliekų, kurios susidarė naudojant gamintojų ir importuotojų tiektas Lietuvos Respublikos vidaus rinkai verslo tikslais baterijas ir akumuliatorius, t. y. organizuoti baterijų ir akumuliatorių atliekų surinkimo, apdorojimo ir perdirbimo sistemą, atitinkančią Europos Sąjungos geriausių prieinamų gamybos būdų informaciniuose dokumentuose nustatytus aplinkos apsaugos ir visuomenės sveikatos saugos reikalavimus;
+3. Baterijų gamintojai privalo aplinkos ministro ar jo įgaliotų institucijų nustatyta tvarka tvarkyti baterijų apskaitą.
 
-3) užtikrinti, kad visos surinktos baterijų ir akumuliatorių atliekos būtų apdorojamos ir perdirbamos pagal Europos Sąjungos ir Lietuvos Respublikos teisės aktuose nustatytus aplinkos apsaugos, visuomenės sveikatos saugos ir atliekų tvarkymo reikalavimus;
+4. Reglamento (ES) 2023/1542 75 straipsnio 1 ir 2 dalyse nurodytų duomenų ataskaitos kompetentingai institucijai, atsakingai už duomenų apie baterijas ir baterijų atliekas rinkimą, teikiamos aplinkos ministro ar jo įgaliotų institucijų nustatyta tvarka.
 
-4) užtikrinti, kad nuo 2011 m. rugsėjo 26 d. perdirbant surinktas baterijų ir akumuliatorių atliekas būtų pasiektas Vyriausybės nustatytas baterijų ir akumuliatorių perdirbimo efektyvumas;
+5. Įgyvendindami Reglamento (ES) 2023/1542 75 straipsnio 1, 3, 5–7 dalyse nustatytus reikalavimus, atliekų tvarkymo operatoriai, perdirbėjai ir atliekų tvarkytojai, išvežantys baterijų atliekas tvarkyti į kitas valstybes nares ar trečiąsias šalis, privalo aplinkos ministro ar jo įgaliotų institucijų nustatyta tvarka tvarkyti baterijų atliekų tvarkymo apskaitą ir teikti šios apskaitos ataskaitas kompetentingai institucijai, atsakingai už duomenų apie baterijas ir baterijų atliekas rinkimą.
 
-5) Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka šviesti ir informuoti visuomenę baterijų ir akumuliatorių atliekų prevencijos ir tvarkymo klausimais: apie baterijose ir akumuliatoriuose esančių medžiagų ir netinkamo baterijų ir akumuliatorių atliekų tvarkymo žalą aplinkai ir visuomenės sveikatai, baterijų ir akumuliatorių pakartotinio naudojimo ir paruošimo pakartotinai naudoti galimybes, atliekų tvarkymo sistemas, surinkimo vietas;
-Straipsnio punkto pakeitimai:
-[Nr. XIII-1018](../../pakeitimai/2018/XIII-1018.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01031
-[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+6. Savanoriško surinkimo punktai nešiojamųjų baterijų atliekas surenka, jeigu su gamintojo atsakomybę perimančiomis organizacijomis yra sudarę Reglamento (ES) 2023/1542 59 straipsnio 6 dalyje nurodytas sutartis, mažųjų transporto priemonių baterijų atliekas surenka, jeigu su gamintojo atsakomybę perimančiomis organizacijomis yra sudarę Reglamento (ES) 2023/1542 60 straipsnio 7 dalyje nurodytas sutartis. Surinktas baterijų atliekas savanoriško surinkimo punktai turi perduoti tvarkyti laikydamiesi Reglamento (ES) 2023/1542 67 straipsnyje nustatytų reikalavimų.
 
-6) apmokėti šios dalies 2 punkte nurodyto baterijų ir akumuliatorių atliekų surinkimo, vežimo, paruošimo naudoti ir naudojimo išlaidas, taip pat šios dalies 5 punkte nurodyto visuomenės informavimo organizavimo ir vykdymo išlaidas;
+3416 straipsnis. Baterijų atliekų tvarkymo organizavimo reikalavimai
 
-7) tvarkyti baterijų ir akumuliatorių apskaitą ir teikti apskaitos ataskaitas aplinkos ministro nustatyta tvarka.
+1. Baterijų gamintojai baterijų atliekų tvarkymą organizuoja kolektyviai ir paskiria gamintojo atsakomybę perimančią organizaciją, kad ši jų vardu vykdytų Reglamente (ES) 2023/1542 nustatytas didesnės gamintojo atsakomybės pareigas, arba individualiai organizuoja automobilių baterijų, pramoninių baterijų ir (ar) elektrinių transporto priemonių baterijų atliekų tvarkymą.
 
-2. Šiame straipsnyje nustatytas pareigas baterijų ir akumuliatorių gamintojai ir importuotojai turi teisę vykdyti:
+2. Paskirdami gamintojo atsakomybę perimančią organizaciją, kuri jų pavedimu vykdys Reglamente (ES) 2023/1542 nustatytas didesnės gamintojo atsakomybės pareigas, ir su tokia organizacija sudarydami šio Įstatymo 3422 straipsnio 7 dalyje nurodytą pavedimo sutartį, baterijų gamintojai turi įsipareigoti ir:
 
-1) individualiai – organizuodami po jų Lietuvos Respublikos vidaus rinkai verslo tikslais tiektų baterijų ir akumuliatorių naudojimo susidariusių atliekų tvarkymą;
+1) gamintojo atsakomybę perimančiai organizacijai jos nustatyta tvarka ir terminais teikti duomenis apie baterijų gamintojų tiekiamas Lietuvos Respublikos rinkai baterijas;
 
-2) kolektyviai – steigdami šio Įstatymo 3416 straipsnyje nurodytą Organizaciją ir (ar) tapdami tokios Organizacijos dalyviais ir, kaip numatyta šio Įstatymo 3416 straipsnio 1 dalyje, jai pavesdami vykdyti šiame straipsnyje nustatytas pareigas arba, kaip numatyta šio Įstatymo 3416 straipsnio 1 dalyje, Organizacijai sutartiniais pagrindais pavesdami vykdyti šiame straipsnyje nustatytas pareigas netapdami Organizacijos dalyviais.
+2) gamintojo atsakomybę perimančiai organizacijai jos nustatyta tvarka ir terminais apmokėti Reglamento (ES) 2023/1542 56 straipsnio 4 dalyje nurodytas išlaidas, patirtas vykdant didesnės gamintojo atsakomybės pareigas.
 
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1018](../../pakeitimai/2018/XIII-1018.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01031
+3. Pakeisti gamintojo atsakomybę perimančią organizaciją, kuri jų pavedimu ateinančiais kalendoriniais metais vykdys Reglamente (ES) 2023/1542 nustatytas didesnės gamintojo atsakomybės pareigas, baterijų gamintojas gali ne vėliau kaip iki einamųjų metų gruodžio 1 dienos, išskyrus šio straipsnio 4 dalyje numatytą atvejį.
 
-3. Siekdami įvykdyti šio straipsnio 1 dalies 2 punkte nustatytą pareigą, baterijų ir akumuliatorių gamintojai ir importuotojai gali diegti savivaldybės organizuojamą komunalinių atliekų tvarkymo sistemą papildančias baterijų ir akumuliatorių atliekų surinkimo sistemas.
+4. Automobilių baterijų, pramoninių baterijų ir (ar) elektrinių transporto priemonių baterijų gamintojas gamintojo atsakomybę perimančią organizaciją, kuriai paveda einamaisiais ar ateinančiais kalendoriniais metais vykdyti Reglamente (ES) 2023/1542 nustatytas didesnės gamintojo atsakomybės pareigas, gali pakeisti kas kalendorinį ketvirtį. Prieš pakeisdamas gamintojo atsakomybę perimančią organizaciją, automobilių baterijų, pramoninių baterijų ir (ar) elektrinių transporto priemonių baterijų gamintojas turi ne vėliau kaip iki einamojo ketvirčio paskutinio mėnesio pirmos dienos informuoti esamą gamintojo atsakomybę perimančią organizaciją, kad nuo kito kalendorinio ketvirčio pirmos dienos jis paveda kitai gamintojo atsakomybę perimančiai organizacijai vykdyti Reglamente (ES) 2023/1542 nustatytas didesnės gamintojo atsakomybės pareigas.
 
-4. Baterijų ir akumuliatorių gamintojams ir importuotojams draudžiama tiekti Lietuvos Respublikos vidaus rinkai verslo tikslais baterijas ir akumuliatorius, kuriuose viršijamas ekonomikos ir inovacijų ministro nustatytas gyvsidabrio ir kadmio kiekis.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1794](../../pakeitimai/2018/XIII-1794.md), 2018-12-18, paskelbta TAR 2018-12-21, i. k. 2018-21123
-[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+5. Gamintojo atsakomybę perimanti organizacija, norėdama baterijų gamintojų vardu vykdyti Reglamente (ES) 2023/1542 nustatytas didesnės gamintojo atsakomybės pareigas, turi gauti šio Įstatymo 3424 straipsnio 3 ar 15–19 punktuose nurodytą licenciją atitinkamų kategorijų baterijų atliekų tvarkymui organizuoti (toliau šiame skirsnyje – baterijų licencija).
 
-5. Baterijų ir akumuliatorių gamintojai ir importuotojai ekonomikos ir inovacijų ministro nustatyta tvarka privalo ženklinti tiekiamas Lietuvos Respublikos vidaus rinkai verslo tikslais baterijas ir akumuliatorius.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
+6. Automobilių baterijų, pramoninių baterijų ir (ar) elektrinių transporto priemonių baterijų gamintojas, norėdamas individualiai vykdyti Reglamente (ES) 2023/1542 nustatytas didesnės gamintojo atsakomybės pareigas, turi gauti Reglamento (ES) 2023/1542 58 straipsnio 1 dalyje nurodytą leidimą (toliau – leidimas individualiai vykdyti didesnės gamintojo atsakomybės pareigas).
 
-6. Pramoninių ir automobiliams skirtų baterijų ir akumuliatorių gamintojai ir importuotojai gali susitarti su šių baterijų ir akumuliatorių vartotojais pramoninių ir automobiliams skirtų baterijų ir akumuliatorių atliekų tvarkymą finansuoti kitaip, negu nurodyta šio straipsnio 1 dalyje. Tokie susitarimai turi užtikrinti, kad pramoninių ir automobiliams skirtų baterijų ir akumuliatorių atliekos bus surinktos ir sutvarkytos laikantis šio Įstatymo ir kitų teisės aktų reikalavimų.
+7. Baterijų licenciją gavusi gamintojo atsakomybę perimanti organizacija ir leidimą individualiai vykdyti didesnės gamintojo atsakomybės pareigas gavęs automobilių baterijų, pramoninių baterijų ir (ar) elektrinių transporto priemonių baterijų gamintojas privalo aplinkos ministro nustatyta tvarka ir terminais kiekvienais metais šio Įstatymo 3423 straipsnio 2 dalyje nurodytai licencijas išduodančiai institucijai (toliau šiame skirsnyje – licencijas išduodanti institucija) pateikti Reglamento (ES) 2023/1542 58 straipsnio 7 dalyje nurodytą garantiją, skirtą baterijų atliekų tvarkymo išlaidoms padengti, jeigu gamintojo atsakomybę perimanti organizacija ar leidimą individualiai vykdyti didesnės gamintojo atsakomybės pareigas turintis automobilių baterijų, pramoninių baterijų ir (ar) elektrinių transporto priemonių baterijų gamintojas nevykdys Reglamente (ES) 2023/1542 nustatytų didesnės gamintojo atsakomybės pareigų. Tokių garantijų sudarymo, pateikimo ir jų reikalavimų vykdymo tvarką, pagal šiuos dokumentus gautų lėšų kaupimo, naudojimo ir grąžinimo tvarką nustato aplinkos ministras.
 
-7. Nešiojamųjų baterijų ir akumuliatorių gamintojai ir importuotojai privalo organizuoti nešiojamųjų baterijų ir akumuliatorių atliekų surinkimo sistemą, kad nešiojamųjų baterijų ir akumuliatorių atliekos iš vartotojų būtų priimamos nemokamai ir nereikalaujant pirkti naują bateriją ar akumuliatorių. Ši sistema turi sudaryti sąlygas vartotojams patogiose surinkimo vietose, išdėstytose atsižvelgiant į gyventojų tankį, atiduoti nešiojamųjų baterijų ir akumuliatorių atliekas.
+8. Be šio straipsnio 7 dalyje nustatyto reikalavimo, baterijų licenciją turinti gamintojo atsakomybę perimanti organizacija turi laikytis šio Įstatymo 3426 straipsnio 1 dalies 1, 2,  3–5 punktuose nustatytų licencijuojamos veiklos sąlygų, o leidimą individualiai vykdyti didesnės gamintojo atsakomybės pareigas turintis automobilių baterijų, pramoninių baterijų ir (ar) elektrinių transporto priemonių baterijų gamintojas – šio Įstatymo 3426 straipsnio 1 dalies 1, 2, 3–5 punktuose nustatytų licencijuojamos veiklos sąlygų, išskyrus sąlygą dalyvauti organizuojant komunalinių atliekų sraute susidarančių baterijų atliekų tvarkymą savivaldybių organizuojamose komunalinių atliekų tvarkymo sistemose.
 
-8. Pramoninių baterijų ir akumuliatorių gamintojai ir importuotojai privalo iš vartotojų priimti bet kokios cheminės sudėties ir kilmės pramoninių baterijų ir akumuliatorių atliekas.
+9. Sustabdžius ar panaikinus gamintojo atsakomybę perimančiai organizacijai išduotos baterijų licencijos galiojimą, per vieną mėnesį baterijų gamintojai gali kitai gamintojo atsakomybę perimančiai organizacijai pavesti einamaisiais metais vykdyti Reglamente (ES) 2023/1542 nustatytas didesnės gamintojo atsakomybės pareigas.
 
-9. Automobiliams skirtų baterijų ir akumuliatorių gamintojai ir importuotojai privalo organizuoti automobiliams skirtų baterijų ir akumuliatorių atliekų surinkimo sistemą, kad privačiose nekomercinės paskirties transporto priemonėse naudotų baterijų ir akumuliatorių atliekos būtų surenkamos nemokamai ir nereikalaujant pirkti naują bateriją ar akumuliatorių.
+10. Įgyvendindami Reglamento (ES) 2023/1542 59 straipsnio 2 dalies b punkte, 60 straipsnio 2 dalies b punkte, 61 straipsnio 2 dalyje nustatytus reikalavimus, gamintojo atsakomybę perimančios organizacijos ir automobilių baterijų, pramoninių baterijų ir (ar) elektrinių transporto priemonių baterijų gamintojai, turintys leidimus individualiai vykdyti didesnės gamintojo atsakomybės pareigas, turi vadovautis aplinkos ministro nustatytais minimaliais baterijų atliekų priėmimo ir surinkimo vietų įrengimo tankumo reikalavimais.
 
-10. Visi ūkio subjektai – baterijų ir akumuliatorių gamintojai, importuotojai, platintojai, baterijų ir akumuliatorių atliekų tvarkytojai – turi teisę dalyvauti šiame straipsnyje nurodytose baterijų ir akumuliatorių atliekų surinkimo, apdorojimo ir perdirbimo sistemose.
+3417 straipsnis. Specialieji reikalavimai, taikomi išduodant baterijų licencijas ir leidimus individualiai vykdyti didesnės gamintojo atsakomybės pareigas, įspėjant apie galimą tokių licencijų ir leidimų galiojimo sustabdymą ar galiojimo panaikinimą, sustabdant ar panaikinant jų galiojimą, panaikinant jų galiojimo sustabdymą, ir atsakomybės taikymas neįvykdžius Reglamente (ES) 2023/1542 nustatytų baterijų atliekų surinkimo užduočių
 
-11. Baterijų ir akumuliatorių atliekų tvarkymo taisykles, baterijų ir akumuliatorių priskyrimo nešiojamosioms, automobiliams skirtoms, pramoninėms ar kitoms baterijų ir akumuliatorių rūšims tvarką, nešiojamųjų ir automobiliams skirtų baterijų ir akumuliatorių atliekų surinkimo sistemų ir surinkimo vietų tankio reikalavimus nustato aplinkos ministras.
+1. Gamintojo atsakomybę perimanti organizacija, norėdama gauti baterijų licenciją, ir baterijų gamintojas, norėdamas gauti leidimą individualiai vykdyti didesnės gamintojo atsakomybės pareigas, turi aplinkos ministro nustatyta tvarka licencijas išduodančiai institucijai pateikti:
 
-12. Nešiojamųjų baterijų ir akumuliatorių platintojai privalo:
+1) prašymą išduoti baterijų licenciją ar leidimą individualiai vykdyti didesnės gamintojo atsakomybės pareigas;
 
-1) nemokamai priimti vartotojų atiduodamas nešiojamųjų baterijų ir akumuliatorių atliekas;
+2) pagal aplinkos ministro nustatytus reikalavimus parengtą baterijų atliekų tvarkymo veiklos organizavimo planą, kuriame turi būti:
 
-2) aplinkos ministro nustatyta tvarka teikti rašytinę informaciją visiems vartotojams apie galimybę atiduoti nešiojamųjų baterijų ir akumuliatorių atliekas tokių baterijų ir akumuliatorių platinimo vietose;
+a) numatytos priemonės ir veiksmai, patvirtinantys, kad bus įvykdytos Reglamento (ES) 2023/1542 59 straipsnio 1 ir 2 dalyse nustatytos pareigos ir Reglamento (ES) 2023/1542 59 straipsnio 3 dalyje nurodytos nešiojamųjų baterijų atliekų surinkimo užduotys. Ši nuostata taikoma, jeigu gamintojo atsakomybę perimanti organizacija prašo išduoti šio Įstatymo 3424 straipsnio 3 arba 15 punkte nurodytą baterijų licenciją;
 
-3) iš vartotojų priimtas nešiojamųjų baterijų ir akumuliatorių atliekas perduoti tokias atliekas turinčiam teisę tvarkyti atliekų tvarkytojui arba atiduoti jas šių baterijų ir akumuliatorių gamintojui ar importuotojui.
+b) numatytos priemonės ir veiksmai, patvirtinantys, kad bus įvykdytos Reglamento (ES) 2023/1542 60 straipsnio 1, 2 ir 4 dalyse nustatytos pareigos ir Reglamento (ES) 2023/1542 60 straipsnio 3 dalyje nurodytos mažųjų transporto priemonių baterijų atliekų surinkimo užduotys. Ši nuostata taikoma, jeigu gamintojo atsakomybę perimanti organizacija prašo išduoti šio Įstatymo 3424 straipsnio 3 arba 16 punkte nurodytą baterijų licenciją;
 
-13. Parduodant nešiojamąsias baterijas ir akumuliatorius, draudžiama vartotojams atskirai nurodyti nešiojamųjų baterijų ir akumuliatorių atliekų surinkimo, apdorojimo ir perdirbimo išlaidas.
+c) numatytos priemonės ir veiksmai, patvirtinantys, kad bus įvykdytos Reglamento (ES) 2023/1542 61 straipsnio 1–3 dalyse nustatytos pareigos. Ši nuostata taikoma, jeigu gamintojo atsakomybę perimanti organizacija prašo išduoti šio Įstatymo 3424 straipsnio 3 arba 17 punkte, arba 18 punkte, arba 19 punkte nurodytą baterijų licenciją arba automobilių baterijų, pramoninių baterijų ir (ar) elektrinių transporto priemonių baterijų gamintojas prašo leidimo individualiai vykdyti didesnės gamintojo atsakomybės pareigas;
 
-14. Vykdydami šio straipsnio 1 dalies 2 punkte ir 7 dalyje nustatytą pareigą, nešiojamųjų baterijų ir akumuliatorių gamintojai ir importuotojai privalo organizuoti nešiojamųjų baterijų ir akumuliatorių atliekų surinkimą iš tokių baterijų ir akumuliatorių platinimo vietų ir surinktų nešiojamųjų baterijų ir akumuliatorių atliekų perdavimą tokias atliekas turinčiam teisę tvarkyti atliekų tvarkytojui.
+d) pateikta informacija apie taikomą Reglamento (ES) 2023/1542 55 straipsnio 3 dalies d punkte nurodytą sistemą, kuria užtikrinama, kad kompetentingoms institucijoms teikiami patikimi duomenys;
 
-15. Atliekų turėtojas privalo atskirti baterijų ir akumuliatorių atliekas nuo kitų atliekų ir pristatyti jas į tokių atliekų priėmimo vietą ar perduoti tokias atliekas turinčiam teisę tvarkyti atliekų tvarkytojui.
+3) pagal aplinkos ministro nustatytus reikalavimus parengtą baterijų atliekų tvarkymo finansavimo schemą, garantuojančią, kad bus padengtos Reglamento (ES) 2023/1542 56 straipsnio 4 dalyje nurodytos išlaidos, susijusios su baterijomis, kurias Lietuvos Respublikos rinkai tiekia gamintojo atsakomybę perimančiai organizacijai didesnės gamintojo atsakomybės pareigas vykdyti pavedę baterijų gamintojai arba Lietuvos Respublikos rinkai tiekia individualiai Reglamente (ES) 2023/1542 nustatytas didesnės gamintojo atsakomybės pareigas vykdysiantis automobilių baterijų, pramoninių baterijų ir (ar) elektrinių transporto priemonių baterijų gamintojas;
 
-16. Baterijų ir akumuliatorių atliekų tvarkytojai privalo baterijų ir akumuliatorių atliekas surinkti atskirai, nemaišyti jų su kitomis atliekomis ar medžiagomis ir tvarkyti pagal atliekų tvarkymo prioritetus aplinkai ir visuomenės sveikatai saugiu būdu, taikydami baterijų ir akumuliatorių atliekų tvarkymo geriausiai prieinamus gamybos būdus.
+4) pagal aplinkos ministro nustatytus reikalavimus parengtą visuomenės švietimo ir informavimo baterijų atliekų prevencijos ir tvarkymo klausimais programą, kurią vykdant būtų teikiama Reglamento (ES) 2023/1542 74 straipsnio 1 dalyje nurodyta informacija apie baterijų atliekų prevenciją ir tvarkymą.
 
-17. Baterijų ir akumuliatorių gamintojai ir (ar) importuotojai, kurie nevykdo Vyriausybės ar jos įgaliotos institucijos nustatytų baterijų ir akumuliatorių atliekų tvarkymo užduočių, privalo Mokesčio už aplinkos teršimą įstatymo nustatyta tvarka mokėti mokestį už aplinkos teršimą apmokestinamųjų gaminių atliekomis.
-Papildyta straipsnio dalimi:
-[Nr. XII-2301](../../pakeitimai/2016/XII-2301.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10405
+2. Baterijų licencijų ir leidimų individualiai vykdyti didesnės gamintojo atsakomybės pareigas išdavimo procedūros vykdomos laikantis šio Įstatymo 3425 straipsnio 5–7 dalyse nustatytų reikalavimų.
 
-18. Šio straipsnio 1 dalies 5 punkto nuostatos netaikomos baterijas ir akumuliatorius Lietuvos Respublikos teritorijoje pagaminantiems ar įvežantiems į Lietuvos Respublikos teritoriją ir savoms reikmėms sunaudojantiems gamintojams ir (ar) importuotojams.
-Straipsnio dalies numeracijos pakeitimas:
-[Nr. XII-2301](../../pakeitimai/2016/XII-2301.md), 2016-04-14, paskelbta TAR 2016-04-26, i. k. 2016-10405
+3. Gamintojo atsakomybę perimanti organizacija įspėjama apie galimą baterijų licencijos galiojimo sustabdymą ir individualiai Reglamente (ES) 2023/1542 nustatytas didesnės gamintojo atsakomybės pareigas vykdantis automobilių baterijų, pramoninių baterijų ir (ar) elektrinių transporto priemonių baterijų gamintojas įspėjamas apie galimą leidimo individualiai vykdyti didesnės gamintojo atsakomybės pareigas galiojimo sustabdymą, jeigu:
 
-Straipsnio pakeitimai:
-[Nr. XII-832](../../pakeitimai/2014/XII-832.md), 2014-04-17, paskelbta TAR 2014-04-29, i. k. 2014-04870
+1) nepateikia kompetentingai institucijai Reglamento (ES) 2023/1542 58 straipsnio 5 dalyje ir (ar) 75 straipsnio 1 ir (ar) 2 dalyse nurodytos ataskaitos;
 
-3416 straipsnis. Papildomi kolektyvaus baterijų ir akumuliatorių atliekų tvarkymo organizavimo reikalavimai
+2) nebeatitinka Reglamente (ES) 2023/1542 nustatytų baterijų atliekų surinkimo ir apdorojimo organizavimo reikalavimų;
 
-1. Siekdami kolektyviai organizuoti baterijų ir akumuliatorių atliekų tvarkymą, gamintojai ir importuotojai gali steigti šio Įstatymo 3422 straipsnyje nurodytą Organizaciją ir (ar) tapti įsteigtos Organizacijos dalyviais ir jai pavesti organizuoti baterijų ir akumuliatorių atliekų tvarkymą ir vykdyti šio Įstatymo 3415 straipsnio 1 dalies 2, 3, 4, 5, 6 punktuose ir 7, 8, 9 dalyse nustatytas pareigas arba Organizacijai sutartiniais pagrindais pavesti organizuoti baterijų ir akumuliatorių atliekų tvarkymą ir vykdyti šio Įstatymo 3415 straipsnio 1 dalies 2, 3, 4, 5, 6 punktuose ir 7, 8, 9 dalyse nustatytas pareigas netapdami Organizacijos dalyviais.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1018](../../pakeitimai/2018/XIII-1018.md), 2018-01-12, paskelbta TAR 2018-01-23, i. k. 2018-01031
+3) kompetentingai institucijai nepraneša apie bet kokius pasikeitimus, susijusius su baterijų licencijos ar leidimo individualiai vykdyti didesnės gamintojo atsakomybės pareigas sąlygomis;
 
-2. Siekdama gauti baterijų ir akumuliatorių atliekų tvarkymo organizavimo licenciją ir vykdydama veiklą išduotos licencijos pagrindu, Organizacija, be šio Įstatymo 3426 straipsnyje ir 3425 straipsnio 1 dalyje nurodytų dokumentų, turi turėti banko garantiją ar laidavimo draudimo sutartį, įrodančią, kad visų baterijų ir akumuliatorių atliekų, kurios gali susidaryti per 3 mėnesius naudojant jos dalyvių ir jai baterijų ir akumuliatorių atliekų tvarkymo organizavimą pavedusių gamintojų ir importuotojų tiektus Lietuvos Respublikos vidaus rinkai verslo tikslais baterijas ir akumuliatorius, tvarkymas bus finansuojamas. Tokių dokumentų sudarymo, pateikimo ir jų reikalavimų vykdymo tvarką, lėšų, gautų pagal šiuos dokumentus, kaupimo, naudojimo ir grąžinimo tvarką nustato Vyriausybė ar jos įgaliota institucija.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-615](../../pakeitimai/2018/XIII-615.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12339
+4) nustatoma, kad gamintojo atsakomybę perimanti organizacija ar leidimą individualiai vykdyti didesnės gamintojo atsakomybės pareigas turintis automobilių baterijų, pramoninių baterijų ir (ar) elektrinių transporto priemonių baterijų gamintojas nesilaiko šio Įstatymo 3426 straipsnio 1 dalies 1, 2, 3–5 punktuose nustatytų licencijuojamos veiklos sąlygų;
 
-3. Siekdama atlikti šio Įstatymo 3415 straipsnio 1 dalies 2 punkte ir 7, 8, 9 dalyse baterijų ir akumuliatorių gamintojams ir importuotojams nustatytas pareigas, Organizacija privalo sudaryti sutartis su baterijų ir akumuliatorių platintojais ir pagal aplinkos ministro nustatytą tvarką Organizacijos išrinktais baterijų ir akumuliatorių atliekų surinkėjais dėl baterijų ir akumuliatorių atliekų surinkimo iš platintojų, šių surinktų atliekų vežimo, paruošimo naudoti ir naudojimo (perdirbimo) (arba sutartis dėl baterijų ir akumuliatorių atliekų surinkimo iš baterijų ir akumuliatorių platintojų, tokių surinktų atliekų vežimo, paruošimo naudoti su baterijų ir akumuliatorių atliekų surinkėjais ir su baterijų ir akumuliatorių atliekų naudotojais (perdirbėjais) ir (ar) eksportuotojais dėl surinktų ir paruoštų naudoti baterijų ir akumuliatorių atliekų panaudojimo). Šiose sutartyse turi būti numatyta apmokėjimo už baterijų ir akumuliatorių atliekų surinkimą iš baterijų ir akumuliatorių platintojų, tokių surinktų atliekų vežimą, paruošimą naudoti, naudojimą (perdirbimą) tvarka ir sutartinių įsipareigojimų vykdymo kontrolės tvarka.
+5) paaiškėja šio Įstatymo 3428 straipsnio 1 dalies 2 punkte nurodytos aplinkybės.
 
-Straipsnio pakeitimai:
-[Nr. XII-832](../../pakeitimai/2014/XII-832.md), 2014-04-17, paskelbta TAR 2014-04-29, i. k. 2014-04870
+4. Licencijas išduodanti institucija šio straipsnio 3 dalyje nurodytais atvejais gamintojo atsakomybę perimančią organizaciją įspėja apie galimą baterijų licencijos galiojimo sustabdymą arba įspėja automobilių baterijų, pramoninių baterijų ir (ar) elektrinių transporto priemonių baterijų gamintoją apie galimą leidimo individualiai vykdyti didesnės gamintojo atsakomybės pareigas galiojimo sustabdymą laikydamasi šio Įstatymo 3428 straipsnio 2 dalyje nurodyto termino.
 
-3417 straipsnis. Individualus baterijų ir akumuliatorių atliekų tvarkymo organizavimas
+5. Šio straipsnio 3 dalyje nurodytais atvejais įspėjant gamintojo atsakomybę perimančią organizaciją apie galimą baterijų licencijos galiojimo sustabdymą arba įspėjant automobilių baterijų, pramoninių baterijų ir (ar) elektrinių transporto priemonių baterijų gamintoją apie galimą leidimo individualiai vykdyti didesnės gamintojo atsakomybės pareigas galiojimo sustabdymą taikomi tokie šių pažeidimų pašalinimo terminai:
 
-1. Vykdydami šio Įstatymo 3415 straipsnio 1 dalies 2 punkte ir 7, 8, 9 dalyse nustatytas pareigas, aplinkos ministro nustatyta tvarka užsiregistravę individualiai baterijų ir akumuliatorių atliekų tvarkymą organizuojantys gamintojai ir (ar) importuotojai privalo:
+1) nustačius šio straipsnio 3 dalies 1 punkte nurodytą pažeidimą, taikomas šio Įstatymo 3428 straipsnio 3 dalies 1 punkte nurodytas pažeidimų pašalinimo terminas;
 
-1) sudaryti sutartis su baterijų ir akumuliatorių platintojais ir baterijų ir akumuliatorių atliekų surinkėjais dėl baterijų ir akumuliatorių atliekų surinkimo iš platintojų, šių surinktų atliekų vežimo, paruošimo naudoti ir naudojimo (perdirbimo) (arba sutartis dėl baterijų ir akumuliatorių atliekų surinkimo iš baterijų ir akumuliatorių platintojų, tokių surinktų atliekų vežimo, paruošimo naudoti su baterijų ir akumuliatorių atliekų surinkėjais ir su baterijų ir akumuliatorių atliekų naudotojais (perdirbėjais) ir (ar) eksportuotojais dėl surinktų ir paruoštų naudoti baterijų ir akumuliatorių atliekų panaudojimo). Šiose sutartyse turi būti numatyta apmokėjimo už baterijų ir akumuliatorių atliekų surinkimą iš baterijų ir akumuliatorių platintojų, tokių surinktų atliekų vežimą, paruošimą naudoti, naudojimą (perdirbimą) tvarka ir sutartinių įsipareigojimų vykdymo kontrolės tvarka;
+2) nustačius šio straipsnio 3 dalies 2 ar 3 punkte nurodytą pažeidimą, taikomas šio Įstatymo 3428 straipsnio 3 dalies 2 punkte nurodytas pažeidimų pašalinimo terminas;
 
-2) aplinkos ministro nustatyta tvarka kiekvienais metais pateikti baterijų ir akumuliatorių atliekų tvarkymo organizavimo veiklos ataskaitą.
+3) nustačius šio straipsnio 3 dalies 4 ar 5 punkte nurodytą pažeidimą, taikomi šio Įstatymo 3428 straipsnio 3 dalyje nurodyti pažeidimų pašalinimo terminai.
 
-2. Šio straipsnio 1 dalies nuostatos netaikomos baterijas ir akumuliatorius savoms reikmėms naudojantiems gamintojams ir (ar) importuotojams. Tokie gamintojai ir (ar) importuotojai šio Įstatymo ir kitų teisės aktų nustatyta tvarka privalo savoms reikmėms naudotų baterijų ir akumuliatorių atliekas tvarkyti patys arba perduoti šias atliekas tokių atliekų tvarkytojui.
+6. Baterijų licencijos arba leidimo individualiai vykdyti didesnės gamintojo atsakomybės pareigas galiojimo sustabdymo ir galiojimo sustabdymo panaikinimo procedūros vykdomos laikantis šio Įstatymo 3428 straipsnio 4, 41 ir 5 dalyse nustatytos tvarkos ir terminų. Baterijų licencijos galiojimo sustabdymo procedūra netaikoma šio straipsnio 7 dalyje nurodytu atveju.
 
-Įstatymas papildytas aštuntuoju(4) skirsniu:
-[Nr. XI-1892](../../pakeitimai/2011/XI-1889.md), 2011-12-22, Žin., 2012, Nr. 6-190 (2012-01-10)
+7. Nustačius, kad gamintojo atsakomybę perimanti organizacija, paskirta baterijų gamintojų jų vardu vykdyti Reglamente (ES) 2023/1542 nustatytas didesnės gamintojo atsakomybės pareigas, neįvykdė Reglamento (ES) 2023/1542 59 straipsnio 3 dalyje nustatytos nešiojamųjų baterijų atliekų surinkimo užduoties ir (ar) 60 straipsnio 3 dalyje nustatytos mažųjų transporto priemonių baterijų atliekų surinkimo užduoties:
+
+1) už nurodytų baterijų atliekų surinkimo užduočių neįvykdymą baterijų gamintojams skiriamos Aplinkos apsaugos įstatyme nustatytos sankcijos. Sankcijos dydis konkrečiam baterijų gamintojui apskaičiuojamas įvertinus jo vardu nesurinktą nešiojamųjų baterijų ir (ar) mažųjų transporto priemonių baterijų atliekų kiekį Reglamento (ES) 2023/1542 59 straipsnio 3 dalyje nustatytai nešiojamųjų baterijų atliekų surinkimo užduočiai ir (ar) 60 straipsnio 3 dalyje nustatytai mažųjų transporto priemonių baterijų atliekų surinkimo užduočiai įvykdyti;
+
+2) gamintojo atsakomybę perimanti organizacija įspėjama apie galimą baterijų licencijos galiojimo panaikinimą ir nurodoma, kad ji licencijas išduodančiai institucijai turi pateikti Reglamento (ES) 2023/1542 69 straipsnyje nurodytą taisomųjų veiksmų planą. Šis planas teikiamas ir tikslinamas laikantis Reglamento (ES) 2023/1542 69 straipsnyje nurodytų terminų ir procedūrų.
+
+8. Baterijų licencijos arba leidimo individualiai vykdyti didesnės gamintojo atsakomybės pareigas galiojimas panaikinamas Reglamento (ES) 2023/1542 58 straipsnio 6 dalyje nurodytais atvejais, jeigu sustabdžius baterijų licencijos arba leidimo individualiai vykdyti didesnės gamintojo atsakomybės pareigas galiojimą per šio Įstatymo 3428 straipsnio 4 dalyje nurodytą terminą nepateikiami įrodymai, kad panaikinti šio straipsnio 3 dalyje nurodyti pažeidimai, o šio straipsnio 7 dalyje nurodytu atveju per įspėjimo apie galimą licencijos galiojimo panaikinimą terminą nepateikiami įrodymai, kad įvykdytas taisomųjų veiksmų planas.
+
+9. Baterijų licencijos arba leidimo individualiai vykdyti didesnės gamintojo atsakomybės pareigas galiojimo panaikinimo procedūra vykdoma laikantis šio Įstatymo 3429 straipsnio 2 dalyje nustatytos tvarkos ir terminų.
+
+Skirsnio pakeitimai:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 AŠTUNTASIS5 SKIRSNIS
-APMOKESTINAMŲJŲ GAMINIŲ, IŠSKYRUS BATERIJAS IR AKUMULIATORIUS, ATLIEKŲ TVARKYMO YPATUMAI
+APMOKESTINAMŲJŲ GAMINIŲ ATLIEKŲ TVARKYMO YPATUMAI
 
-3418 straipsnis. Apmokestinamųjų gaminių, išskyrus baterijas ir akumuliatorius, atliekų tvarkymo sistemos dalyvių teisės ir pareigos
+Pakeistas skirsnio pavadinimas:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
-1. Apmokestinamųjų gaminių, išskyrus baterijas ir akumuliatorius (toliau šiame skirsnyje – apmokestinamieji gaminiai), gamintojų ir importuotojų pareigos:
+3418 straipsnis. Apmokestinamųjų gaminių atliekų tvarkymo sistemos dalyvių teisės ir pareigos
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
+
+1. Apmokestinamųjų gaminių gamintojų ir importuotojų pareigos:
+Straipsnio dalies pakeitimai:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 1) registruotis aplinkos ministro nustatyta tvarka;
 
@@ -3004,13 +3075,15 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-615](../../pakeitimai/2018/XIII-615.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12339
 
-6. Organizacija visų Organizacijos dalyvių bei gamintojų ir importuotojų, kurie jai sutartiniais pagrindais yra pavedę vykdyti gamintojams ir importuotojams nustatytas pareigas, išvardytas šio straipsnio 3 dalyje, (toliau – pavedimo davėjai) pareigas turi vykdyti vienodomis sąlygomis.
+6. Organizacija ir gamintojo atsakomybę perimanti organizacija visų jų dalyvių bei gamintojų ir importuotojų, kurie Organizacijai sutartiniais pagrindais pavedė vykdyti gamintojams ir importuotojams nustatytas pareigas, išvardytas šio straipsnio 3 dalyje, ar gamintojo atsakomybę perimančiai organizacijai pavedė vykdyti baterijų gamintojams Reglamento (ES) 2023/1542 59 straipsnio 1 dalyje, 60 straipsnio 1 dalyje, 61 straipsnio 1 dalyje nustatytas pareigas, (toliau kartu – pavedimo davėjai) pareigas turi vykdyti vienodomis sąlygomis.
 Straipsnio dalies pakeitimai:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
-7. Organizacijos steigėjais, dalyviais (toliau – Organizacijos nariai) ir pavedimo davėjais gali būti tik gamintojai ir (ar) importuotojai. Organizacija privalo priimti visus pageidaujančius į ją stoti ar su ja pasirašyti sutartį dėl gamintojams ir importuotojams nustatytų pareigų, išvardytų šio straipsnio 3 dalyje, vykdymo gamintojus ir (ar) importuotojus, įsipareigojančius vykdyti šioje sutartyje nustatytas sąlygas.
+7. Organizacijos ir gamintojo atsakomybę perimančios organizacijos steigėjais, dalyviais (toliau – Organizacijos nariai) ir pavedimo davėjais gali būti tik gamintojai ir (ar) importuotojai. Organizacija ir gamintojo atsakomybę perimanti organizacija privalo priimti visus pageidaujančius į ją stoti ar su ja pasirašyti sutartį dėl gamintojams ir importuotojams nustatytų pareigų, išvardytų šio straipsnio 3 dalyje, ar baterijų gamintojams nustatytų pareigų, išvardytų Reglamento (ES) 2023/1542 59 straipsnio 1 dalyje, 60 straipsnio 1 dalyje, 61 straipsnio 1 dalyje, vykdymo gamintojus ir (ar) importuotojus, įsipareigojančius vykdyti šioje sutartyje nustatytas sąlygas.
 Straipsnio dalies pakeitimai:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 8. Gamintojas ir (ar) importuotojas tų pačių gaminių, įskaitant pakuotes, tos pačios rūšies apmokestinamųjų gaminių atliekų tvarkymo organizavimą tų pačių kalendorinių metų laikotarpiu gali pavesti tik vienai Organizacijai. Šis apribojimas netaikomas pakuočių atliekų tvarkymą pavedant organizuoti Organizacijoms, kurios įdiegia atskiro surinkimo sistemas, kuriose surenkamos tik šioms Organizacijoms pareigas pavedusių gamintojų ir importuotojų konkrečių gaminių pakuočių atliekos.
 Straipsnio dalies pakeitimai:
@@ -3066,7 +3139,9 @@ Nustatomos šios gaminių ir pakuočių atliekų tvarkymo organizavimo licencij�
 
 2) apmokestinamųjų gaminių atliekų tvarkymo organizavimo licencija (ši licencija išduodama visų apmokestinamųjų gaminių atliekų tvarkymui organizuoti);
 
-3) apmokestinamųjų gaminių (baterijų ir akumuliatorių) atliekų tvarkymo organizavimo licencija;
+3) baterijų atliekų tvarkymo organizavimo licencija. Tokia licencija išduodama visų kategorijų baterijų, nurodytų Reglamento (ES) 2023/1542 1 straipsnio 3 dalyje, atliekų tvarkymui organizuoti;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 4) apmokestinamųjų gaminių (padangų) atliekų tvarkymo organizavimo licencija;
 
@@ -3108,12 +3183,32 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
+15) nešiojamųjų baterijų atliekų tvarkymo organizavimo licencija;
+Papildyta straipsnio punktu:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
+
+16) mažųjų transporto priemonių baterijų atliekų tvarkymo organizavimo licencija;
+Papildyta straipsnio punktu:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
+
+17) automobilių baterijų atliekų tvarkymo organizavimo licencija;
+Papildyta straipsnio punktu:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
+
+18) elektrinių transporto priemonių baterijų atliekų tvarkymo organizavimo licencija;
+Papildyta straipsnio punktu:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
+
+19) pramoninių baterijų atliekų tvarkymo organizavimo licencija.
+Papildyta straipsnio punktu:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
+
 3425 straipsnis. Gaminių ir pakuočių atliekų tvarkymo organizavimo licencijų išdavimo sąlygos
 
-1. Gaminių ar pakuočių atliekų tvarkymo organizavimo licencija (toliau – licencija) išduodama atitinkamų gaminių ar pakuočių atliekų tvarkymo organizavimo veiklai, vykdomai pagal šio Įstatymo 342, 345, 3412, 3416, 3419, 3422, 3439 straipsniuose ir Pakuočių ir pakuočių atliekų tvarkymo įstatymo 10 straipsnyje nustatytus kolektyvaus gaminių ir (ar) pakuočių atliekų tvarkymo organizavimo reikalavimus, ir licencijas išduodančiai institucijai pateikus:
-
+1. Gaminių ar pakuočių atliekų tvarkymo organizavimo licencija (toliau – licencija), išskyrus šio Įstatymo 3424 straipsnio 3, 15–19 punktuose nurodytas baterijų atliekų tvarkymo organizavimo licencijas, išduodama licencijose nurodytų gaminių ar pakuočių atliekų tvarkymo organizavimo veiklai, vykdomai pagal šio Įstatymo 342, 345, 3412, 3419, 3422, 3439 straipsniuose ir Pakuočių ir pakuočių atliekų tvarkymo įstatymo 10 straipsnyje nustatytus kolektyvaus gaminių ir (ar) pakuočių atliekų tvarkymo organizavimo reikalavimus, ir licencijas išduodančiai institucijai pateikus:
 Straipsnio dalies pakeitimai:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 1) prašymą išduoti licenciją;
 
@@ -3129,18 +3224,32 @@ c) visuomenės švietimo ir informavimo atliekų prevencijos ir tvarkymo klausim
 Papunkčio pakeitimai:
 [Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
 
-3) dokumentą, įrodantį, kad elektros ir elektroninės įrangos, alyvos, baterijų ir akumuliatorių atliekų ar eksploatuoti netinkamų transporto priemonių tvarkymas bus finansuojamas (taikoma asmeniui, siekiančiam gauti elektros ir elektroninės įrangos, alyvos, baterijų ir akumuliatorių atliekų ar eksploatuoti netinkamų transporto priemonių tvarkymo organizavimo licenciją).
+3) dokumentą, įrodantį, kad elektros ir elektroninės įrangos, alyvos atliekų ar eksploatuoti netinkamų transporto priemonių tvarkymas bus finansuojamas. Ši nuostata taikoma asmeniui, siekiančiam gauti elektros ir elektroninės įrangos, alyvos atliekų ar eksploatuoti netinkamų transporto priemonių tvarkymo organizavimo licenciją.
+Straipsnio punkto pakeitimai:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 Straipsnio dalies pakeitimai:
 [Nr. XIV-595](../../pakeitimai/2021/XIV-595.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23515
 
 2. Tam pačiam licencijos turėtojui gali būti išduodama tik viena iš šio Įstatymo 3424 straipsnyje nurodytų licencijų, išskyrus šio straipsnio 3 ir 4 dalyse numatytas išimtis.
 
-3. Licencijos turėtojui, kurio nariai Lietuvos Respublikos vidaus rinkai verslo tikslais tiekia ne tik transporto priemones, bet ir apmokestinamuosius gaminius ir (ar) alyvą, su šio Įstatymo 3424 straipsnio 9 punkte nurodyta licencija gali būti išduodamos šio Įstatymo 3424 straipsnio 1, 2 ir (ar) 3 punktuose nurodytos licencijos.
+3. Licencijos turėtojui, kurio nariai Lietuvos Respublikos vidaus rinkai verslo tikslais tiekia ne tik transporto priemones, bet ir alyvą ir (ar) Lietuvos Respublikos vidaus rinkai tiekia apmokestinamuosius gaminius, ir (ar) Lietuvos Respublikos rinkai tiekia baterijas, kartu su šio Įstatymo 3424 straipsnio 9 punkte nurodyta licencija gali būti išduodamos šio Įstatymo 3424 straipsnio 1, 2 ir (ar) 3 punktuose nurodytos licencijos.
 Straipsnio dalies pakeitimai:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
-4. Licencijos turėtojui, kurio nariai Lietuvos Respublikos vidaus rinkai verslo tikslais tiekia ne tik elektros ir elektroninę įrangą, bet ir baterijas, ir akumuliatorius, kartu su šio Įstatymo 3424 straipsnio 5 punkte nurodyta licencija gali būti išduodama šio Įstatymo 3424 straipsnio 3 punkte nurodyta licencija.
+4. Licencijos turėtojui, kurio nariai ne tik Lietuvos Respublikos vidaus rinkai verslo tikslais tiekia elektros ir elektroninę įrangą, bet ir Lietuvos Respublikos rinkai tiekia nešiojamąsias baterijas ir (ar) mažųjų transporto priemonių baterijas, ir (ar) pramonines baterijas, kartu su šio Įstatymo 3424 straipsnio 5 punkte nurodyta licencija gali būti išduodama:
+
+1) šio Įstatymo 3424 straipsnio 15 punkte nurodyta licencija, kai licencijos turėtojo nariai Lietuvos Respublikos vidaus rinkai verslo tikslais tiekia elektros ir elektroninę įrangą ir Lietuvos Respublikos rinkai tiekia nešiojamąsias baterijas;
+
+2) šio Įstatymo 3424 straipsnio 16 punkte nurodyta licencija, kai licencijos turėtojo nariai Lietuvos Respublikos vidaus rinkai verslo tikslais tiekia elektros ir elektroninę įrangą ir Lietuvos Respublikos rinkai tiekia mažųjų transporto priemonių baterijas;
+
+3) šio Įstatymo 3424 straipsnio 19 punkte nurodyta licencija, kai licencijos turėtojo nariai Lietuvos Respublikos vidaus rinkai verslo tikslais tiekia elektros ir elektroninę įrangą ir Lietuvos Respublikos rinkai tiekia pramonines baterijas;
+
+4) šio Įstatymo 3424 straipsnio 15, 16 ir (ar) 19 punktuose nurodytos licencijos, kai licencijos turėtojo nariai Lietuvos Respublikos vidaus rinkai verslo tikslais tiekia elektros ir elektroninę įrangą ir Lietuvos Respublikos rinkai tiekia nešiojamąsias baterijas, mažųjų transporto priemonių baterijas ir (ar) pramonines baterijas.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 5. Licencijas išduodanti institucija išduoda licenciją ar motyvuotai atsisako išduoti licenciją, praneša asmeniui, kuris kreipėsi dėl licencijos išdavimo, kad jo pateiktas prašymas ir kiti licencijai gauti reikalingi dokumentai gauti arba kad būtina pateikti trūkstamus dokumentus ar informaciją, arba kad jo pateiktas prašymas atmestas Lietuvos Respublikos paslaugų įstatyme nustatyta tvarka ir terminais.
 
@@ -3190,7 +3299,9 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto naikinimas:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
 
-7) Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka ir terminais licencijas išduodančiai institucijai kiekvienais metais pateikti dokumentą, įrodantį, kad elektros ir elektroninės įrangos, alyvos, baterijų ir akumuliatorių, pakuočių atliekų ar eksploatuoti netinkamų transporto priemonių tvarkymas bus finansuojamas (taikoma elektros ir elektroninės įrangos, alyvos, baterijų ir akumuliatorių, pakuočių atliekų ar eksploatuoti netinkamų transporto priemonių tvarkymo organizavimo licencijų turėtojams);
+7) Vyriausybės ar jos įgaliotos institucijos nustatyta tvarka ir terminais licencijas išduodančiai institucijai kiekvienais metais pateikti dokumentą, įrodantį, kad elektros ir elektroninės įrangos, alyvos, pakuočių atliekų ar eksploatuoti netinkamų transporto priemonių tvarkymas bus finansuojamas. Ši nuostata taikoma elektros ir elektroninės įrangos, alyvos, pakuočių atliekų, eksploatuoti netinkamų transporto priemonių tvarkymo organizavimo licencijų turėtojams;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 8) sudaryti šio Įstatymo 30 straipsnio 16 dalyje nurodytas gaminių atliekų tvarkymo organizavimo finansavimo sutartis ir (ar) pakuočių atliekų tvarkymo organizavimo ir finansavimo sutartis bei šiose sutartyse ir Pakuočių ir pakuočių atliekų tvarkymo įstatymo 10 straipsnio 5 dalyje nustatyta tvarka finansuoti komunalinių atliekų sraute susidarančių gaminių ar pakuočių atliekų tvarkymą savivaldybių organizuojamose komunalinių atliekų tvarkymo sistemose ir komunalinių atliekų sraute susidarančių pakuočių atliekų rūšiuojamojo surinkimo sistemos infrastruktūros priežiūrą, atnaujinimą ir plėtrą pagal Pakuočių ir pakuočių atliekų tvarkymo įstatymo 10 straipsnio 4 dalies 2 punkte nurodytus būtinuosius komunalinių atliekų sraute susidarančių pakuočių atliekų rūšiuojamojo surinkimo ir vežimo paslaugos teikimo reikalavimus;
 Straipsnio punkto pakeitimai:
@@ -3202,11 +3313,12 @@ Straipsnio punkto pakeitimai:
 
 11) praėjusių finansinių metų turto, nuosavo kapitalo, finansavimo sumų ir įsipareigojimų balansas turi būti teigiamas;
 
-12) sudaryti šio Įstatymo 345 straipsnio 4 ir 5 dalyse, 3416 straipsnio 3 ir 4 dalyse, 3419 straipsnio 3 ir 4 dalyse nurodytas sutartis ir šiose sutartyse nustatyta tvarka finansuoti eksploatuoti netinkamų transporto priemonių, baterijų ir akumuliatorių, apmokestinamųjų gaminių (išskyrus baterijas ir akumuliatorius) atliekų tvarkymą;
+12) sudaryti šio Įstatymo 345 straipsnio 4 ir 5 dalyse, 3419 straipsnio 3 ir 4 dalyse nurodytas sutartis ir šiose sutartyse nustatyta tvarka finansuoti eksploatuoti netinkamų transporto priemonių, apmokestinamųjų gaminių atliekų tvarkymą;
 Papildyta straipsnio punktu:
 [Nr. XIV-595](../../pakeitimai/2021/XIV-595.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23515
 Straipsnio punkto pakeitimai:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 13) sudaryti šio Įstatymo 3412 straipsnio 3 dalyje nurodytas sutartis ir šiose sutartyse nustatyta tvarka finansuoti alyvos atliekų, kurios neturi vertės rinkoje ar jų vertė yra neigiama, atliekų tvarkymą, kompensuoti tokių alyvos atliekų tvarkymo išlaidas;
 Papildyta straipsnio punktu:
@@ -3326,7 +3438,9 @@ Skirsnio pakeitimai:
 AŠTUNTASIS9 SKIRSNIS
 AŠTUNTOJO1, AŠTUNTOJO2, AŠTUNTOJO3, AŠTUNTOJO4 IR AŠTUNTOJO5 SKIRSNIŲ TAIKYMAS
 
-3430 straipsnis. Aštuntojo1, aštuntojo2, aštuntojo3, aštuntojo4 ir aštuntojo5 skirsnių taikymas
+3430 straipsnis. Aštuntojo1, aštuntojo2, aštuntojo3 ir aštuntojo5 skirsnių taikymas
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 1. Šio Įstatymo aštuntojo1 skirsnio nuostatos netaikomos:
 
@@ -3350,13 +3464,13 @@ AŠTUNTOJO1, AŠTUNTOJO2, AŠTUNTOJO3, AŠTUNTOJO4 IR AŠTUNTOJO5 SKIRSNIŲ TAIK
 
 10) medicinos prietaisams ir in vitro diagnostikos medicinos prietaisams, jeigu tikėtina, kad iki gyvavimo ciklo pabaigos jie bus infekuoti, ir aktyviesiems implantuojamiesiems medicinos prietaisams.
 
-2. Šio Įstatymo aštuntojo4 skirsnio nuostatos netaikomos:
+2. Neteko galios nuo 2026-10-01
+Straipsnio dalies naikinimas:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
-1) su nacionalinio saugumo ir gynybos interesų apsauga susijusioje įrangoje, ginkluose, amunicijoje ir karinės paskirties įrangoje (išskyrus gaminius, kurie neskirti kariniams tikslams) naudojamoms baterijoms ir akumuliatoriams;
-
-2) skrydžiams į kosmosą skirtoje įrangoje naudojamoms baterijoms ir akumuliatoriams.
-
-3. Šio Įstatymo aštuntojo2, aštuntojo3 ir aštuntojo5 skirsnių nuostatos netaikomos krašto apsaugos tikslams skirtoms transporto priemonėms, alyvai ir apmokestinamiesiems gaminiams (išskyrus baterijas ir akumuliatorius), kuriuos valstybės institucijos pagamina Lietuvos Respublikos teritorijoje ar įveža (importuoja) į Lietuvos Respublikos teritoriją ir naudoja savo reikmėms arba perleidžia kitoms valstybės institucijoms. Atliekos, susidariusios valstybės institucijoms naudojant išvardytus gaminius, tvarkomos šio Įstatymo 4 straipsnio 1 dalyje nustatyta tvarka.
+3. Šio Įstatymo aštuntojo2, aštuntojo3 ir aštuntojo5 skirsnių nuostatos netaikomos krašto apsaugos tikslams skirtoms transporto priemonėms, alyvai ir apmokestinamiesiems gaminiams, kuriuos valstybės institucijos pagamina Lietuvos Respublikos teritorijoje ar įveža, importuoja į Lietuvos Respublikos teritoriją ir naudoja savo reikmėms arba perleidžia kitoms valstybės institucijoms. Atliekos, susidariusios valstybės institucijoms naudojant išvardytus gaminius, tvarkomos šio Įstatymo 4 straipsnio 1 dalyje nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 Skirsnio pakeitimai:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
@@ -3370,9 +3484,10 @@ Skirsnio pavadinimas keistas:
 Straipsnio numeracijos pakeitimas:
 [Nr. XIII-615](../../pakeitimai/2018/XIII-615.md), 2017-07-11, paskelbta TAR 2017-07-17, i. k. 2017-12339
 
-1. Gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančius dokumentus turi teisę išrašyti į Gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančius dokumentus turinčių teisę išrašyti atliekų tvarkytojų sąrašą (toliau šiame straipsnyje – Atliekų tvarkytojų sąrašas) aplinkos ministro nustatyta tvarka įrašyti elektros ir elektroninės įrangos atliekų tvarkytojai, kurie, atsižvelgiant į vykdomą elektros ir elektroninės įrangos atliekų tvarkymo veiklą ir tvarkomos elektros ir elektroninės įrangos rūšis, atitinka ir taiko atitinkamus Europos standartus, ir tie gaminių ir (ar) pakuočių atliekų naudotojai, eksportuotojai, surinkėjai ir (ar) atliekų tvarkytojai, kurie apdoroja surinktas mišrias komunalines atliekas, atskirdami gaminių ir (ar) pakuočių atliekas su tikslu jas perdirbti ir (arba) kitaip panaudoti, ir kurie atitinka šio straipsnio 4, 5, 6, 7 dalyse nustatytus reikalavimus. Į Atliekų tvarkytojų sąrašą įrašyti elektros ir elektroninės įrangos atliekų tvarkytojai ir gaminių ir (ar) pakuočių atliekų naudotojai, eksportuotojai, surinkėjai ir (ar) atliekų tvarkytojai, kurie apdoroja surinktas mišrias komunalines atliekas, atskirdami gaminių ir (ar) pakuočių atliekas su tikslu jas perdirbti ir (arba) kitaip panaudoti, išrašo gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančius dokumentus vadovaudamiesi aplinkos ministro nustatyta tvarka. Draudžiamas neteisėtas gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančių dokumentų išrašymas.
+1. Gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančius dokumentus turi teisę išrašyti į Gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančius dokumentus turinčių teisę išrašyti atliekų tvarkytojų sąrašą (toliau šiame straipsnyje – Atliekų tvarkytojų sąrašas) aplinkos ministro nustatyta tvarka įrašyti elektros ir elektroninės įrangos atliekų tvarkytojai, kurie, atsižvelgiant į vykdomą elektros ir elektroninės įrangos atliekų tvarkymo veiklą ir tvarkomos elektros ir elektroninės įrangos rūšis, atitinka ir taiko atitinkamus Europos standartus, baterijų atliekų tvarkytojai, kurie turi leidimą atitinkamai baterijų atliekų tvarkymo veiklai vykdyti ir kuriuos pagal Reglamento (ES) 2023/1542 57 straipsnio 8 dalyje nurodytą procedūrą parinko gamintojo atsakomybę perimančios organizacijos, turinčios šio Įstatymo 3424 straipsnio 3, 15–19 punktuose nurodytas baterijų atliekų tvarkymo organizavimo licencijas, ir tie gaminių, išskyrus elektros ir elektroninę įrangą ir baterijas, ir (ar) pakuočių atliekų naudotojai, eksportuotojai, surinkėjai ir (ar) atliekų tvarkytojai, kurie apdoroja surinktas mišrias komunalines atliekas, atskirdami gaminių ir (ar) pakuočių atliekas, kad jos būtų perdirbtos ir (arba) kitaip panaudotos, ir kurie atitinka šio straipsnio 4–7 dalyse nustatytus reikalavimus. Į Atliekų tvarkytojų sąrašą įrašyti elektros ir elektroninės įrangos atliekų tvarkytojai, baterijų atliekų tvarkytojai ir gaminių, išskyrus elektros ir elektroninę įrangą ir baterijas, ir (ar) pakuočių atliekų naudotojai, eksportuotojai, surinkėjai ir (ar) tokių atliekų tvarkytojai, kurie apdoroja surinktas mišrias komunalines atliekas, atskirdami gaminių ir (ar) pakuočių atliekas, kad jos būtų perdirbtos ir (arba) kitaip panaudotos, išrašo gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančius dokumentus vadovaudamiesi aplinkos ministro nustatyta tvarka. Draudžiamas neteisėtas gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančių dokumentų išrašymas.
 Straipsnio dalies pakeitimai:
 [Nr. XV-444](../../pakeitimai/2025/XV-444.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16796
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 2. Neteisėtu gaminių ir (ar) pakuočių atliekų sutvarkymą įrodančio dokumento išrašymu laikoma, kai toks dokumentas yra išrašytas už:
 
@@ -3785,15 +3900,21 @@ atliekų tvarkymo įstatymo
 
 4. 2000 m. rugsėjo 18 d. Europos Parlamento ir Tarybos direktyva 2000/53/EB dėl eksploatuoti netinkamų transporto priemonių su paskutiniais pakeitimais, padarytais 2018 m. gegužės 30 d. Europos Parlamento ir Tarybos direktyva (ES) 2018/849.
 
-5. 2006 m. birželio 14 d. Europos Parlamento ir Tarybos reglamentas (EB) Nr. 1013/2006 dėl atliekų vežimo su visais pakeitimais.
+5. Neteko galios nuo 2026-10-01
+Punkto naikinimas:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
-6. 2006 m. rugsėjo 6 d. Europos Parlamento ir Tarybos direktyva 2006/66/EB dėl baterijų ir akumuliatorių bei baterijų ir akumuliatorių atliekų ir Direktyvos 91/157/EEB panaikinimo su paskutiniais pakeitimais, padarytais 2018 m. gegužės 30 d. Europos Parlamento ir Tarybos direktyva (ES) 2018/849.
+6. Neteko galios nuo 2026-10-01
+Punkto naikinimas:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 7. 2008 m. lapkričio 19 d. Europos Parlamento ir Tarybos direktyva 2008/98/EB dėl atliekų ir panaikinanti kai kurias direktyvas su paskutiniais pakeitimais, padarytais 2018 m. gegužės 30 d. Europos Parlamento ir Tarybos direktyva (ES) 2018/851.
 
 8. 2009 m. balandžio 23 d. Europos Parlamento ir Tarybos direktyva 2009/31/EB dėl anglies dioksido geologinio saugojimo, iš dalies keičianti Tarybos direktyvą 85/337/EEB, direktyvas 2000/60/EB, 2001/80/EB, 2004/35/EB, 2006/12/EB, 2008/1/EB ir Reglamentą (EB) Nr. 1013/2006.
 
-9. 2012 m. liepos 4 d. Europos Parlamento ir Tarybos direktyva 2012/19/ES dėl elektros ir elektroninės įrangos atliekų su paskutiniais pakeitimais, padarytais 2018 m. gegužės 30 d. Europos Parlamento ir Tarybos direktyva (ES) 2018/849.
+9. 2012 m. liepos 4 d. Europos Parlamento ir Tarybos direktyva 2012/19/ES dėl elektros ir elektroninės įrangos atliekų su paskutiniais pakeitimais, padarytais 2024 m. kovo 13 d. Europos Parlamento ir Tarybos direktyva (ES) 2024/884.
+Punkto pakeitimai:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 10. 2014 m. gruodžio 18 d. Komisijos reglamentas (ES) Nr. 1357/2014, kuriuo pakeičiamas Europos Parlamento ir Tarybos direktyvos 2008/98/EB dėl atliekų ir panaikinančios kai kurias direktyvas III priedas.
 
@@ -3804,6 +3925,14 @@ atliekų tvarkymo įstatymo
 13. 2020 m. gruodžio 17 d. Komisijos įgyvendinimo reglamentas (ES) 2020/2151, kuriuo nustatomos Europos Parlamento ir Tarybos direktyvos (ES) 2019/904 dėl tam tikrų plastikinių gaminių poveikio aplinkai mažinimo priedo D dalyje išvardytų vienkartinių plastikinių gaminių suderintų ženklinimo specifikacijų taisyklės.
 Papildyta punktu:
 [Nr. XIV-595](../../pakeitimai/2021/XIV-595.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23515
+
+14. 2023 m. liepos 12 d. Europos Parlamento ir Tarybos reglamentas (ES) 2023/1542 dėl baterijų ir baterijų atliekų, kuriuo iš dalies keičiama Direktyva 2008/98/EB bei Reglamentas (ES) 2019/1020 ir panaikinama Direktyva 2006/66/EB
+Papildyta punktu:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
+
+15. 2024 m. balandžio 11 d. Europos Parlamento ir Tarybos reglamentas (ES) 2024/1157 dėl atliekų vežimo, kuriuo iš dalies keičiami Reglamentai (ES) Nr. 1257/2013 ir (ES) 2020/1056 ir panaikinamas Reglamentas (EB) Nr. 1013/2006.
+Papildyta punktu:
+[Nr. XV-1139](../../pakeitimai/2026/XV-1139.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11904
 
 Priedo pakeitimai:
 [Nr. XIV-407](../../pakeitimai/2021/XIV-407.md), 2021-06-17, paskelbta TAR 2021-06-30, i. k. 2021-14808
