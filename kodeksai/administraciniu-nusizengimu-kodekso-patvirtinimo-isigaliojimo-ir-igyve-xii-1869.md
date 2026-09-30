@@ -4700,46 +4700,64 @@ užtraukia baudą laivų perdirbimo bendrovių vadovams ar kitiems atsakingiems 
 Papildyta straipsniu:
 [Nr. XIII-2800](../pakeitimai/2020/XIII-2800.md), 2020-01-28, paskelbta TAR 2020-02-07, i. k. 2020-02852
 
-252 straipsnis. Apmokestinamųjų gaminių, į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių apskaitos tvarkymo, apmokestinamųjų gaminių, į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių atliekų tvarkymo reikalavimų nevykdymas
+252 straipsnis. Apmokestinamųjų gaminių apskaitos tvarkymo ir apmokestinamųjų gaminių atliekų tvarkymo reikalavimų nevykdymas
 
-1. Apmokestinamųjų gaminių ir (ar) į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių apskaitos ataskaitos ir (ar) apmokestinamųjų gaminių ir (ar) į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių atliekų tvarkymo organizavimo veiklos ataskaitos nepateikimas iki nustatytų terminų
+1. Apmokestinamųjų gaminių apskaitos ataskaitos ir (ar) apmokestinamųjų gaminių atliekų tvarkymo organizavimo veiklos ataskaitos nepateikimas iki teisės aktuose, reglamentuojančiuose šių ataskaitų pateikimo tvarką, nustatytų terminų
 užtraukia baudą juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo vieno šimto dvidešimt iki dviejų šimtų dvidešimt eurų.
 
-2. Apmokestinamųjų gaminių ir (ar) į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių tiekimas Lietuvos Respublikos vidaus rinkai verslo tikslais neįsiregistravus Vieningoje gaminių, pakuočių ir atliekų apskaitos informacinėje sistemoje
+2. Apmokestinamųjų gaminių tiekimas Lietuvos Respublikos vidaus rinkai neįsiregistravus Lietuvos Respublikos atliekų tvarkymo įstatymo nustatyta tvarka
 užtraukia baudą juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo vieno šimto penkiasdešimt iki aštuonių šimtų penkiasdešimt eurų.
 
-3. Informacijos apie baterijose ir akumuliatoriuose esančių medžiagų keliamą pavojų aplinkai ir žmonių sveikatai ir (ar) informacijos apie baterijų ir akumuliatorių atliekų surinkimo, apdorojimo ir perdirbimo sistemas nepateikimas baterijų ir akumuliatorių vartotojams arba informacijos apie galimybę prekybos vietose atiduoti nešiojamųjų baterijų ir akumuliatorių atliekas nepateikimas baterijų ir akumuliatorių vartotojams
-užtraukia baudą nuo trijų šimtų iki penkių šimtų šešiasdešimt eurų.
-
-4. Atsisakymas nemokamai priimti vartotojų atiduodamas nešiojamųjų baterijų ir akumuliatorių atliekas ar reikalavimas pirkti naują nešiojamąją bateriją ar akumuliatorių atiduodant jų atliekas nešiojamųjų baterijų ir akumuliatorių prekybos vietose
-užtraukia baudą nuo trijų šimtų iki aštuonių šimtų penkiasdešimt eurų.
-
-5. Lietuvos Respublikos atliekų tvarkymo įstatyme numatytos pareigos priimti padangų atliekas nevykdymas
+3. Atliekų tvarkymo įstatyme numatytos pareigos priimti padangų atliekas nevykdymas
 užtraukia baudą juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo trijų šimtų iki aštuonių šimtų penkiasdešimt eurų.
 
-6. Atsisakymas priimti iš vartotojų pramoninių baterijų ir akumuliatorių atliekas
-užtraukia baudą nuo keturių šimtų penkiasdešimt iki aštuonių šimtų penkiasdešimt eurų.
-
-7. Neteisingų duomenų pateikimas apmokestinamųjų gaminių ir (ar) į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių apskaitoje, šios apskaitos ataskaitoje ir (ar) apmokestinamųjų gaminių ir (ar) į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių atliekų tvarkymo organizavimo veiklos ataskaitoje arba apmokestinamųjų gaminių ir (ar) į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių apskaitos tvarkymas pažeidžiant teisės aktų reikalavimus
+4. Neteisingų duomenų pateikimas apmokestinamųjų gaminių apskaitoje, šios apskaitos ataskaitoje ir (ar) apmokestinamųjų gaminių atliekų tvarkymo organizavimo veiklos ataskaitoje arba apmokestinamųjų gaminių apskaitos vykdymas pažeidžiant šių gaminių apskaitą reglamentuojančių teisės aktų reikalavimus
 užtraukia baudą juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo keturių šimtų penkiasdešimt iki aštuonių šimtų penkiasdešimt eurų.
 
-8. Surinktų apmokestinamųjų gaminių ir (ar) į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių atliekų atlygintinis ar neatlygintinis perleidimas neturintiems teisės tvarkyti šias atliekas asmenims
+5. Surinktų apmokestinamųjų gaminių atliekų atlygintinis ar neatlygintinis perleidimas neturintiems teisės tvarkyti šias atliekas asmenims
 užtraukia baudą juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo keturių šimtų penkiasdešimt iki aštuonių šimtų penkiasdešimt eurų.
 
-9. Šio straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse numatyti administraciniai nusižengimai, padaryti pakartotinai,
-užtraukia baudą nuo dviejų šimtų iki vieno tūkstančio penkių šimtų eurų.
+6. Šio straipsnio 1, 2, 3, 4, 5 dalyse numatyti administraciniai nusižengimai, padaryti pakartotinai,
+užtraukia baudą nuo aštuonių šimtų penkiasdešimt iki vieno tūkstančio penkių šimtų eurų.
 
-10. Apmokestinamųjų gaminių ir (ar) į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių apskaitos netvarkymas
+7. Apmokestinamųjų gaminių apskaitos netvarkymas
 užtraukia baudą juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo devynių šimtų iki vieno tūkstančio šešių šimtų eurų.
 
-11. Šio straipsnio 10 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+8. Šio straipsnio 7 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
 užtraukia baudą nuo vieno tūkstančio iki trijų tūkstančių dviejų šimtų eurų.
 
-12. Atliekų tvarkymo įstatyme numatytos pareigos organizuoti surinkimą, vežimą, paruošimą naudoti, naudojimą apmokestinamųjų gaminių ir (ar) į prietaisus ar transporto priemones įmontuotų baterijų ir (ar) akumuliatorių atliekų, kurios susidarė naudojant apmokestinamuosius gaminius ir (ar) gamintojų ir importuotojų tiektas Lietuvos Respublikos vidaus rinkai verslo tikslais į prietaisus ar transporto priemones įmontuotas baterijas ir (ar) akumuliatorius, arba sudaryti sutartis nevykdymas
+9. Atliekų tvarkymo įstatyme numatytos pareigos organizuoti surinkimą, vežimą, paruošimą naudoti, naudojimą apmokestinamųjų gaminių atliekų, kurios susidarė naudojant gamintojų ir importuotojų tiektus Lietuvos Respublikos vidaus rinkai apmokestinamuosius gaminius, arba sudaryti apmokestinamųjų gaminių atliekų tvarkymo sutartis nevykdymas
 užtraukia baudą juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo dviejų tūkstančių septynių šimtų iki šešių tūkstančių eurų.
 
 Straipsnio pakeitimai:
 [Nr. XV-448](../pakeitimai/2025/XV-448.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16801
+[Nr. XV-1142](../pakeitimai/2026/XV-1027.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11907
+
+2521 straipsnis. Baterijų atliekų tvarkymo organizavimo reikalavimų nevykdymas
+
+1. Baterijų tiekimas Lietuvos Respublikos rinkai neįsiregistravus Lietuvos Respublikos atliekų tvarkymo įstatymo nustatyta tvarka
+užtraukia baudą juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo vieno šimto penkiasdešimt iki aštuonių šimtų penkiasdešimt eurų.
+
+2. Reglamente (ES) 2023/1542 numatytos pareigos nustatyta tvarka priimti baterijų atliekas nevykdymas
+užtraukia baudą juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo keturių šimtų penkiasdešimt iki aštuonių šimtų penkiasdešimt eurų.
+
+3. Neteisingų duomenų pateikimas baterijų apskaitoje ir (ar) apskaitos ataskaitoje arba baterijų apskaitos vykdymas pažeidžiant baterijų apskaitą reglamentuojančių teisės aktų reikalavimus
+užtraukia baudą juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo keturių šimtų penkiasdešimt iki aštuonių šimtų penkiasdešimt eurų.
+
+4. Surinktų baterijų atliekų atlygintinis ar neatlygintinis perleidimas neturintiems teisės tvarkyti šias atliekas asmenims
+užtraukia baudą juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo keturių šimtų penkiasdešimt iki aštuonių šimtų penkiasdešimt eurų.
+
+5. Šio straipsnio 1, 2, 3, 4 dalyse numatyti administraciniai nusižengimai, padaryti pakartotinai,
+užtraukia baudą nuo aštuonių šimtų penkiasdešimt iki vieno tūkstančio devynių šimtų eurų.
+
+6. Baterijų apskaitos netvarkymas
+užtraukia baudą juridinių asmenų vadovams ar kitiems atsakingiems asmenims nuo devynių šimtų iki vieno tūkstančio devynių šimtų eurų.
+
+7. Šio straipsnio 6 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą nuo vieno tūkstančio devynių šimtų iki trijų tūkstančių aštuonių šimtų eurų.
+
+Papildyta straipsniu:
+[Nr. XV-1142](../pakeitimai/2026/XV-1027.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11907
 
 253 straipsnis. Valstybės gamtos išteklių registrų ir kadastrų nuostatų pažeidimas
 
@@ -4800,10 +4818,11 @@ Straipsnio pakeitimai:
 
 2551 straipsnis. Transporto priemonių techninės priežiūros, remonto, techninės pagalbos ir perdirbimo aplinkos apsaugos reikalavimų pažeidimas
 
-1. Transporto priemonių techninės priežiūros, remonto, techninės pagalbos ir perdirbimo aplinkos apsaugos reikalavimų pažeidimai, išskyrus šio kodekso 235 straipsnio 1, 2, 3, 4, 7, 8 dalyse, 242, 244, 246 straipsniuose, 247 straipsnio 1, 2, 3, 4, 5, 6, 61, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 31, 33, 34, 36, 37, 38, 39, 40 dalyse, 249 straipsnyje, 252 straipsnio 4, 5, 6, 8, 9, 12 dalyse, 309 straipsnio 1, 2, 4, 7, 8 dalyse, 332 straipsnio 2 dalyje numatytus pažeidimus,
+1. Transporto priemonių techninės priežiūros, remonto, techninės pagalbos ir perdirbimo aplinkos apsaugos reikalavimų pažeidimai, išskyrus šio kodekso 235 straipsnio 1, 2, 3, 4, 7, 8 dalyse, 242, 244, 246 straipsniuose, 247 straipsnio 1, 2, 3, 4, 5, 6, 61, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 31, 33, 34, 36, 37, 38, 39, 40 dalyse, 249 straipsnyje, 252 straipsnio 3, 5, 6, 9 dalyse, 2521 straipsnio 2, 4, 5 dalyse, 309 straipsnio 1, 2, 4, 7, 8 dalyse, 332 straipsnio 2 dalyje numatytus pažeidimus,
 užtraukia baudą asmenims nuo dviejų šimtų penkiasdešimt iki aštuonių šimtų septyniasdešimt eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo trijų šimtų dvidešimt penkių iki vieno tūkstančio vieno šimto eurų.
 Straipsnio dalies pakeitimai:
 [Nr. XV-448](../pakeitimai/2025/XV-448.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16801
+[Nr. XV-1142](../pakeitimai/2026/XV-1027.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11907
 
 2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
 užtraukia baudą asmenims nuo aštuonių šimtų septyniasdešimt iki vieno tūkstančio septynių šimtų keturiasdešimt eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo vieno tūkstančio vieno šimto trisdešimt iki dviejų tūkstančių dviejų šimtų šešiasdešimt eurų.
@@ -11511,7 +11530,7 @@ Straipsnio punkto pakeitimai:
 [Nr. XIV-3131](../pakeitimai/2024/XIV-2815.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20370
 [Nr. XV-732](../pakeitimai/2025/XV-732.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23026
 
-31) aplinkos apsaugos valstybinės priežiūros pareigūnai – dėl šio kodekso 48 straipsnio 1, 2 dalyse, 92 straipsnio 1 dalyje, 114 straipsnyje,  235, 236, 2361, 237, 238, 239, 241 straipsniuose, 242 straipsnio 1, 2, 3 dalyse, 243 straipsnyje, 2432 straipsnio 1 dalyje, 244, 246, 247 straipsniuose, 2471 straipsnio 3, 4 dalyse, 248, 2481, 2482, 2483, 249, 250, 251, 2511, 252, 253, 255, 2551, 256, 257, 258, 259, 260, 262, 264, 265, 266, 267 straipsniuose, 268 straipsnio 1, 2, 3, 4, 5, 6 dalyse, 269, 270, 2701, 2702 straipsniuose, 271 straipsnio 1, 2, 3, 4, 6, 7, 8 dalyse, 272, 273, 274, 275, 276, 277, 278, 279, 280 straipsniuose, 281 straipsnio 1, 2, 3, 4, 5, 61, 7, 8, 9 dalyse, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293 straipsniuose, 294 straipsnio 2 dalyje, 295 straipsnio 1, 2 dalyse, 296 straipsnio 2 dalyje, 299 straipsnio 3 dalyje, 303, 3041, 3042, 305, 307, 308, 3081, 309, 310, 311, 312, 313, 315, 316, 317, 318 straipsniuose, 346 straipsnio 1, 2, 3, 4, 5, 51, 52, 16, 17, 18, 19 dalyse, 364 straipsnyje, 369 straipsnio 13, 14, 17, 18, 19, 20, 21, 22 dalyse, 426 straipsnio 4 dalyje, 431 straipsnio 1, 2, 3, 4 dalyse, 491, 505, 507, 546 straipsniuose numatytų administracinių nusižengimų;
+31) aplinkos apsaugos valstybinės priežiūros pareigūnai – dėl šio kodekso 48 straipsnio 1, 2 dalyse, 92 straipsnio 1 dalyje, 114 straipsnyje, 235, 236, 2361, 237, 238, 239, 241 straipsniuose, 242 straipsnio 1, 2, 3 dalyse, 243 straipsnyje, 2432 straipsnio 1 dalyje, 244, 246, 247 straipsniuose, 2471 straipsnio 3, 4 dalyse, 248, 2481, 2482, 2483, 249, 250, 251, 2511, 252, 2521, 253, 255, 2551, 256, 257, 258, 259, 260, 262, 264, 265, 266, 267 straipsniuose, 268 straipsnio 1, 2, 3, 4, 5, 6 dalyse, 269, 270, 2701, 2702 straipsniuose, 271 straipsnio 1, 2, 3, 4, 6, 7, 8 dalyse, 272, 273, 274, 275, 276, 277, 278, 279, 280 straipsniuose, 281 straipsnio 1, 2, 3, 4, 5, 61, 7, 8, 9 dalyse, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293 straipsniuose, 294 straipsnio 2 dalyje, 295 straipsnio 1, 2 dalyse, 296 straipsnio 2 dalyje, 299 straipsnio 3 dalyje, 303, 3041, 3042, 305, 307, 308, 3081, 309, 310, 311, 312, 313, 315, 316, 317, 318 straipsniuose, 346 straipsnio 1, 2, 3, 4, 5, 51, 52, 16, 17, 18, 19 dalyse, 364 straipsnyje, 369 straipsnio 13, 14, 17, 18, 19, 20, 21, 22 dalyse, 426 straipsnio 4 dalyje, 431 straipsnio 1, 2, 3, 4 dalyse, 491, 505, 507, 546 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
 [Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 [Nr. XIII-551](../pakeitimai/2017/XIII-383--2017-09-01.md), 2017-06-29, paskelbta TAR 2017-07-11, i. k. 2017-11948
@@ -11535,6 +11554,7 @@ Straipsnio punkto pakeitimai:
 [Nr. XV-275](../pakeitimai/2025/XV-214.md), 2025-06-12, paskelbta TAR 2025-06-20, i. k. 2025-11220
 [Nr. XV-491](../pakeitimai/2025/XV-491.md), 2025-10-16, paskelbta TAR 2025-10-28, i. k. 2025-17894
 [Nr. XV-732](../pakeitimai/2025/XV-732.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23026
+[Nr. XV-1142](../pakeitimai/2026/XV-1027.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11907
 
 32) Finansinių nusikaltimų tyrimo tarnybos prie Vidaus reikalų ministerijos – dėl šio kodekso 95, 99, 127, 143, 150, 155, 158, 160, 161, 162, 163, 164, 165, 166, 168, 171, 172, 173, 174, 176, 185, 186, 187, 1871, 188, 193, 198, 205 straipsniuose, 207 straipsnio 3, 4, 5, 6 dalyse, 2071 straipsnyje, 209 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 214, 224 straipsniuose, 3422 straipsnio 1, 2 dalyse, 3423 straipsnio 1, 2 dalyse, 3424 straipsnio 1, 2 dalyse, 505 straipsnyje, 506 straipsnio 4, 41 dalyse, 507, 508, 515 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
@@ -11601,7 +11621,7 @@ Straipsnio punkto pakeitimai:
 [Nr. XII-2530](../pakeitimai/2016/XII-2530.md), 2016-06-29, paskelbta TAR 2016-07-13, i. k. 2016-20288
 [Nr. XIII-2624](../pakeitimai/2020/XIII-2624.md), 2019-12-05, paskelbta TAR 2019-12-19, i. k. 2019-20653
 
-40) Lietuvos Respublikos muitinės – dėl šio kodekso 47 straipsnio 3 dalyje, 49 straipsnio 5 dalyje, 63 straipsnio 6 dalyje, 64 straipsnyje, 65 straipsnio 3 dalyje, 66 straipsnio 5 dalyje, 69, 121, 122, 125 straipsniuose, 140 straipsnio 1, 2 dalyse, 141, 1411, 143, 173, 174, 176, 187, 208 straipsniuose, 209 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 210, 211, 212, 213, 214, 215, 216, 217, 2171, 2172, 218, 219, 224 straipsniuose, 234 straipsnio 1 dalyje,  2432 straipsnio 2 dalyje, 245 straipsnyje, 251 straipsnio 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18 dalyse, 284 straipsnio 1, 2 dalyse, 285 straipsnio 1, 2, 9, 10 dalyse, 303 straipsnio 1, 2 dalyse, 3042 straipsnio 3, 4 dalyse, 308 straipsnio 6 dalyje, 3081 straipsnio 2, 3, 5, 7, 8, 9 dalyse, 309 straipsnio 2, 3, 9, 10, 11 dalyse, 310 straipsnio 5, 9, 10 dalyse, 312 straipsnio 1, 3, 4 dalyse, 341 straipsnyje, 342 straipsnio 7, 8 dalyse, 3431 straipsnio 3, 4, 5, 6, 19, 20 dalyse, 408, 412 straipsniuose, 426 straipsnio 4 dalyje, 431 straipsnio 1, 2, 3, 4 dalyse, 436, 437 straipsniuose, 450 straipsnio 1, 2, 17, 18 dalyse, 459 straipsnio 4, 5, 6, 9, 10 dalyse, 463, 464, 475, 504, 505 straipsniuose, 506 straipsnio 4, 41 dalyse, 507, 508, 5101, 515, 5261 straipsniuose numatytų administracinių nusižengimų;
+40) Lietuvos Respublikos muitinės – dėl šio kodekso 47 straipsnio 3 dalyje, 49 straipsnio 5 dalyje, 63 straipsnio 6 dalyje, 64 straipsnyje, 65 straipsnio 3 dalyje, 66 straipsnio 5 dalyje, 69, 121, 122, 125 straipsniuose, 140 straipsnio 1, 2 dalyse, 141, 1411, 143, 173, 174, 176, 187, 208 straipsniuose, 209 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 210, 211, 212, 213, 214, 215, 216, 217, 2171, 2172, 218, 219, 224 straipsniuose, 234 straipsnio 1 dalyje, 2432 straipsnio 2 dalyje, 245 straipsnyje, 251 straipsnio 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18 dalyse, 252 straipsnio 2 dalyje, 2521 straipsnio 1 dalyje, 284 straipsnio 1, 2 dalyse, 285 straipsnio 1, 2, 9, 10 dalyse, 303 straipsnio 1, 2 dalyse, 3042 straipsnio 3, 4 dalyse, 308 straipsnio 6 dalyje, 3081 straipsnio 2, 3, 5, 7, 8, 9 dalyse, 309 straipsnio 2, 3, 9, 10, 11 dalyse, 310 straipsnio 5, 9, 10 dalyse, 312 straipsnio 1, 3, 4 dalyse, 341 straipsnyje, 342 straipsnio 7, 8 dalyse, 3431 straipsnio 3, 4, 5, 6, 19, 20 dalyse, 408, 412 straipsniuose, 426 straipsnio 4 dalyje, 431 straipsnio 1, 2, 3, 4 dalyse, 436, 437 straipsniuose, 450 straipsnio 1, 2, 17, 18 dalyse, 459 straipsnio 4, 5, 6, 9, 10 dalyse, 463, 464, 475, 504, 505 straipsniuose, 506 straipsnio 4, 41 dalyse, 507, 508, 5101, 515, 5261 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
 [Nr. XII-2365](../pakeitimai/2016/XII-2365.md), 2016-05-19, paskelbta TAR 2016-05-27, i. k. 2016-14163
 [Nr. XIII-551](../pakeitimai/2017/XIII-383--2017-09-01.md), 2017-06-29, paskelbta TAR 2017-07-11, i. k. 2017-11948
@@ -11626,6 +11646,7 @@ Straipsnio punkto pakeitimai:
 [Nr. XIV-1862](../pakeitimai/2023/XIV-1446.md), 2023-03-30, paskelbta TAR 2023-04-05, i. k. 2023-06469
 [Nr. XIV-2786](../pakeitimai/2024/XIV-2681.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11783
 [Nr. XV-732](../pakeitimai/2025/XV-732.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23026
+[Nr. XV-1142](../pakeitimai/2026/XV-1027.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11907
 
 41) neteko galios nuo 2017-12-01;
 Straipsnio punkto pakeitimai:
@@ -12133,7 +12154,7 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIV-870](../pakeitimai/2021/XIII-3318.md), 2021-12-23, paskelbta TAR 2021-12-25, i. k. 2021-26907
 
-104) Žemės ūkio agentūros prie Žemės ūkio ministerijos – dėl šio kodekso 345, 348 straipsniuose numatytų administracinių nusižengimų.
+104) Žemės ūkio agentūros prie Žemės ūkio ministerijos – dėl šio kodekso 345, 348 straipsniuose numatytų administracinių nusižengimų;
 Papildyta straipsnio punktu:
 [Nr. XIV-2786](../pakeitimai/2024/XIV-2681.md), 2024-06-20, paskelbta TAR 2024-06-27, i. k. 2024-11783
 
@@ -12466,9 +12487,10 @@ TYRIMO PABAIGA, ADMINISTRACINIO NUSIŽENGIMO PROTOKOLAS IR ADMINISTRACINIS NUROD
 
 2) dėl šio kodekso 431 straipsnio 1, 2, 3 ir 4 dalyse numatytų administracinių nusižengimų, taip pat šio kodekso 611 straipsnyje numatytais atvejais;
 
-3) dėl šio kodekso 130 straipsnio 3 ir 9 dalyse, 185 straipsnio 1 ir 2 dalyse, 187 straipsnio 1 ir 2 dalyse, 223 straipsnio 1 ir 2 dalyse, 236 straipsnio 1 ir 5 dalyse, 2361 straipsnio 2 dalyje, 241 straipsnio 1 dalyje, 243 straipsnio 2 dalyje, 2431 straipsnio 1 dalyje, 247 straipsnio 31 dalyje, 248 straipsnio 1 dalyje, 2481 straipsnio 2 ir 4 dalyse, 2482 straipsnio 2 ir 4 dalyse, 2483 straipsnio 2 ir 4 dalyse, 249 straipsnio 1 ir 11 dalyse, 250 straipsnio 1 ir 3 dalyse, 252 straipsnio 1 ir 9 dalyse, 254 straipsnio 1 ir 5 dalyse, 255 straipsnio 1 ir 4 dalyse, 293 straipsnio 2 dalyje, 435 straipsnio 1 dalyje, 545 straipsnio 2 ir 3 dalyse numatytų administracinių nusižengimų, kai asmuo traukiamas administracinėn atsakomybėn už ataskaitų, deklaracijų ar kitų dokumentų, kurių pateikimo kompetentingoms institucijoms periodiškumą nustato Lietuvos Respublikos teisės aktai, nepateikimą nustatytais terminais.
+3) dėl šio kodekso 130 straipsnio 3 ir 9 dalyse, 185 straipsnio 1 ir 2 dalyse, 187 straipsnio 1 ir 2 dalyse, 223 straipsnio 1 ir 2 dalyse, 236 straipsnio 1 ir 5 dalyse, 2361 straipsnio 2 dalyje, 241 straipsnio 1 dalyje, 243 straipsnio 2 dalyje, 2431 straipsnio 1 dalyje, 247 straipsnio 31 dalyje, 248 straipsnio 1 dalyje, 2481 straipsnio 2 ir 4 dalyse, 2482 straipsnio 2 ir 4 dalyse, 2483 straipsnio 2 ir 4 dalyse, 249 straipsnio 1 ir 11 dalyse, 250 straipsnio 1 ir 3 dalyse, 252 straipsnio 1 ir 6 dalyse, 254 straipsnio 1 ir 5 dalyse, 255 straipsnio 1 ir 4 dalyse, 293 straipsnio 2 dalyje, 435 straipsnio 1 dalyje, 545 straipsnio 2 ir 3 dalyse numatytų administracinių nusižengimų, kai asmuo traukiamas administracinėn atsakomybėn už ataskaitų, deklaracijų ar kitų dokumentų, kurių pateikimo kompetentingoms institucijoms periodiškumą nustato Lietuvos Respublikos teisės aktai, nepateikimą nustatytais terminais.
 Straipsnio punkto pakeitimai:
 [Nr. XV-448](../pakeitimai/2025/XV-448.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16801
+[Nr. XV-1142](../pakeitimai/2026/XV-1027.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11907
 
 3. Dėl šio kodekso 224 straipsnio 2 dalyje numatyto administracinio nusižengimo, be šio kodekso 589 straipsnyje nurodytų pareigūnų, protokolą turi teisę surašyti administracinio nusižengimo bylą ne teismo tvarka nagrinėjantis pareigūnas arba nutarimą administracinio nusižengimo byloje vykdančios institucijos pareigūnas. Jeigu šio kodekso 224 straipsnio 2 dalyje numatytas administracinis nusižengimas paaiškėja bylą nagrinėjant teisme, teisėjas neskundžiama nutartimi apie tai praneša institucijai, kurios pareigūnas atliko administracinio nusižengimo tyrimą ir surašė administracinio nusižengimo protokolą.
 
@@ -15510,3 +15532,18 @@ Lietuvos Respublikos administracinių nusižengimų kodekso 99, 589 straipsnių 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-988](../pakeitimai/2026/XV-988.md), 2026-06-04, paskelbta TAR 2026-06-12, i. k. 2026-10325
 Lietuvos Respublikos administracinių nusižengimų kodekso 120 straipsnio pakeitimo įstatymas
+
+287.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1027](../pakeitimai/2026/XV-1027.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11103
+Lietuvos Respublikos administracinių nusižengimų kodekso 314 ir 589 straipsnių pakeitimo įstatymo Nr. XV-549 2 straipsnio pakeitimo įstatymas
+
+288.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1071](../pakeitimai/2026/XV-1027.md), 2026-06-25, paskelbta TAR 2026-07-03, i. k. 2026-11524
+Lietuvos Respublikos administracinių nusižengimų kodekso 12, 53, 113, 256, 276, 334, 357-1, 364, 589 straipsnių pakeitimo ir Kodekso papildymo 334-1, 369-1 straipsniais įstatymas
+
+289.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1142](../pakeitimai/2026/XV-1027.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11907
+Lietuvos Respublikos administracinių nusižengimų kodekso 252, 255-1, 589, 608 straipsnių pakeitimo ir Kodekso papildymo 252-1 straipsniu įstatymas
