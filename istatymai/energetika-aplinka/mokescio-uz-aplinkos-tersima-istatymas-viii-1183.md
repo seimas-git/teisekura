@@ -22,9 +22,13 @@ Papildyta straipsnio dalimi:
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
-1. Akumuliatorius – daugkartinis cheminis elektros srovės šaltinis, kurio veikimas grindžiamas grįžtamosiomis elektrocheminėmis reakcijomis ir kurį iškrautą vėl galima įkrauti, leidžiant per jį priešingos krypties nuolatinę srovę.
+1. Neteko galios nuo 2026-10-01
+Straipsnio dalies naikinimas:
+[Nr. XV-1140](../../pakeitimai/2026/XV-429.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11905
 
-2. Galvaninis elementas (baterija) – vienkartinis neįkraunamas cheminis elektros srovės šaltinis, kuriame cheminės reakcijos energija paverčiama nuolatine elektros srove.
+2. Neteko galios nuo 2026-10-01
+Straipsnio dalies naikinimas:
+[Nr. XV-1140](../../pakeitimai/2026/XV-429.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11905
 
 3. Gaminių ir (ar) pakuočių atliekų naudojimo ir (ar) perdirbimo užduotis – Lietuvos Respublikos Vyriausybės nustatytas tam tikrų gaminių ar pakuočių atliekų naudojimo ir (ar) perdirbimo kiekis, išreiškiamas procentais nuo mokesčio mokėtojo per mokestinį laikotarpį Lietuvos Respublikos vidaus rinkai tiekto tam tikrų gaminių ar pakuočių kiekio.
 
@@ -360,11 +364,6 @@ Straipsnio punkto pakeitimai:
 
 3) mokesčio mokėtojui, kuris nuslėpė leidime nustatytą metinį normatyvą ir (ar) didžiausią leidžiamą momentinę ar paros vidutinę teršalo koncentraciją ir (ar) vienkartinį normatyvą viršijantį teršalo kiekį ir (ar) kuris neturi leidimo, – išmestą teršalo kiekį, nuslėptą leidime nustatytą metinį ir (ar) didžiausią leidžiamą momentinę ar paros vidutinę teršalo koncentraciją ir (ar) vienkartinį normatyvą viršijantį teršalo kiekį, o jeigu neturi leidimo, kuriame nustatyti teršalų išmetimo į aplinką normatyvai, kai toks leidimas yra privalomas, – visą faktinį išmestą iš stacionariųjų taršos šaltinių teršalo kiekį, kuris nustatomas pagal teršalų nustatymo metodikas arba instrumentinio matavimo būdu gautus duomenis, dauginant iš tarifo, nurodyto šio įstatymo 2 priede, iš indeksavimo koeficiento, iš koeficiento 1,2, jeigu nustatytas teršalo laikinai leidžiamos taršos normatyvas, ir iš koeficiento 2;
 
-4) mokesčio mokėtojui, kuris eksploatuoja stacionarųjį taršos šaltinį – privalomą įregistruoti organinius tirpiklius naudojantį įrenginį, nuslėpė iš šio stacionaraus taršos šaltinio į aplinką išmestą teršalo kiekį, – nuslėptą teršalo kiekį dauginant iš tarifo, nurodyto šio įstatymo 1 priede, iš indeksavimo koeficiento ir iš koeficiento 2;
-TAR pastaba. 9 straipsnio 8 dalies 4 punkto nuostatos taikomos apskaičiuojant ir deklaruojant 2023 metų ir vėlesnių metų mokestinio laikotarpio mokestį už aplinkos teršimą.
-Papildyta straipsnio punktu:
-[Nr. XIV-876](../../pakeitimai/2022/XIV-876.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00168
-
 5) mokesčio mokėtojui, kuris nuslėpė degalų kiekį, sunaudotą mobiliųjų taršos šaltinių, išskyrus žemės ūkio veiklai naudojamus ne keliais judančius mechanizmus, eksploatuojamų Lietuvos Respublikoje, – nuslėptą degalų kiekį dauginant iš tarifo, nurodyto šio įstatymo 5 priede, iš indeksavimo koeficiento, iš tarifo koregavimo koeficiento, jeigu transporto priemonė atitinka bent vieną iš šio įstatymo 7 priede nustatytų techninių ypatumų, ir iš koeficiento 2;
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIV-876](../../pakeitimai/2022/XIV-876.md), 2021-12-23, paskelbta TAR 2022-01-06, i. k. 2022-00168
@@ -697,7 +696,7 @@ TERŠALAI, IŠMETAMI Į VANDENS TELKINIUS, ŽEMĖS PAVIRŠIŲ IR JOS GELMES
 
 *Išskyrus kietąsias daleles, susidarančias deginant kietąjį, skystąjį arba dujinį kurą ar atliekas, ir asbesto turinčias kietąsias daleles
 
-„Lietuvos Respublikos
+Lietuvos Respublikos
 mokesčio už aplinkos teršimą įstatymo
 3 priedas
 
@@ -725,13 +724,9 @@ GAMINIŲ SĄRAŠAS IR MOKESČIO UŽ APLINKOS TERŠIMĄ TARIFAI
 
  4012 90 20
 
- 3. Akumuliatoriai
- 8507
- 222
+ 3. Neteko galios 2026-10-01
 
- 4. Baterijos (galvaniniai elementai)
- 8506
- 4 469
+ 4. Neteko galios 2026-10-01
 
  5. Vidaus degimo variklių degalų arba tepalų filtrai, jų dalys ir komponentai
  8421 23 00, ex 8421 99 90
@@ -747,10 +742,10 @@ GAMINIŲ SĄRAŠAS IR MOKESČIO UŽ APLINKOS TERŠIMĄ TARIFAI
 
 Pastaba. Prekių kodai pateikti pagal Kombinuotąją nomenklatūrą, patvirtintą 1987 m. liepos 23 d. Tarybos reglamentu (EEB) Nr. 2658/87 dėl tarifų ir statistinės nomenklatūros bei dėl Bendrojo muitų tarifo su visais pakeitimais. Prie kodo nurodomas raidžių junginys ex reiškia, kad apmokestinami tik atitinkamam Kombinuotosios nomenklatūros kodui priskiriami gaminiai, atitinkantys lentelės pirmoje skiltyje pateiktų atitinkamų gaminių aprašymą.
 
-––––––––––––––––––“.
+––––––––––––––––––
 
 Priedo pakeitimai:
-[Nr. XV-446](../../pakeitimai/2025/XV-446.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16799
+[Nr. XV-1140](../../pakeitimai/2026/XV-429.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11905
 
 Lietuvos Respublikos
 mokesčio už aplinkos teršimą įstatymo
@@ -1015,7 +1010,9 @@ mokesčio už aplinkos teršimą įstatymo
 
 1. 1994 m. gruodžio 20 d. Europos Parlamento ir Tarybos direktyva 94/62/EB dėl pakuočių ir pakuočių atliekų su paskutiniais pakeitimais, padarytais 2018 m. gegužės 30 d. Europos Parlamento ir Tarybos direktyva (ES) 2018/852.
 
-2. 2006 m. rugsėjo 6 d. Europos Parlamento ir Tarybos direktyva 2006/66/EB dėl baterijų ir akumuliatorių bei baterijų ir akumuliatorių atliekų ir Direktyvos 91/157/EEB panaikinimo su paskutiniais pakeitimais, padarytais 2018 m. gegužės 30 d. Europos Parlamento ir Tarybos direktyva (ES) 2018/849.
+2. Neteko galios nuo 2026-10-01
+Punkto naikinimas:
+[Nr. XV-1140](../../pakeitimai/2026/XV-429.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11905
 
 Pakeitimai:
 
@@ -1210,3 +1207,13 @@ Lietuvos Respublikos mokesčio už aplinkos teršimą įstatymo Nr. VIII-1183 pa
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-446](../../pakeitimai/2025/XV-446.md), 2025-09-25, paskelbta TAR 2025-10-06, i. k. 2025-16799
 Mokesčio už aplinkos teršimą įstatymo Nr. VIII-1183 1, 2, 4, 6, 7, 9, 11, 12 straipsnių ir 3, 7, 8 priedų pakeitimo
+
+21.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-429](../../pakeitimai/2026/XV-429.md), 2025-09-18, paskelbta TAR 2025-10-01, i. k. 2025-16540
+Lietuvos Respublikos mokesčio už aplinkos teršimą įstatymo Nr. VIII-1183 4 ir 9 straipsnių pakeitimo įstatymas
+
+22.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1140](../../pakeitimai/2026/XV-429.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11905
+Lietuvos Respublikos mokesčio už aplinkos teršimą įstatymo Nr. VIII-1183 2 straipsnio ir 3, 9 priedų pakeitimo įstatymas
