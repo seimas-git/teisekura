@@ -186,9 +186,10 @@ Straipsnio punkto pakeitimai:
 
 1) kolegialioms ar vienasmenėms valstybės ar savivaldybių institucijoms, biudžetinėms įstaigoms, turinčioms ministerijų, Vyriausybės įstaigų, kitų Vyriausybei atskaitingų biudžetinių įstaigų, įstaigų prie ministerijų, Lietuvos Respublikos Seimui atskaitingų biudžetinių įstaigų organizacinę formą, Lietuvos bankui, Lietuvos kariuomenei ir savivaldybių biudžetinėms įstaigoms gali būti suteikiami įgaliojimai atlikti funkcijas visose šio įstatymo 6 straipsnyje nustatytose viešojo administravimo srityse;
 
-2) viešosioms įstaigoms, kurių savininkė ar dalininkė yra valstybė ar savivaldybė, ir asociacijoms, išskyrus šios dalies 3 punkte nurodytas asociacijas, gali būti suteikiami įgaliojimai atlikti funkcijas šio įstatymo 6 straipsnio 2, 3 ir 4 punktuose nustatytose viešojo administravimo srityse, kai tokie įgaliojimai yra tiesiogiai susiję su viešosios įstaigos ar asociacijos veiklos tikslais ir kai nėra valstybės ar savivaldybių institucijų ar įstaigų, kurioms šie įgaliojimai gali būti suteikti; viešosioms įstaigoms, kurių savininkė yra savivaldybė ir kurios atliks tai savivaldybei Lietuvos Respublikos vietos savivaldos įstatymo 5 straipsnio 4 dalyje nurodytu atveju perduotas funkcijas, ir viešosioms įstaigoms, kurių dalininkės yra dvi ar daugiau savivaldybių, gali būti suteikiami įgaliojimai atlikti funkcijas ir šio įstatymo 6 straipsnio 5 punkte nustatytoje viešojo administravimo srityje;
+2) viešosioms įstaigoms, kurių savininkė ar dalininkė yra valstybė ar savivaldybė, ir asociacijoms, išskyrus šios dalies 3 punkte nurodytas asociacijas, gali būti suteikiami įgaliojimai atlikti funkcijas šio įstatymo 6 straipsnio 2, 3 ir 4 punktuose nustatytose viešojo administravimo srityse, kai tokie įgaliojimai yra tiesiogiai susiję su viešosios įstaigos ar asociacijos veiklos tikslais ir kai nėra valstybės ar savivaldybių institucijų ar įstaigų, kurioms šie įgaliojimai gali būti suteikti; viešosioms įstaigoms, kurių savininkė yra savivaldybė ir kurios atliks tai savivaldybei Lietuvos Respublikos vietos savivaldos įstatymo 56 straipsnio 6 dalyje nurodytu atveju perduotas funkcijas, ir viešosioms įstaigoms, kurių dalininkės yra dvi ar daugiau savivaldybių, gali būti suteikiami įgaliojimai atlikti funkcijas ir šio įstatymo 6 straipsnio 5 punkte nustatytoje viešojo administravimo srityje;
 Straipsnio punkto pakeitimai:
 [Nr. XV-661](../../pakeitimai/2025/XV-661.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22533
+[Nr. XV-1133](../../pakeitimai/2026/XV-1133.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11972
 
 3) asociacijoms, kurios veikia pagal atskirus jų veiklą reglamentuojančius įstatymus, gali būti suteikiami įgaliojimai atlikti funkcijas šio įstatymo 6 straipsnyje nustatytose viešojo administravimo srityse, kai tokie įgaliojimai yra tiesiogiai susiję su tokių asociacijų veiklos tikslais;
 
@@ -1071,4 +1072,9 @@ Lietuvos Respublikos viešojo administravimo įstatymo Nr. VIII-1234 1, 2, 5, 9,
 18.
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-661](../../pakeitimai/2025/XV-661.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22533
+Lietuvos Respublikos viešojo administravimo įstatymo Nr. VIII-1234 5 straipsnio pakeitimo įstatymas
+
+19.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1133](../../pakeitimai/2026/XV-1133.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11972
 Lietuvos Respublikos viešojo administravimo įstatymo Nr. VIII-1234 5 straipsnio pakeitimo įstatymas
