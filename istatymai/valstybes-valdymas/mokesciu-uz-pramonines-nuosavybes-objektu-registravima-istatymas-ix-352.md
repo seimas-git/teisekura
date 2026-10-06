@@ -85,18 +85,21 @@ Straipsnio dalies pakeitimai:
 [Nr. X-1120](../../pakeitimai/2007/X-1120.md), 2007-05-10, Žin., 2007, Nr. 59-2280 (2007-05-29), i. k. 1071010ISTA00X-1120
 [Nr. XIII-1680](../../pakeitimai/2018/XIII-1680.md), 2018-12-04, paskelbta TAR 2018-12-18, i. k. 2018-20699
 
-4. Už teisingą mokesčių sumokėjimą atsakingas Lietuvos Respublikos valstybinis patentų biuras (toliau – Valstybinis patentų biuras).
+4. Už teisingą mokesčių sumokėjimą yra atsakinga nacionalinė pramoninės nuosavybės įstaiga – Lietuvos intelektinės nuosavybės tarnyba, įgyvendinanti valstybės politiką pramoninės nuosavybės apsaugos srityje, (toliau – nacionalinė pramoninės nuosavybės įstaiga).
 Straipsnio dalies pakeitimai:
 [Nr. XIII-550](../../pakeitimai/2017/XIII-550.md), 2017-06-29, paskelbta TAR 2017-07-11, i. k. 2017-11947
+[Nr. XV-1211](../../pakeitimai/2026/XV-1211.md), 2026-10-06, paskelbta TAR 2026-10-14, i. k. 2026-16133
 
-5. Mokesčiai sumokami į biudžeto pajamų surenkamąją sąskaitą per kredito ar kitą mokėjimus priimančią įstaigą grynaisiais pinigais arba lėšas pervedant. Duomenys apie mokesčių sumokėjimą pateikiami Valstybiniam patentų biurui teisės aktų nustatyta tvarka.
+5. Mokesčiai sumokami į biudžeto pajamų surenkamąją sąskaitą per kredito ar kitą mokėjimus priimančią įstaigą grynaisiais pinigais arba lėšas pervedant. Duomenys apie mokesčių sumokėjimą pateikiami nacionalinei pramoninės nuosavybės įstaigai teisės aktų nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XI-2399](../../pakeitimai/2012/XI-2399.md), 2012-11-08, Žin., 2012, Nr. 135-6873 (2012-11-22), i. k. 1121010ISTA0XI-2399
+[Nr. XV-1211](../../pakeitimai/2026/XV-1211.md), 2026-10-06, paskelbta TAR 2026-10-14, i. k. 2026-16133
 
-6. Paskelbus nepaprastąją padėtį ar valstybės lygio ekstremaliąją situaciją, ar karantiną visoje Lietuvos Respublikos teritorijoje ir dėl to nustačius ribojimus, susijusius su asmenų laisvu judėjimu ar ūkinės veiklos laisve, šio įstatymo nustatytų mokesčių sumokėjimo terminų eiga sustabdoma. Kai ribojimai atšaukiami, mokesčių sumokėjimo terminų eiga atnaujinama. Informacija apie terminų sustabdymą ir atnaujinimą skelbiama Valstybinio patentų biuro interneto svetainėje.
-TAR pastaba. 6 dalyje nustatytas mokesčių sumokėjimo terminų sustabdymas taikomas terminams, kurie nebuvo suėję iki Lietuvos Respublikos Vyriausybės 2020 m. kovo 14 d. nutarimo Nr. 207 „Dėl karantino Lietuvos Respublikos teritorijoje paskelbimo“ įsigaliojimo, ir terminams, kurie prasidėjo įsigaliojus šiam nutarimui.
+6. Paskelbus nepaprastąją padėtį ar valstybės lygio ekstremaliąją situaciją, ar karantiną visoje Lietuvos Respublikos teritorijoje ir dėl to nustačius ribojimus, susijusius su asmenų laisvu judėjimu ar ūkinės veiklos laisve, šio įstatymo nustatytų mokesčių sumokėjimo terminų eiga sustabdoma. Kai ribojimai atšaukiami, mokesčių sumokėjimo terminų eiga atnaujinama. Informacija apie terminų sustabdymą ir atnaujinimą skelbiama nacionalinės pramoninės nuosavybės įstaigos interneto svetainėje.
 Papildyta straipsnio dalimi:
 [Nr. XIII-2857](../../pakeitimai/2020/XIII-2857.md), 2020-04-21, paskelbta TAR 2020-04-24, i. k. 2020-08721
+Straipsnio dalies pakeitimai:
+[Nr. XV-1211](../../pakeitimai/2026/XV-1211.md), 2026-10-06, paskelbta TAR 2026-10-14, i. k. 2026-16133
 
 7 straipsnis. Mokesčių grąžinimas
 
@@ -110,20 +113,22 @@ Papildyta straipsnio dalimi:
 
 4) kai paraiška atšaukiama pareiškėjo iniciatyva, apeliacija, protestas ar prašymas ženklo registraciją pripažinti negaliojančia ar ją panaikinti atsiimamas iki sprendimo priėmimo dienos, taip pat kai pramoninės nuosavybės objektų registravimą reglamentuojančiuose įstatymuose nurodytas prašymas atsiimamas iki prašomo veiksmo atlikimo dienos, – 50 procentų sumokėto mokesčio;
 
-5) kai Valstybinis patentų biuras priima sprendimą neregistruoti prekių ženklo visoms prekėms ir (ar) paslaugoms Lietuvos Respublikos prekių ženklų įstatymo 7 straipsnio 1 dalyje nurodytais atvejais, – 50 procentų sumokėto mokesčio.
-
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1680](../../pakeitimai/2018/XIII-1680.md), 2018-12-04, paskelbta TAR 2018-12-18, i. k. 2018-20699
+5) kai priimamas sprendimas neregistruoti prekių ženklo visoms prekėms ir (ar) paslaugoms Lietuvos Respublikos prekių ženklų įstatymo 7 straipsnio 1 dalyje nurodytais atvejais, – 50 procentų sumokėto mokesčio.
 
 2. Mokesčiai grąžinami, jeigu prašymas juos grąžinti vietos mokesčio administratoriui pateikiamas per Mokesčių administravimo įstatymo nustatytą terminą.
 
-3. Mokesčių permoką mokėtojui grąžina vietos mokesčio administratorius Mokesčių administravimo įstatymo nustatyta tvarka, jeigu mokesčių mokėtojas pateikia Valstybinio patentų biuro išduotą motyvuotą pažymą, nurodančią mokesčių grąžinimo priežastis.
+3. Mokesčių permoką mokėtojui grąžina vietos mokesčio administratorius Mokesčių administravimo įstatymo nustatyta tvarka, jeigu mokesčių mokėtojas pateikia nacionalinės pramoninės nuosavybės įstaigos išduotą motyvuotą pažymą, nurodančią mokesčių grąžinimo priežastis.
+
+Straipsnio pakeitimai:
+[Nr. XV-1211](../../pakeitimai/2026/XV-1211.md), 2026-10-06, paskelbta TAR 2026-10-14, i. k. 2026-16133
 
 8 straipsnis. Mokesčių mokėjimo kontrolė
 
 1. Mokesčių mokėjimą kontroliuoja vietos mokesčio administratorius.
 
-2. Jeigu patikrinimo metu nustatoma, kad mokesčiai buvo sumokėti per maži arba iš viso nesumokėti, trūkstama arba visa suma Mokesčių administravimo įstatymo nustatyta tvarka išieškoma į valstybės biudžetą iš Valstybinio patentų biuro, dėl kurio kaltės mokesčiai buvo sumokėti per maži arba iš viso nesumokėti.
+2. Jeigu patikrinimo metu nustatoma, kad mokesčiai buvo sumokėti per maži arba iš viso nesumokėti, trūkstama arba visa suma Mokesčių administravimo įstatymo nustatyta tvarka išieškoma į valstybės biudžetą iš nacionalinės pramoninės nuosavybės įstaigos, dėl kurios kaltės mokesčiai buvo sumokėti per maži arba iš viso nesumokėti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1211](../../pakeitimai/2026/XV-1211.md), 2026-10-06, paskelbta TAR 2026-10-14, i. k. 2026-16133
 
 9 straipsnis. Mokesčių įskaitymas į valstybės biudžetą
 
@@ -343,7 +348,7 @@ MOKESČIŲ UŽ DIZAINO REGISTRAVIMĄ IR SU TUO SUSIJUSIŲ DOKUMENTŲ IŠDAVIMĄ 
  11. Už registracijos liudijimo dublikato išdavimą
  34
 
- 12. Už paraiškos Bendrijos dizainui registruoti padavimą per Valstybinį patentų biurą
+ 12. Už paraiškos Bendrijos dizainui registruoti padavimą per nacionalinę pramoninės nuosavybės įstaigą
    28
 
  13. Už Lietuvos Respublikos dizaino įstatymo nustatyto termino pratęsimą
@@ -357,6 +362,7 @@ Priedo pakeitimai:
 [Nr. X-1120](../../pakeitimai/2007/X-1120.md), 2007-05-10, Žin., 2007, Nr. 59-2280 (2007-05-29), i. k. 1071010ISTA00X-1120
 [Nr. XI-2399](../../pakeitimai/2012/XI-2399.md), 2012-11-08, Žin., 2012, Nr. 135-6873 (2012-11-22), i. k. 1121010ISTA0XI-2399
 [Nr. XII-1248](../../pakeitimai/2014/XII-1248.md), 2014-10-16, paskelbta TAR 2014-10-27, i. k. 2014-14870
+[Nr. XV-1211](../../pakeitimai/2026/XV-1211.md), 2026-10-06, paskelbta TAR 2026-10-14, i. k. 2026-16133
 
 ______________
 
@@ -521,3 +527,8 @@ Lietuvos Respublikos mokesčių už pramoninės nuosavybės objektų registravim
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIII-2857](../../pakeitimai/2020/XIII-2857.md), 2020-04-21, paskelbta TAR 2020-04-24, i. k. 2020-08721
 Lietuvos Respublikos mokesčių už pramoninės nuosavybės objektų registravimą įstatymo Nr. IX-352 6 straipsnio pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1211](../../pakeitimai/2026/XV-1211.md), 2026-10-06, paskelbta TAR 2026-10-14, i. k. 2026-16133
+Lietuvos Respublikos mokesčių už pramoninės nuosavybės objektų registravimą įstatymo Nr. IX-352 pakeitimo įstatymas
