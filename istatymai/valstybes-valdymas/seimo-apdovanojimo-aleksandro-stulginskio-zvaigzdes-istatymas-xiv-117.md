@@ -24,7 +24,9 @@ priima šį įstatymą.
 
 2. Apdovanojimu gali būti apdovanojami Lietuvos Respublikos ir užsienio valstybių fiziniai ir juridiniai asmenys, taip pat asmenys be pilietybės.
 
-3. Apdovanojimas negali būti skiriamas pareigas einantiems Respublikos Prezidentui, Seimo ir Lietuvos Respublikos Vyriausybės nariams.
+3. Apdovanojimas negali būti skiriamas pareigas einantiems Respublikos Prezidentui, Seimo ir Lietuvos Respublikos Vyriausybės nariams, kitiems Lietuvos valstybės politikams ir politinio (asmeninio) pasitikėjimo valstybės tarnautojams.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1214](../../pakeitimai/2026/XV-1214.md), 2026-10-08, paskelbta TAR 2026-10-14, i. k. 2026-16135
 
 4. Apdovanojimas negali būti skiriamas mirusiam asmeniui, išskyrus atvejus, kai siūlomo apdovanoti asmens kandidatūra pateikta Komisijai jam esant gyvam, taip pat likviduotam, reorganizuotam juridiniam asmeniui ar juridiniam asmeniui, kuriam yra iškelta bankroto byla.
 Straipsnio dalies pakeitimai:
@@ -129,3 +131,8 @@ Lietuvos Respublikos Seimo apdovanojimo – Aleksandro Stulginskio žvaigždės 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-2562](../../pakeitimai/2024/XIV-2562.md), 2024-04-18, paskelbta TAR 2024-04-24, i. k. 2024-07456
 Lietuvos Respublikos Seimo apdovanojimo – Aleksandro Stulginskio žvaigždės įstatymo Nr. XIV-117 2 ir 6 straipsnių pakeitimo įstatymas
+
+3.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1214](../../pakeitimai/2026/XV-1214.md), 2026-10-08, paskelbta TAR 2026-10-14, i. k. 2026-16135
+Lietuvos Respublikos Seimo apdovanojimo – Aleksandro Stulginskio žvaigždės įstatymo Nr. XIV-117 2 straipsnio pakeitimo įstatymas
