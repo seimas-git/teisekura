@@ -222,7 +222,9 @@ TERITORIJŲ PLANAVIMO VALSTYBINĖ PRIEŽIŪRA
 TrečiaSIS SKIRSNIS
 STATYBOS VALSTYBINĖ PRIEŽIŪRA
 
-7 straipsnis. Statybos valstybinės priežiūros institucija ir jos funkcijos, statybos valstybinės priežiūros pareigūnų pareigos
+7 straipsnis. Statybos valstybinės priežiūros institucija ir jos funkcijos, statybos valstybinės priežiūros pareigūnų teisės ir pareigos
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
 
 1. Statybos valstybinę priežiūrą atlieka Inspekcija.
 
@@ -230,7 +232,9 @@ STATYBOS VALSTYBINĖ PRIEŽIŪRA
 
 1) prisijungimo sąlygų ir specialiųjų architektūros reikalavimų, specialiųjų paveldosaugos reikalavimų, specialiųjų saugomos teritorijos tvarkymo ir apsaugos reikalavimų (toliau – specialieji reikalavimai) išdavimo terminų laikymosi priežiūrą, išduotų prisijungimo sąlygų ir (ar) specialiųjų reikalavimų teisėtumo tikrinimą;
 
-2) statybą leidžiančių dokumentų teisėtumo tikrinimą;
+2) statybą leidžiančių dokumentų išdavimo teisėtumo tikrinimą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
 
 3) statybos dalyvių veiksmų atitikties statybą reglamentuojančių teisės aktų reikalavimams tikrinimą;
 
@@ -238,7 +242,9 @@ STATYBOS VALSTYBINĖ PRIEŽIŪRA
 
 5) privalomųjų nurodymų pateikti reikalingą informaciją, dokumentus, pašalinti patikrinimų metu nustatytus teisės aktų pažeidimus teikimą;
 
-6) statybos užbaigimo procedūros organizavimą;
+6) statybos užbaigimo akto išdavimo procedūros organizavimą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
 
 7) šiame skirsnyje nurodytų dokumentų išdavimą;
 
@@ -254,13 +260,31 @@ Straipsnio punkto pakeitimai:
 
 12) pažymų apie statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių teisėtumo tikrinimą;
 
-13) kitus šiame įstatyme ir kituose statybos valstybinę priežiūrą reglamentuojančiuose teisės aktuose nustatytus su statybos valstybine priežiūra susijusius Inspekcijos veiksmus.
+13) statybos užbaigimo procedūrų teisėtumo tikrinimą;
+Papildyta straipsnio punktu:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
+
+14) kitus šiame įstatyme ir kituose statybos valstybinę priežiūrą reglamentuojančiuose teisės aktuose nustatytus su statybos valstybine priežiūra susijusius Inspekcijos veiksmus.
+Straipsnio punkto numeracijos pakeitimas:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
+
+21. Statybos valstybinės priežiūros pareigūnai turi teisę:
+
+1) patikrinimo metu fotografuoti tikrinamus objektus, naudoti bepiločius orlaivius ir kitas technines priemones, skirtas objektams tikrinti. Tikrinamų objektų fotografavimas, bepiločių orlaivių ir kitų techninių priemonių naudojimas turi atitikti 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamento (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrojo duomenų apsaugos reglamento) (toliau – Bendrasis duomenų apsaugos reglamentas), Lietuvos Respublikos aviacijos įstatymo, Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo ir kitų teisės aktų, reglamentuojančių fotografavimą, bepiločių orlaivių ir kitų techninių priemonių naudojimą, reikalavimus;
+
+2) siekiant užtikrinti korupcijos prevenciją, statybos valstybinės priežiūros pareigūnų funkcijų atlikimo kontrolę, statybos valstybinės priežiūros pareigūnų saugos ir sveikatos apsaugos pažeidimų prevenciją, patikrinimo vietoje metu Inspekcijos vadovo nustatyta tvarka vykdyti vaizdo ir (arba) garso stebėjimą ir įrašymą. Vaizdo ir (arba) garso duomenų tvarkymas turi atitikti Bendrojo duomenų apsaugos reglamento reikalavimus.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
 
 3. Statybos valstybinės priežiūros pareigūnai privalo:
 
 1) eidami tarnybines pareigas, turėti tarnybinį pažymėjimą;
 
-2) atlikdami statybos, ūkio subjekto patikrinimą ar vykdydami reidą, dėvėti nustatyto pavyzdžio uniformą, prisistatyti tikrinamiems statybos dalyviams, pateikti tarnybinį pažymėjimą ir su patikrinimu ar reidu susijusius dokumentus, pasakyti patikrinimo ar reido tikslą;
+2) atlikdami statybos, ūkio subjekto patikrinimą, dėvėti nustatyto pavyzdžio uniformą, prisistatyti tikrinamiems statybos dalyviams, pateikti tarnybinį pažymėjimą ir su patikrinimu susijusius dokumentus, pasakyti patikrinimo tikslą ir dalyką;
+
+Straipsnio punkto pakeitimai:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
 
 3) nustatyta tvarka Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ (toliau – IS „Infostatyba“) paskelbti su statybos valstybine priežiūra susijusius duomenis;
 
@@ -412,15 +436,20 @@ Papildyta straipsniu:
 
 3) išnagrinėja toje teritorijoje galiojančius teritorijų planavimo dokumentus;
 
-4) apie numatomą statybos patikrinimą ne mažiau kaip prieš 10 darbo dienų raštu informuoja statytoją, jeigu jo nėra, – vieną iš šio įstatymo 14 straipsnio 1 dalyje nurodytų asmenų, prireikus – ir kitus statybos dalyvius, pridėdamas privalomąjį nurodymą statybos patikrinimo dieną pateikti su statyba susijusius dokumentus, jeigu statybos valstybinės priežiūros pareigūnas dar jų negavo;
+4) apie numatomą planinį statybos patikrinimą ne mažiau kaip prieš 10 darbo dienų raštu informuoja statytoją, jeigu jo nėra, – vieną iš šio įstatymo 14 straipsnio 1 dalyje nurodytų asmenų, prireikus – ir kitus statybos dalyvius; apie numatomą neplaninį statybos patikrinimą raštu informuoja šiuos asmenis Inspekcijos vadovo nustatytais atvejais ir terminais. Informacija apie numatomą neplaninį patikrinimą iš anksto neteikiama Inspekcijos vadovo nustatytais atvejais, kai būtina skubiai reaguoti į galimą grėsmę teisės normų saugomoms vertybėms arba kai išankstinis informavimas galėtų apsunkinti patikrinimo tikslo pasiekimą. Teikiant informaciją apie numatomą patikrinimą pridedamas privalomasis nurodymas statybos patikrinimo dieną pateikti su statyba susijusius dokumentus, jeigu statybos valstybinės priežiūros pareigūnas dar jų nėra gavęs, ir užtikrinti patekimą į tikrinamą objektą;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2414](../../pakeitimai/2023/XIV-2414.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25635
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
 
 5) pagal turimus dokumentus patikrina statybą leidžiančio dokumento teisėtumą (jeigu jis privalomas) šio įstatymo 10 straipsnyje nustatyta tvarka, jeigu kyla abejonių dėl statybą leidžiančio dokumento teisėtumo;
 
 6) pasinaudodamas jam suteikta prieiga prie IS „Infostatyba“, patikrina pranešimą apie statybos pradžią (jeigu jis buvo privalomas) šio įstatymo 101 straipsnyje nustatyta tvarka.
 Papildyta straipsnio punktu:
 [Nr. XIV-2414](../../pakeitimai/2023/XIV-2414.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25635
+
+31. Atsižvelgiant į statybos patikrinimo tikslą, patikrinimas vietoje gali būti neatliekamas, jeigu statybos patikrinimą atliekantis statybos valstybinės priežiūros pareigūnas yra surinkęs pakankamai faktines aplinkybes pagrindžiančių duomenų, būtinų statybos patikrinimo tikslui pasiekti.
+Papildyta straipsnio dalimi:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
 
 4. Statybos valstybinės priežiūros pareigūnas kartu su šio straipsnio 2 dalyje nurodytais kitų viešojo administravimo subjektų atstovais patikrinimo metu:
 
@@ -440,13 +469,19 @@ Papildyta straipsnio punktu:
 
 5. Statybos valstybinės priežiūros pareigūnas turi teisę patikrinti ir kitų, ne tik nurodytų šio straipsnio 4 dalyje, statybos vykdymo reikalavimų atitiktį Statybos įstatymui ir jo įgyvendinamiesiems teisės aktams.
 
-6. Užbaigus statybos patikrinimą, surašomas statybos patikrinimo aktas. Jeigu statybos patikrinimo metu nustatoma Statybos įstatymo ir jo įgyvendinamųjų teisės aktų ar statinio projekto sprendinių (išskyrus šio straipsnio 11 dalyje nurodytus atvejus) pažeidimų, statybos valstybinės priežiūros pareigūnas surašo privalomąjį nurodymą statytojui, jeigu jo nėra, – vienam iš šio įstatymo 14 straipsnio 1 dalyje nurodytų asmenų ir (ar) kitiems statybos procese dalyvaujantiems atsakingiems asmenims per privalomajame nurodyme nustatytą ne ilgesnį kaip 6 mėnesių terminą šiuos pažeidimus pašalinti: pagal privalomąjį nurodymą pakeisti statinio projektą ar pašalinti kitus trūkumus, susijusius su projektine dokumentacija, atlikti reikalingus statybos darbus, kad statinys (jo dalis) atitiktų statinio projekto sprendinius ir (ar) teisės aktų reikalavimus, ar nugriauti statinį ir, jeigu būtina, sutvarkyti statybvietę, pašalinti kitus pažeidimus.
+6. Užbaigus statybos patikrinimą, surašomas statybos patikrinimo aktas. Jeigu statybos patikrinimo metu nustatoma Statybos įstatymo ir jo įgyvendinamųjų teisės aktų ar statinio projekto sprendinių (išskyrus šio straipsnio 11 dalyje nurodytus atvejus) pažeidimų, statybos valstybinės priežiūros pareigūnas surašo privalomąjį nurodymą statytojui, jeigu jo nėra, – vienam iš šio įstatymo 14 straipsnio 1 dalyje nurodytų asmenų ir (ar) kitiems statybos procese dalyvaujantiems atsakingiems asmenims per privalomajame nurodyme nustatytą ne ilgesnį kaip 6 mėnesių terminą šiuos pažeidimus pašalinti: pagal privalomąjį nurodymą pakeisti statinio projektą ar pašalinti kitus trūkumus, susijusius su projektine dokumentacija, atlikti reikalingus statybos darbus, kad statinys (jo dalis) atitiktų statinio projekto sprendinius ir (ar) teisės aktų reikalavimus, ar nugriauti statinį ir, jeigu būtina, sutvarkyti statybvietę, pašalinti kitus pažeidimus. Jeigu statybos patikrinimo metu kyla įtarimų, kad tokio statinio statyba toje vietoje pagal Statybos įstatymą ir jo įgyvendinamuosius teisės aktus negalima, o tokio statinio statybos atveju pagal Statybos įstatymo ir jo įgyvendinamųjų teisės aktų reikalavimus neprivaloma parengti statinio projekto, statybos valstybinės priežiūros pareigūnas privalomąjį nurodymą pašalinti nustatytus pažeidimus (nugriauti statinį ar jo dalį ir panašiai) surašo, prireikus gavęs atitinkamų viešojo administravimo subjektų išvadas, kad tokio statinio statyba toje vietoje negalima.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
 
 7. Jeigu šio straipsnio 6 dalyje nurodytu atveju asmuo įpareigojamas nugriauti statinį ir sutvarkyti statybvietę, privalomajame nurodyme nurodoma, kad Inspekcija turi teisę nugriauti statinį ir sutvarkyti statybvietę šio asmens lėšomis, jam per nustatytą terminą neįvykdžius privalomojo nurodymo.
 
-8. Jeigu dėl nuo asmens, kuriam surašytas privalomasis nurodymas, nepriklausančių priežasčių, nurodytų šio įstatymo 14 straipsnio 4 dalyje, privalomasis nurodymas per nustatytą terminą negali būti įvykdytas, šio straipsnio 6 dalyje nurodytas asmuo, kuriam surašytas privalomasis nurodymas, gali iki privalomojo nurodymo įvykdymo termino pabaigos raštu kreiptis į Inspekciją su motyvuotu prašymu pratęsti privalomojo nurodymo įvykdymo terminą. Inspekcija, įvertinusi prašymo motyvus, priima sprendimą pratęsti arba atsisakyti pratęsti privalomojo nurodymo įvykdymo terminą. Priėmus sprendimą pratęsti šį terminą, jis pratęsiamas vieną kartą, tačiau ne ilgesniam terminui, negu buvo nustatytas pradiniame privalomajame nurodyme. Dėl privalomojo nurodymo vykdymo termino pratęsimo ilgesniam terminui ar dėl atsisakymo jį pratęsti asmuo gali kreiptis į teismą. Jeigu statybos patikrinimo metu kyla įtarimų, kad tokio statinio statyba toje vietoje pagal Statybos įstatymą ir jo įgyvendinamuosius teisės aktus negalima, o tokio statinio statybos atveju pagal Statybos įstatymo ir jo įgyvendinamųjų teisės aktų reikalavimus neprivaloma parengti statinio projekto, statybos valstybinės priežiūros pareigūnas privalomąjį nurodymą pašalinti nustatytus pažeidimus (nugriauti statinį ar jo dalį ir panašiai) surašo tik gavęs atitinkamų viešojo administravimo subjektų išvadas, kad tokio statinio statyba toje vietoje negalima.
+8. Jeigu dėl nuo asmens, kuriam surašytas privalomasis nurodymas, nepriklausančių priežasčių, nurodytų šio įstatymo 14 straipsnio 4 dalyje, privalomasis nurodymas per nustatytą terminą negali būti įvykdytas, šio straipsnio 6 dalyje nurodytas asmuo, kuriam surašytas privalomasis nurodymas, gali iki privalomojo nurodymo įvykdymo termino pabaigos raštu kreiptis į Inspekciją su motyvuotu prašymu pratęsti privalomojo nurodymo įvykdymo terminą. Inspekcija, įvertinusi prašymo motyvus, priima sprendimą pratęsti arba atsisakyti pratęsti privalomojo nurodymo įvykdymo terminą. Priėmus sprendimą pratęsti šį terminą, jis pratęsiamas vieną kartą, tačiau ne ilgesniam terminui, negu buvo nustatytas pradiniame privalomajame nurodyme. Dėl privalomojo nurodymo vykdymo termino pratęsimo ilgesniam terminui ar dėl atsisakymo jį pratęsti asmuo gali kreiptis į teismą. Jeigu nepasibaigus privalomojo nurodymo įvykdymo terminui fizinis asmuo, kuriam surašytas privalomasis nurodymas, miršta arba juridinis asmuo, kuriam surašytas privalomasis nurodymas, reorganizuojamas ar likviduojamas, privalomojo nurodymo įvykdymo terminas sustabdomas iki šių asmenų teisių ir pareigų perėmimo, jeigu jis galimas. Jeigu teisių ir pareigų perėmimas negalimas, privalomasis nurodymas panaikinamas ir sprendžiama dėl privalomojo nurodymo surašymo kitam asmeniui.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
 
-9. Kai Inspekcija raštu gauna informacijos apie šio straipsnio 6 dalyje nurodyto privalomojo nurodymo įvykdymą iki jo įvykdymo termino pabaigos arba pasibaigus šio straipsnio 6 dalyje nurodyto privalomojo nurodymo įvykdymo terminui, ji ne vėliau kaip per 10 darbo dienų nuo šios informacijos gavimo dienos arba nuo privalomajame nurodyme nustatyto termino pabaigos patikrina, ar privalomasis nurodymas įvykdytas tinkamai. Jeigu privalomasis nurodymas įvykdytas tinkamai, Inspekcijos vadovo nustatyta tvarka tai pažymima informacinėje sistemoje, kurioje užregistruotas privalomasis nurodymas. Jeigu privalomasis nurodymas neįvykdytas, įvykdytas iš dalies, įvykdytas netinkamai (toliau – privalomasis nurodymas neįvykdytas), suėjus privalomojo nurodymo įvykdymo terminui Inspekcija jos vadovo nustatyta tvarka perduoda privalomąjį nurodymą priverstinai vykdyti antstoliui, išskyrus atvejus, kai iškelta byla dėl privalomojo nurodymo teisėtumo arba privalomojo nurodymo įvykdymo termino pratęsimo. Tokiais atvejais privalomasis nurodymas, jeigu buvo skundžiamas jo teisėtumas arba kreiptasi į teismą dėl privalomojo nurodymo įvykdymo termino pratęsimo, Inspekcijos vadovo nustatyta tvarka perduodamas vykdyti antstoliui po teismo sprendimo nepanaikinti privalomojo nurodymo įsiteisėjimo arba kai sueina teismo nustatyti papildomi privalomojo nurodymo įvykdymo terminai ar įsiteisėja teismo sprendimas dėl privalomojo nurodymo termino nepratęsimo.
+9. Kai Inspekcija raštu gauna informacijos apie šio straipsnio 6 dalyje nurodyto privalomojo nurodymo įvykdymą iki jo įvykdymo termino pabaigos arba pasibaigus šiam terminui, ji per 10 darbo dienų nuo šios informacijos gavimo dienos arba nuo privalomajame nurodyme nustatyto termino pabaigos patikrina, ar privalomasis nurodymas įvykdytas. Jeigu privalomasis nurodymas neįvykdytas, Inspekcija, suėjus privalomojo nurodymo įvykdymo terminui, savo vadovo nustatyta tvarka perduoda privalomąjį nurodymą priverstinai vykdyti antstoliui, išskyrus atvejus, kai iškelta byla dėl privalomojo nurodymo teisėtumo arba privalomojo nurodymo įvykdymo termino pratęsimo. Privalomasis nurodymas, kurio teisėtumas buvo skundžiamas arba dėl kurio įvykdymo termino pratęsimo kreiptasi į teismą, Inspekcijos vadovo nustatyta tvarka perduodamas vykdyti antstoliui, kai įsiteisėja teismo sprendimas nepanaikinti privalomojo nurodymo arba kai sueina teismo nustatyti papildomi privalomojo nurodymo įvykdymo terminai, arba kai įsiteisėja teismo sprendimas dėl privalomojo nurodymo termino nepratęsimo.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
 
 10. Šio straipsnio 6 dalyje nurodytas privalomasis nurodymas yra vykdomasis dokumentas, vykdomas Lietuvos Respublikos civilinio proceso kodekso nustatyta tvarka.
 
@@ -458,15 +493,9 @@ Papildyta straipsnio punktu:
 
 14. Statybos patikrinimo tvarką, tikrintinų statybų įtraukimo į Inspekcijos tvirtinamus patikrinimų planus tvarką nustato, statybos valstybinės priežiūros pareigūnui privalomų pateikti dokumentų sąrašą ir surašomų dokumentų formas tvirtina Inspekcijos vadovas.
 
-12 straipsnis. Reidai
-
-1. Reido tikslas – be išankstinio statytojų įspėjimo, nuotoliniu būdu arba atvykus į teritoriją atlikti jos apžiūrą, rinkti duomenis apie joje vykdomas statybas ir galimus Statybos įstatymo ir jo įgyvendinamųjų teisės aktų pažeidimus, kurių pagrindu organizuojami statybos patikrinimai. Inspekcija reidus organizuoja ir vykdo viešojo administravimo subjektų ar teisėsaugos institucijų prašymu ar pavedimu, taip pat Inspekcijos vadovo nustatyta tvarka numato kiekvienais metais savo iniciatyva vykdomų reidų skaičių.
-
-2. Inspekcija, organizuodama reidus, gali viešojo administravimo subjektams siūlyti juose dalyvauti.
-
-3. Inspekcija pagal kompetenciją turi teisę dalyvauti kitų viešojo administravimo subjektų organizuojamuose reiduose, susijusiuose su statybos teisėtumo patikrinimu.
-
-4. Reido organizavimo ir atlikimo tvarką nustato ir surašomų dokumentų formas tvirtina Inspekcijos vadovas.
+12 straipsnis. Neteko galios nuo 2026-11-01
+Straipsnio naikinimas:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
 
 13 straipsnis. Statybos sustabdymas ir (ar) kvalifikacijos atestato ir (ar) teisės pripažinimo dokumento galiojimo sustabdymas
 Pakeistas straipsnio pavadinimas:
@@ -538,9 +567,10 @@ Straipsnio dalies pakeitimai:
 
 3. Jeigu šio straipsnio 1 dalyje nurodytas asmuo įpareigojamas nugriauti savavališkai pastatytą statinį ir sutvarkyti statybvietę, privalomajame nurodyme nurodoma, kad Inspekcija turi teisę nugriauti savavališkai pastatytą statinį ir sutvarkyti statybvietę šio asmens lėšomis, jam per nustatytą terminą neįvykdžius privalomojo nurodymo.
 
-4. Šio straipsnio 2 dalyje nustatyti privalomieji nurodymai turi būti įvykdyti per ne ilgesnį kaip 6 mėnesių terminą, kurį nustato Inspekcija, įvertinusi savavališkos statybos mastą (apimtis), galimus viešojo intereso pažeidimus, trečiųjų asmenų teisių užtikrinimą ir galimybę įteisinti savavališką statybą. Inspekcija šį terminą, jeigu yra svarbių priežasčių ir pažeidimas nėra kartotinis, asmens rašytiniu prašymu gali pratęsti vieną kartą 3 mėnesiams. Svarbiomis priežastimis laikomos priežastys, susijusios su procedūromis (atliekamomis siekiant įteisinti savavališką statybą pagal šio straipsnio 5 dalies nuostatas – projektinės dokumentacijos pakeitimo ir kitų savavališkai statybai įteisinti reikalingų dokumentų gavimo ar jų patikslinimo, papildymo ir panašiai), kurių trukmei asmuo negali daryti įtakos. Dėl privalomojo nurodymo vykdymo termino pratęsimo ilgesniam terminui ar dėl atsisakymo jį pratęsti asmuo gali kreiptis į teismą.
+4. Šio straipsnio 2 dalyje nustatyti privalomieji nurodymai turi būti įvykdyti per ne ilgesnį kaip 6 mėnesių terminą, kurį nustato Inspekcija, įvertinusi savavališkos statybos mastą (apimtį), galimus viešojo intereso pažeidimus, trečiųjų asmenų teisių užtikrinimą ir galimybę įteisinti savavališką statybą. Inspekcija šį terminą, jeigu yra svarbių priežasčių ir pažeidimas nėra kartotinis, asmens rašytiniu prašymu gali pratęsti vieną kartą 3 mėnesiams. Svarbiomis priežastimis laikomos priežastys, susijusios su procedūromis (kai siekiama įteisinti savavališką statybą pagal šio straipsnio 5 dalies nuostatas – projektinės dokumentacijos pakeitimo ir kitų savavališkai statybai įteisinti reikalingų dokumentų gavimo ar jų patikslinimo, papildymo ir panašiai), kurių trukmės asmuo negali paveikti. Dėl privalomojo nurodymo vykdymo termino pratęsimo ilgesniam terminui ar dėl atsisakymo jį pratęsti asmuo gali kreiptis į teismą. Jeigu nepasibaigus privalomojo nurodymo įvykdymo terminui fizinis asmuo, kuriam surašytas privalomasis nurodymas, miršta arba juridinis asmuo, kuriam surašytas privalomasis nurodymas, reorganizuojamas ar likviduojamas, privalomojo nurodymo įvykdymo terminas sustabdomas iki šių asmenų teisių ir pareigų perėmimo, jeigu jis galimas. Jeigu teisių ir pareigų perėmimas negalimas, privalomasis nurodymas panaikinamas ir sprendžiama dėl privalomojo nurodymo surašymo kitam asmeniui.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2414](../../pakeitimai/2023/XIV-2414.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25635
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
 
 5. Asmenys turi teisę Statybos įstatymo ir jo įgyvendinamųjų teisės aktų nustatyta tvarka parengti statinio projektą, sumokėti Statybos įstatymo 1 priede nustatytą įmoką už savavališkos statybos įteisinimą, gauti statybą leidžiantį dokumentą ir (ar) pranešti apie statybos pradžią tais atvejais, kai žemės sklype (teritorijoje), kuriame (-ioje) yra savavališka statyba, tokios paskirties naujo statinio statyba yra galima arba tokie šio statinio rekonstravimo, remonto ar griovimo darbai yra galimi pagal galiojančius detaliuosius planus ar žemės valdos projektus (jeigu jie privalomi), taip pat bendruosius planus ar specialiojo teritorijų planavimo dokumentus ir tokia statyba neprieštarauja imperatyviems aplinkos apsaugos, paveldosaugos, saugomų teritorijų apsaugos teisės aktų reikalavimams.
 Straipsnio dalies pakeitimai:
@@ -720,19 +750,9 @@ Papildyta straipsnio dalimi:
 
 7. Pažymų apie statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių teisėtumo patikrinimų tvarką, tikrintinų pažymų apie statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių įtraukimo į Inspekcijos tvirtinamus patikrinimų planus tvarką nustato, pažymų apie statinio statybą be nukrypimų nuo esminių statinio projekto sprendinių teisėtumui patikrinti pateiktinų dokumentų sąrašą ir surašomų dokumentų formas tvirtina Inspekcijos vadovas.
 
-19 straipsnis. Pažymų apie statinio nugriovimą išdavimas
-
-1. Statybos valstybinės priežiūros pareigūnai pagal asmenų prašymus išduoda pažymas apie statinių, kuriems griauti privalomas statybą leidžiantis dokumentas, nugriovimą, kai šie statiniai nugriauti.
-
-2. Pažyma neišduodama:
-
-1) asmenims, neturintiems teisės griauti šį statinį;
-
-2) jeigu nepateikti visi privalomi dokumentai.
-
-3. Statybos valstybinės priežiūros pareigūnas išduoda pažymą apie statinio nugriovimą arba pateikia rašytinį motyvuotą atsisakymą išduoti pažymą per 10 darbo dienų nuo prašymo ir visų dokumentų gavimo dienos.
-
-4. Šiame straipsnyje nurodytų procedūrų atlikimo tvarką nustato, surašomų dokumentų formas ir pateikiamų dokumentų sąrašą tvirtina Inspekcijos vadovas.
+19 straipsnis. Neteko galios nuo 2026-11-01
+Straipsnio naikinimas:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
 
 20 straipsnis. Leidimų atlikti statinio konservavimo darbus išdavimas
 
@@ -755,7 +775,9 @@ Papildyta straipsnio dalimi:
 KETVIRTASIS SKIRSNIS
 ŽEMĖS NAUDOJIMO VALSTYBINĖ PRIEŽIŪRA
 
-22 straipsnis. Žemės naudojimo valstybinės priežiūros institucija ir jos funkcijos, žemės naudojimo valstybinės priežiūros pareigūnų pareigos
+22 straipsnis. Žemės naudojimo valstybinės priežiūros institucija ir jos funkcijos, žemės naudojimo valstybinės priežiūros pareigūnų teisės ir pareigos
+Pakeistas straipsnio pavadinimas:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
 
 1. Žemės naudojimo valstybinę priežiūrą atlieka Inspekcija.
 
@@ -771,11 +793,22 @@ KETVIRTASIS SKIRSNIS
 
 5) kitus šiame įstatyme ir kituose žemės naudojimo valstybinę priežiūrą reglamentuojančiuose teisės aktuose nurodytus su žemės naudojimo valstybine priežiūra susijusius Inspekcijos veiksmus.
 
+21. Žemės naudojimo valstybinės priežiūros pareigūnai turi teisę:
+
+1) patikrinimo metu fotografuoti tikrinamus objektus, naudoti bepiločius orlaivius ir kitas technines priemones, skirtas objektams tikrinti. Tikrinamų objektų fotografavimas, bepiločių orlaivių ir kitų techninių priemonių naudojimas turi atitikti Bendrojo duomenų apsaugos reglamento, Aviacijos įstatymo, Nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo ir kitų teisės aktų, reglamentuojančių fotografavimą, bepiločių orlaivių ir kitų techninių priemonių naudojimą, reikalavimus;
+
+2) siekiant užtikrinti korupcijos prevenciją, žemės naudojimo valstybinės priežiūros pareigūnų funkcijų atlikimo kontrolę, žemės naudojimo valstybinės priežiūros pareigūnų saugos ir sveikatos apsaugos pažeidimų prevenciją, patikrinimo vietoje metu Inspekcijos vadovo nustatyta tvarka vykdyti vaizdo ir (arba) garso stebėjimą ir įrašymą. Vaizdo ir (arba) garso duomenų tvarkymas turi atitikti Bendrojo duomenų apsaugos reglamento reikalavimus.
+
+Papildyta straipsnio dalimi:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
+
 3. Žemės naudojimo valstybinės priežiūros pareigūnai privalo:
 
 1) eidami tarnybines pareigas, turėti tarnybinį pažymėjimą;
 
-2) atlikdami žemės naudojimo patikrinimus ar vykdydami reidą, dėvėti nustatyto pavyzdžio uniformą, prisistatyti tikrinamo žemės sklypo ar valstybinės žemės ploto (toliau – tikrinamas objektas) savininkui, naudotojui ar valdytojui ir kitiems suinteresuotiems asmenims, pateikti tarnybinį pažymėjimą ir su patikrinimu susijusius dokumentus, pasakyti patikrinimo ar reido tikslą;
+2) atlikdami žemės naudojimo patikrinimus, dėvėti nustatyto pavyzdžio uniformą, prisistatyti tikrinamo žemės sklypo ar valstybinės žemės ploto savininkui, naudotojui ar valdytojui ir kitiems suinteresuotiems asmenims, pateikti tarnybinį pažymėjimą ir su patikrinimu susijusius dokumentus, pasakyti patikrinimo tikslą ir dalyką;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
 
 3) šiame įstatyme nustatytais atvejais teikti privalomuosius nurodymus;
 
@@ -809,7 +842,13 @@ KETVIRTASIS SKIRSNIS
 
 1. Inspekcija, nusprendusi atlikti žemės naudojimo valstybinės priežiūros planinį ar neplaninį patikrinimą, prireikus pateikia viešojo administravimo ar kitiems subjektams privalomuosius nurodymus per 10 darbo dienų pateikti visus Inspekcijos prašomus su patikrinimu susijusius dokumentus ir informaciją. Gavusi rašytinį motyvuotą prašymą iki privalomojo nurodymo įvykdymo termino pabaigos, šį terminą Inspekcija gali pratęsti ne daugiau kaip vieną kartą ir ne ilgiau kaip 10 darbo dienų, kai dėl nuo privalomąjį nurodymą gavusio subjekto nepriklausančių priežasčių šis nurodymas negali būti įvykdytas per nustatytą terminą.
 
-2. Žemės naudojimo valstybinės priežiūros pareigūnas apie numatomą planinį ar neplaninį patikrinimą ne mažiau kaip prieš 10 darbo dienų raštu informuoja tikrinamo objekto savininką, naudotoją ar valdytoją ir kitus suinteresuotus asmenis, jeigu reikia, pridėdamas privalomąjį nurodymą žemės naudojimo patikrinimo dieną pateikti žemės naudojimo valstybinės priežiūros pareigūnui su žemės naudojimu susijusius dokumentus.
+2. Žemės naudojimo valstybinės priežiūros pareigūnas apie numatomą planinį patikrinimą ne mažiau kaip prieš 10 darbo dienų raštu informuoja tikrinamo objekto savininką, naudotoją ar valdytoją ir kitus suinteresuotus asmenis, apie numatomą neplaninį patikrinimą raštu informuoja šiuos asmenis Inspekcijos vadovo nustatytais atvejais ir terminais. Informacija apie numatomą neplaninį patikrinimą iš anksto neteikiama Inspekcijos vadovo nustatytais atvejais, kai būtina skubiai reaguoti į galimą grėsmę teisės normų saugomoms vertybėms arba kai išankstinis informavimas galėtų apsunkinti patikrinimo tikslo pasiekimą. Prireikus teikiant informaciją apie numatomą patikrinimą pridedamas privalomasis nurodymas žemės naudojimo patikrinimo dieną pateikti žemės naudojimo valstybinės priežiūros pareigūnui su žemės naudojimu susijusius dokumentus ir užtikrinti patekimą į tikrinamą objektą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
+
+21. Atsižvelgiant į žemės naudojimo patikrinimo tikslą, patikrinimas vietoje gali būti neatliekamas, jeigu žemės naudojimo patikrinimą atliekantis žemės naudojimo valstybinės priežiūros pareigūnas yra surinkęs pakankamai faktines aplinkybes pagrindžiančių duomenų, būtinų žemės naudojimo patikrinimo tikslui pasiekti.
+Papildyta straipsnio dalimi:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
 
 3. Žemės naudojimo valstybinės priežiūros pareigūno vykdomo planinio ar neplaninio žemės naudojimo patikrinimo metu, pildant Inspekcijos vadovo nustatytos formos patikrinimo aktą, tikrinama, ar:
 
@@ -843,7 +882,9 @@ Straipsnio dalies pakeitimai:
 
 1) įstatymuose nustatytais atvejais ir tvarka vykdo administracinių nusižengimų teiseną;
 
-2) neteisėtus veiksmus atlikusiam asmeniui, o kai toks nenustatytas, žemės sklypo ar jo dalies, kurioje (-iame) nustatyti žemės naudojimo tvarkos pažeidimai, savininkui (valstybinės žemės patikėtiniui privalomasis nurodymas surašomas tik tada, kai nėra žemės valdytojo ar naudotojo), valdytojui ar naudotojui per 5 darbo dienas nuo žemės naudojimo tvarkos pažeidimų nustatymo dienos pateikia privalomąjį nurodymą per jame nurodytą ne ilgesnį kaip 6 mėnesių terminą šiuos pažeidimus pašalinti. Jeigu dėl nuo asmens, kuriam surašytas privalomasis nurodymas, nepriklausančių priežasčių privalomasis nurodymas per nustatytą terminą negali būti įvykdytas, asmuo, kuriam surašytas privalomasis nurodymas, gali iki privalomojo nurodymo įvykdymo termino pabaigos raštu kreiptis į Inspekciją su motyvuotu prašymu pratęsti privalomojo nurodymo įvykdymo terminą. Inspekcija, įvertinusi prašymo motyvus, priima sprendimą pratęsti arba atsisakyti pratęsti privalomojo nurodymo įvykdymo terminą. Priėmus sprendimą pratęsti šį terminą, jis pratęsiamas tik vieną kartą, tačiau ne ilgesniam terminui, negu buvo nustatytas pradiniame privalomajame nurodyme. Dėl privalomojo nurodymo vykdymo termino pratęsimo ilgesniam terminui ar dėl atsisakymo jį pratęsti asmuo gali kreiptis į teismą.
+2) neteisėtus veiksmus atlikusiam asmeniui, o kai toks nenustatytas, žemės sklypo ar jo dalies, kurioje (-iame) nustatyti žemės naudojimo tvarkos pažeidimai, savininkui (valstybinės žemės patikėtiniui privalomasis nurodymas surašomas tik tada, kai nėra žemės valdytojo ar naudotojo), valdytojui ar naudotojui per 10 darbo dienų nuo žemės naudojimo tvarkos pažeidimų nustatymo dienos pateikia privalomąjį nurodymą per jame nurodytą ne ilgesnį kaip 6 mėnesių terminą šiuos pažeidimus pašalinti. Jeigu dėl nuo asmens, kuriam surašytas privalomasis nurodymas, nepriklausančių priežasčių privalomasis nurodymas per nustatytą terminą negali būti įvykdytas, asmuo, kuriam surašytas privalomasis nurodymas, gali iki privalomojo nurodymo įvykdymo termino pabaigos raštu kreiptis į Inspekciją su motyvuotu prašymu pratęsti privalomojo nurodymo įvykdymo terminą. Inspekcija, įvertinusi prašymo motyvus, priima sprendimą pratęsti arba atsisakyti pratęsti privalomojo nurodymo įvykdymo terminą. Priėmus sprendimą pratęsti šį terminą, jis pratęsiamas tik vieną kartą, tačiau ne ilgesniam terminui, negu buvo nustatytas pradiniame privalomajame nurodyme. Dėl privalomojo nurodymo vykdymo termino pratęsimo ilgesniam terminui ar dėl atsisakymo jį pratęsti asmuo gali kreiptis į teismą. Jeigu nepasibaigus privalomojo nurodymo įvykdymo terminui fizinis asmuo, kuriam surašytas privalomasis nurodymas, miršta arba juridinis asmuo, kuriam surašytas privalomasis nurodymas, reorganizuojamas ar likviduojamas, privalomojo nurodymo įvykdymo terminas sustabdomas iki šių asmenų teisių ir pareigų perėmimo, jeigu jis galimas. Jeigu teisių ir pareigų perėmimas negalimas, privalomasis nurodymas panaikinamas ir sprendžiama dėl privalomojo nurodymo surašymo kitam asmeniui.
+Straipsnio punkto pakeitimai:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
 
 9. Inspekcija raštu gavusi informacijos apie šio straipsnio 8 dalies 2 punkte nurodyto privalomojo nurodymo įvykdymą iki jo įvykdymo termino pabaigos arba pasibaigus šio straipsnio 8 dalies 2 punkte nurodyto privalomojo nurodymo įvykdymo terminui, ne vėliau kaip per 20 darbo dienų atitinkamai nuo šios informacijos gavimo dienos arba nuo privalomojo nurodymo įvykdymo termino pabaigos patikrina, ar privalomasis nurodymas įvykdytas tinkamai.
 
@@ -851,15 +892,9 @@ Straipsnio dalies pakeitimai:
 
 11. Šio straipsnio 8 dalies 2 punkte nurodytas privalomasis nurodymas yra vykdomasis dokumentas, vykdomas Civilinio proceso kodekso nustatyta tvarka.
 
-25 straipsnis. Reidai
-
-1. Reido tikslas – be išankstinio įspėjimo, nuotoliniu būdu arba atvykus į teritoriją atlikti jos apžiūrą, rinkti duomenis apie žemės naudojimą ir galimus žemės naudojimo pažeidimus, kurių pagrindu planuojami ir organizuojami žemės naudojimo patikrinimai. Inspekcija reidus organizuoja ir vykdo viešojo administravimo subjektų ar teisėsaugos institucijų prašymu ar pavedimu, taip pat Inspekcijos vadovo nustatyta tvarka numato kiekvienais metais savo iniciatyva vykdomų reidų skaičių.
-
-2. Inspekcija, organizuodama reidus, gali viešojo administravimo subjektams siūlyti juose dalyvauti.
-
-3. Inspekcija pagal kompetenciją turi teisę dalyvauti kitų viešojo administravimo subjektų organizuojamuose reiduose, susijusiuose su žemės naudojimo teisėtumo patikrinimu.
-
-4. Reido organizavimo ir atlikimo tvarką nustato ir surašomų dokumentų formas tvirtina Inspekcijos vadovas.
+25 straipsnis. Neteko galios nuo 2026-11-01
+Straipsnio naikinimas:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
 
 pENKTASIS SKIRSNIS
 Inspekcijos teisės TERITORIJŲ PLANAVIMO, STATYBOS ir Žemės naudojimo VALSTYBINės PRIEŽIŪRos srityse
@@ -932,7 +967,10 @@ Inspekcijos teisės TERITORIJŲ PLANAVIMO, STATYBOS ir Žemės naudojimo VALSTYB
 
 17) kreiptis į teismą dėl įpareigojimo vykdyti šiame įstatyme nurodytus privalomuosius nurodymus, išskyrus šio įstatymo 11 straipsnio 6 dalyje, 13 straipsnio 4 ir 5 dalyse, 14 straipsnio 2 dalyje nurodytus privalomuosius nurodymus, jeigu jie neįvykdomi.
 
-2. Jeigu Inspekcija, atlikdama statybos valstybinę priežiūrą, negali netrukdomai patekti į tikrintinus statinius, jų patalpas, ji pateikia Regionų administraciniam teismui pagal statinio ir (ar) patalpų buvimo vietą prašymą dėl teismo leidimo įeiti į tikrintinus statinius ir (ar) patalpas. Šiame prašyme turi būti nurodytas tikrintino statinio ir (ar) patalpų savininko ir (ar) naudotojo vardas, pavardė, jeigu tai juridinis asmuo, – pavadinimas, statinio ir (ar) patalpų adresas, įtariamų pažeidimų pobūdis. Prašymą išnagrinėja Regionų administracinio teismo teisėjas ir priima motyvuotą nutartį prašymą patenkinti, patenkinti iš dalies arba atmesti. Prašymas dėl teismo leidimo įeiti į tikrintinus statinius ir (ar) patalpas turi būti išnagrinėtas ir nutartis priimta ne vėliau kaip per 72 valandas nuo prašymo priėmimo momento. Jeigu Inspekcija nesutinka su Regionų administracinio teismo teisėjo nutartimi atmesti prašymą arba patenkinti prašymą iš dalies, ji turi teisę per 7 dienas nuo šios nutarties priėmimo ją apskųsti Lietuvos vyriausiajam administraciniam teismui per nutartį priėmusį Regionų administracinį teismą. Lietuvos vyriausiasis administracinis teismas turi išnagrinėti Inspekcijos atskirąjį skundą dėl Regionų administracinio teismo teisėjo nutarties ne vėliau kaip per 7 dienas nuo atskirojo skundo priėmimo.
+2. Jeigu Inspekcija, atlikdama statybos valstybinę priežiūrą, negali netrukdomai patekti į tikrintinus statinius, jų patalpas, ji pateikia Regionų administraciniam teismui pagal statinio ir (ar) patalpų buvimo vietą prašymą dėl teismo leidimo įeiti į tikrintinus statinius ir (ar) patalpas. Šiame prašyme turi būti nurodytas tikrintino statinio ir (ar) patalpų savininko ir (ar) naudotojo vardas, pavardė, jeigu tai juridinis asmuo, – pavadinimas, statinio ir (ar) patalpų adresas, įtariamų pažeidimų pobūdis. Prašymą išnagrinėja Regionų administracinio teismo teisėjas ir priima motyvuotą nutartį prašymą patenkinti, patenkinti iš dalies arba atmesti. Prašymas dėl teismo leidimo įeiti į tikrintinus statinius ir (ar) patalpas turi būti išnagrinėtas ir nutartis priimta per 72 valandas nuo prašymo priėmimo momento. Jeigu Inspekcija nesutinka su Regionų administracinio teismo teisėjo nutartimi atmesti prašymą arba patenkinti prašymą iš dalies, ji turi teisę per 7 dienas nuo šios nutarties priėmimo ją apskųsti Lietuvos vyriausiajam administraciniam teismui per nutartį priėmusį Regionų administracinį teismą. Lietuvos vyriausiasis administracinis teismas turi išnagrinėti Inspekcijos atskirąjį skundą dėl Regionų administracinio teismo teisėjo nutarties per 7 dienas nuo atskirojo skundo priėmimo. Įsiteisėjus teismo sprendimui dėl leidimo įeiti į tikrintinus statinius ir (ar) patalpas, Inspekcija turi teisę patekti į tikrinamą objektą pašalindama fizines kliūtis, trukdančias į jį patekti. Jeigu Inspekcija pati negali pašalinti šių kliūčių, ji viešųjų pirkimų būdu parenka tiekėją, kuris pašalina į tikrinamą objektą trukdančias patekti fizines kliūtis. Inspekcijai ar viešųjų pirkimų būdu parinktam tiekėjui šalinant šias kliūtis, kliūčių pašalinimą turi fiksuoti antstolis.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
 
 3. Inspekcija, atlikdama statybos valstybinę priežiūrą, turi ir kitų teisių, nustatytų kituose statybos valstybinę priežiūrą reglamentuojančiuose teisės aktuose.
 
@@ -956,7 +994,9 @@ Inspekcijos teisės TERITORIJŲ PLANAVIMO, STATYBOS ir Žemės naudojimo VALSTYB
 
 8) teikti viešojo administravimo subjektams, kitiems juridiniams asmenims ir jų padaliniams, kitoms juridinio asmens statuso neturinčioms organizacijoms ir jų padaliniams, fiziniams asmenims privalomuosius nurodymus pašalinti žemės naudojimo tvarkos pažeidimus.
 
-2. Jeigu Inspekcija, atlikdama žemės naudojimo valstybinę priežiūrą, negali netrukdomai patekti į tikrintinus objektus, ji pateikia Regionų administraciniam teismui pagal objekto buvimo vietą prašymą dėl teismo leidimo įeiti į tikrintinus objektus. Šiame prašyme turi būti nurodytas tikrintino objekto savininko ir (ar) naudotojo vardas, pavardė, jeigu tai juridinis asmuo, – pavadinimas, tikrintino objekto adresas, įtariamų pažeidimų pobūdis. Prašymą išnagrinėja Regionų administracinio teismo teisėjas ir priima motyvuotą nutartį prašymą patenkinti, patenkinti iš dalies arba atmesti. Prašymas dėl teismo leidimo įeiti į tikrintiną objektą turi būti išnagrinėtas ir nutartis priimta ne vėliau kaip per 72 valandas nuo prašymo priėmimo momento. Jeigu Inspekcija nesutinka su Regionų administracinio teismo teisėjo nutartimi atmesti prašymą arba patenkinti prašymą iš dalies, ji turi teisę per 7 dienas nuo šios nutarties priėmimo ją apskųsti Lietuvos vyriausiajam administraciniam teismui per nutartį priėmusį Regionų administracinį teismą. Lietuvos vyriausiasis administracinis teismas turi išnagrinėti Inspekcijos atskirąjį skundą dėl Regionų administracinio teismo teisėjo nutarties ne vėliau kaip per 7 dienas nuo atskirojo skundo priėmimo.
+2. Jeigu Inspekcija, atlikdama žemės naudojimo valstybinę priežiūrą, negali netrukdomai patekti į tikrintinus objektus, ji pateikia Regionų administraciniam teismui pagal objekto buvimo vietą prašymą dėl teismo leidimo įeiti į tikrintinus objektus. Šiame prašyme turi būti nurodytas tikrintino objekto savininko ir (ar) naudotojo vardas, pavardė, jeigu tai juridinis asmuo, – pavadinimas, tikrintino objekto adresas, įtariamų pažeidimų pobūdis. Prašymą išnagrinėja Regionų administracinio teismo teisėjas ir priima motyvuotą nutartį prašymą patenkinti, patenkinti iš dalies arba atmesti. Prašymas dėl teismo leidimo įeiti į tikrintiną objektą turi būti išnagrinėtas ir nutartis priimta per 72 valandas nuo prašymo priėmimo momento. Jeigu Inspekcija nesutinka su Regionų administracinio teismo teisėjo nutartimi atmesti prašymą arba patenkinti prašymą iš dalies, ji turi teisę per 7 dienas nuo šios nutarties priėmimo ją apskųsti Lietuvos vyriausiajam administraciniam teismui per nutartį priėmusį Regionų administracinį teismą. Lietuvos vyriausiasis administracinis teismas turi išnagrinėti Inspekcijos atskirąjį skundą dėl Regionų administracinio teismo teisėjo nutarties per 7 dienas nuo atskirojo skundo priėmimo. Įsiteisėjus teismo sprendimui dėl leidimo įeiti į tikrintinus objektus, Inspekcija turi teisę patekti į tikrinamą objektą pašalindama fizines kliūtis, trukdančias į jį patekti. Jeigu Inspekcija pati negali pašalinti šių kliūčių, ji viešųjų pirkimų būdu parenka tiekėją, kuris pašalina į tikrinamą objektą trukdančias patekti fizines kliūtis. Inspekcijai ar viešųjų pirkimų būdu parinktam tiekėjui šalinant šias kliūtis, kliūčių pašalinimą turi fiksuoti antstolis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
 
 3. Inspekcija, atlikdama žemės naudojimo valstybinę priežiūrą, turi ir kitų teisių, nustatytų kituose žemės naudojimo valstybinę priežiūrą reglamentuojančiuose teisės aktuose.
 
@@ -970,6 +1010,10 @@ Asmenų prašymai išduoti šiame įstatyme, Statybos įstatyme, Teritorijų pla
 30 straipsnis. Bendrosios skundų nagrinėjimo taisyklės
 
 1. Jeigu šiame įstatyme nenustatyta kitaip, skundai išnagrinėjami ne vėliau kaip per 20 darbo dienų nuo visų skundui išnagrinėti reikalingų dokumentų ir informacijos gavimo dienos.
+
+11. Jeigu šiame įstatyme nenustatyta kitaip, skundui išnagrinėti reikalingi dokumentai ir informacija gaunami Inspekcijos vadovo nustatytais terminais. Inspekcijos vadovas gali nustatyti tvarką, pagal kurią skirtingų kategorijų skundams gali būti taikomi skirtingi skundams išnagrinėti reikalingų dokumentų, informacijos gavimo ir patikrinimų atlikimo terminai, atsižvelgiant į skunduose nurodomų pažeidimų pobūdį, žalos viešajam interesui tikimybę, dydį ir mastą.
+Papildyta straipsnio dalimi:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
 
 2. Dėl objektyvių priežasčių šio straipsnio 1 dalyje nustatytas terminas Inspekcijos vadovo ar jo įgalioto asmens sprendimu gali būti pratęsiamas iki 20 darbo dienų, apie tai per 5 darbo dienas nuo termino pratęsimo raštu informuojant skundą pateikusį asmenį ir nurodant termino pratęsimo priežastis, jeigu šiame įstatyme nenustatyta kitaip.
 
@@ -999,7 +1043,9 @@ Asmenų prašymai išduoti šiame įstatyme, Statybos įstatyme, Teritorijų pla
 
 7) dėl statybos procese priimtų sprendimų, išskyrus šio straipsnio 1 dalies 6 punkte nurodytus sprendimus, teisėtumo – jeigu nuo jų priėmimo iki skundo padavimo praėjo daugiau kaip 6 mėnesiai, išskyrus atvejus, kai dėl sprendimo teisėtumo teisėsaugos institucijos atlieka tyrimą arba kai kyla įtarimų, kad pažeistas viešasis interesas;
 
-8) dėl statybos teisėtumo – jeigu paaiškėja, kad statybos darbai atlikti daugiau kaip prieš 2 metus iki skundo pateikimo, išskyrus atvejus, kai dėl statybos teisėtumo teisėsaugos institucijos atlieka tyrimą arba kai kyla įtarimų, kad pažeistas viešasis interesas. Jeigu kyla įtarimų dėl galimų viešojo intereso pažeidimų, skundas visais atvejais nenagrinėjamas, jeigu jis paduotas praėjus 10 metų nuo statybos darbų atlikimo;
+8) dėl statybos teisėtumo – jeigu paaiškėja, kad statybos darbai atlikti daugiau kaip prieš 2 metus iki skundo pateikimo, išskyrus atvejus, kai skundas pateiktas dėl naujo statinio statybos arba statinio rekonstravimo, kai rekonstruojamo statinio tūris padidėja daugiau negu 100 procentų ir naujo statinio statybai arba statinio rekonstravimui privalomas statybą leidžiantis dokumentas, ir atvejus, kai dėl statybos teisėtumo teisėsaugos institucijos atlieka tyrimą arba kyla įtarimų, kad pažeistas viešasis interesas. Skundas dėl naujo statinio statybos arba statinio rekonstravimo, kai rekonstruojamo statinio tūris padidėja daugiau negu 100 procentų ir naujo statinio statybai arba statinio rekonstravimui privalomas statybą leidžiantis dokumentas, nenagrinėjamas, jeigu paaiškėja, kad statybos darbai atlikti daugiau kaip prieš 5 metus iki skundo pateikimo. Jeigu kyla įtarimų dėl galimų viešojo intereso pažeidimų, skundas visais atvejais nenagrinėjamas, jeigu jis paduotas praėjus 10 metų nuo statybos darbų atlikimo;
+Straipsnio punkto pakeitimai:
+[Nr. XV-677](../../pakeitimai/2026/XV-677.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22567
 
 9) skundas paduotas dėl pažeidimų vykdant statybą, kai statybos darbams nereikia nei rengti statinio projekto, nei gauti statybą leidžiančio dokumento, nei pranešti apie statybos pradžią, išskyrus atvejus, kai: įvyko ar gresia statinio avarija; statinio statyba toje vietoje pagal teisės aktus negalima, jeigu įtariama, kad statant tokį statinį pažeistas viešasis interesas; rašytinį sutikimą dėl statybos privaloma gauti iš valstybinės žemės patikėtinio, kai statyba vykdoma valstybinėje žemėje;
 Straipsnio punkto pakeitimai:
@@ -1009,9 +1055,11 @@ Straipsnio punkto pakeitimai:
 Straipsnio punkto pakeitimai:
 [Nr. XIV-2414](../../pakeitimai/2023/XIV-2414.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25635
 
-11) dėl pranešimų apie statybos pradžią – jeigu nuo pranešimo apie statybos pradžią iki skundo padavimo praėjo daugiau kaip 2 metai, išskyrus atvejus, kai dėl pažeidimo teisėsaugos institucijos atlieka tyrimą arba kai kyla įtarimų, kad pažeistas viešasis interesas;
+11) dėl pranešimų apie statybos pradžią – jeigu nuo pranešimo apie statybos pradžią iki skundo padavimo yra praėję daugiau kaip 2 metai, išskyrus atvejus, kai skundas pateiktas dėl pranešimo apie naujo statinio statybos arba statinio rekonstravimo, kai rekonstruojamo statinio tūris padidėja daugiau negu 100 procentų ir naujo statinio statybai arba statinio rekonstravimui privalomas statybą leidžiantis dokumentas, pradžią teisėtumo, ir atvejus, kai dėl pažeidimo teisėsaugos institucijos atlieka tyrimą arba kyla įtarimų, kad pažeistas viešasis interesas. Skundas dėl pranešimo apie naujo statinio statybos arba statinio rekonstravimo, kai rekonstruojamo statinio tūris padidėja daugiau negu 100 procentų ir naujo statinio statybai arba statinio rekonstravimui privalomas statybą leidžiantis dokumentas, pradžią nenagrinėjamas, jeigu paaiškėja, kad nuo pranešimo apie statybos pradžią iki skundo pateikimo yra praėję daugiau kaip 5 metai;
 Papildyta straipsnio punktu:
 [Nr. XIV-2414](../../pakeitimai/2023/XIV-2414.md), 2023-12-19, paskelbta TAR 2023-12-28, i. k. 2023-25635
+Straipsnio punkto pakeitimai:
+[Nr. XV-677](../../pakeitimai/2026/XV-677.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22567
 
 12) skundas paduotas dėl statybos teisėtumo, negavus bendraturčių arba besiribojančių žemės sklypų savininkų ar valdytojų sutikimo, kai statybos darbams atlikti privaloma gauti statybą leidžiantį dokumentą, išskyrus atvejus, kai sutikimą reikia gauti iš valstybinės žemės patikėtinio ir (ar) kai kyla įtarimų, kad pažeistas viešasis interesas.
 Papildyta straipsnio punktu:
@@ -1048,11 +1096,60 @@ BAIGIAMOSIOS NUOSTATOS
 
 2. Viešojo administravimo subjektai ir kiti asmenys, kuriems pateikti šiame įstatyme nurodyti Inspekcijos privalomieji nurodymai, privalo juos vykdyti.
 
+331 straipsnis. Inspekcijos pareigūnų surašytų dokumentų įteikimas
+
+1. Šio įstatymo nustatyta tvarka Inspekcijos pareigūnų surašyti dokumentai viešojo administravimo subjektams įteikiami Viešojo administravimo įstatymo nustatyta tvarka.
+
+2. Šio įstatymo nustatyta tvarka Inspekcijos pareigūnų surašyti dokumentai šio straipsnio 1 dalyje nenurodytiems asmenims gali būti įteikiami:
+
+1) tiesiogiai;
+
+2) registruotąja pašto siunta;
+
+3) per informacines sistemas;
+
+4) elektroniniu paštu;
+
+5) viešojo paskelbimo būdu šio straipsnio 9 ir 10 dalyse nurodytais atvejais.
+
+3. Tiesioginio dokumento įteikimo fiziniam asmeniui ar juridinio asmens, kitos juridinio asmens statuso neturinčios organizacijos ar jų padalinio atstovui diena laikoma ta diena, kai fizinis asmuo ar juridinio asmens, kitos juridinio asmens statuso neturinčios organizacijos ar jų padalinio atstovas savo parašu Inspekcijoje liekančiuose dokumentuose patvirtina dokumento gavimą arba kai Inspekcijos pareigūnas pažymi fizinio asmens ar juridinio asmens, kitos juridinio asmens statuso neturinčios organizacijos ar jų padalinio atstovo atsisakymą priimti dokumentą ar patvirtinti jo gavimą.
+
+4. Registruotąja pašto siunta dokumentai fiziniam asmeniui siunčiami į asmens deklaruotą gyvenamąją vietą arba kitą žinomą asmens gyvenamąją vietą, arba jo darbovietę, arba mokymo įstaigą, arba Užimtumo tarnybą prie Lietuvos Respublikos socialinės apsaugos ir darbo ministerijos (toliau – Užimtumo tarnyba), jeigu asmuo yra registruotas kaip bedarbis. Dokumentai visais atvejais įteikiami asmeniškai, o kai adresato įteikimo metu nėra, – kuriam nors iš kartu su juo gyvenančių pilnamečių šeimos narių, darbovietėje, mokymo įstaigoje arba Užimtumo tarnyboje – asmeniui, atsakingam už korespondencijos priėmimą. Šie asmenys privalo kuo greičiau perduoti dokumentą adresatui. Registruotąja pašto siunta siunčiamo dokumento, išskyrus šio straipsnio 6 dalyje nurodytus dokumentus, įteikimo diena laikoma jo įteikimo adresatui, kuriam nors iš kartu su juo gyvenančių pilnamečių šeimos narių ar darbovietėje, mokymo įstaigoje arba Užimtumo tarnyboje už korespondencijos priėmimą atsakingam asmeniui diena. Atsisakymas priimti dokumentą, siunčiamą registruotąja pašto siunta, arba pasirašyti dėl jo gavimo prilygsta dokumento įteikimui.
+
+5. Registruotąja pašto siunta dokumentai juridiniam asmeniui, kitai juridinio asmens statuso neturinčiai organizacijai ar jų padaliniui siunčiami į juridinio asmens, kitos juridinio asmens statuso neturinčios organizacijos ar jų padalinio buveinę. Dokumentai įteikiami juridinio asmens, kitos juridinio asmens statuso neturinčios organizacijos ar jų padalinio vadovui arba asmeniui, atsakingam už korespondencijos priėmimą. Registruotąja pašto siunta siunčiamo dokumento, išskyrus šio straipsnio 6 dalyje nurodytus dokumentus, įteikimo diena laikoma jo įteikimo nurodytam atsakingam fiziniam asmeniui diena. Atsisakymas priimti dokumentą, siunčiamą registruotąja pašto siunta, arba pasirašyti dėl jo gavimo prilygsta dokumento įteikimui.
+
+6. Kai šio įstatymo 11 straipsnio 3 dalies 4 punkte ir 24 straipsnio 2 dalyje nurodyti dokumentai siunčiami registruotąja pašto siunta, jų įteikimo diena laikoma penkta darbo diena, einanti po Inspekcijos siunčiamos korespondencijos perdavimo paštui dienos.
+
+7. Dokumentai gali būti siunčiami per Nacionalinę elektroninių siuntų pristatymo naudojant pašto tinklą informacinę sistemą arba aplinkos ministro nustatytais atvejais per kitas informacines sistemas šių informacinių sistemų nuostatuose nustatyta tvarka. Dokumento, kuris siunčiamas per Nacionalinę elektroninių siuntų pristatymo naudojant pašto tinklą informacinę sistemą, kai elektroninio pristatymo dėžutė yra aktyvi, įteikimo diena laikoma po dokumento išsiuntimo dienos einanti darbo diena.
+
+8. Dokumentai gali būti siunčiami elektroniniu paštu, kai asmenys elektroninio pašto adresą yra nurodę Lietuvos Respublikos gyventojų registre ar valstybės informacinėse sistemose, ar registruose, kurie naudojami elektroniniu būdu teikiamoms paslaugoms gauti ar prievolėms įvykdyti, arba yra pateikę Inspekcijai kaip kontaktinį duomenį. Dokumento, kuris siunčiamas elektroniniu paštu, įteikimo diena laikoma po dokumento išsiuntimo dienos einanti darbo diena, jeigu elektroninis laiškas negrįžta siuntėjui.
+
+9. Jeigu savavališkos statybos aktų, statybos valstybinės priežiūros srityje surašytų privalomųjų nurodymų nepavyksta įteikti šio straipsnio 2 dalies 1–4 punktuose nurodytais būdais, jie įteikiami viešojo paskelbimo būdu. Viešojo paskelbimo būdu šie dokumentai įteikiami Inspekcijos interneto svetainėje paskelbiant pranešimą, kuriame nurodoma:
+
+1) fizinio asmens, kuriam teikiamas dokumentas, vardas, pavardė ar juridinio asmens, kitos juridinio asmens statuso neturinčios organizacijos ar jų padalinio pavadinimas, dokumento pavadinimas, dokumento data ir numeris, statinio, dėl kurio teikiamas dokumentas arba kuriame yra patalpa, dėl kurios teikiamas dokumentas, adresas, žemės sklypo kadastro numeris ir statinio unikalus numeris, patalpos, dėl kurios teikiamas dokumentas, unikalus numeris, dokumento esmė, turinys, teisinis pagrindas, įvykdymo terminas, apskundimo tvarka ir neįvykdymo teisinės pasekmės;
+
+2) numatomas patikrinimas, nurodant jo datą, laiką.
+
+10. Jeigu žemės naudojimo valstybinės priežiūros srityje surašytų privalomųjų nurodymų nepavyksta įteikti šio straipsnio 2 dalies 1–4 punktuose nurodytais būdais, jie įteikiami viešojo paskelbimo būdu. Viešojo paskelbimo būdu šie dokumentai įteikiami Inspekcijos interneto svetainėje paskelbiant pranešimą, kuriame nurodoma:
+
+1) fizinio asmens, kuriam teikiamas privalomasis nurodymas, vardas, pavardė ar juridinio asmens, kitos juridinio asmens statuso neturinčios organizacijos ar jų padalinio pavadinimas, privalomojo nurodymo pavadinimas, privalomojo nurodymo data ir numeris, žemės sklypo, dėl kurio teikiamas privalomasis nurodymas, adresas, unikalus numeris, privalomojo nurodymo esmė, turinys, teisinis pagrindas, įvykdymo terminas, apskundimo tvarka ir neįvykdymo teisinės pasekmės;
+
+2) numatomas privalomojo nurodymo įvykdymo patikrinimas, nurodant jo datą, laiką.
+
+11. Inspekcijos interneto svetainėje paskelbtame pranešime nurodytas dokumentas laikomas įteiktu pranešimo paskelbimo dieną. Pranešimas Inspekcijos interneto svetainėje viešinamas 6 mėnesius.
+
+Papildyta straipsniu:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
+
 34 straipsnis. Terminai, per kuriuos privalomieji nurodymai pateikiami vykdyti
 
 1. Šio įstatymo 11 straipsnio 6 dalyje, 13 straipsnio 4 ir 5 dalyse, 14 straipsnio 2 dalyje, 24 straipsnio 8 dalies 2 punkte nurodyti privalomieji nurodymai gali būti pateikiami vykdyti per 5 metus pasibaigus privalomojo nurodymo įvykdymo terminui.
 
 2. Šio straipsnio 1 dalyje nurodytas privalomojo nurodymo pateikimo vykdyti terminas sustabdomas, iki teisme bus išnagrinėta byla dėl privalomojo nurodymo teisėtumo arba privalomojo nurodymo įvykdymo termino pratęsimo.
+
+3. Jeigu pasibaigus šio įstatymo 11 straipsnio 6 dalyje, 14 straipsnio 2 dalyje, 24 straipsnio 8 dalies 2 punkte nurodyto privalomojo nurodymo įvykdymo terminui, fizinis asmuo, kuriam surašytas privalomasis nurodymas, miršta arba juridinis asmuo, kuriam surašytas privalomasis nurodymas, reorganizuojamas ar likviduojamas, šio straipsnio 1 dalyje nurodytas privalomojo nurodymo pateikimo vykdyti terminas sustabdomas iki šių asmenų teisių ir pareigų perėmimo, jeigu jis galimas. Jeigu teisių ir pareigų perėmimas negalimas, privalomasis nurodymas panaikinamas ir sprendžiama dėl privalomojo nurodymo surašymo kitam asmeniui.
+Papildyta straipsnio dalimi:
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
 
 341 straipsnis. Inspekcijos pareigūnų profesinės civilinės atsakomybės draudimas
 
@@ -1127,3 +1224,13 @@ Lietuvos Respublikos teritorijų planavimo, statybos ir žemės naudojimo valsty
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-1070](../../pakeitimai/2026/XV-1070.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11237
 Lietuvos Respublikos teritorijų planavimo, statybos ir žemės naudojimo valstybinės priežiūros įstatymo Nr. XII-459 10, 11, 14, 17, 18 ir 24 straipsnių pakeitimo įstatymas
+
+12.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-677](../../pakeitimai/2026/XV-677.md), 2025-12-11, paskelbta TAR 2025-12-23, i. k. 2025-22567
+Lietuvos Respublikos teritorijų planavimo, statybos ir žemės naudojimo valstybinės priežiūros įstatymo Nr. XII-459 24 ir 31 straipsnių pakeitimo įstatymas
+
+13.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1146](../../pakeitimai/2026/XV-677.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11910
+Lietuvos Respublikos teritorijų planavimo, statybos ir žemės naudojimo valstybinės priežiūros įstatymo Nr. XII-459 4, 7, 9, 10, 10-1, 11, 13, 14, 22, 24, 27, 28, 30, 33-1, 34 straipsnių pakeitimo, Įstatymo papildymo 33-1 straipsniu ir 12, 19, 25 straipsnių pripažinimo netekusiais galios įstatymas
