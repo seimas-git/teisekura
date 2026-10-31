@@ -540,9 +540,10 @@ Nr. XIII-413, 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10021
 
 3. Papildomos darbo sutarties sąlygos – darbo sutarties šalių susitarimu nustatomos darbo sąlygos, kurios sukonkretina darbo teisės normas arba įtvirtina joms neprieštaraujantį darbo sutarties šalių susitarimą dėl darbo. Šių sąlygų neprivaloma sulygti darbo sutartimi, tačiau jos tampa darbo sutarties šalims privalomos, kai dėl jų susitariama.
 
-4. Darbo sutartyje, kurioje nustatytas mėnesinis darbo užmokestis yra ne mažesnis negu du Valstybės duomenų agentūros paskutinio paskelbto šalies ūkio vidutinio mėnesinio bruto darbo užmokesčio dydžiai, galima nukrypti nuo šiame kodekse ar kitose darbo teisės normose nustatytų imperatyvių taisyklių, išskyrus taisykles, susijusias su maksimaliuoju darbo ir minimaliuoju poilsio laiku, darbo sutarties sudarymu ir pasibaigimu, minimaliuoju darbo užmokesčiu, darbuotojų sauga ir sveikata, lyčių lygybe ir nediskriminavimu kitais pagrindais, jeigu darbo sutartimi pasiekiama darbdavio ir darbuotojo interesų pusiausvyra. Ginčai dėl tokių susitarimų teisėtumo nagrinėjami darbo ginčams dėl teisės nagrinėti nustatyta tvarka. Nustačius, kad darbo sutarties sąlyga prieštarauja šiame kodekse ar kitose darbo teisės normose nustatytoms imperatyvioms taisyklėms ar darbo sutartimi nėra pasiekiama darbdavio ir darbuotojo interesų pusiausvyros, darbo sutarties sąlyga negali būti taikoma, o turi būti taikoma šio kodekso ar darbo teisės normos taisyklė. Bet kuriuo atveju darbo sutarties sąlyga gali gerinti darbuotojo padėtį, palyginti su ta, kuri nustatyta šiame kodekse ar kitose darbo teisės normose.
+4. Darbo sutartyje, kurioje nustatytas mėnesinis darbo užmokestis yra ne mažesnis negu du Valstybės duomenų agentūros paskutinio paskelbto šalies ūkio vidutinio mėnesinio bruto darbo užmokesčio dydžiai, galima nukrypti nuo šiame kodekse ar kitose darbo teisės normose nustatytų imperatyvių taisyklių, išskyrus taisykles, susijusias su maksimaliuoju darbo ir minimaliuoju poilsio laiku, darbo sutarties sudarymu, darbuotojų sauga ir sveikata, lyčių lygybe ir nediskriminavimu kitais pagrindais, jeigu darbo sutartimi pasiekiama darbdavio ir darbuotojo interesų pusiausvyra. Ginčai dėl tokių susitarimų teisėtumo nagrinėjami darbo ginčams dėl teisės nagrinėti nustatyta tvarka. Nustačius, kad darbo sutarties sąlyga prieštarauja šiame kodekse ar kitose darbo teisės normose nustatytoms imperatyvioms taisyklėms ir darbo sutartimi nėra pasiekiama darbdavio ir darbuotojo interesų pusiausvyra, darbo sutarties sąlyga negali būti taikoma, o turi būti taikoma šio kodekso ar darbo teisės normos taisyklė. Bet kuriuo atveju darbo sutarties sąlyga gali gerinti darbuotojo padėtį, palyginti su ta, kuri nustatyta šiame kodekse ar kitose darbo teisės normose.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2260](../pakeitimai/2023/XIV-2260.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22993
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 5. Šalys negali sudaryti civilinio pobūdžio susitarimų dėl šiame kodekse nustatytų teisių ir pareigų įgyvendinimo. Tokiems susitarimams taikomos darbo teisės normos.
 
@@ -586,10 +587,10 @@ Straipsnio dalies pakeitimai:
 
 1. Siekiant patikrinti, ar darbuotojas tinka sulygtam darbui, taip pat ar sulygtas darbas tinka darbuotojui, sudarydamos darbo sutartį darbo sutarties šalys gali sulygti dėl išbandymo.
 
-2. Išbandymo terminas negali būti ilgesnis negu trys mėnesiai, neskaitant laiko, kurį darbuotojas nebuvo darbe dėl laikinojo nedarbingumo, atostogų ar kitų svarbių priežasčių. Pratęsti išbandymo laikotarpį darbo sutarties šalių susitarimu draudžiama. Jei terminuota darbo sutartis sudaroma trumpesniam negu šešių mėnesių laikotarpiui, išbandymo terminas turi būti proporcingas šios sutarties terminui (atitinkamai trumpesnis negu trys mėnesiai).
-TAR pastaba: įstatymo Nr. XIV-1189 nuostata dėl išbandymo termino sudarant terminuotą darbo sutartį trumpesniam negu 6 mėnesių laikotarpiui taikoma terminuotoms darbo sutartims, sudarytoms po 2022 m. rugpjūčio 1 d.
+2. Išbandymo terminas negali būti ilgesnis negu trys mėnesiai, neįskaitant laiko, kurį darbuotojas nebuvo darbe dėl laikinojo nedarbingumo, atostogų ar kitų svarbių priežasčių. Jeigu terminuota darbo sutartis sudaroma trumpesniam negu šešių mėnesių laikotarpiui, išbandymo terminas turi būti proporcingas šios sutarties terminui (atitinkamai trumpesnis negu trys mėnesiai). Darbuotojui, kurio darbo sutartyje nustatytas mėnesinis darbo užmokestis yra ne mažesnis negu du Valstybės duomenų agentūros paskutinio paskelbto šalies ūkio vidutinio mėnesinio bruto darbo užmokesčio dydžiai, gali būti taikomas kitoks išbandymo terminas, kuris negali viršyti šešių mėnesių, neįskaitant laiko, kurį darbuotojas nebuvo darbe dėl laikinojo nedarbingumo, atostogų ar kitų svarbių priežasčių. Jeigu terminuota darbo sutartis su šiuo darbuotoju sudaroma trumpesniam negu dvylikos mėnesių laikotarpiui, išbandymo terminas turi būti proporcingas šios sutarties terminui (atitinkamai trumpesnis negu šeši mėnesiai). Pratęsti išbandymo laikotarpį darbo sutarties šalių susitarimu draudžiama.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1189](../pakeitimai/2022/XIV-1189.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15178
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 3. Pripažinęs, kad išbandymo rezultatai nepatenkinami, darbdavys iki išbandymo termino pabaigos gali priimti sprendimą nutraukti darbo sutartį, apie tai raštu įspėjęs darbuotoją prieš tris darbo dienas iki darbo sutarties pasibaigimo, ir nemokėti išeitinės išmokos.
 
@@ -642,10 +643,11 @@ Straipsnio dalies pakeitimai:
 
 4. Darbo sutarties vykdymo metu darbuotojas, kurio darbo santykiai su darbdaviu trunka ne trumpiau kaip trejus metus, turi teisę pateikti prašymą raštu laikinai dirbti ne visą darbo laiką. Darbuotojo prašymas pakeisti darbo laiką, sutrumpinant darbo dieną iki keturių valandų per dieną, arba sumažinti darbo dienų skaičių iki trijų darbo dienų per darbo savaitę tenkinamas, jeigu jis pateiktas ne mažiau kaip prieš trisdešimt dienų iki jo įsigaliojimo, o ne visą darbo laiką bus dirbama ne ilgiau kaip vienus metus. Pakartotinai prašyti nustatyti ne visą darbo laiką darbuotojas turi teisę tik išdirbęs visą darbo laiką tokį laikotarpį, kurį jis dirbo ne visą darbo laiką. Darbdavys gali atsisakyti tenkinti darbuotojo prašymą laikinai dirbti ne visą darbo dieną tik dėl svarbių priežasčių.
 
-5. Šio straipsnio 4 dalyje nustatyti ribojimai dėl ne viso darbo laiko nustatymo ir jo trukmės negalioja, jeigu darbdavys sutinka su kitokiomis darbuotojo pasiūlytomis ne viso darbo laiko sąlygomis arba jeigu darbuotojo prašymas pagal sveikatos priežiūros įstaigos išvadą pagrįstas darbuotojo sveikatos būkle, negalia arba būtinybe slaugyti ar prižiūrėti šeimos narį ar kartu su darbuotoju gyvenantį asmenį, taip pat jeigu to reikalauja nėščia, neseniai pagimdžiusi ar krūtimi maitinanti darbuotoja, darbuotojas, auginantis vaiką iki aštuonerių metų, ar darbuotojas, vienas auginantis vaiką iki keturiolikos metų arba vaiką su negalia iki aštuoniolikos metų. Šie darbuotojai grįžti dirbti viso darbo laiko sąlygomis gali raštu įspėję darbdavį prieš dvi savaites, išskyrus atvejus, kai darbdavys sutinka nesilaikyti šio termino.
+5. Šio straipsnio 4 dalyje nustatyti ribojimai dėl ne viso darbo laiko nustatymo ir jo trukmės negalioja, jeigu darbdavys sutinka su kitokiomis darbuotojo pasiūlytomis ne viso darbo laiko sąlygomis arba jeigu darbuotojo prašymas pagal sveikatos priežiūros įstaigos dokumentą pagrįstas darbuotojo sveikatos būkle, negalia arba būtinybe slaugyti ar prižiūrėti šeimos narį ar kartu su darbuotoju gyvenantį asmenį, taip pat jeigu to reikalauja nėščia, neseniai pagimdžiusi ar krūtimi maitinanti darbuotoja, darbuotojas, auginantis vaiką iki aštuonerių metų, ar darbuotojas, vienas auginantis vaiką iki keturiolikos metų arba vaiką su negalia iki aštuoniolikos metų. Šie darbuotojai grįžti dirbti viso darbo laiko sąlygomis gali raštu įspėję darbdavį prieš dvi savaites, išskyrus atvejus, kai darbdavys sutinka nesilaikyti šio termino.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1189](../pakeitimai/2022/XIV-1189.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15178
 [Nr. XIV-2704](../pakeitimai/2024/XIV-2628.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11228
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 6. Darbas ne viso darbo laiko sąlygomis dirbantiems darbuotojams neturi įtakos nustatant kasmetinių atostogų trukmę, apskaičiuojant darbo stažą, skiriant į aukštesnes pareigas, tobulinant kvalifikaciją, jis neapriboja jokių darbuotojo darbo teisių, palyginti su darbuotojais, dirbančiais tokį patį ar vienodos vertės darbą viso darbo laiko sąlygomis, atsižvelgiant į darbo stažą, kvalifikaciją ir kitas aplinkybes. Už darbą ne viso darbo laiko sąlygomis mokama proporcingai dirbtam laikui arba atliktam darbui, palyginti su darbu, dirbamu viso darbo laiko sąlygomis.
 Straipsnio dalies pakeitimai:
@@ -669,11 +671,12 @@ Straipsnio dalies pakeitimai:
 
 2. Jeigu šios pareigos nevykdomos ar netinkamai vykdomos, kita darbo sutarties šalis įgyja teisę kreiptis į darbo ginčus nagrinėjantį organą ir reikalauti atlyginti padarytą žalą arba naudotis kitomis šio kodekso suteiktomis pažeistų teisių gynimo priemonėmis.
 
-3. Darbuotojui parinkti į vadovaujančiųjų darbuotojų ir specialistų pareigas, taip pat tokias pareigas, kurias gali eiti asmenys, turintys tam tikrų gebėjimų arba kuriems keliami ypatingi intelekto, fiziniai, sveikatos ar kiti reikalavimai, gali būti rengiamas konkursas. Pareigybių, dėl kurių turi būti rengiamas konkursas, sąrašą ir konkursų valstybės ir savivaldybių įmonėse, iš valstybės, savivaldybių ir valstybės socialinių fondų biudžetų bei iš kitų valstybės įsteigtų fondų lėšų finansuojamose valstybės ir savivaldybių įstaigose ir viešosiose įstaigose, kurių savininkė yra valstybė ar savivaldybė, organizavimo ir vykdymo tvarką nustato Lietuvos Respublikos Vyriausybė, išskyrus pareigybes, dėl kurių turi būti rengiamas konkursas ir kurių sąrašą ir (ar) konkursų organizavimo ir vykdymo tvarką nustato specialūs įstatymai. Asmuo, laimėjęs konkursą, turi teisę reikalauti, kad su juo ne vėliau kaip per dvidešimt darbo dienų būtų sudaryta darbo sutartis, išskyrus įstatymų nustatytas išimtis.
+3. Darbuotojui parinkti į vadovaujančiųjų darbuotojų ir specialistų pareigas, taip pat tokias pareigas, kurias gali eiti asmenys, turintys tam tikrų gebėjimų arba kuriems keliami ypatingi intelekto, fiziniai, sveikatos ar kiti reikalavimai, gali būti rengiamas konkursas. Pareigybių, dėl kurių turi būti rengiamas konkursas, sąrašą ir konkursų valstybės ir savivaldybių įmonėse, biudžetinėse įstaigose ir viešosiose įstaigose, kurių savininkė yra valstybė ar savivaldybė, organizavimo ir vykdymo tvarką nustato Lietuvos Respublikos Vyriausybė, išskyrus pareigybes, dėl kurių turi būti rengiamas konkursas ir kurių sąrašą ir (ar) konkursų organizavimo ir vykdymo tvarką nustato specialūs įstatymai. Asmuo, laimėjęs konkursą, turi teisę reikalauti, kad su juo ne vėliau kaip per dvidešimt darbo dienų būtų sudaryta darbo sutartis, išskyrus įstatymų nustatytas išimtis.
 Straipsnio dalies pakeitimai:
 Nr. XIII-413, 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10021
 [Nr. XIII-2944](../pakeitimai/2020/XIII-2944.md), 2020-05-21, paskelbta TAR 2020-06-03, i. k. 2020-12135
 [Nr. XIV-3034](../pakeitimai/2024/XIV-3034.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18430
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 4. Į pareigas, dėl kurių turi būti rengiamas konkursas pagal šio straipsnio 3 dalies nuostatas, asmuo gali būti priimtas pagal terminuotą darbo sutartį, iki į šias pareigas konkurso būdu bus priimtas darbuotojas, bet ne ilgiau kaip vienų metų laikotarpiui.
 Papildyta straipsnio dalimi:
@@ -842,7 +845,9 @@ Straipsnio dalies pakeitimai:
 
 2. Darbdavys taip pat raštu nušalina darbuotoją nuo darbo, neleisdamas jam dirbti ir nemokėdamas darbo užmokesčio, pagal pareigūnų arba organų, kuriems įstatymai suteikia nušalinimo teisę, rašytinį reikalavimą iki trijų mėnesių. Jame turi būti nurodyta, kuriam laikui darbuotojas nušalinamas, nušalinimo priežastis ir teisinis pagrindas.
 
-3. Darbdavys, tirdamas darbuotojo galimo padaryto darbo pareigų pažeidimo aplinkybes, gali nušalinti darbuotoją nuo darbo iki trisdešimt kalendorinių dienų mokėdamas jam vidutinį jo darbo užmokestį.
+3. Darbdavys, tirdamas darbuotojo galimai padaryto darbo pareigų pažeidimo aplinkybes, gali nušalinti darbuotoją nuo darbo iki trisdešimties kalendorinių dienų, mokėdamas jam vidutinį jo darbo užmokestį, nebent kolektyvinėje sutartyje dėl darbo užmokesčio mokėjimo susitarta kitaip.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 31. Lietuvos Respublikos Vyriausybei paskelbus ekstremaliąją situaciją ir (ar) karantiną, siekiant užtikrinti darbuotojų ir trečiųjų asmenų sveikatos apsaugą, darbdavys privalo darbuotojui, kurio sveikatos būklė kelia grėsmę kitų darbuotojų sveikatos saugumui, motyvuotu raštu pasiūlyti dirbti nuotoliniu būdu. Darbdavio pasiūlyme darbuotojui dirbti nuotoliniu būdu turi būti nurodyta siūlymo dirbti nuotoliniu būdu priežastis, terminas ir teisinis pagrindas. Darbuotojas per vieną darbo dieną privalo raštu informuoti darbdavį apie sutikimą dirbti nuotoliniu būdu. Darbuotojui nesutikus dirbti nuotoliniu būdu ar nepateikus darbdaviui atsakymo į darbdavio pasiūlymą dirbti nuotoliniu būdu, darbdavys ne vėliau kaip per vieną darbo dieną nuo termino darbuotojo atsakymui į darbdavio pasiūlymą pateikti dienos raštu nušalina darbuotoją nuo darbo, neleisdamas jam dirbti ir nemokėdamas darbo užmokesčio. Darbdavio sprendime nušalinti darbuotoją nuo darbo turi būti nurodyta, kuriam laikui darbuotojas nušalinamas, nušalinimo priežastis ir teisinis pagrindas.
 Papildyta straipsnio dalimi:
@@ -894,15 +899,18 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1187](../pakeitimai/2022/XIV-1187.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15174
 
-2. Dirbti nuotoliniu būdu skiriama darbuotojo prašymu arba šalių susitarimu. Darbuotojo atsisakymas dirbti nuotoliniu būdu negali būti teisėta priežastis nutraukti darbo sutartį ar pakeisti darbo sąlygas. Jeigu darbdavys neįrodo, kad dėl gamybinio būtinumo ar darbo organizavimo ypatumų tai sukeltų per dideles sąnaudas, jis privalo tenkinti darbuotojo prašymą dirbti nuotoliniu būdu, jeigu to reikalauja nėščia, neseniai pagimdžiusi ar krūtimi maitinanti darbuotoja, darbuotojas, auginantis vaiką iki aštuonerių metų, darbuotojas, vienas auginantis vaiką iki keturiolikos metų arba vaiką su negalia iki aštuoniolikos metų, arba darbuotojas, pagal sveikatos priežiūros įstaigos išvadą pateikęs prašymą, pagrįstą sveikatos būkle, negalia arba būtinybe slaugyti ar prižiūrėti šeimos narį ar kartu su darbuotoju gyvenantį asmenį.
+2. Dirbti nuotoliniu būdu skiriama darbuotojo prašymu arba šalių susitarimu. Darbuotojo atsisakymas dirbti nuotoliniu būdu negali būti teisėta priežastis nutraukti darbo sutartį ar pakeisti darbo sąlygas. Darbdavys privalo tenkinti darbuotojo prašymą dirbti nuotoliniu būdu, jeigu to reikalauja nėščia, neseniai pagimdžiusi ar krūtimi maitinanti darbuotoja, darbuotojas, auginantis vaiką iki aštuonerių metų, darbuotojas, vienas auginantis vaiką iki keturiolikos metų arba vaiką su negalia iki aštuoniolikos metų, arba darbuotojas, pagal sveikatos priežiūros įstaigos dokumentą pateikęs prašymą, pagrįstą sveikatos būkle, negalia arba būtinybe slaugyti ar prižiūrėti šeimos narį ar kartu su darbuotoju gyvenantį asmenį, išskyrus atvejus, kai negalima tenkinti darbuotojo prašymo dėl darbdavio darbo organizavimo ar gamybos proceso ypatumų, nebent kolektyvinėje sutartyje susitarta kitaip.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2944](../pakeitimai/2020/XIII-2944.md), 2020-05-21, paskelbta TAR 2020-06-03, i. k. 2020-12135
 [Nr. XIV-1189](../pakeitimai/2022/XIV-1189.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15178
 [Nr. XIV-2704](../pakeitimai/2024/XIV-2628.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11228
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 3. Skiriant dirbti nuotoliniu būdu, raštu nustatomi darbo vietos reikalavimai (jeigu tokie keliami), darbui suteikiamos naudoti darbo priemonės, aprūpinimo jomis tvarka, naudojimosi darbo priemonėmis taisyklės, taip pat nurodomas darbovietės padalinys, skyrius ar atsakingas asmuo, kuriam darbuotojas turi atsiskaityti už atliktą darbą darbdavio nustatyta tvarka.
 
-4. Jeigu dirbdamas nuotoliniu būdu darbuotojas patiria papildomų išlaidų, susijusių su jo darbu, darbo priemonių įsigijimu, įsirengimu ir naudojimu, jos privalo būti kompensuotos. Kompensacijos dydį ir jos mokėjimo sąlygas darbo sutarties šalys nustato susitarimu.
+4. Jeigu dirbdamas nuotoliniu būdu darbuotojas patiria papildomų išlaidų, susijusių su jo darbu, darbo priemonių įsigijimu, įsirengimu ir naudojimu, jos privalo būti kompensuotos, nebent kolektyvinėje sutartyje susitarta kitaip. Kompensacijos dydį ir jos mokėjimo sąlygas darbo sutarties šalys nustato susitarimu.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 5. Nuotolinio darbo atveju darbuotojo dirbtas laikas apskaičiuojamas darbdavio nustatyta tvarka. Savo darbo laiką darbuotojas skirsto savo nuožiūra, nepažeisdamas maksimaliųjų darbo ir minimaliųjų poilsio laiko reikalavimų.
 
@@ -1072,17 +1080,22 @@ Straipsnio punkto pakeitimai:
 
 7) kiti pažeidimai, kuriais šiurkščiai pažeidžiamos darbuotojo darbo pareigos.
 
-4. Prieš priimdamas sprendimą nutraukti darbo sutartį, darbdavys privalo pareikalauti darbuotojo rašytinio paaiškinimo, išskyrus atvejus, kai darbuotojas per darbdavio nustatytą protingą laikotarpį šio paaiškinimo nepateikia. Darbo sutartis dėl darbuotojo padaryto antro tokio paties darbo pareigų pažeidimo gali būti nutraukta tik tada, jeigu ir pirmasis pažeidimas buvo nustatytas, darbuotojas turėjo galimybę dėl jo pasiaiškinti ir darbdavys per vieną mėnesį nuo pažeidimo paaiškėjimo dienos darbuotoją įspėjo apie galimą atleidimą už antrą tokį pažeidimą.
+4. Prieš priimdamas sprendimą nutraukti darbo sutartį, darbdavys privalo pareikalauti darbuotojo rašytinio paaiškinimo, išskyrus atvejus, kai darbuotojas per darbdavio nustatytą protingą laikotarpį šio paaiškinimo nepateikia. Darbo sutartis dėl darbuotojo padaryto antro tokio paties darbo pareigų pažeidimo gali būti nutraukta tik tada, jeigu ir pirmasis pažeidimas buvo nustatytas, darbuotojas turėjo galimybę dėl jo pasiaiškinti ir darbdavys per vieną mėnesį nuo pažeidimo paaiškėjimo dienos, neįskaitant laiko, kurį darbuotojas nebuvo darbe dėl laikinojo nedarbingumo ar atostogų, darbuotoją įspėjo apie galimą atleidimą už antrą tokį pažeidimą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 5. Sprendimą nutraukti darbo sutartį dėl darbuotojo padaryto pažeidimo darbdavys turi priimti įvertinęs pažeidimo ar pažeidimų sunkumą ir padarinius, padarymo aplinkybes, darbuotojo kaltę, priežastinį ryšį tarp darbuotojo veikos ir atsiradusių padarinių, jo elgesį ir darbo rezultatus iki pažeidimo ar pažeidimų padarymo. Atleidimas iš darbo turi būti proporcinga pažeidimui ar jų visumai priemonė.
 
-6. Sprendimą nutraukti darbo sutartį dėl darbuotojo padaryto pažeidimo darbdavys turi priimti ne vėliau kaip per vieną mėnesį nuo pažeidimo paaiškėjimo ir ne vėliau kaip per šešis mėnesius nuo jo padarymo dienos. Pastarasis terminas pratęsiamas iki dvejų metų, jeigu darbuotojo padarytas pažeidimas paaiškėja atlikus auditą, inventorizaciją ar veiklos patikrinimą.
+6. Sprendimą nutraukti darbo sutartį dėl darbuotojo padaryto pažeidimo darbdavys turi priimti ne vėliau kaip per vieną mėnesį nuo pažeidimo paaiškėjimo dienos ir ne vėliau kaip per šešis mėnesius nuo jo padarymo dienos, neįskaitant laiko, kurį darbuotojas nebuvo darbe dėl laikinojo nedarbingumo ar atostogų. Terminas pratęsiamas iki dvejų metų, jeigu darbuotojo padarytas pažeidimas paaiškėja atlikus auditą, inventorizaciją ar veiklos patikrinimą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 59 straipsnis. Darbo sutarties nutraukimas darbdavio valia
 
-1. Darbdavys, išskyrus valstybės ar savivaldybės institucijas ar įstaigas, išlaikomas iš valstybės ar savivaldybės biudžeto, valstybės socialinių fondų biudžetų ar iš kitų valstybės įsteigtų fondų lėšų, valstybės ar savivaldybės įmones, viešąsias įstaigas, kurių savininkė yra valstybė ar savivaldybė, ir Lietuvos banką, turi teisę nutraukti darbo sutartį su darbuotoju dėl priežasčių, nenurodytų šio kodekso 57 straipsnio 1 dalyje, įspėjęs prieš tris darbo dienas ir sumokėjęs ne mažesnę kaip šešių mėnesių jo vidutinio darbo užmokesčio dydžio išeitinę išmoką.
+1. Darbdavys, išskyrus biudžetines įstaigas, valstybės ar savivaldybės įmones, viešąsias įstaigas, kurių savininkė yra valstybė ar savivaldybė, ir Lietuvos banką, turi teisę darbdavio valia nutraukti darbo sutartį su darbuotoju dėl pagrįstos priežasties, įspėjęs jį prieš tris darbo dienas ir sumokėjęs jam ne mažesnę kaip šešių mėnesių jo vidutinio darbo užmokesčio dydžio išeitinę išmoką.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-3034](../pakeitimai/2024/XIV-3034.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18430
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 2. Darbo sutartis šio straipsnio pagrindu negali būti nutraukta dėl informacijos apie pažeidimą pateikimo Pranešėjų apsaugos įstatymo nustatyta tvarka, dalyvavimo byloje prieš darbdavį, kaltinamą teisės pažeidimais, taip pat dėl kreipimosi į administracinius organus dėl lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos, santuokinės ir šeiminės padėties, ketinimo turėti vaiką, priklausymo politinėms partijoms, profesinėms sąjungoms ir asociacijoms, dėl to, kad darbuotojas naudojasi ar naudojosi šiame kodekse numatytomis teisėmis, ar kitų diskriminacinių motyvų.
 Straipsnio dalies pakeitimai:
@@ -1096,7 +1109,9 @@ Straipsnio dalies pakeitimai:
 
 1) kai įsiteisėja teismo sprendimas arba teismo nuosprendis, kuriuo darbuotojas nuteisiamas bausme, dėl kurios negali dirbti darbo;
 
-2) kai darbuotojui įstatymų nustatyta tvarka atimamos specialios teisės dirbti tam tikrą darbą ar eiti tam tikras pareigas;
+2) jeigu darbuotojui įstatymų nustatyta tvarka atimama teisė dirbti tam tikrą darbą ar eiti tam tikras pareigas arba darbuotojas neatitinka jam taikomų įstatyme nustatytų nepriekaištingos reputacijos reikalavimų;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 3) kai darbuotojo iki šešiolikos metų vienas iš tėvų arba vaiko atstovas pagal įstatymą, arba vaiko sveikatą prižiūrintis gydytojas, arba mokslo metų laikotarpiu mokykla, kurioje vaikas mokosi, reikalauja nutraukti darbo sutartį;
 
@@ -1110,9 +1125,10 @@ Straipsnio dalies pakeitimai:
 
 2. Darbdavys, gavęs šio straipsnio 1 dalyje nurodytą priežastį patvirtinantį dokumentą ar kitaip apie ją sužinojęs, privalo ne vėliau kaip per penkias darbo dienas nuo dokumento gavimo ar sužinojimo dienos nutraukti darbo sutartį. Šio straipsnio 1 dalies 5 punkte nustatytu atveju nepriėmus sprendimo nurodytu laiku, priežastis nutraukti darbo sutartį laikoma pasibaigusia.
 
-3. Šio straipsnio 1 dalies 4 punkte nustatytu atveju darbuotojui išmokama dviejų mėnesių jo vidutinio darbo užmokesčio dydžio išeitinė išmoka (jeigu darbo santykiai tęsiasi trumpiau negu vienus metus, – vieno mėnesio jo vidutinio darbo užmokesčio dydžio išeitinė išmoka), 5 ir 7 punktuose nustatytais atvejais – vieno mėnesio darbuotojo vidutinio darbo užmokesčio dydžio išeitinė išmoka (jeigu darbo santykiai tęsiasi trumpiau negu vienus metus, – pusės mėnesio jo vidutinio darbo užmokesčio dydžio išeitinė išmoka).
+3. Šio straipsnio 1 dalies 4 punkte nustatytu atveju darbuotojui išmokama dviejų mėnesių jo vidutinio darbo užmokesčio dydžio išeitinė išmoka (jeigu darbo santykiai tęsiasi trumpiau negu vienus metus, – vieno mėnesio jo vidutinio darbo užmokesčio dydžio išeitinė išmoka), 5 ir 7 punktuose nustatytais atvejais – vieno mėnesio darbuotojo vidutinio darbo užmokesčio dydžio išeitinė išmoka (jeigu darbo santykiai tęsiasi trumpiau negu vienus metus, – pusės mėnesio jo vidutinio darbo užmokesčio dydžio išeitinė išmoka), išskyrus 7 punkte išvardytus atvejus, kai darbo sutarties prieštaravimas įstatymams atsirado dėl darbuotojo kaltės.
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2944](../pakeitimai/2020/XIII-2944.md), 2020-05-21, paskelbta TAR 2020-06-03, i. k. 2020-12135
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 61 straipsnis. Darbo sutarties nutraukimo apribojimai
 
@@ -1893,26 +1909,29 @@ Straipsnio dalies pakeitimai:
 Nr. XIII-413, 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10021
 [Nr. XIII-2944](../pakeitimai/2020/XIII-2944.md), 2020-05-21, paskelbta TAR 2020-06-03, i. k. 2020-12135
 
-5. Valstybės ir savivaldybių įstaigų, kurios išlaikomos iš valstybės ar savivaldybės biudžeto, valstybės socialinių fondų biudžetų ar iš kitų valstybės įsteigtų fondų lėšų, valstybės ir savivaldybės įmonių, viešųjų įstaigų, kurių savininkė yra valstybė ar savivaldybė, ir Lietuvos banko darbuotojams, kurie augina vaikus iki trejų metų, nustatoma sutrumpinta trisdešimt dviejų valandų per savaitę darbo laiko norma, už nedirbtą darbo laiko normos dalį paliekant nustatytą darbo užmokestį. Ši sutrumpinta darbo laiko norma taikoma vienam iš tėvų (įtėvių) ar globėjų jų pasirinkimu, iki vaikui sukanka treji metai.
+5. Biudžetinių įstaigų, valstybės ir savivaldybės įmonių, viešųjų įstaigų, kurių savininkė yra valstybė ar savivaldybė, ir Lietuvos banko darbuotojams, kurie augina vaikus iki trejų metų, nustatoma sutrumpinta trisdešimt dviejų valandų per savaitę darbo laiko norma, už nedirbtą darbo laiko normos dalį paliekant nustatytą darbo užmokestį. Ši sutrumpinta darbo laiko norma taikoma vienam iš tėvų (įtėvių) ar globėjų jų pasirinkimu, iki vaikui sukanka treji metai.
 Papildyta straipsnio dalimi:
 [Nr. XIV-1032](../pakeitimai/2022/XIV-1032.md), 2022-04-21, paskelbta TAR 2022-04-28, i. k. 2022-08775
 Straipsnio dalies pakeitimai:
 [Nr. XIV-3034](../pakeitimai/2024/XIV-3034.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18430
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
-6. Švenčių dienų išvakarėse darbo dienos trukmė sutrumpinama viena valanda, išskyrus pagal sutrumpintą darbo laiko normą dirbančius darbuotojus. Jeigu dėl darbo organizavimo ypatumų ar nepertraukiamos darbdavio veiklos sutrumpinti darbo dienos darbuotojui nėra galimybės, už šią valandą yra apmokama kaip už viršvalandinį darbą.
+6. Švenčių dienų išvakarėse darbo dienos trukmė sutrumpinama viena valanda, išskyrus pagal sutrumpintą darbo laiko normą dirbančius darbuotojus, paliekant darbo užmokestį. Tiems darbuotojams, kurių darbo užmokestis priklauso nuo darbo normų, už šią sutrumpintą valandą mokamas jų vidutinis darbo užmokestis. Jeigu dėl darbo organizavimo ypatumų ar nepertraukiamos darbdavio veiklos sutrumpinti darbo dienos darbuotojui nėra galimybės, už šią valandą mokama kaip už viršvalandinį darbą.
 Papildyta straipsnio dalimi:
 Nr. XII-2688, 2016-11-03, paskelbta TAR 2016-11-09, i. k. 2016-26498
 Straipsnio dalies pakeitimai:
 [Nr. XIV-3034](../pakeitimai/2024/XIV-3034.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18430
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 Straipsnio dalies numeracijos pakeitimas:
 [Nr. XIV-1032](../pakeitimai/2022/XIV-1032.md), 2022-04-21, paskelbta TAR 2022-04-28, i. k. 2022-08775
 
 113 straipsnis. Darbo laiko režimas
 
-1. Darbo laiko režimas – darbo laiko normos paskirstymas per darbo dieną (pamainą), savaitę, mėnesį ar kitą apskaitinį laikotarpį, kuris negali viršyti trijų paeiliui einančių mėnesių. Darbdavys privalo tenkinti darbuotojo prašymą dirbti jo pageidaujamu darbo laiko režimu, kai to prašo nėščia, neseniai pagimdžiusi ar krūtimi maitinanti darbuotoja, darbuotojas, auginantis vaiką iki aštuonerių metų, darbuotojas, vienas auginantis vaiką iki keturiolikos metų arba vaiką su negalia iki aštuoniolikos metų, taip pat darbuotojas, pateikęs prašymą, pagrįstą sveikatos priežiūros įstaigos išvada apie jo sveikatos būklę arba būtinybe slaugyti ar prižiūrėti šeimos narį ar kartu su darbuotoju gyvenantį asmenį, jeigu dėl gamybinio būtinumo ar darbo organizavimo ypatumų tai nesudaro darbdaviui per didelių sąnaudų.
+1. Darbo laiko režimas – darbo laiko normos paskirstymas per darbo dieną (pamainą), savaitę, mėnesį ar kitą apskaitinį laikotarpį, kuris negali viršyti trijų paeiliui einančių mėnesių. Darbdavys privalo tenkinti darbuotojo prašymą dirbti jo pageidaujamu darbo laiko režimu, jeigu to prašo nėščia, neseniai pagimdžiusi ar krūtimi maitinanti darbuotoja, darbuotojas, auginantis vaiką iki aštuonerių metų, darbuotojas, vienas auginantis vaiką iki keturiolikos metų arba vaiką su negalia iki aštuoniolikos metų, taip pat darbuotojas, pateikęs prašymą, pagrįstą sveikatos priežiūros įstaigos dokumentu apie jo sveikatos būklę arba būtinybe slaugyti ar prižiūrėti šeimos narį ar kartu su juo gyvenantį asmenį, išskyrus atvejus, kai darbuotojo prašymo negalima tenkinti dėl darbdavio darbo organizavimo ar gamybos proceso ypatumų.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1189](../pakeitimai/2022/XIV-1189.md), 2022-06-28, paskelbta TAR 2022-07-11, i. k. 2022-15178
 [Nr. XIV-2704](../pakeitimai/2024/XIV-2628.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11228
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 2. Jeigu darbo teisės normos ar darbo sutartis nenustato kitaip, darbo laiko režimą vienam ar keliems darbuotojams (darbuotojų grupei) arba visiems darbuotojams darbovietėje nustato darbdavys, nustatydamas vieną iš šių darbo laiko režimo rūšių:
 
@@ -2017,11 +2036,14 @@ Papildyta straipsnio dalimi:
 
 3. Tiek aktyviai, tiek pasyviai budint darbuotojui turi būti sudarytos sąlygos pavalgyti ir pailsėti. Šių darbuotojų darbo laiko režimui ir apskaitai taikomos suminės darbo laiko apskaitos taisyklės.
 
-4. Darbuotojo buvimas ne darbovietėje, bet esant pasirengusiam atlikti tam tikrus veiksmus ar atvykti į darbovietę kilus būtinybei įprastiniu poilsio laiku (pasyvusis budėjimas namie), nelaikomas darbo laiku, išskyrus faktiškai atliktų veiksmų laiką. Toks budėjimas negali trukti ilgesnį kaip nepertraukiamą vienos savaitės per keturias savaites laikotarpį. Dėl tokio pasyviojo budėjimo namie turi būti susitarta darbo sutartyje ir darbuotojui mokama ne mažesnė kaip dvidešimt procentų dydžio vidutinio darbo užmokesčio per mėnesį priemoka už kiekvieną budėjimo ne darbovietėje savaitę. Už faktiškai atliktus veiksmus apmokama kaip už faktiškai dirbtą darbo laiką, tačiau neviršijantį šešiasdešimt valandų per savaitę. Asmuo negali būti skiriamas pasyviam budėjimui namie tą dieną, kurią jis nepertraukiamai dirbo ne mažiau kaip vienuolika valandų iš eilės.
+4. Darbuotojo buvimas ne darbovietėje, bet esant pasirengusiam atlikti tam tikrus veiksmus ar atvykti į darbovietę kilus būtinybei įprastiniu poilsio laiku (pasyvusis budėjimas namie) nelaikomas darbo laiku, išskyrus faktiškai atliktų veiksmų laiką. Toks budėjimas negali trukti ilgiau kaip vieną šimtą šešiasdešimt aštuonias valandas per keturias savaites. Dėl tokio pasyviojo budėjimo namie turi būti susitarta darbo sutartyje ir darbuotojui mokama ne mažesnė kaip dvidešimt procentų dydžio jo valandinio darbo užmokesčio priemoka už kiekvieną budėjimo ne darbovietėje valandą. Už faktiškai atliktus veiksmus mokama kaip už faktiškai dirbtą darbo laiką, tačiau neviršijantį šešiasdešimt valandų per savaitę. Asmuo negali būti skiriamas pasyviajam budėjimui namie tą dieną, kurią jis nepertraukiamai dirbo ne mažiau kaip vienuolika valandų iš eilės.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
-5. Pasyviai budėti ir pasyviai budėti namuose negalima skirti asmenų iki aštuoniolikos metų. Nėščios, neseniai pagimdžiusios ir krūtimi maitinančios darbuotojos, darbuotojai, auginantys vaiką iki keturiolikos metų arba vaiką su negalia iki aštuoniolikos metų, asmenį su negalia slaugantys darbuotojai, taip pat darbuotojai su negalia, jeigu to jiems nedraudžia sveikatos priežiūros įstaigos išvada, gali būti skiriami pasyviai budėti ir pasyviai budėti namuose tik su jų sutikimu.
+5. Pasyviai budėti ir pasyviai budėti namuose negalima skirti asmenų iki aštuoniolikos metų. Nėščios, neseniai pagimdžiusios ir krūtimi maitinančios darbuotojos, darbuotojai, auginantys vaiką iki keturiolikos metų arba vaiką su negalia iki aštuoniolikos metų, asmenį su negalia slaugantys darbuotojai, taip pat darbuotojai su negalia gali būti skiriami pasyviai budėti ir pasyviai budėti namuose tik su jų sutikimu.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2704](../pakeitimai/2024/XIV-2628.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11228
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 119 straipsnis. Viršvalandžiai
 
@@ -2041,9 +2063,11 @@ Straipsnio dalies pakeitimai:
 
 4. Dirbant viršvalandžius, negali būti pažeisti maksimaliojo darbo laiko ir minimaliojo poilsio laiko reikalavimai.
 
-5. Darbuotojai su negalia gali būti skiriami dirbti viršvalandinius darbus, jeigu to jiems nedraudžia sveikatos priežiūros įstaigos išvada, tik su jų sutikimu.
+5. Darbuotojai su negalia gali būti skiriami dirbti viršvalandinius darbus tik su jų sutikimu.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2704](../pakeitimai/2024/XIV-2628.md), 2024-06-13, paskelbta TAR 2024-06-20, i. k. 2024-11228
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 120 straipsnis. Darbo laiko apskaita
 
@@ -2222,9 +2246,13 @@ Straipsnio punkto pakeitimai:
 
 11) kiti įstatymų nustatyti laikotarpiai.
 
-5. Teisė pasinaudoti visomis ar dalimi kasmetinių atostogų (arba gauti piniginę kompensaciją už jas šio kodekso nustatytu atveju) prarandama praėjus trejiems metams nuo kalendorinių metų, kuriais buvo įgyta teisė į visos trukmės kasmetines atostogas, pabaigos, išskyrus atvejus, kai darbuotojas faktiškai negalėjo jomis pasinaudoti.
+5. Teisė pasinaudoti visomis ar dalimi kasmetinių atostogų (arba gauti piniginę kompensaciją už jas šio kodekso nustatytu atveju) prarandama praėjus trejiems metams nuo kalendorinių metų, kuriais buvo įgyta teisė į visos trukmės kasmetines atostogas, pabaigos, išskyrus atvejus, kai darbuotojas faktiškai negalėjo jomis pasinaudoti. Aukštesnio negu darbdavio lygmens kolektyvinėje sutartyje šis terminas gali būti sutrumpintas iki dvejų metų, taip pat numatyta piniginė kompensacija už kasmetinių atostogų dalį, viršijančią šio kodekso 126 straipsnio 2 dalyje nustatytą kasmetinių atostogų už dvejus darbo metus trukmę, nustatant šios kompensacijos apskaičiavimo ir mokėjimo taisykles.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
-6. Kasmetines atostogas pakeisti pinigine kompensacija draudžiama, išskyrus darbo santykių pasibaigimą, kai darbuotojui sumokama kompensacija už nepanaudotas visos trukmės kasmetines atostogas ar jų dalį, su šio straipsnio 5 dalyje nustatytais apribojimais.
+6. Kasmetines atostogas pakeisti pinigine kompensacija draudžiama, išskyrus darbo santykių pasibaigimą, kai darbuotojui sumokama kompensacija už nepanaudotas visos trukmės kasmetines atostogas ar jų dalį, taikant šio straipsnio 5 dalyje nustatytus apribojimus, ir išskyrus šio straipsnio 5 dalyje nurodytą atvejį, kai piniginė kompensacija už kasmetinių atostogų dalį numatyta aukštesnio negu darbdavio lygmens kolektyvinėje sutartyje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 128 straipsnis. Kasmetinių atostogų suteikimas
 
@@ -2330,7 +2358,9 @@ Straipsnio dalies pakeitimai:
 
 1. Darbuotojams po vaiko gimimo suteikiamos trisdešimties kalendorinių dienų trukmės tėvystės atostogos, kurios gali būti skaidomos į ne daugiau kaip dvi dalis. Šios atostogos suteikiamos bet kuriuo laikotarpiu nuo vaiko gimimo, iki vaikui sukanka vieni metai.
 
-2. Per vieną mėnesį nuo teismo sprendimo įvaikinti įsiteisėjimo (skubaus vykdymo atveju – per vieną mėnesį nuo sprendimo vykdymo pradžios) dienos darbuotojams suteikiamos trisdešimties kalendorinių dienų trukmės tėvystės atostogos, kurios gali būti skaidomos į ne daugiau kaip dvi dalis. Šioje dalyje nurodytos atostogos nesuteikiamos tuo atveju, kai įvaikintas sutuoktinio vaikas arba kai įtėviui tam pačiam vaikui prižiūrėti jau buvo suteiktos atostogos vaikui prižiūrėti.
+2. Per vieną mėnesį nuo teismo sprendimo įvaikinti įsiteisėjimo (skubaus vykdymo atveju – per vieną mėnesį nuo sprendimo vykdymo pradžios) dienos darbuotojams suteikiamos trisdešimties kalendorinių dienų trukmės tėvystės atostogos, kurios gali būti skaidomos į ne daugiau kaip dvi dalis. Šioje dalyje nurodytos atostogos nesuteikiamos tuo atveju, kai įvaikintas sutuoktinio vaikas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 3. Už šio straipsnio 1 ir 2 dalyse nustatytų atostogų laiką mokama išmoka Ligos ir motinystės socialinio draudimo įstatymo nustatytomis sąlygomis ir tvarka.
 
@@ -2484,9 +2514,10 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XV-969](../pakeitimai/2026/XV-969.md), 2026-05-21, paskelbta TAR 2026-05-25, i. k. 2026-08785
 
-4. Iš valstybės, savivaldybių ir valstybės socialinių fondų biudžetų ir kitų valstybės įsteigtų fondų lėšų finansuojamų įmonių, įstaigų ir organizacijų bei Lietuvos banko darbuotojų darbo apmokėjimo sąlygos nustatomos teisės aktų nustatyta tvarka.
+4. Biudžetinių įstaigų ir Lietuvos banko darbuotojų darbo apmokėjimo sąlygos nustatomos teisės aktų nustatyta tvarka.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-3034](../pakeitimai/2024/XIV-3034.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18430
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 5. Darbo apmokėjimo sistema turi būti parengta taip, kad ją taikant būtų išvengta bet kokio diskriminavimo lyties ir kitais pagrindais. Vyrams ir moterims už tokį patį ar vienodos vertės darbą turi būti mokamas vienodas darbo užmokestis. Toks pats darbas – atlikimas darbo veiklos, pagal objektyvius kriterijus vienodos ar tiek panašios į kitą darbo veiklą, kad abu darbuotojai gali būti sukeisti vietomis ir darbdavys dėl to nepatirtų didesnių sąnaudų. Vienodos vertės darbas – darbas, kuris, vertinant pagal šio straipsnio 3 dalyje nustatytus objektyvius ir lyties požiūriu neutralius kriterijus, laikomas tokios pat vertės kaip kitas palyginamasis darbas.
 Straipsnio dalies pakeitimai:
@@ -2574,11 +2605,15 @@ Straipsnio dalies pakeitimai:
 
 1. Darbo užmokestis darbuotojui mokamas ne rečiau kaip du kartus per mėnesį, o jeigu darbuotojas prašo, – kartą per mėnesį. Bet kuriuo atveju už darbą per kalendorinį mėnesį negali būti atsiskaitoma vėliau negu per dešimt darbo dienų nuo jo pabaigos, jeigu darbo teisės normos ar darbo sutartis nenustato kitaip.
 
-2. Darbo sutarčiai pasibaigus, visos darbuotojo su darbo santykiais susijusios išmokos išmokamos, kai nutraukiama darbo sutartis su darbuotoju, bet ne vėliau kaip iki darbo santykių pabaigos, nebent šalys susitaria, kad su darbuotoju bus atsiskaityta ne vėliau kaip per dešimt darbo dienų. Darbo užmokesčio ar su juo susijusių išmokų dalis, neviršijanti darbuotojo vieno mėnesio vidutinio darbo užmokesčio dydžio, visais atvejais turi būti sumokama ne vėliau kaip darbo santykių pasibaigimo dieną, nebent atleidimo metu buvo susitarta kitaip.
+2. Darbo sutarčiai pasibaigus, visos darbuotojo su darbo santykiais susijusios išmokos išmokamos, kai nutraukiama darbo sutartis su darbuotoju, bet ne vėliau kaip iki darbo santykių pabaigos, nebent šalys atleidimo metu susitaria, kad darbo užmokesčio ar su juo susijusių išmokų dalis, viršijanti darbuotojo vieno mėnesio vidutinio darbo užmokesčio dydį, bus išmokama kitu šalių sutartu laiku, tačiau ne vėliau kaip per tris mėnesius nuo darbuotojo atleidimo iš darbo dienos. Darbo užmokesčio ar su juo susijusių išmokų dalis, neviršijanti darbuotojo vieno mėnesio vidutinio darbo užmokesčio dydžio, visais atvejais turi būti sumokama ne vėliau kaip darbo santykių pasibaigimo dieną, nebent atleidimo metu buvo susitarta, kad su darbuotoju bus atsiskaityta ne vėliau kaip per dešimt darbo dienų nuo jo atleidimo iš darbo dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 147 straipsnis. Pavėluotas ar netinkamas darbo užmokesčio ir kitų su darbo santykiais susijusių išmokų mokėjimas
 
-1. Darbo santykiams nepasibaigus, kai dėl darbdavio kaltės pavėluotai išmokamas darbo užmokestis ar kitos su darbo santykiais susijusios išmokos, kartu su jomis darbuotojui, turinčiam darbo santykių, išmokami delspinigiai, kurių dydį tvirtina Lietuvos Respublikos socialinės apsaugos ir darbo ministras, jeigu darbo teisės normos nenustato didesnio delspinigių dydžio. Delspinigių dydį Lietuvos Respublikos socialinės apsaugos ir darbo ministras tvirtina kiekvienais metais iki vasario 1 dienos, atsižvelgdamas į Valstybės duomenų agentūros paskelbtą vartotojų kainų indeksą per praėjusius kalendorinius metus (lygindamas praėjusių metų gruodžio mėnesį su užpraeitų metų gruodžio mėnesiu). Darbdaviui iškėlus bankroto bylą arba pradėjus bankroto procedūrą ne teismo tvarka, delspinigių skaičiavimas nutraukiamas nuo teismo nutarties iškelti bankroto bylą įsiteisėjimo arba nuo kreditorių susirinkimo, kuriame kreditoriai nutarė įmonės bankroto procedūras vykdyti ne teismo tvarka, dienos.
+1. Darbo santykiams nepasibaigus, kai dėl darbdavio kaltės pavėluotai išmokamas darbo užmokestis ar kitos su darbo santykiais susijusios išmokos, kartu su jomis darbuotojui, turinčiam darbo santykių, nuo uždelstos sumokėti sumą dienos už kiekvieną uždelstą kalendorinę dieną išmokami delspinigiai, kurių dydį tvirtina Lietuvos Respublikos socialinės apsaugos ir darbo ministras, jeigu darbo teisės normos nenustato didesnio delspinigių dydžio. Delspinigių dydį Lietuvos Respublikos socialinės apsaugos ir darbo ministras tvirtina kiekvienais metais iki vasario 1 dienos, atsižvelgdamas į Valstybės duomenų agentūros paskelbtą vartotojų kainų indeksą per praėjusius kalendorinius metus (lygindamas praėjusių metų gruodžio mėnesį su užpraeitų metų gruodžio mėnesiu), padaugintą iš 5. Darbdaviui iškėlus bankroto bylą arba pradėjus bankroto procedūrą ne teismo tvarka, delspinigių skaičiavimas nutraukiamas nuo teismo nutarties iškelti bankroto bylą įsiteisėjimo arba nuo kreditorių susirinkimo, kuriame kreditoriai nutarė įmonės bankroto procedūras vykdyti ne teismo tvarka, dienos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 2. Darbo santykiams pasibaigus, jeigu darbdavys ne dėl darbuotojo kaltės uždelsė atsiskaityti su juo (šio kodekso 146 straipsnio 2 dalis), darbdavys privalo mokėti netesybas, kurių dydis – darbuotojo vidutinis darbo užmokestis per mėnesį, padaugintas iš uždelstų mėnesių skaičiaus. Jeigu uždelsta suma yra mažesnė negu darbuotojo vieno mėnesio vidutinis darbo užmokestis, netesybų dydį sudaro darbdavio uždelsta suma, padauginta iš uždelstų mėnesių skaičiaus. Jeigu uždelsto atsiskaitymo laikotarpis yra trumpesnis negu vienas mėnuo, netesybų dydį sudaro darbuotojo vidutinio darbo užmokesčio suma, apskaičiuota proporcingai uždelsto atsiskaitymo laikotarpiui.
 
@@ -2694,7 +2729,9 @@ Darbuotojas privalo atlyginti visą žalą šiais atvejais:
 
 2. Dėl išskaitos, kuri viršija vieno mėnesio darbuotojo vidutinio darbo užmokesčio dydį, arba jeigu praleisti išskaitos terminai, darbdavys žalos atlyginimo turi reikalauti darbo ginčams dėl teisės nagrinėti nustatyta tvarka.
 
-3. Darbdavio darbuotojui padaryta žala atlyginama darbo ginčams dėl teisės nagrinėti nustatyta tvarka.
+3. Darbdavio darbuotojui padaryta žala atlyginama šalių susitarimu arba, kilus ginčui, nustatyta darbo ginčų dėl teisės nagrinėjimo tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 157 straipsnis. Žalos atlyginimas reorganizavus darbdavį ar jam pasibaigus
 
@@ -2793,9 +2830,13 @@ DARBUOTOJŲ ATSTOVAI
 
 166 straipsnis. Darbuotojų atstovų nepriklausomumo garantijos
 
-1. Darbuotojų atstovai veikia laisvai ir nepriklausomai nuo kitų socialinės partnerystės šalių. Darbdaviui ar kitoms socialinės partnerystės šalims draudžiama daryti įtaką darbuotojų atstovų sprendimams ar kitaip kištis į darbuotojų atstovų veiklą. Darbdaviui, jo teisėtam atstovui ar įgaliotam asmeniui draudžiama nulemti priėmimą į darbą arba siūlyti išlaikyti darbo vietą, reikalaujant, kad darbuotojas nestotų į profesinę sąjungą ar išstotų iš jos. Darbdaviui, jo teisėtam atstovui ar įgaliotam asmeniui draudžiama organizuoti ir finansuoti organizacijas, siekiančias trukdyti profesinių sąjungų veiklą, ją nutraukti ar kontroliuoti. Valstybės, savivaldybės institucijos turi susilaikyti nuo kišimosi į darbuotojų atstovų veiklą, išskyrus atvejus, kai tai daroma įstatymų pagrindu dėl padaryto teisės pažeidimo.
+1. Darbuotojų atstovai veikia laisvai ir nepriklausomai nuo kitų socialinės partnerystės šalių. Darbdaviui ar kitoms socialinės partnerystės šalims draudžiama daryti įtaką darbuotojų atstovų sprendimams ar kitaip kištis į darbuotojų atstovų veiklą. Darbdaviui, jo teisėtam atstovui ar įgaliotam asmeniui draudžiama nulemti priėmimą į darbą arba siūlyti išlaikyti darbo vietą, reikalaujant, kad darbuotojas nestotų į profesinę sąjungą ar išstotų iš jos. Darbdaviui, jo teisėtam atstovui ar įgaliotam asmeniui draudžiama organizuoti ir finansuoti organizacijas, siekiančias trukdyti profesinių sąjungų veiklą, ją nutraukti ar kontroliuoti. Valstybės, savivaldybės institucijos turi susilaikyti nuo kišimosi į darbuotojų atstovų veiklą, išskyrus atvejus, kai tai daroma įstatymų pagrindu dėl padaryto teisės pažeidimo. Dėl smurto ir priekabiavimo, nukreipto prieš darbuotojų atstovus, mutatis mutandis taikomos šio kodekso 30 straipsnio nuostatos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
-2. Darbuotojų atstovai turi teisę kreiptis į darbo ginčus nagrinėjančius organus ir kitas kompetentingas institucijas dėl neteisėto kišimosi į jų veiklą, prašydami įpareigoti nutraukti tokius veiksmus, įpareigoti atlikti tam tikrus veiksmus ar atlyginti žalą.
+2. Darbuotojų atstovai turi teisę kreiptis į darbo ginčus nagrinėjančius organus ir kitas kompetentingas institucijas dėl neteisėto kišimosi į jų veiklą, taip pat dėl smurto ir priekabiavimo, nurodytų šio kodekso 30 straipsnyje, prašydami įpareigoti nutraukti tokius veiksmus, įpareigoti atlikti tam tikrus veiksmus ar atlyginti žalą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 3. Darbdavys ar kita socialinės partnerystės šalis turi teisę kreiptis į teismą, prašydami nutraukti darbuotojų atstovų veiksmus, kurie pažeidžia jų teises, Lietuvos Respublikos Konstituciją, šį kodeksą ar kitus įstatymus, ar šalių susitarimus.
 
@@ -3009,7 +3050,9 @@ Papildyta straipsnio punktu:
 
 175 straipsnis. Darbdavio ir darbo tarybos susitarimas
 
-1. Darbdavys ir darbo taryba gali sudaryti rašytinį susitarimą, kuriame būtų aptarti svarbiausi darbo tarybos kompetencijos įgyvendinimo, veiklos organizavimo, finansavimo, papildomų garantijų darbo tarybos nariams jų veiklos vykdymo laikotarpiu nustatymo ir kiti susiję klausimai, skatinantys darbo tarybos ir darbdavio bendradarbiavimą.
+1. Darbdavys ir darbo taryba gali sudaryti rašytinį susitarimą, kuriame būtų aptarti svarbiausi darbo tarybos funkcijų įgyvendinimo, veiklos organizavimo, finansavimo, darbo tarybos narių kvalifikacijos kėlimo sąlygų, papildomų garantijų darbo tarybos nariams jų veiklos vykdymo laikotarpiu nustatymo ir kiti su tuo susiję klausimai, skatinantys darbo tarybos ir darbdavio bendradarbiavimą. Visa darbo tarybos veikla ir darbo tarybos narių kvalifikacijos kėlimas finansuojami darbdavio lėšomis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 2. Darbdavio ir darbo tarybos susitarime negalima tartis dėl darbuotojų darbo sąlygų, darbo užmokesčio, darbo ir poilsio laiko ir kitų klausimų, kurie reglamentuotini darbdavio darbuotojams taikomoje kolektyvinėje sutartyje.
 
@@ -3104,14 +3147,16 @@ DARBDAVIŲ ATSTOVAI
 
 1. Darbdaviams socialinėje partnerystėje šakos, teritoriniu ar nacionaliniu lygmeniu atstovauja darbdavių organizacijos (asociacijos, federacijos, konfederacijos, susivienijimai ir kita).
 
-2. Socialinėje partnerystėje šakos ar nacionaliniu lygmeniu darbdaviams – iš valstybės, savivaldybių ir valstybės socialinių fondų biudžetų bei kitų valstybės įsteigtų fondų lėšų išlaikomoms įstaigoms, organizacijoms, taip pat įmonėms, įstaigoms ir organizacijoms, kurių savininko teises ir pareigas įgyvendina valstybė ar savivaldybė, – atstovauja Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
+2. Socialinėje partnerystėje šakos ar nacionaliniu lygmeniu darbdaviams – biudžetinėms įstaigoms, viešosioms įstaigoms, kurių savininkė ar dalininkė, turinti daugiau negu pusę balsų visuotiniame dalininkų susirinkime, yra valstybė ar savivaldybė, valstybės ar savivaldybės įmonėms, taip pat bendrovėms, kurių akcijos ar dalis akcijų, suteikiančių daugiau kaip 1/2 visų balsų šių bendrovių visuotiniame akcininkų susirinkime, priklauso valstybei ar savivaldybei nuosavybės teise, ar jų dukterinėms įmonėms – atstovauja Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
 Straipsnio dalies pakeitimai:
 Nr. XIII-413, 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10021
 [Nr. XIV-3034](../pakeitimai/2024/XIV-3034.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18430
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
-3. Socialinėje partnerystėje teritoriniu lygmeniu darbdaviams – iš savivaldybių biudžetų išlaikomoms įstaigoms, organizacijoms – atstovauja savivaldybės taryba, iš valstybės socialinių fondų biudžetų bei kitų valstybės įsteigtų fondų lėšų išlaikomoms įstaigoms, organizacijoms atstovauja Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija. Savivaldybės taryba taip pat atstovauja socialinėje partnerystėje teritoriniu lygmeniu toms įmonėms, įstaigoms ir organizacijoms, kurių savininko teises ir pareigas įgyvendina atitinkama savivaldybė.
+3. Socialinėje partnerystėje teritoriniu lygmeniu darbdaviams – iš savivaldybių biudžetų asignavimų išlaikomoms biudžetinėms įstaigoms, viešosioms įstaigoms, kurių savininkė ar dalininkė, turinti daugiau negu pusę balsų visuotiniame dalininkų susirinkime, yra savivaldybė, savivaldybės įmonėms, taip pat bendrovėms, kurių akcijos ar dalis akcijų, suteikiančių daugiau kaip 1/2 visų balsų šių bendrovių visuotiniame akcininkų susirinkime, priklauso savivaldybei nuosavybės teise, ar jų dukterinėms įmonėms – atstovauja savivaldybės taryba. Biudžetinėms įstaigoms, išskyrus iš savivaldybių biudžetų asignavimų išlaikomas biudžetines įstaigas, viešosioms įstaigoms, kurių savininkė ar dalininkė, turinti daugiau negu pusę balsų visuotiniame dalininkų susirinkime, yra valstybė, valstybės įmonėms, taip pat bendrovėms, kurių akcijos ar dalis akcijų, suteikiančių daugiau kaip 1/2 visų balsų šių bendrovių visuotiniame akcininkų susirinkime, priklauso valstybei nuosavybės teise, ar jų dukterinėms įmonėms atstovauja Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-3034](../pakeitimai/2024/XIV-3034.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18430
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 4. Šio straipsnio 2 ir 3 dalyse nustatytais atvejais Lietuvos Respublikos Vyriausybei ar jos įgaliotai institucijai ar savivaldybės tarybai mutatis mutandis taikomos darbdavių organizacijos teises ir pareigas reglamentuojančios teisės normos.
 
@@ -3336,7 +3381,9 @@ Gali būti sudaromos šios kolektyvinės sutartys:
 
 3. Teritorinės kolektyvinės sutarties šalimis yra toje teritorijoje veikiančios viena ar kelios profesinių sąjungų organizacijos, iš vienos pusės, ir viena ar kelios darbdavių organizacijos, iš kitos pusės.
 
-4. Šakos (gamybos, paslaugų, profesinės) kolektyvinės sutarties šalimis yra viena ar kelios šakos profesinių sąjungų organizacijos, iš vienos pusės, ir viena ar kelios atitinkamos šakos darbdavių organizacijos, iš kitos pusės. Šakos (gamybos, paslaugų, profesinės) kolektyvinė sutartis gali būti apribota tam tikra teritorija.
+4. Šakos (gamybos, paslaugų, profesinės) kolektyvinės sutarties šalys – viena ar kelios tam tikros šakos profesinių sąjungų organizacijos, iš vienos pusės, ir viena ar kelios tos pačios šakos darbdavių organizacijos, iš kitos pusės. Šakos (gamybos, paslaugų, profesinė) kolektyvinė sutartis gali būti taikoma tik tam tikroje teritorijoje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 5. Darbdavio ar darbovietės lygmens kolektyvinės sutarties šalys yra profesinė sąjunga, veikianti darbdavio lygmeniu, ir darbdavys. Jeigu darbdavio arba darbovietės lygmeniu veikia kelios profesinės sąjungos, darbdavio lygmens ar darbovietės lygmens kolektyvinę sutartį gali sudaryti profesinė sąjunga ir darbdavys arba jungtinė profesinių sąjungų atstovybė ir darbdavys.
 Straipsnio dalies pakeitimai:
@@ -3352,7 +3399,9 @@ Straipsnio dalies naikinimas:
 
 2. Nustatydamos kolektyvinės sutarties turinį jos šalys turi vadovautis teisingumo, protingumo ir sąžiningumo principais.
 
-3. Kolektyvinėse sutartyse, sudaromose nacionaliniu, šakos ar teritoriniu lygmeniu, įtvirtintomis darbo teisės normomis galima nukrypti nuo šiame kodekse ar kitose darbo teisės normose nustatytų imperatyvių taisyklių, išskyrus taisykles, susijusias su maksimaliuoju darbo ir minimaliuoju poilsio laiku, darbo sutarties sudarymu ar pasibaigimu, minimaliuoju darbo užmokesčiu, darbuotojų sauga ir sveikata, lyčių lygybe ir nediskriminavimu kitais pagrindais, jeigu kolektyvine sutartimi pasiekiama darbdavio ir darbuotojų interesų pusiausvyra. Ginčai dėl tokių normų teisėtumo nagrinėjami darbo ginčams dėl teisės nagrinėti nustatyta tvarka. Nustačius, kad kolektyvinės sutarties sąlyga prieštarauja šiame kodekse ar kitose darbo teisės normose nustatytoms imperatyvioms taisyklėms, ar kolektyvine sutartimi nėra pasiekiama darbdavio ir darbuotojų interesų pusiausvyra, ji negali būti taikoma, o taikoma šio kodekso ar darbo teisės normos taisyklė. Bet kuriuo atveju kolektyvinė sutartis gali gerinti darbuotojų padėtį, palyginti su ta, kuri nustatyta šiame kodekse ar kitose darbo teisės normose.
+3. Kolektyvinėse sutartyse, sudaromose nacionaliniu, šakos ar teritoriniu lygmeniu, įtvirtintomis darbo teisės normomis galima nukrypti nuo šiame kodekse ar kitose darbo teisės normose nustatytų imperatyvių taisyklių, išskyrus taisykles, susijusias su maksimaliuoju darbo ir minimaliuoju poilsio laiku, darbo sutarties sudarymu, minimaliuoju darbo užmokesčiu, darbuotojų sauga ir sveikata, lyčių lygybe ir nediskriminavimu kitais pagrindais, jeigu kolektyvine sutartimi pasiekiama darbdavio ir darbuotojų interesų pusiausvyra. Ginčai dėl tokių normų teisėtumo nagrinėjami darbo ginčams dėl teisės nagrinėti nustatyta tvarka. Nustačius, kad kolektyvinės sutarties sąlyga prieštarauja šiame kodekse ar kitose darbo teisės normose nustatytoms imperatyvioms taisyklėms ir kolektyvine sutartimi nėra pasiekiama darbdavio ir darbuotojų interesų pusiausvyra, ji negali būti taikoma, o taikoma šio kodekso ar darbo teisės normos taisyklė. Bet kuriuo atveju kolektyvinė sutartis gali gerinti darbuotojų padėtį, palyginti su ta, kuri nustatyta šiame kodekse ar kitose darbo teisės normose.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 4. Nacionalinėje (tarpšakinėje), teritorinėje ar šakos (gamybos, paslaugų, profesinės) kolektyvinėje sutartyje šalys gali aptarti:
 
@@ -3408,9 +3457,10 @@ Straipsnio punkto numeracijos pakeitimas:
 
 194 straipsnis. Kolektyvinių derybų viešajame sektoriuje ypatumai
 
-1. Darbdaviams ‒ iš valstybės, savivaldybių, valstybės socialinių fondų biudžetų ir kitų valstybės įsteigtų fondų lėšų išlaikomoms įstaigoms, organizacijoms ‒ atstovauja Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija, gavusi nacionalinio lygmens profesinių sąjungų organizacijos ar organizacijų pasiūlymą pradėti nacionalinio (tarpšakinio) lygmens kolektyvines derybas ar gavusi šakos lygmens profesinių sąjungų organizacijos ar organizacijų pasiūlymą pradėti šakos (gamybos, paslaugų, profesinės) lygmens kolektyvines derybas arba pati inicijuodama šias derybas, privalo pakviesti į jas atitinkamoje šakoje (gamybos, paslaugų, profesinėje) veikiančias privataus sektoriaus darbdavių organizacijas, kurios gali dalyvauti kartu šiose kolektyvinėse derybose. Šios nuostatos mutatis mutandis taikomos, kai socialinėje partnerystėje teritoriniu lygmeniu veikia savivaldybės institucijos.
+1. Darbdaviams ‒ biudžetinėms įstaigoms, viešosioms įstaigoms, kurių savininkė ar dalininkė, turinti daugiau negu pusę balsų visuotiniame dalininkų susirinkime, yra valstybė ar savivaldybė, valstybės ar savivaldybės įmonėms, taip pat bendrovėms, kurių akcijos ar dalis akcijų, suteikiančių daugiau kaip 1/2 visų balsų šių bendrovių visuotiniame akcininkų susirinkime, priklauso valstybei ar savivaldybei nuosavybės teise, ar jų dukterinėms įmonėms ‒ atstovauja Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija, gavusi nacionalinio lygmens profesinių sąjungų organizacijos ar organizacijų pasiūlymą pradėti nacionalinio (tarpšakinio) lygmens kolektyvines derybas arba gavusi šakos lygmens profesinių sąjungų organizacijos ar organizacijų pasiūlymą pradėti šakos (gamybos, paslaugų, profesinės) lygmens kolektyvines derybas, arba pati inicijuodama šias derybas, privalo pakviesti į jas atitinkamoje šakoje (gamybos, paslaugų, profesinėje) veikiančias privataus sektoriaus darbdavių organizacijas, galinčias kartu dalyvauti šiose kolektyvinėse derybose. Šios nuostatos mutatis mutandis taikomos, jeigu socialinėje partnerystėje teritoriniu lygmeniu veikia savivaldybės institucijos.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-3034](../pakeitimai/2024/XIV-3034.md), 2024-10-17, paskelbta TAR 2024-10-24, i. k. 2024-18430
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 2. Lietuvos Respublikos Vyriausybė gali pati tiesiogiai dalyvauti kolektyvinėse derybose kaip šakos (gamybos, paslaugų, profesinės) kolektyvinės sutarties šalis arba įgalioti dalyvauti atitinkamos valdymo srities ministeriją ar kitą Lietuvos Respublikos Vyriausybės įstaigą, ar įstaigą prie ministerijos.
 Straipsnio dalies pakeitimai:
@@ -3440,10 +3490,11 @@ Nr. XIII-413, 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10021
 
 197 straipsnis. Kolektyvinių sutarčių taikymas
 
-1. Kolektyvinės sutartys taikomos darbuotojams – jas sudariusių profesinių sąjungų nariams, išskyrus šio kodekso 140 straipsnio 3 dalyje nurodytą atvejį, kai darbo apmokėjimo sistema taikoma visiems darbuotojams, jos netvirtinant visuotiniame darbdavio darbuotojų susirinkime (konferencijoje). Jeigu profesinė sąjunga ir darbdavys susitaria dėl darbdavio lygmens ar darbovietės lygmens kolektyvinės sutarties taikymo visiems darbuotojams, ji taikoma visiems darbuotojams, jeigu ją patvirtina visuotinis darbdavio darbuotojų susirinkimas (konferencija). Konferencija – įmonės, įstaigos, organizacijos struktūriniuose organizaciniuose dariniuose išrinktų darbuotojų atstovų susirinkimas. Jeigu, nesant darbdavio lygmeniu veikiančios profesinės sąjungos, kolektyvinę sutartį sudaro šakos profesinė sąjunga, kuri šio kodekso nustatyta tvarka buvo įgaliota vesti derybas dėl darbdavio lygmens kolektyvinės sutarties, ir darbdavys, ši kolektyvinė sutartis taikoma visiems darbdavio darbuotojams, jeigu ją patvirtina visuotinis darbdavio darbuotojų susirinkimas (konferencija).
+1. Kolektyvinės sutartys taikomos darbuotojams – jas sudariusių profesinių sąjungų nariams, išskyrus šio kodekso 140 straipsnio 3 dalyje nurodytą atvejį, kai darbo apmokėjimo sistema taikoma visiems darbuotojams, jos netvirtinant visuotiniame darbdavio darbuotojų susirinkime (konferencijoje). Jeigu profesinė sąjunga ir darbdavys susitaria dėl darbdavio lygmens ar darbovietės lygmens kolektyvinės sutarties ar tam tikrų jos nuostatų taikymo visiems darbuotojams, ji taikoma visiems darbuotojams, jeigu ją ar tam tikras jos nuostatas patvirtina visuotinis darbdavio darbuotojų susirinkimas (konferencija). Konferencija – įmonės, įstaigos, organizacijos struktūriniuose organizaciniuose dariniuose išrinktų darbuotojų atstovų susirinkimas. Jeigu, nesant darbdavio lygmeniu veikiančios profesinės sąjungos, kolektyvinę sutartį sudaro šakos profesinė sąjunga, kuri šio kodekso nustatyta tvarka buvo įgaliota vesti derybas dėl darbdavio lygmens kolektyvinės sutarties, ir darbdavys ir jeigu ją ar tam tikras jos nuostatas patvirtina visuotinis darbdavio darbuotojų susirinkimas (konferencija), ši kolektyvinė sutartis ar tam tikros jos nuostatos taikomos visiems darbdavio darbuotojams.
 Straipsnio dalies pakeitimai:
 Nr. XIII-413, 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10021
 [Nr. XV-969](../pakeitimai/2026/XV-969.md), 2026-05-21, paskelbta TAR 2026-05-25, i. k. 2026-08785
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 2. Darbdavio ar darbovietės lygmens kolektyvinę sutartį privalo taikyti darbdavys – šios sutarties šalis.
 
@@ -3464,6 +3515,10 @@ Nr. XIII-413, 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10021
 2) darbdavio lygmens ir teritorinė kolektyvinė sutartis, jam taikoma teritorinė kolektyvinė sutartis, nebent teritorinėje kolektyvinėje sutartyje leidžiama darbdavio lygmens kolektyvine sutartimi nukrypti nuo joje nustatytų sąlygų;
 
 3) šakos ir teritorinė kolektyvinė sutartis, jam taikomos lex specialis kolektyvinės sutarties nuostatos.
+
+5. Jeigu nacionalinės (tarpšakinės), teritorinės arba šakos (gamybos, paslaugų, profesinės) kolektyvinės sutarties šalys susitaria dėl tam tikrų kolektyvinės sutarties nuostatų taikymo visiems šią sutartį pasirašiusių darbdavių organizacijų narių darbuotojams, šios nuostatos taikomos visiems darbdavių, šią kolektyvinę sutartį pasirašiusių darbdavių organizacijų narių darbuotojams atitinkamoje kolektyvinėje sutartyje nustatyta tvarka. Šalys sprendimą išplėsti tam tikrų kolektyvinės sutarties nuostatų taikymą biudžetinių įstaigų, viešųjų įstaigų, kurių savininkė ar dalininkė, turinti daugiau negu pusę balsų visuotiniame dalininkų susirinkime, yra valstybė ar savivaldybė, valstybės ar savivaldybės įmonių, taip pat bendrovių, kurių akcijos ar dalis akcijų, suteikiančių daugiau kaip 1/2 visų balsų šių bendrovių visuotiniame akcininkų susirinkime, priklauso valstybei ar savivaldybei nuosavybės teise, ar jų dukterinių įmonių darbuotojams priima gavusios Lietuvos Respublikos finansų ministerijos išvadą.
+Papildyta straipsnio dalimi:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 198 straipsnis. Kolektyvinės sutarties taikymo srities išplėtimas
 
@@ -3656,19 +3711,20 @@ DALYVAVIMAS JURIDINIO ASMENS VALDYME
 
 210 straipsnis. Darbuotojų atstovų dalyvavimas juridinio asmens valdyme
 
-1. Šio kodekso, Lietuvos Respublikos biudžetinių įstaigų įstatymo, Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo ir Lietuvos Respublikos viešųjų įstaigų įstatymo nustatytais atvejais ir tvarka darbuotojų atstovai turi teisę skirti dalį juridinio asmens kolegialaus valdymo ar priežiūros organo, kuris skiriamas ar renkamas pagal šių juridinių asmenų veiklą reglamentuojančius teisės aktus ar steigimo dokumentus, narių.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2260](../pakeitimai/2023/XIV-2260.md), 2023-11-16, paskelbta TAR 2023-11-29, i. k. 2023-22993
+1. Šio kodekso, Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo, Lietuvos Respublikos biudžetinių įstaigų įstatymo, Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymo ir Lietuvos Respublikos viešųjų įstaigų įstatymo nustatytais atvejais ir tvarka darbuotojų atstovai turi teisę skirti dalį juridinio asmens kolegialaus valdymo ar priežiūros organo, kuris skiriamas ar renkamas pagal šių juridinių asmenų veiklą reglamentuojančius teisės aktus ar steigimo dokumentus, narių.
 
-2. Darbuotojų atstovų paskirti nariai turi tokias pačias teises ir pareigas, kaip ir kiti juridinio asmens kolegialaus valdymo ar priežiūros organo nariai.
+2. Darbuotojų atstovų paskirti nariai turi teisę darbdavio lėšomis kelti kvalifikaciją, reikalingą atliekant pareigas juridinio asmens kolegialaus valdymo ar priežiūros organe, ir turi tokias pačias teises ir pareigas, kaip ir kiti juridinio asmens kolegialaus valdymo ar priežiūros organo nariai.
 
-3. Darbuotojų dalyvavimą priimant sprendimus Europos bendrovėse, Europos kooperatinėse bendrovėse ir bendrovėse, po vienos valstybės ribas peržengiančio ribotos atsakomybės bendrovių pertvarkymo, jungimosi ar skaidymo veiksiančiose ribotos atsakomybės bendrovėse nustato specialūs įstatymai.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1875](../pakeitimai/2023/XIV-1875.md), 2023-04-06, paskelbta TAR 2023-04-19, i. k. 2023-07540
+3. Darbuotojų dalyvavimą priimant sprendimus Europos bendrovėse, Europos kooperatinėse bendrovėse ir po vienos valstybės ribas peržengiančio ribotos atsakomybės bendrovių pertvarkymo, jungimosi ar skaidymo veiksiančiose ribotos atsakomybės bendrovėse nustato specialūs įstatymai.
+
+Straipsnio pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 211 straipsnis. Darbuotojų atstovų teisės skirti juridinio asmens kolegialaus valdymo ar priežiūros organo narius įgyvendinimas
 
-1. Teisę skirti dalį įmonės, įstaigos ar organizacijos kolegialaus valdymo ar priežiūros organo narių, kaip nurodyta šio kodekso 210 straipsnyje, turi darbdavio lygmeniu veikiantys darbuotojų atstovavimą įgyvendinantys asmenys.
+1. Teisę būti paskirtiems įmonės, įstaigos ar organizacijos kolegialaus valdymo ar priežiūros organo nariais ar (ir) teisę skirti dalį įmonės, įstaigos ar organizacijos kolegialaus valdymo ar priežiūros organo narių, kaip nurodyta šio kodekso 210 straipsnyje, turi darbdavio lygmeniu veikiantys darbuotojų atstovavimą įgyvendinantys asmenys. Kolegialaus valdymo ar priežiūros organo nariais gali būti skiriami ir nacionaliniu, šakos ar teritoriniu lygmeniu veikiančių profesinių sąjungų organizacijų atstovai.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 2. Juridinio asmens, kurio veiklą reglamentuojantys teisės aktai ar steigimo dokumentai numato darbuotojų atstovų teisę skirti ar rinkti juridinio asmens kolegialaus valdymo ar priežiūros organo narius, vadovas ne vėliau kaip prieš dvidešimt darbo dienų iki juridinio asmens kolegialaus valdymo ar priežiūros organo sudarymo dienos privalo pranešti darbuotojų atstovui, nurodytam šio straipsnio 1 dalyje, apie jų teisę skirti juridinio asmens kolegialaus valdymo ar priežiūros organo narius naujai sudaromo organo kadencijai.
 
@@ -3676,7 +3732,9 @@ Straipsnio dalies pakeitimai:
 
 4. Darbuotojų atstovų paskirti nariai gali būti iki jų kadencijos pabaigos atšaukti jį paskyrusio darbuotojų atstovo sprendimu su sąlyga, kad darbuotojų atstovas iš karto paskiria naujus juridinio asmens kolegialaus valdymo ar priežiūros organo narius.
 
-5. Darbuotojų atstovų skiriamas juridinio asmens valdymo ar priežiūros organo narys turi būti to juridinio asmens darbuotojas. Darbo sutarties su juo pasibaigimas nutraukia narystę juridinio asmens kolegialaus valdymo ar priežiūros organe.
+5. Jeigu darbuotojų atstovų skiriamas juridinio asmens kolegialaus valdymo ar priežiūros organo narys yra to juridinio asmens darbuotojas, darbo sutarties su juo pasibaigimas nutraukia narystę juridinio asmens kolegialaus valdymo ar priežiūros organe.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 212 straipsnis. Darbuotojų atstovų dalyvavimas darbdaviui priimant kitus sprendimus
 
@@ -3754,7 +3812,9 @@ DARBO GINČŲ DĖL TEISĖS NAGRINĖJIMAS
 Straipsnio dalies pakeitimai:
 [Nr. XV-969](../pakeitimai/2026/XV-969.md), 2026-05-21, paskelbta TAR 2026-05-25, i. k. 2026-08785
 
-2. Nagrinėdamas kolektyvinius darbo ginčus dėl teisės, darbo ginčą nagrinėjantis organas turi teisę darbo teisės normas ar šalių susitarimus pažeidusiai šaliai kitos šalies naudai skirti iki 3 000 eurų baudą. Baudos dydis turi būti proporcingas pažeidimo sunkumui ir atgrasyti nuo teisės pažeidimo ateityje.
+2. Nagrinėdamas kolektyvinius darbo ginčus dėl teisės, darbo ginčą nagrinėjantis organas turi teisę darbo teisės normas ar šalių susitarimus pažeidusiai šaliai kitos šalies naudai skirti iki 10 Lietuvos Respublikos Vyriausybės patvirtintos minimaliosios mėnesinės algos, galiojusios pažeidimo padarymo dieną, dydžių baudą. Baudos dydis turi būti proporcingas pažeidimo sunkumui ir atgrasyti nuo teisės pažeidimo ateityje.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 3. Darbo ginčų komisijoje darbo ginčai dėl teisės nagrinėjami nemokamai ir ginčo šalių patirtos bylinėjimosi išlaidos nepriteisiamos.
 Papildyta straipsnio dalimi:
@@ -4026,11 +4086,15 @@ KOLEKTYVINIŲ DARBO GINČŲ DĖL INTERESŲ NAGRINĖJIMAS
 
 1. Kolektyvinį darbo ginčą dėl interesų pirmiausia privaloma išnagrinėti abiejų tokio ginčo šalių sudarytoje kolektyvinio darbo ginčo dėl interesų komisijoje (toliau – ginčo komisija).
 
-2. Ginčo komisijos sudarymą inicijuoja darbuotojų atstovai, raštu skirdami į ją ne daugiau kaip penkis narius. Per penkias darbo dienas nuo šio pasiūlymo gavimo darbdavys (darbdavių organizacija) į šią komisiją skiria ne daugiau kaip penkis narius. Šalių sutarimu ginčo komisijos narių skaičius gali būti ir kitoks.
+2. Ginčo komisijos sudarymą inicijuoja darbuotojų atstovai, raštu skirdami į ją ne daugiau kaip penkis narius. Per tris darbo dienas nuo šio pasiūlymo gavimo dienos darbdavys (darbdavių organizacija) į šią komisiją skiria ne daugiau kaip penkis narius. Šalių sutarimu ginčo komisijos narių skaičius gali būti ir kitoks.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 3. Ginčo komisija savo bendru sutarimu nustato kolektyvinio darbo ginčo dėl interesų nagrinėjimo tvarką ir sąlygas, pirmininkavimo tvarką. Į ginčo komisijos posėdį komisijos nariai gali pakviesti specialistų (konsultantų, ekspertų ir kitų). Darbdavys ginčo komisijai turi sudaryti tinkamas darbo sąlygas: suteikti patalpas ir būtiną informaciją.
 
-4. Ginčo komisija kolektyvinį darbo ginčą dėl interesų privalo išnagrinėti per dešimt kalendorinių dienų, jeigu ginčo komisija savo bendru sutarimu nenustatė kitokio termino.
+4. Ginčo komisija kolektyvinį darbo ginčą dėl interesų privalo išnagrinėti per penkias darbo dienas nuo komisijos sudarymo dienos, jeigu ginčo komisija bendru savo narių sutarimu nenustatė kitokio termino.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 5. Ginčo komisijos sprendimas turi būti įformintas protokolu, kurį pasirašo kiekvienos šalies įgalioti asmenys.
 
@@ -4059,9 +4123,10 @@ Straipsnio dalies pakeitimai:
 
 4. Tarpininką pasirenka ginčo komisija bendru sutarimu. Per dešimt darbo dienų nuo ginčo komisijos sprendimo nesutarus dėl tarpininko, tarpininkavimo stadija laikoma baigta.
 
-5. Tarpininkų atlygio ir kelionės išlaidų dydį ir apmokėjimo tvarką nustato Lietuvos Respublikos Vyriausybė ar jos įgaliota institucija.
+5. Tarpininkų darbas apmokamas Lietuvos Respublikos biudžetinių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo nustatyta tvarka. Tarpininkų kelionės išlaidų dydžius ir apmokėjimo tvarką nustato Lietuvos Respublikos socialinės apsaugos ir darbo ministras.
 Straipsnio dalies pakeitimai:
 Nr. XIII-413, 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10021
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 6. Tarpininkai privalo saugoti savo veikloje sužinotą konfidencialią informaciją.
 
@@ -4194,7 +4259,9 @@ Nr. XIII-413, 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10021
 
 2. Pagal trukmę streikas gali būti:
 
-1) įspėjamasis, kuris trunka ne ilgiau kaip dvi valandas;
+1) įspėjamasis, kuris trunka ne ilgiau kaip keturias valandas;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 2) tikrasis.
 
@@ -4214,7 +4281,9 @@ Nr. XIII-413, 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10021
 
 4) streiko komitetas;
 
-5) profesinių sąjungų narių balsavimo dokumentai, įrodantys pritarusių streikui profesinių sąjungų narių skaičių.
+5) pritarusių streikui profesinių sąjungų narių skaičius.
+Straipsnio punkto pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 4. Visus dokumentus, įskaitant balsavimo biuletenius, balsavimo protokolą ir kitus susijusius dokumentus, profesinė sąjunga turi saugoti trejus metus.
 
@@ -4230,9 +4299,13 @@ Nr. XIII-413, 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10021
 
 1. Darbdavių įmonėse ir šakose, kurios teikia neatidėliotinas (gyvybines) paslaugas visuomenei, tikrojo ir įspėjamojo streiko metu turi būti užtikrintas minimalus šių paslaugų teikimas visuomenei.
 
-2. Minimalias teiktinas paslaugas savo susitarimu per tris darbo dienas nuo įspėjimo apie būsimą tikrąjį streiką įteikimo darbdaviui dienos (įspėjamojo streiko atveju – per vieną darbo dieną) nustato kolektyvinio darbo ginčo dėl interesų šalys ir apie tai raštu informuoja atitinkamai Lietuvos Respublikos Vyriausybę, savivaldybės institucijas. Šalims nesusitarus dėl minimalių paslaugų teikimo, per penkias darbo dienas nuo vienos iš šalių kreipimosi minimalias teiktinas paslaugas nustato darbo ginčą dėl teisės nagrinėjantis organas.
+2. Minimalias teiktinas paslaugas, numatytas šio straipsnio 4 dalyje, bendru susitarimu per tris darbo dienas nuo įspėjimo apie būsimą tikrąjį streiką įteikimo darbdaviui dienos (įspėjamojo streiko atveju – per vieną darbo dieną) nustato kolektyvinio darbo ginčo dėl interesų šalys ir apie tai raštu informuoja atitinkamai Lietuvos Respublikos Vyriausybę, savivaldybės institucijas. Šalims nesusitarus dėl šių minimalių paslaugų teikimo, per penkias darbo dienas nuo vienos iš šalių kreipimosi dienos šias minimalias teiktinas paslaugas nustato teismas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
-3. Minimalių paslaugų teikimą užtikrina streiko komitetas, darbdavys ir jų paskirti darbuotojai. Jeigu kolektyvinio darbo ginčo dėl interesų šalys mano, kad yra reikalinga, iki streiko pradžios jos sudaro darbuotojų, kurie streiko metu privalės dirbti, sąrašą ir taip užtikrina minimalių paslaugų teikimą.
+3. Minimalių paslaugų teikimą užtikrina darbdavys ir jo paskirti darbuotojai, streiko komitetui bendradarbiaujant su darbdaviu. Jeigu kolektyvinio darbo ginčo dėl interesų šalys nusprendžia, jos iki streiko pradžios sudaro darbuotojų, kurie streiko metu privalės dirbti, sąrašą ir taip užtikrina minimalių paslaugų teikimą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 4. Neatidėliotinomis (gyvybinėmis) paslaugomis visuomenei laikomos:
 
@@ -4278,7 +4351,9 @@ Straipsnio dalies pakeitimai:
 
 1. Niekas negali būti verčiamas dalyvauti arba atsisakyti dalyvauti streike. Streiko laikotarpiu streike dalyvaujantiems darbuotojams darbo sutarties vykdymas sustabdomas išsaugant darbo stažą ir teisės aktų nustatyta tvarka teisę į socialinį draudimą.
 
-2. Streike dalyvaujantiems darbuotojams nemokamas darbo užmokestis, jie atleidžiami nuo įsipareigojimų atlikti savo darbo funkcijas.
+2. Streike dalyvaujantiems darbuotojams nemokamas darbo užmokestis, jie atleidžiami nuo įsipareigojimų atlikti darbo funkcijas. Tris mėnesius nuo streiko pabaigos dienos negali būti pablogintos streike dalyvavusių darbuotojų būtinosios darbo sutarties sąlygos, palyginti su ankstesnėmis jų būtinosiomis darbo sutarties sąlygomis ar palyginti su kitų tos pačios kategorijos darbuotojų būtinosiomis darbo sutarties sąlygomis, prieš tai raštu neinformavus profesinės sąjungos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 3. Derybose dėl streiko užbaigimo gali būti susitarta, kad streike dalyvaujantiems darbuotojams bus išmokėtas visas darbo užmokestis arba jo dalis.
 
@@ -4297,9 +4372,11 @@ Straipsnio dalies pakeitimai:
 Papildyta straipsnio dalimi:
 Nr. XIII-413, 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10021
 
-7. Streiko metu darbdaviui draudžiama į streikuotojų vietas priimti naujus darbuotojus, išskyrus atvejus, kai būtina užtikrinti minimalių paslaugų teikimą, bet nėra galimybės to padaryti šio kodekso nustatyta tvarka ir sąlygomis.
+7. Streiko metu darbdaviui draudžiama į streikuotojų vietas priimti naujus darbuotojus, išskyrus atvejus, kai būtina užtikrinti minimalių paslaugų teikimą, bet nėra galimybės to padaryti šio kodekso nustatyta tvarka ir sąlygomis, taip pat draudžiama bet kokiais būdais skatinti darbuotojus nestreikuoti.
 Papildyta straipsnio dalimi:
 Nr. XIII-413, 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10021
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 8. Šio straipsnio 7 dalyje nurodyti ribojimai netaikomi, jeigu šio kodekso nustatyta tvarka paskelbiamas lokautas.
 Papildyta straipsnio dalimi:
@@ -4307,9 +4384,13 @@ Nr. XIII-413, 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10021
 
 251 straipsnis. Streiko teisėtumas
 
-1. Darbdavys ar darbdavių organizacija, gavę profesinės sąjungos ar profesinių sąjungų organizacijos pranešimą apie priimtą sprendimą skelbti streiką, turi teisę per penkias darbo dienas nuo pranešimo gavimo dienos kreiptis į teismą dėl streiko teisėtumo. Taikyti kitų įstatymų nustatytas laikinąsias apsaugos priemones, išskyrus nustatytas šio kodekso 252 straipsnyje, draudžiama.
+1. Darbdavys ar darbdavių organizacija, gavę profesinės sąjungos ar profesinių sąjungų organizacijos pranešimą apie priimtą sprendimą skelbti streiką, turi teisę per tris darbo dienas nuo pranešimo gavimo dienos kreiptis į teismą dėl streiko teisėtumo. Taikyti kitų įstatymų nustatytas laikinąsias apsaugos priemones, išskyrus nustatytas šio kodekso 252 straipsnyje, draudžiama.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
-2. Teismas bylą dėl streiko teisėtumo turi išnagrinėti per penkias darbo dienas. Bylos dėl streiko teisėtumo nagrinėjimo dalyku negali būti iškeltų reikalavimų ekonominiai ir socialiniai motyvai.
+2. Teismas bylą dėl streiko teisėtumo turi išnagrinėti per penkias darbo dienas. Pirmosios instancijos teismo sprendimas dėl streiko teisėtumo gali būti skundžiamas apeliacine tvarka per penkias darbo dienas nuo sprendimo priėmimo dienos. Apeliacinės instancijos teismas bylą pagal apeliacinį skundą dėl neįsiteisėjusio pirmosios instancijos teismo sprendimo turi išnagrinėti ne vėliau kaip per dešimt darbo dienų nuo apeliacinio skundo gavimo teisme dienos. Bylos dėl streiko teisėtumo nagrinėjimo dalyku negali būti iškeltų reikalavimų ekonominės ir socialinės priežastys.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 3. Teismas pripažįsta streiką neteisėtu, jeigu jo tikslai prieštarauja Lietuvos Respublikos Konstitucijai, šiam kodeksui, kitiems įstatymams. Streikas taip pat pripažįstamas neteisėtu, jeigu jis:
 
@@ -4323,7 +4404,9 @@ Nr. XIII-413, 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10021
 
 252 straipsnis. Streiko atidėjimas ar sustabdymas
 
-1. Jeigu kyla tiesioginė grėsmė, kad streiko metu nebus vykdomas kolektyvinio darbo ginčo dėl interesų šalių susitarimas ar darbo arbitražo sprendimas dėl minimalių paslaugų teikimo įmonėse, įstaigose, organizacijose ir šakose, teikiančiose neatidėliotinas (gyvybines) paslaugas, ir tai gali sukelti pavojų žmonių gyvybei, sveikatai ir saugumui, teismas turi teisę šiose įmonėse, įstaigose, organizacijose ir šakose penkiolikai darbo dienų atidėti dar neprasidėjusį streiką, o prasidėjusį streiką tokiam pačiam laikui sustabdyti.
+1. Jeigu kyla tiesioginė grėsmė, kad streiko metu nebus vykdomas kolektyvinio darbo ginčo dėl interesų šalių susitarimas ar teismo sprendimas dėl minimalių paslaugų teikimo įmonėse, įstaigose, organizacijose ir šakose, teikiančiose neatidėliotinas (gyvybines) paslaugas, ir tai gali sukelti pavojų žmonių gyvybei, sveikatai ir saugumui, teismas turi teisę šiose įmonėse, įstaigose, organizacijose ir šakose penkiolikai darbo dienų atidėti dar neprasidėjusį streiką, o prasidėjusį streiką tokiam pačiam laikui sustabdyti.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 2. Į teismą dėl streiko atidėjimo ar sustabdymo šio straipsnio 1 dalyje nustatytais atvejais gali kreiptis darbdavys ar darbdavių organizacija.
 
@@ -4335,7 +4418,9 @@ Nr. XIII-413, 2017-06-06, paskelbta TAR 2017-06-14, i. k. 2017-10021
 
 2) šalims susitarus nutraukti streiką;
 
-3) profesinei sąjungai ar profesinių sąjungų organizacijai pripažinus, kad toliau tęsti streiką netikslinga.
+3) profesinės sąjungos ar profesinių sąjungų organizacijos įstatuose nustatyta tvarka valdymo organui priėmus sprendimą pripažinti, kad toliau tęsti streiką netikslinga.
+Straipsnio punkto pakeitimai:
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
 
 2. Pasibaigus streikui, darbai turi būti atnaujinti ne vėliau kaip kitą darbo dieną (pamainą).
 
@@ -4671,3 +4756,8 @@ Lietuvos Respublikos darbo kodekso 14, 30, 35, 36, 41, 42, 56, 57, 59, 62, 72-1,
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-969](../pakeitimai/2026/XV-969.md), 2026-05-21, paskelbta TAR 2026-05-25, i. k. 2026-08785
 Lietuvos Respublikos darbo kodekso 23, 26, 39, 40, 41, 42, 48, 51, 52, 65, 71, 79, 131, 140, 147, 148, 197, 217, 219, 226 straipsnių ir priedo pakeitimo įstatymas
+
+43.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1058](../pakeitimai/2026/XV-1058.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11231
+Lietuvos Respublikos darbo kodekso 33, 36, 40, 41, 49, 52, 58, 59, 60, 112, 113, 118, 119, 127, 133, 140, 146, 147, 156, 166, 175, 181, 192, 193, 194, 197, 210, 211, 217, 236, 237, 244, 245, 247, 250, 251, 252 ir 253 straipsnių pakeitimo įstatymas
