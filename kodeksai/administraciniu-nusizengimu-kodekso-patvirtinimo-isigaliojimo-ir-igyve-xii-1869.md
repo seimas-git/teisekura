@@ -6455,25 +6455,22 @@ Straipsnio pakeitimai:
 
 314 straipsnis. Kultūros paveldo apsaugos reikalavimų pažeidimas
 
-1. Įstatymuose nustatytų kultūros paveldo apsaugos reikalavimų pažeidimas
-užtraukia baudą asmenims nuo vieno šimto penkiasdešimt iki trijų šimtų eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo trijų šimtų iki aštuonių šimtų šešiasdešimt eurų.
+1. Kultūrinę vertę turinčių kilnojamųjų daiktų paieškos vykdant kasinėjimus ar naudojantis metalo ieškikliais arba bet kokia kita paieškos įranga reikalavimų pažeidimas
+užtraukia baudą asmenims nuo dviejų šimtų šešiasdešimt iki penkių šimtų šešiasdešimt eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo penkių šimtų šešiasdešimt iki vieno tūkstančio dviejų šimtų eurų.
 
 2. Šio straipsnio 1 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
-užtraukia baudą asmenims nuo trijų šimtų iki penkių šimtų aštuoniasdešimt eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo penkių šimtų penkiasdešimt iki vieno tūkstančio penkių šimtų eurų.
-
-3. Įstatymuose nustatytų kultūros paveldo apsaugos reikalavimų pažeidimas atliekant tvarkybos, statybos darbus, šių darbų projektavimo ar planavimo darbus
-užtraukia baudą asmenims nuo trijų šimtų iki penkių šimtų šešiasdešimt eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo aštuonių šimtų penkiasdešimt iki vieno tūkstančio penkių šimtų eurų.
-
-4. Šio straipsnio 3 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
-užtraukia baudą asmenims nuo penkių šimtų penkiasdešimt iki vieno tūkstančio dviejų šimtų eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo vieno tūkstančio keturių šimtų iki dviejų tūkstančių keturių šimtų eurų.
-
-5. Kultūrinę vertę turinčių kilnojamųjų daiktų paieškos vykdant kasinėjimus ar naudojantis metalo ieškikliais arba bet kokia kita paieškos įranga reikalavimų pažeidimas
-užtraukia baudą asmenims nuo trijų šimtų iki penkių šimtų šešiasdešimt eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo penkių šimtų šešiasdešimt iki vieno tūkstančio dviejų šimtų eurų.
-
-6. Šio straipsnio 5 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
 užtraukia baudą asmenims nuo penkių šimtų šešiasdešimt iki vieno tūkstančio dviejų šimtų eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo vieno tūkstančio dviejų šimtų iki dviejų tūkstančių trijų šimtų eurų.
 
-7. Už šio straipsnio 5, 6 dalyse numatytus administracinius nusižengimus privaloma skirti nusižengimo padarymo įrankių, priemonių ir uždraustos veikos rezultatų konfiskavimą.
+3. Įstatymuose nustatytų kultūros paveldo apsaugos reikalavimų pažeidimas
+užtraukia baudą asmenims nuo trijų šimtų iki šešių šimtų šešiasdešimt eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo aštuonių šimtų penkiasdešimt iki keturių tūkstančių eurų.
+
+4. Šio straipsnio 3 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,
+užtraukia baudą asmenims nuo šešių šimtų šešiasdešimt iki vieno tūkstančio trijų šimtų dvidešimt eurų ir juridinių asmenų vadovams ar kitiems atsakingiems asmenims – nuo keturių tūkstančių iki šešių tūkstančių eurų.
+
+5. Už šio straipsnio 1, 2 dalyse numatytus administracinius nusižengimus privaloma skirti nusižengimo padarymo įrankių, priemonių ir uždraustos veikos rezultatų konfiskavimą.
+
+Straipsnio pakeitimai:
+[Nr. XV-549](../pakeitimai/2026/XIV-2576.md), 2025-11-18, paskelbta TAR 2025-12-02, i. k. 2025-20533
 
 3141 straipsnis. Melagingos informacijos pateikimas dėl kultūros vertybių įvežimo ir importo pažeidžiant Reglamento (ES) 2019/880 nuostatas
 
@@ -11530,7 +11527,7 @@ Straipsnio punkto pakeitimai:
 [Nr. XIV-3131](../pakeitimai/2024/XIV-2815.md), 2024-11-12, paskelbta TAR 2024-11-22, i. k. 2024-20370
 [Nr. XV-732](../pakeitimai/2025/XV-732.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23026
 
-31) aplinkos apsaugos valstybinės priežiūros pareigūnai – dėl šio kodekso 48 straipsnio 1, 2 dalyse, 92 straipsnio 1 dalyje, 114 straipsnyje, 235, 236, 2361, 237, 238, 239, 241 straipsniuose, 242 straipsnio 1, 2, 3 dalyse, 243 straipsnyje, 2432 straipsnio 1 dalyje, 244, 246, 247 straipsniuose, 2471 straipsnio 3, 4 dalyse, 248, 2481, 2482, 2483, 249, 250, 251, 2511, 252, 2521, 253, 255, 2551, 256, 257, 258, 259, 260, 262, 264, 265, 266, 267 straipsniuose, 268 straipsnio 1, 2, 3, 4, 5, 6 dalyse, 269, 270, 2701, 2702 straipsniuose, 271 straipsnio 1, 2, 3, 4, 6, 7, 8 dalyse, 272, 273, 274, 275, 276, 277, 278, 279, 280 straipsniuose, 281 straipsnio 1, 2, 3, 4, 5, 61, 7, 8, 9 dalyse, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293 straipsniuose, 294 straipsnio 2 dalyje, 295 straipsnio 1, 2 dalyse, 296 straipsnio 2 dalyje, 299 straipsnio 3 dalyje, 303, 3041, 3042, 305, 307, 308, 3081, 309, 310, 311, 312, 313, 315, 316, 317, 318 straipsniuose, 346 straipsnio 1, 2, 3, 4, 5, 51, 52, 16, 17, 18, 19 dalyse, 364 straipsnyje, 369 straipsnio 13, 14, 17, 18, 19, 20, 21, 22 dalyse, 426 straipsnio 4 dalyje, 431 straipsnio 1, 2, 3, 4 dalyse, 491, 505, 507, 546 straipsniuose numatytų administracinių nusižengimų;
+31) aplinkos apsaugos valstybinės priežiūros pareigūnai – dėl šio kodekso 48 straipsnio 1, 2 dalyse, 92 straipsnio 1 dalyje, 114 straipsnyje, 235, 236, 2361, 237, 238, 239, 241 straipsniuose, 242 straipsnio 1, 2, 3 dalyse, 243 straipsnyje, 2432 straipsnio 1 dalyje, 244, 246, 247 straipsniuose, 2471 straipsnio 3, 4 dalyse, 248, 2481, 2482, 2483, 249, 250, 251, 2511, 252, 2521, 253, 255, 2551, 256, 257, 258, 259, 260, 262, 264, 265, 266, 267 straipsniuose, 268 straipsnio 1, 2, 3, 4, 5, 6 dalyse, 269, 270, 2701, 2702 straipsniuose, 271 straipsnio 1, 2, 3, 4, 6, 7, 8 dalyse, 272, 273, 274, 275, 276, 277, 278, 279, 280 straipsniuose, 281 straipsnio 1, 2, 3, 4, 5, 61, 7, 8, 9 dalyse, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293 straipsniuose, 294 straipsnio 2 dalyje, 295 straipsnio 1, 2 dalyse, 296 straipsnio 2 dalyje, 299 straipsnio 3 dalyje, 303, 3041, 3042, 305, 307, 308 straipsniuose, 3081 straipsnio 2, 3, 4, 5, 6, 7, 8, 9 dalyse, 309, 310, 311, 312, 313, 315, 316, 317, 318 straipsniuose, 346 straipsnio 1, 2, 3, 4, 5, 51, 52, 16, 17, 18, 19 dalyse, 364 straipsnyje, 369 straipsnio 13, 14, 17, 18, 19, 20, 21, 22 dalyse, 426 straipsnio 4 dalyje, 431 straipsnio 1, 2, 3, 4 dalyse, 491, 505, 507, 546 straipsniuose numatytų administracinių nusižengimų;“.
 Straipsnio punkto pakeitimai:
 [Nr. XII-2533](../pakeitimai/2016/XII-2533.md), 2016-06-29, paskelbta TAR 2016-07-15, i. k. 2016-20655
 [Nr. XIII-551](../pakeitimai/2017/XIII-383--2017-09-01.md), 2017-06-29, paskelbta TAR 2017-07-11, i. k. 2017-11948
@@ -11555,6 +11552,7 @@ Straipsnio punkto pakeitimai:
 [Nr. XV-491](../pakeitimai/2025/XV-491.md), 2025-10-16, paskelbta TAR 2025-10-28, i. k. 2025-17894
 [Nr. XV-732](../pakeitimai/2025/XV-732.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23026
 [Nr. XV-1142](../pakeitimai/2026/XV-1027.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11907
+[Nr. XV-1144](../pakeitimai/2026/XV-549.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11909
 
 32) Finansinių nusikaltimų tyrimo tarnybos prie Vidaus reikalų ministerijos – dėl šio kodekso 95, 99, 127, 143, 150, 155, 158, 160, 161, 162, 163, 164, 165, 166, 168, 171, 172, 173, 174, 176, 185, 186, 187, 1871, 188, 193, 198, 205 straipsniuose, 207 straipsnio 3, 4, 5, 6 dalyse, 2071 straipsnyje, 209 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 214, 224 straipsniuose, 3422 straipsnio 1, 2 dalyse, 3423 straipsnio 1, 2 dalyse, 3424 straipsnio 1, 2 dalyse, 505 straipsnyje, 506 straipsnio 4, 41 dalyse, 507, 508, 515 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
@@ -11688,10 +11686,11 @@ Straipsnio punkto pakeitimai:
 
 47) Nacionalinio transplantacijos biuro prie Sveikatos apsaugos ministerijos – dėl šio kodekso 60 straipsnio 1, 2 dalyse, 505, 507 straipsniuose numatytų administracinių nusižengimų;
 
-48) Nacionalinio visuomenės sveikatos centro prie Sveikatos apsaugos ministerijos – dėl šio kodekso 45 straipsnyje, 48 straipsnio 1, 2 dalyse, 49 straipsnio 1, 2, 4 dalyse, 50, 52, 53 straipsniuose, 224 straipsnio 1 dalyje, 369 straipsnio 7, 8, 9, 10 dalyse, 505, 507 straipsniuose numatytų administracinių nusižengimų;
+48) Nacionalinio visuomenės sveikatos centro prie Sveikatos apsaugos ministerijos – dėl šio kodekso 45 straipsnyje, 48 straipsnio 1, 2 dalyse, 49 straipsnio 1, 2, 4 dalyse, 52, 53 straipsniuose, 224 straipsnio 1 dalyje, 3081 straipsnio 1 dalyje, 505, 507 straipsniuose numatytų administracinių nusižengimų;“.
 Straipsnio punkto pakeitimai:
 [Nr. XIII-1212](../pakeitimai/2018/XIII-1212.md), 2018-05-31, paskelbta TAR 2018-06-11, i. k. 2018-09724
 [Nr. XIII-1949](../pakeitimai/2019/XIII-1541.md), 2019-01-12, paskelbta TAR 2019-01-21, i. k. 2019-00866
+[Nr. XV-732](../pakeitimai/2025/XV-732.md), 2025-12-23, paskelbta TAR 2025-12-30, i. k. 2025-23026
 
 49) policijos – dėl šio kodekso 45 straipsnio 4 dalyje, 46 straipsnio 3 dalyje, 48, 62, 63, 65, 69, 71 straipsniuose, 72 straipsnio 1, 2, 3 dalyse, 73, 74 straipsniuose, 75 straipsnio 1 dalyje, 76, 77, 78, 80, 88, 89, 95 straipsniuose, 98 straipsnio 1 dalyje, 108, 109, 115, 122, 125, 127, 130, 131, 1311, 133, 134, 137, 142, 143, 150, 151, 152, 153, 154, 155, 159, 160, 161, 162, 163, 164, 166, 167, 168, 169, 170, 1701, 171 straipsniuose, 172 straipsnio 1, 2 dalyse, 173, 174, 176, 182, 183, 192, 206, 207, 208, 209, 2091, 214, 219, 220, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 2341, 2342 straipsniuose, 281 straipsnio 1, 2, 3, 4, 5 dalyse, 282, 290, 307, 321, 336, 339, 340, 342, 346, 366, 367, 368 straipsniuose, 369 straipsnio 5, 6, 11, 12, 15, 16 dalyse, 373 straipsnio 2 dalyje, 414, 415, 416, 417, 420, 421, 422, 4221, 423, 424 straipsniuose, 426 straipsnio 1, 2, 3, 5 dalyse, 427, 428, 429, 430, 431, 432, 433 straipsniuose, 434 straipsnio 1, 3 dalyse, 436, 438 straipsniuose, 439 straipsnio 2 dalyje, 450 straipsnio 1, 2, 17, 18 dalyse, 451, 452, 454, 455, 456, 458, 459, 460, 461, 462, 463, 473, 474, 4741, 479 straipsniuose, 480 straipsnio 1, 2 dalyse, 481, 482, 483, 484, 4841, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 4941, 495 straipsniuose, 496 straipsnio 1, 2 dalyse, 506 straipsnio 1, 2, 4, 41, 5, 6 dalyse, 507, 5071, 508, 5101, 511, 512, 513, 5141, 518, 519, 520, 521, 523, 524 straipsniuose, 526 straipsnio 5 dalyje, 5261, 527, 528, 530, 534, 535, 538, 540, 546, 553, 5551 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
@@ -11971,7 +11970,7 @@ Straipsnio punkto numeracijos pakeitimas:
 [Nr. XIII-753](../pakeitimai/2017/XIII-753.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18803
 [Nr. XIII-1293](../pakeitimai/2018/XIII-610.md), 2018-06-26, paskelbta TAR 2018-06-27, i. k. 2018-10600
 
-82) savivaldybių administracijų – dėl šio kodekso 45, 46, 48, 78, 114 straipsniuose, 144 straipsnio 1, 4, 5 dalyse, 148, 149, 150, 152, 153, 154, 155, 156, 166, 167, 168 straipsniuose, 205 straipsnio 7 dalyje, 223, 224 straipsniuose, 225 straipsnio 1 dalyje, 242 straipsnio 4, 5 dalyse, 268 straipsnio 7, 8 dalyse, 281, 286, 290, 291, 292, 294, 295, 296, 297, 298, 319, 332 straipsniuose, 333 straipsnio 7 dalyje, 335, 336, 344, 346, 347, 348, 349, 350, 359, 360, 365, 366, 367, 368 straipsniuose, 369 straipsnio 1, 2, 3, 4 dalyse, 371, 414 straipsniuose, 417 straipsnio 2, 21 dalyse, 418, 419, 4191 straipsniuose, 426 straipsnio 4 dalyje, 431 straipsnyje, 434 straipsnio 2 dalyje, 439, 445, 446, 447 straipsniuose, 448 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 449, 4491, 457, 459, 484, 4841, 485, 488, 491, 492, 497, 498, 499, 500, 501, 502, 503, 505, 5051, 507, 5071, 516, 5171, 5172, 5173, 5174, 518, 519, 526, 5261, 529, 530, 546, 549 straipsniuose numatytų administracinių nusižengimų;
+82) savivaldybių administracijų – dėl šio kodekso 45, 46, 48, 78, 114 straipsniuose, 144 straipsnio 1, 4, 5 dalyse, 148, 149, 150, 152, 153, 154, 155, 156, 166, 167, 168 straipsniuose, 205 straipsnio 7 dalyje, 223, 224 straipsniuose, 225 straipsnio 1 dalyje, 242 straipsnio 4, 5 dalyse, 268 straipsnio 7, 8 dalyse, 281, 286, 290, 291, 292, 294, 295, 296, 297, 298, 314, 319, 332 straipsniuose, 333 straipsnio 7 dalyje, 335, 336, 344, 346, 347, 348, 349, 350, 359, 360, 365, 366, 367, 368 straipsniuose, 369 straipsnio 1, 2, 3, 4 dalyse, 371, 414 straipsniuose, 417 straipsnio 2, 21 dalyse, 418, 419, 4191 straipsniuose, 426 straipsnio 4 dalyje, 431 straipsnyje, 434 straipsnio 2 dalyje, 439, 445, 446, 447 straipsniuose, 448 straipsnio 1, 2, 3, 4, 5, 6, 7, 8 dalyse, 449, 4491, 457, 459, 484, 4841, 485, 488, 491, 492, 497, 498, 499, 500, 501, 502, 503, 505, 5051, 507, 5071, 516, 5171, 5172, 5173, 5174, 518, 519, 526, 5261, 529, 530, 546, 549 straipsniuose numatytų administracinių nusižengimų;
 Straipsnio punkto pakeitimai:
 [Nr. XIII-927](../pakeitimai/2017/XII-2482--2018-01-01.md), 2017-12-19, paskelbta TAR 2017-12-29, i. k. 2017-21600
 [Nr. XIII-1293](../pakeitimai/2018/XIII-610.md), 2018-06-26, paskelbta TAR 2018-06-27, i. k. 2018-10600
@@ -11988,6 +11987,8 @@ Straipsnio punkto pakeitimai:
 [Nr. XIV-2852](../pakeitimai/2024/XIV-2662--2024-10-01.md), 2024-06-27, paskelbta TAR 2024-07-05, i. k. 2024-12637
 [Nr. XV-798](../pakeitimai/2026/XIV-3147--2026-04-01.md), 2026-04-09, paskelbta TAR 2026-04-15, i. k. 2026-06071
 [Nr. XV-624](../pakeitimai/2025/XV-624.md), 2025-11-27, paskelbta TAR 2025-12-05, i. k. 2025-20827
+[Nr. XV-549](../pakeitimai/2026/XIV-2576.md), 2025-11-18, paskelbta TAR 2025-12-02, i. k. 2025-20533
+[Nr. XV-1027](../pakeitimai/2026/XV-1027.md), 2026-06-11, paskelbta TAR 2026-06-26, i. k. 2026-11103
 Straipsnio punkto numeracijos pakeitimas:
 [Nr. XII-2747](../pakeitimai/2016/XII-2746.md), 2016-11-08, paskelbta TAR 2016-11-16, i. k. 2016-26867
 [Nr. XIII-753](../pakeitimai/2017/XIII-753.md), 2017-11-16, paskelbta TAR 2017-11-28, i. k. 2017-18803
@@ -15547,3 +15548,8 @@ Lietuvos Respublikos administracinių nusižengimų kodekso 12, 53, 113, 256, 27
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-1142](../pakeitimai/2026/XV-1027.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11907
 Lietuvos Respublikos administracinių nusižengimų kodekso 252, 255-1, 589, 608 straipsnių pakeitimo ir Kodekso papildymo 252-1 straipsniu įstatymas
+
+290.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1144](../pakeitimai/2026/XV-549.md), 2026-07-07, paskelbta TAR 2026-07-14, i. k. 2026-11909
+Lietuvos Respublikos administracinių nusižengimų kodekso 12, 29, 243-1, 251, 304-2, 308-1, 310, 589 straipsnių ir priedo pakeitimo, Kodekso papildymo 243-2, 270-2 straipsniais ir 243-1 straipsnio pripažinimo netekusiu galios įstatymo Nr. XV-732 14 straipsnio pakeitimo įstatymas
