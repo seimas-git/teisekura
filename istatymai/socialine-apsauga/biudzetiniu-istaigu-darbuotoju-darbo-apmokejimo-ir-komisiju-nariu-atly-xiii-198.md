@@ -15,9 +15,10 @@ BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis ir taikymas
 
-1. Šis įstatymas nustato biudžetinių įstaigų darbuotojų, dirbančių pagal darbo sutartis, (toliau – darbuotojai) darbo apmokėjimo sąlygas ir dydžius, darbuotojų pareigybių lygius ir grupes, veiklos vertinimą, skatinimą, materialines pašalpas, taip pat įstatymų pagrindais sudarytų komisijų (grupių, tarybų, Teisėjų garbės teismo, darbo arbitražo, Lietuvos mokslo tarybos valdybos ir ekspertų komitetų), finansuojamų iš valstybės ir savivaldybių biudžetų, (toliau kartu – komisijos) pirmininkų, pirmininkų pavaduotojų ir narių (toliau – komisijų nariai) atlygį už darbą.
+1. Šis įstatymas nustato biudžetinių įstaigų darbuotojų, dirbančių pagal darbo sutartis, (toliau – darbuotojai) darbo apmokėjimo sąlygas ir dydžius, darbuotojų pareigybių lygius ir grupes, veiklos vertinimą, skatinimą, materialines pašalpas, taip pat įstatymų pagrindais sudarytų komisijų (grupių, tarybų, tarybos narių susirinkimo, Teisėjų garbės teismo, darbo arbitražo, tarpininkų, Lietuvos mokslo tarybos valdybos ir ekspertų komitetų), finansuojamų iš valstybės ir savivaldybių biudžetų, (toliau kartu – komisijos) pirmininkų, pirmininkų pavaduotojų ir narių (toliau – komisijų nariai) atlygį už darbą.
 Straipsnio dalies pakeitimai:
 [Nr. XV-82](../../pakeitimai/2024/XIV-2865.md), 2024-12-19, paskelbta TAR 2024-12-23, i. k. 2024-23077
+[Nr. XV-1059](../../pakeitimai/2026/XV-1059.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11232
 
 2. Šis įstatymas netaikomas:
 
@@ -326,11 +327,14 @@ KOMISIJOS NARIO ATLYGIS UŽ DARBĄ
 
 12 straipsnis. Komisijos nario atlygio dydžiai ir jų nustatymas
 
-1. Komisijos nario atlygio už darbą komisijoje dydis nustatomas už vieną komisijos posėdyje dirbtą valandą ir diferencijuojamas pagal komisijos veiklos pobūdį:
+1. Komisijos nario ar tarpininko atlygio už darbą komisijoje dydis nustatomas už vieną komisijos posėdyje dirbtą valandą ir diferencijuojamas pagal komisijos veiklos pobūdį:
 
 1) jeigu komisija priima sprendimus, kuriuos vykdyti privalo valstybės ir savivaldybių institucijos ir įstaigos, kiti juridiniai ar (ir) fiziniai asmenys ir kuriuos pakeisti arba panaikinti gali tik pati komisija arba teismas, komisijos nariui nustatomas 0,005–0,011 pareiginės algos (atlyginimo) bazinio dydžio atlygis;
 
-2) jeigu komisija priima rekomendacinio pobūdžio sprendimus (teikia išvadas, pasiūlymus), komisijos nariui nustatomas 0,004–0,01 pareiginės algos (atlyginimo) bazinio dydžio atlygis.
+2) jeigu komisija priima rekomendacinio pobūdžio sprendimus (teikia išvadas, pasiūlymus), komisijos nariui ar tarpininkui nustatomas 0,004–0,01 pareiginės algos (atlyginimo) bazinio dydžio atlygis.
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-1059](../../pakeitimai/2026/XV-1059.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11232
 
 2. Už pasirengimą komisijos posėdyje nagrinėti vieną paraišką, pareiškimą, prašymą ar skundą, eksperto išvados parengimą mokamas 0,008–0,04 pareiginės algos (atlyginimo) bazinio dydžio atlygis.
 
@@ -1479,3 +1483,8 @@ Lietuvos Respublikos biudžetinių įstaigų darbuotojų darbo apmokėjimo ir ko
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-972](../../pakeitimai/2026/XV-972.md), 2026-05-21, paskelbta TAR 2026-05-25, i. k. 2026-08790
 Lietuvos Respublikos biudžetinių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo Nr. XIII-198 1, 5 straipsnių pakeitimo ir Įstatymo papildymo 3 priedu įstatymas
+
+26.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1059](../../pakeitimai/2026/XV-1059.md), 2026-06-25, paskelbta TAR 2026-06-29, i. k. 2026-11232
+Lietuvos Respublikos biudžetinių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo Nr. XIII-198 1 ir 12 straipsnių pakeitimo įstatymas
