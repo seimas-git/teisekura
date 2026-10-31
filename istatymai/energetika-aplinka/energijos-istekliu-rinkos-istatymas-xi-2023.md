@@ -122,9 +122,10 @@ Straipsnio pakeitimai:
 
 5) energijos išteklių biržos operatoriaus teikimu tvirtina Energijos išteklių biržos reglamentą;
 
-6) energijos išteklių biržos operatoriaus teikimu derina energijos išteklių biržos operatoriaus tvirtinamas jo veiklos ketvirčio ataskaitos ir veiklos metinės ataskaitos formas, taip pat derina veiklos metinę ataskaitą, teikia pasiūlymus ir nurodymus dėl energijos išteklių biržos operatoriaus veiklos ataskaitose nurodytų duomenų patikslinimo ar papildomų duomenų pateikimo;
+6) energijos išteklių biržos operatoriaus teikimu derina energijos išteklių biržos operatoriaus tvirtinamas jo veiklos ketvirčio ataskaitos ir veiklos metinės ataskaitos formas, teikia pasiūlymus ir nurodymus dėl energijos išteklių biržos operatoriaus veiklos ataskaitose nurodytų duomenų patikslinimo ar papildomų duomenų pateikimo;
 Straipsnio punkto pakeitimai:
 [Nr. XIV-1068](../../pakeitimai/2022/XIV-1068.md), 2022-04-28, paskelbta TAR 2022-05-06, i. k. 2022-09677
+[Nr. XV-686](../../pakeitimai/2025/XV-686.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22576
 
 7) energijos išteklių biržos operatoriaus teikimu derina jo nustatomus įkainius už energijos išteklių biržos operatoriaus energijos išteklių biržos dalyviams teikiamas paslaugas;
 
@@ -159,7 +160,9 @@ Straipsnio dalies pakeitimai:
 
 4. Energijos išteklių rinkos dalyviai, prekiaudami energijos ištekliais šiame įstatyme nustatyta tvarka, laikosi šiame įstatyme, Energetikos įstatyme ir Lietuvos Respublikos konkurencijos įstatyme (toliau – Konkurencijos įstatymas) nustatytų reikalavimų ūkinei veiklai.
 
-5. Energijos išteklių rinkos dalyviams draudžiama naudotis viešai neatskleista prekybos energijos ištekliais informacija ir užsiimti arba bandyti užsiimti manipuliavimu energijos išteklių rinka. Prekybos naudojantis viešai neatskleista informacija ir manipuliavimo rinka draudimas užtikrinamas vadovaujantis 2011 m. spalio 25 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 1227/2011 dėl didmeninės energijos rinkos vientisumo ir skaidrumo (OL 2011 L 326, p. 1) nustatytais reikalavimais ir tvarka.
+5. Energijos išteklių rinkos dalyviams draudžiama naudotis viešai neatskleista prekybos energijos ištekliais informacija ir užsiimti arba bandyti užsiimti manipuliavimu energijos išteklių rinka. Prekybos naudojantis viešai neatskleista informacija ir manipuliavimo rinka draudimas užtikrinamas vadovaujantis 2011 m. spalio 25 d. Europos Parlamento ir Tarybos reglamento (ES) Nr. 1227/2011 dėl didmeninės energijos rinkos vientisumo ir skaidrumo su visais pakeitimais nustatytais reikalavimais ir tvarka. Reglamento nuostatomis vadovaujamasi vykdant prekybą didmeniniais elektros energijos ir gamtinių dujų produktais, o vykdant prekybą biokuro produktais vadovaujamasi Energijos išteklių rinkos priežiūros taisyklėmis.
+Straipsnio dalies pakeitimai:
+[Nr. XV-686](../../pakeitimai/2025/XV-686.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22576
 
 Straipsnio pakeitimai:
 [Nr. XII-1432](../../pakeitimai/2014/XII-1432.md), 2014-12-16, paskelbta TAR 2014-12-23, i. k. 2014-20609
@@ -172,7 +175,9 @@ Straipsnio pakeitimai:
 
 3. Apsimestiniais pasiūlymais, kaip nurodyta šio straipsnio 2 dalyje, laikomi tokie energijos išteklių biržoje pateikti pasiūlymai pirkti ar parduoti energijos išteklius, kai energijos išteklių biržos dalyviai siekia ne įsigyti ar realizuoti energijos išteklius, o prisidengę tokiais pasiūlymais siekia daryti tikslingą įtaką energijos išteklių rinkos kainos pokyčiams (kainos didėjimui ar mažėjimui).
 
-4. Energijos išteklių biržos operatorius ne vėliau kaip iki kiekvienų metų kovo 1 dienos parengia ir, suderinęs su Taryba, Energetikos ministerijai pateikia energijos išteklių biržos ataskaitą. Energijos išteklių biržos ataskaitoje atskirai įvertinamos kiekviena iš šio straipsnio 1 dalyje nurodytų energijos išteklių biržos operatoriaus veiklos rūšių. Energijos išteklių biržos ataskaita teikiama energijos išteklių biržos operatoriaus parengta ir su Taryba suderinta forma.
+4. Energijos išteklių biržos operatorius ne vėliau kaip iki kiekvienų metų kovo 1 dienos parengia ir Energetikos ministerijai ir Tarybai pateikia energijos išteklių biržos ataskaitą. Energijos išteklių biržos ataskaitoje atskirai įvertinamos kiekviena iš šio straipsnio 1 dalyje nurodytų energijos išteklių biržos operatoriaus veiklos rūšių. Energijos išteklių biržos ataskaita teikiama energijos išteklių biržos operatoriaus parengta ir su Taryba suderinta forma.
+Straipsnio dalies pakeitimai:
+[Nr. XV-686](../../pakeitimai/2025/XV-686.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22576
 
 Straipsnio pakeitimai:
 [Nr. XIV-629](../../pakeitimai/2021/XIV-629.md), 2021-11-11, paskelbta TAR 2021-11-25, i. k. 2021-24221
@@ -380,6 +385,10 @@ Straipsnio dalies pakeitimai:
 
 2. Šio straipsnio 1 dalyje išdėstyti reikalavimai nurodytoms energetikos įmonėms netaikomi, jeigu energijos išteklių biržoje dėl objektyvių priežasčių nebuvo galima įsigyti reikalingo atitinkamos biokuro rūšies kiekio ar jo dalies arba kitais būdais įsigyti biokurą yra ekonomiškai naudingiau. Trūkstamas biokuro kiekis gali būti įsigyjamas kitais teisės aktuose reglamentuotais pirkimo būdais.
 
+3. Šio straipsnio 1 dalyje nurodytoms energetikos įmonėms, kurios elektros ir (ar) šilumos energijai gaminti naudoja biokurą, įsigyjant biokurą dvišalių pirkimo–pardavimo sutarčių pagrindu ne energijos išteklių biržoje, o kitais teisės aktuose nustatytais būdais, įsigyti biokurą iš susijusios įmonės ar iš susijusių ūkio subjektų grupės, kaip ji suprantama pagal Konkurencijos įstatymą, galima tais atvejais, kai biržoje neprekiaujama norimais įsigyti biokuro produktais arba kai pateikus pavedimą įsigyti biržoje laimėjusiame pasiūlyme nurodytą biokuro kiekį už pasiūlyme nurodytą kainą toks pavedimas nėra įvykdomas. Pavedimas turi būti pateiktas likus ne mažiau kaip 2 darbo dienoms iki prekybos sesijos pradžios.
+Papildyta straipsnio dalimi:
+[Nr. XV-686](../../pakeitimai/2025/XV-686.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22576
+
 Papildyta straipsniu:
 [Nr. XII-493](../../pakeitimai/2013/XII-493.md), 2013-07-02, Žin., 2013, Nr. 78-3938 (2013-07-20), i. k. 1131010ISTA0XII-493
 
@@ -396,12 +405,9 @@ PREKYBA GAMTINĖMIS DUJOMIS
 
 2. Nepaisant prekybos gamtinėmis dujomis būdo, gamtinių dujų tiekėjams draudžiama diskriminuoti vartotojus ar vartotojų kategorijas.
 
-23 straipsnis. Gamtinių dujų, naudojamų šilumos ir elektros gamybai, įsigijimas
-
-1. Šilumos tiekėjai, reguliuojami nepriklausomi šilumos gamintojai ir bendri šilumos ir elektros energijos gamintojai, kurie per metus reguliuojamajai energetikos veiklai suvartoja 50 GWh gamtinių dujų ar daugiau, privalo gamtinių dujų biržoje per kalendorinius metus įsigyti ne mažiau kaip 50 procentų reguliuojamajai elektros ir (ar) šilumos energijos gamybos veiklai reikalingo gamtinių dujų kiekio. Vertinant šioje dalyje minimų ūkio subjektų metinį gamtinių dujų suvartojimą, turi būti įskaičiuojamas ūkio subjekto, įskaitant jo filialus, atstovybes ir (ar) skirtingas gamtinių dujų pristatymo vietas, suvartojamo gamtinių dujų kiekio metinis vidurkis per 2 praėjusius metus.
-
-2. Šio straipsnio 1 dalyje išdėstytas reikalavimas netaikomas šio straipsnio 1 dalyje nurodytoms energetikos įmonėms, jeigu gamtinių dujų biržoje dėl objektyvių priežasčių nebuvo galima įsigyti reikalingo gamtinių dujų kiekio ar jo dalies arba gamtinių dujų įsigijimo kaina sutarties sudarymo metu kitais teisės aktuose reglamentuotais pirkimo būdais yra mažesnė negu vidutinė gamtinių dujų biržos kaina ir (ar) gamtinių dujų įsigijimas kitais teisės aktuose reglamentuotais pirkimo būdais yra ekonomiškai naudingesnis.
-
+23 straipsnis. Neteko galios nuo 2026-11-01
+Straipsnio naikinimas:
+[Nr. XV-686](../../pakeitimai/2025/XV-686.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22576
 Straipsnio pakeitimai:
 [Nr. XIV-606](../../pakeitimai/2021/XIV-606.md), 2021-11-04, paskelbta TAR 2021-11-12, i. k. 2021-23528
 
@@ -441,7 +447,9 @@ ENERGIJOS IŠTEKLIŲ RINKOS PRIEŽIŪRA IR ATSAKOMYBĖS TAIKYMAS. SKUNDŲ ir gin
 
 7. Taryba, nustačiusi, kad pirkimą organizavusi įmonė nevykdė šio įstatymo 191 straipsnio 1 dalyje nustatyto įpareigojimo įsigyjant biokurą pirmenybę teikti energijos išteklių biržai, nepripažįsta pirkimą vykdžiusio šilumos tiekėjo ar reguliuojamo nepriklausomo šilumos gamintojo pirkimo sutarties išlaidų biokurui įsigyti pagrįstomis sąnaudomis nustatant šilumos kainą dalimi, viršijančia vidutinę metinę biokuro kainą arba vidutinę metinę biokuro biržos kainą. Pagrįstomis sąnaudomis yra nepripažįstamos tik to pirkimo, kuris buvo vykdytas pažeidžiant šio įstatymo 191 straipsnio reikalavimus, sutarties išlaidos biokurui įsigyti, viršijančios vidutinę metinę biokuro kainą arba vidutinę metinę biokuro biržos kainą.
 
-8. Taryba, nustačiusi, kad pirkimą organizavusi įmonė nevykdė šio įstatymo 23 straipsnio 1 dalyje nustatyto įpareigojimo, nepripažįsta pirkimą vykdžiusio šilumos tiekėjo, reguliuojamo nepriklausomo šilumos gamintojo ar bendrojo šilumos ir elektros energijos gamintojo pirkimo sutarties išlaidų gamtinėms dujoms įsigyti pagrįstomis sąnaudomis nustatant šilumos kainą dalimi, viršijančia vidutinę metinę gamtinių dujų biržos kainą. Pagrįstomis sąnaudomis yra nepripažįstamos tik to pirkimo, kuris buvo vykdytas pažeidžiant šio įstatymo 23 straipsnio 1 dalyje nustatytą įpareigojimą, sutarties išlaidos gamtinėms dujoms įsigyti, viršijančios vidutinę metinę gamtinių dujų biržos kainą.
+8. Neteko galios nuo 2026-11-01
+Straipsnio dalies naikinimas:
+[Nr. XV-686](../../pakeitimai/2025/XV-686.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22576
 
 9. Šiame straipsnyje nustatytų poveikio priemonių taikymas juridiniams asmenims neatleidžia jų vadovų ir (ar) darbuotojų nuo įstatymų nustatytos civilinės, administracinės ir (ar) baudžiamosios atsakomybės, taip pat neužkerta kelio Tarybai svarstyti klausimą dėl jos išduotų licencijų galiojimo sustabdymo ar panaikinimo.
 
@@ -534,3 +542,8 @@ Lietuvos Respublikos energijos išteklių rinkos įstatymo Nr. XI-2023 1, 2, 3, 
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XIV-1068](../../pakeitimai/2022/XIV-1068.md), 2022-04-28, paskelbta TAR 2022-05-06, i. k. 2022-09677
 Lietuvos Respublikos energijos išteklių rinkos įstatymo Nr. XI-2023 8, 13, 17 ir 18 straipsnių pakeitimo įstatymas
+
+10.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-686](../../pakeitimai/2025/XV-686.md), 2025-12-16, paskelbta TAR 2025-12-23, i. k. 2025-22576
+Lietuvos Respublikos energijos išteklių rinkos įstatymo Nr. XI-2023 8, 9, 10, 19-1, 28 straipsnių pakeitimo ir 23 straipsnio pripažinimo netekusiu galios įstatymas
