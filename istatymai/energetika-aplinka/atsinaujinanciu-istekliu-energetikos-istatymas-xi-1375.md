@@ -1,10 +1,5 @@
 Įstatymas paskelbtas: Žin. 2011, Nr. 62-2936, i. k. 1111010ISTA0XI-1375
 
-TAR pastaba. 2026 m. liepos 7 d. įstatymo Nr. XV-1152 1 straipsnio 1 dalies nuostatos taikomos Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo 20-1 straipsnio 2 dalies 1 punkte ir 20-4 straipsnio 1 dalies 1 punkte nurodytu laikotarpiu, prasidėjusiu nuo 2026 m. balandžio 1 d., taip pat vėlesniais kaupimo laikotarpiais.
-Lietuvos Respublikos Seimas, Įstatymas
-[Nr. XV-1152](../../pakeitimai/2026/XV-1152.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11975
-Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1375 20-1 ir 20-4 straipsnių pakeitimo įstatymas
-
 LIETUVOS RESPUBLIKOS ATSINAUJINANČIŲ IŠTEKLIŲ ENERGETIKOS ĮSTATYMAS
 
 2011 m. gegužės 12 d. Nr. XI-1375 Vilnius
@@ -1566,7 +1561,9 @@ Straipsnio pakeitimai:
 
 10. Savivaldybės įvertina ir viešai savo interneto svetainėse skelbia informaciją apie joms nuosavybės teise priklausančius žemės sklypus ir kitas vietas, kuriuose gali būti statomi ar įrengiami atsinaujinančių išteklių energijos bendrijos energijos gamybos įrenginiai.
 
-11. Atsinaujinančių išteklių energijos bendrijai netaikomos šio įstatymo 201 straipsnio nuostatos.
+11. Atsinaujinančių išteklių energijos bendrijai netaikomos šio įstatymo 201 straipsnio, išskyrus jo 8 dalį, 81 dalies 1 punktą ir 82 dalį, nuostatos.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1206](../../pakeitimai/2026/XV-1206.md), 2026-09-24, paskelbta TAR 2026-10-01, i. k. 2026-15067
 
 12. Atsinaujinančių išteklių energijos bendrijos nuosavybės teise valdomų energijos gamybos įrenginių statyba ir eksploatavimas vykdomi vadovaujantis bendraisiais įstatymuose ir kituose teisės aktuose nustatytais veiklos energetikos sektoriuje leidimų išdavimo, projektavimo ir statybos, teritorijų planavimo, planuojamos ūkinės veiklos poveikio aplinkai vertinimo, aplinkos apsaugos ir kitais susijusiais reikalavimais.
 
@@ -3505,3 +3502,8 @@ Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-1152](../../pakeitimai/2026/XV-1152.md), 2026-07-07, paskelbta TAR 2026-07-15, i. k. 2026-11975
 Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1375 20-1 ir 20-4 straipsnių pakeitimo įstatymas
+
+38.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1206](../../pakeitimai/2026/XV-1206.md), 2026-09-24, paskelbta TAR 2026-10-01, i. k. 2026-15067
+Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymo Nr. XI-1375 13-1 ir 20-2 straipsnių pakeitimo įstatymas
