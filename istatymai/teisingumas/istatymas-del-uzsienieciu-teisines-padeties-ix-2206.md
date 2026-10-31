@@ -790,9 +790,11 @@ Papildyta straipsniu:
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2673](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-05-30, paskelbta TAR 2024-06-07, i. k. 2024-10549
 
-11. Kriterijus, kuriais vadovaujantis parenkamos užsienio valstybės, kuriose užsienietis gali pateikti prašymą išduoti nacionalinę vizą per išorės paslaugų teikėją, ir užsienio valstybių, kuriose užsienietis gali pateikti prašymą išduoti nacionalinę vizą per išorės paslaugų teikėją, sąrašą tvirtina vidaus reikalų ministras. Išorės paslaugų teikėją, kuris veikia šiame sąraše nurodytose užsienio valstybėse, parenka Migracijos departamentas. Užsienio valstybių, kuriose užsienietis gali pateikti prašymą išduoti nacionalinę vizą per išorės paslaugų teikėją, sąrašas tvirtinamas ar keičiamas motyvuotu Migracijos departamento siūlymu, kuris pateikiamas vadovaujantis vidaus reikalų ministro patvirtintais kriterijais ir pasikonsultavus su šio Įstatymo 4 straipsnio 4 dalyje nurodytomis institucijomis.
+11. Užsienio valstybių, kuriose užsienietis gali pateikti prašymą išduoti nacionalinę vizą per išorės paslaugų teikėją, sąrašą tvirtina vidaus reikalų ministras. Šio sąrašo sudarymo ir keitimo tvarką bei kriterijus, kuriais vadovaujantis parenkamos užsienio valstybės, kuriose užsienietis gali pateikti prašymą išduoti nacionalinę vizą per išorės paslaugų teikėją, nustato vidaus reikalų ministras, pasikonsultavęs su šio Įstatymo 4 straipsnio 4 dalyje nurodytomis institucijomis, Užsienio reikalų ministerija ir, prireikus, kitais suinteresuotais subjektais. Išorės paslaugų teikėją (tiekėjus), kuris (kurie) veikia šiame sąraše nurodytose užsienio valstybėse, parenka Migracijos departamentas Lietuvos Respublikos viešųjų pirkimų įstatymo nustatyta tvarka.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2673](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-05-30, paskelbta TAR 2024-06-07, i. k. 2024-10549
+Straipsnio dalies pakeitimai:
+[Nr. XV-945](../../pakeitimai/2026/XV-945.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08446
 
 2. Sprendimus dėl nacionalinės vizos priima:
 
@@ -1047,14 +1049,22 @@ Pragyvenimo Lietuvos Respublikoje lėšų dydį, kuris gali būti laikomas pakan
 
 1. Pirmą kartą išduodant užsieniečiui leidimą gyventi, paprastai išduodamas leidimas laikinai gyventi, išskyrus šiame Įstatyme nustatytus atvejus. Leidimas laikinai gyventi keičiamas šio Įstatymo nustatytais pagrindais.
 
-2. Užsienietis, esantis ne Lietuvos Respublikoje, prašymą išduoti leidimą laikinai gyventi Migracijos departamentui gali pateikti per išorės paslaugų teikėją, o užsienietis, esantis Lietuvos Respublikos teritorijoje teisėtai, – Migracijos departamentui, tačiau tokio prašymo pateikimas nesuteikia teisės užsieniečiui būti Lietuvos Respublikos teritorijoje, iki bus išnagrinėtas užsieniečio prašymas išduoti leidimą gyventi ir priimtas sprendimas, išskyrus atvejus, kai pagal šio Įstatymo 221 straipsnio 1 dalies 5 punktą įgyjama teisė likti Lietuvos Respublikos teritorijoje.
+2. Užsienietis, esantis ne Lietuvos Respublikoje, prašymą išduoti leidimą laikinai gyventi Migracijos departamentui gali pateikti per išorės paslaugų teikėją. Užsienietis, esantis Lietuvos Respublikos teritorijoje teisėtai, prašymą išduoti leidimą laikinai gyventi gali pateikti Migracijos departamentui, išskyrus atvejus, kai jis neatitinka šio straipsnio 21 dalyje nurodytų sąlygų. Prašymo išduoti leidimą laikinai gyventi pateikimas Migracijos departamentui nesuteikia teisės užsieniečiui būti Lietuvos Respublikos teritorijoje, iki bus išnagrinėtas užsieniečio prašymas išduoti leidimą gyventi ir priimtas sprendimas, išskyrus atvejus, kai pagal šio Įstatymo 221 straipsnio 1 dalies 5 punktą įgyjama teisė likti Lietuvos Respublikos teritorijoje.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2673](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-05-30, paskelbta TAR 2024-06-07, i. k. 2024-10549
 [Nr. XV-945](../../pakeitimai/2026/XV-945.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08446
 
-21. Kriterijus, kuriais vadovaujantis parenkamos užsienio valstybės, kuriose užsienietis gali pateikti prašymą išduoti leidimą laikinai gyventi per išorės paslaugų teikėją, ir užsienio valstybių, kuriose užsienietis gali pateikti prašymą išduoti leidimą laikinai gyventi per išorės paslaugų teikėją, sąrašą tvirtina vidaus reikalų ministras. Išorės paslaugų teikėją, kuris veikia šiame sąraše nurodytose užsienio valstybėse, parenka Migracijos departamentas. Užsienio valstybių, kuriose užsienietis gali pateikti prašymą išduoti leidimą laikinai gyventi per išorės paslaugų teikėją, sąrašas tvirtinamas ar keičiamas motyvuotu Migracijos departamento siūlymu, kuris pateikiamas vadovaujantis vidaus reikalų ministro patvirtintais kriterijais ir pasikonsultavus su šio Įstatymo 4 straipsnio 4 dalyje nurodytomis institucijomis.
+21. Užsienietis, esantis Lietuvos Respublikos teritorijoje teisėtai, prašymą išduoti leidimą laikinai gyventi šio Įstatymo 44 straipsnio 1 dalies 2 punkte nurodytu pagrindu arba šio Įstatymo 46 straipsnio 1 dalies 1 punkte nurodytu pagrindu kaip priimtas studijuoti į mokslo ir studijų instituciją pagal studijų programą (programas) gali pateikti Migracijos departamentui, jeigu toks užsienietis turi galiojantį leidimą laikinai gyventi arba Lietuvos Respublikos išduotą nacionalinę vizą, arba kitos Šengeno valstybės ar Europos Sąjungos valstybės narės išduotą leidimą gyventi arba jeigu užsienietis atitinka šio Įstatymo 11 straipsnio 2 dalyje nurodytas sąlygas.
+Papildyta straipsnio dalimi:
+[Nr. XV-945](../../pakeitimai/2026/XV-945.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08446
+
+22. Užsienio valstybių, kuriose užsienietis gali pateikti prašymą išduoti leidimą laikinai gyventi per išorės paslaugų teikėją, sąrašą tvirtina vidaus reikalų ministras, pasikonsultavęs su šio Įstatymo 4 straipsnio 4 dalyje nurodytomis institucijomis, Užsienio reikalų ministerija ir prireikus su kitais suinteresuotais subjektais. Šio sąrašo sudarymo ir keitimo tvarką bei kriterijus, kuriais vadovaujantis parenkamos užsienio valstybės, kuriose užsienietis gali pateikti prašymą išduoti leidimą laikinai gyventi per išorės paslaugų teikėją, nustato vidaus reikalų ministras. Išorės paslaugų teikėją, kuris veikia šiame sąraše nurodytose užsienio valstybėse, parenka Migracijos departamentas Viešųjų pirkimų įstatymo nustatyta tvarka.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2673](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-05-30, paskelbta TAR 2024-06-07, i. k. 2024-10549
+Straipsnio dalies pakeitimai:
+[Nr. XV-945](../../pakeitimai/2026/XV-945.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08446
+Straipsnio dalies numeracijos pakeitimas:
+[Nr. XV-945](../../pakeitimai/2026/XV-945.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08446
 
 3. Užsienietis prašymą pakeisti leidimą gyventi pateikia Migracijos departamentui.
 
@@ -4857,9 +4867,11 @@ E. REZIDENTAS
 Straipsnio dalies pakeitimai:
 [Nr. XIV-2673](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-05-30, paskelbta TAR 2024-06-07, i. k. 2024-10549
 
-11. Kriterijus, kuriais vadovaujantis parenkamos užsienio valstybės, kuriose užsienietis gali pateikti prašymą dėl e. rezidento statuso suteikimo per išorės paslaugų teikėją, ir užsienio valstybių, kuriose užsienietis gali pateikti prašymą dėl e. rezidento statuso suteikimo per išorės paslaugų teikėją, sąrašą tvirtina vidaus reikalų ministras. Išorės paslaugų teikėją, kuris veikia šiame sąraše nurodytose užsienio valstybėse, parenka Migracijos departamentas. Užsienio valstybių, kuriose užsienietis gali pateikti prašymą dėl e. rezidento statuso suteikimo per išorės paslaugų teikėją, sąrašas tvirtinamas ar keičiamas motyvuotu Migracijos departamento siūlymu, kuris pateikiamas vadovaujantis vidaus reikalų ministro patvirtintais kriterijais ir pasikonsultavus su šio Įstatymo 4 straipsnio 4 dalyje nurodytomis institucijomis.
+11. Užsienio valstybių, kuriose užsienietis gali pateikti prašymą dėl e. rezidento statuso suteikimo per išorės paslaugų teikėją, sąrašą tvirtina vidaus reikalų ministras. Šio sąrašo sudarymo ir keitimo tvarką bei kriterijus, kuriais vadovaujantis parenkamos užsienio valstybės, kuriose užsienietis gali pateikti prašymą dėl e. rezidento statuso suteikimo per išorės paslaugų teikėją, nustato vidaus reikalų ministras, pasikonsultavęs su šio Įstatymo 4 straipsnio 4 dalyje nurodytomis institucijomis, Užsienio reikalų ministerija ir prireikus su kitais suinteresuotais subjektais. Išorės paslaugų teikėją, kuris veikia šiame sąraše nurodytose užsienio valstybėse, parenka Migracijos departamentas Viešųjų pirkimų įstatymo nustatyta tvarka.
 Papildyta straipsnio dalimi:
 [Nr. XIV-2673](../../pakeitimai/2015/XI-392--2015-03-01.md), 2024-05-30, paskelbta TAR 2024-06-07, i. k. 2024-10549
+Straipsnio dalies pakeitimai:
+[Nr. XV-945](../../pakeitimai/2026/XV-945.md), 2026-05-14, paskelbta TAR 2026-05-20, i. k. 2026-08446
 
 2. Užsienietis, kuris siekia įgyti e. rezidento statusą, privalo pateikti savo biometrinius duomenis tapatybei patvirtinti (veido atvaizdą ir dviejų pirštų atspaudus), išskyrus Reglamente (EB) Nr. 1030/2002 numatytus atvejus, vidaus reikalų ministro nustatyta tvarka.
 
