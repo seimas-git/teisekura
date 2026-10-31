@@ -992,6 +992,14 @@ Straipsnio dalies pakeitimai:
 Straipsnio dalies pakeitimai:
 [Nr. XIII-1968](../../pakeitimai/2019/XIII-1968.md), 2019-02-14, paskelbta TAR 2019-02-26, i. k. 2019-03166
 
+11. Elektros energijos perdavimo sistemos, gamtinių dujų perdavimo sistemos, elektros energijos skirstomųjų tinklų ir (ar) gamtinių dujų skirstymo sistemos operatoriai, siekdami atkurti energijos perdavimo, skirstymo ir (ar) tiekimo veiklą avarijų, sutrikimų ir (ar) ekstremaliųjų įvykių atveju, turi teisę bendradarbiauti su kitų valstybių narių elektros energijos perdavimo sistemų, gamtinių dujų perdavimo sistemų, elektros energijos skirstomųjų tinklų ir (ar) gamtinių dujų skirstymo sistemų operatoriais ir privalo atlyginti šių operatorių patirtas pagrįstas su tokio bendradarbiavimo veikla susijusias sąnaudas.
+Papildyta straipsnio dalimi:
+[Nr. XV-1195](../../pakeitimai/2026/XV-1195.md), 2026-09-22, paskelbta TAR 2026-10-01, i. k. 2026-15043
+
+12. Šio straipsnio 11 dalyje nurodyto bendradarbiavimo pagrindu kitų valstybių narių elektros energijos perdavimo sistemų, gamtinių dujų perdavimo sistemų, elektros energijos skirstomųjų tinklų ir (ar) gamtinių dujų skirstymo sistemų operatorių patirtos su tokio bendradarbiavimo veikla susijusios sąnaudos Tarybos nustatyta tvarka yra pripažįstamos pagrįstomis reguliuojamos veiklos sąnaudomis ir Tarybos įvertinamos nustatant energijos skirstymo ir (ar) perdavimo paslaugų kainų viršutines ribas.
+Papildyta straipsnio dalimi:
+[Nr. XV-1195](../../pakeitimai/2026/XV-1195.md), 2026-09-22, paskelbta TAR 2026-10-01, i. k. 2026-15043
+
 161 straipsnis. Reguliuojamosios veiklos ataskaitų ir reguliavimo apskaitos sistemos patikra
 
 1. Energetikos įmonės, kurių teikiamų paslaugų kainos yra valstybės reguliuojamos ir (ar) kurioms Lietuvos Respublikos elektros energetikos įstatymo 67 straipsnio 1 dalies arba Lietuvos Respublikos gamtinių dujų įstatymo 9 straipsnio 7 dalies pagrindu nustatyti Tarybos įpareigojimai, susiję su reguliavimo apskaitos sistema, rengia reguliuojamosios veiklos ataskaitas ir užtikrina, kad pasibaigus kiekvieniems finansiniams metams per 5 mėnesius pagal Tarybos patvirtintą ar pratęstą galioti techninę užduotį būtų atlikta reguliuojamosios veiklos ataskaitų patikra dėl ataskaitų atitikties Tarybos patvirtintiems reguliavimo apskaitos sistemos reikalavimams ir (ar) metodui, ir (ar) modeliui ir reguliuojamosios veiklos ataskaitos, reguliuojamosios veiklos ataskaitų patikros ataskaita ir (ar) išvada pateiktos Tarybai. Jeigu licenciją išdavė savivaldybės institucija, energetikos įmonė reguliuojamosios veiklos ataskaitas, reguliuojamosios veiklos ataskaitų patikros ataskaitą ir (ar) išvadą pateikia licenciją išdavusiai institucijai tokia pačia tvarka ir terminais, kaip ir teikdama Tarybai.
@@ -1214,7 +1222,9 @@ Straipsnio dalies pakeitimai:
 
 2) energetikos įmonė per kalendorinius metus pažeidžia nustatytas reguliuojamosios veiklos sąlygas ir apie galimą licencijos, leidimo ar atestato galiojimo sustabdymą energetikos įmonė buvo įspėta šio straipsnio 4 dalyje nustatyta tvarka, bet per licenciją, leidimą ar atestatą išduodančios institucijos nustatytą laikotarpį nepašalino nurodytų pažeidimų;
 
-3) energetikos įmonės technologiniai, finansiniai ir (ar) vadybiniai pajėgumai neleidžia vykdyti reguliuojamosios veiklos, apie galimą licencijos, leidimo ar atestato galiojimo sustabdymą ji buvo įspėta šio straipsnio 4 dalyje nustatyta tvarka ir per licenciją, leidimą ar atestatą išduodančios institucijos nustatytą laikotarpį nepašalino nurodytų pažeidimų. Energetikos įmonėms, vykdančioms veiklą atskiruose energetikos sektoriuose, keliamus technologinių, finansinių ir vadybinių pajėgumų reikalavimus nustato atitinkamus energetikos sektorius reglamentuojantys įstatymai;
+3) energetikos įmonės technologiniai, finansiniai ir (ar) vadybiniai pajėgumai neleidžia vykdyti reguliuojamosios veiklos, apie galimą licencijos, leidimo ar atestato galiojimo sustabdymą ji buvo įspėta šio straipsnio 4 dalyje nustatyta tvarka ir per licenciją, leidimą ar atestatą išduodančios institucijos nustatytą laikotarpį nepašalino nurodytų pažeidimų. Energetikos įmonėms, vykdančioms veiklą atskiruose energetikos sektoriuose, keliamus technologinių, finansinių ir vadybinių pajėgumų reikalavimus nustato atitinkamus energetikos sektorius reglamentuojantys įstatymai ir jų įgyvendinamieji teisės aktai;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1204](../../pakeitimai/2026/XV-1204.md), 2026-09-24, paskelbta TAR 2026-10-01, i. k. 2026-15065
 
 4) paaiškėja, kad fizinis asmuo, turintis leidimą, ar juridinio asmens, turinčio leidimą, vadovas, savininkas ir (ar) juridinio asmens dalyvis – fizinis asmuo, turintis ne mažiau kaip 10 procentų akcijų, pajų, dalininkų įnašų, turi neišnykusį ar nepanaikintą teistumą arba dėl juridinio asmens, turinčio leidimą, ar dėl šio juridinio asmens dalyvio – juridinio asmens, turinčio ne mažiau kaip 10 procentų akcijų, pajų, dalininkų įnašų, per pastaruosius penkerius metus buvo priimtas ir yra įsiteisėjęs apkaltinamasis teismo nuosprendis už šias nusikalstamas veikas: dalyvavimą nusikalstamame susivienijime, nusikalstamo susivienijimo organizavimą arba vadovavimą jam, kyšininkavimą, prekybą poveikiu, papirkimą, sukčiavimą, turto pasisavinimą, turto iššvaistymą, kreditinį sukčiavimą, nusikalstamu būdu įgytų pinigų ar turto legalizavimą, neteisėtą vertimąsi ūkine, komercine, finansine ar profesine veikla, nusikalstamą bankrotą, mokesčių nesumokėjimą, neteisingų duomenų apie pajamas, pelną ar turtą pateikimą, deklaracijos, ataskaitos ar kito dokumento nepateikimą, apgaulingą apskaitos tvarkymą ar šias veikas atitinkančias nusikalstamas veikas pagal užsienio valstybių baudžiamuosius įstatymus;
 
@@ -1231,6 +1241,10 @@ Straipsnio dalies pakeitimai:
 10) paaiškėja, kad asmuo, turintis leidimą verstis didmenine prekyba nefasuotais naftos produktais, neatitinka minimalių patikimo mokesčių mokėtojo kriterijų, nustatytų Lietuvos Respublikos mokesčių administravimo įstatymo 401 straipsnio 1 dalyje;
 
 11) paaiškėja, kad asmuo, turintis licenciją vykdyti visuomeninio elektros energijos tiekimo veiklą, ar asmuo, turintis leidimą vykdyti nepriklausomo elektros energijos tiekimo veiklą, šią veiklą vykdo pažeisdamas Lietuvos Respublikos būtinųjų priemonių, skirtų apsisaugoti nuo trečiųjų šalių nesaugių branduolinių elektrinių keliamų grėsmių, įstatyme nustatytus ribojimus elektros energijos patekimui į Lietuvos Respublikos elektros energijos rinką iš trečiųjų šalių, kuriose veikia nesaugios branduolinės elektrinės.
+
+51. Elektros energetikos įstatymo 16 straipsnio 1 dalies 2 ir 3 ir 8 ir 9 punktuose nurodytų leidimų, kurių galiojimas sustabdomas šio straipsnio 5 dalyje numatytais pagrindais, galiojimo terminas dėl galiojimo termino sustabdymo nekeičiamas.
+Papildyta straipsnio dalimi:
+[Nr. XV-1204](../../pakeitimai/2026/XV-1204.md), 2026-09-24, paskelbta TAR 2026-10-01, i. k. 2026-15065
 
 6. Kai energetikos įmonė nustatyta tvarka pateikia dokumentus, įrodančius, kad pažeidimai pašalinti, licenciją, leidimą ar atestatą išduodančios institucijos sprendimu ne vėliau kaip per 10 kalendorinių dienų nuo šių dokumentų įregistravimo licencijas, leidimus ar atestatus išduodančioje institucijoje dienos licencijos, leidimo ar atestato galiojimo sustabdymas panaikinamas.
 
@@ -1268,9 +1282,10 @@ Papildyta straipsnio punktu:
 Papildyta straipsnio punktu:
 [Nr. XIV-1666](../../pakeitimai/2022/XIV-1666.md), 2022-12-13, paskelbta TAR 2022-12-21, i. k. 2022-26103
 
-8. Išduoti licencijos, leidimai ar atestatai gali būti keičiami juos išdavusios institucijos iniciatyva, kai pasikeičia įstatymų nustatyti reikalavimai, taikomi reguliuojamajai veiklai, arba asmens, turinčio licenciją, leidimą ar atestatą, iniciatyva, kai pasikeičia licencijoje, leidime ar atestate nurodyti asmens duomenys ar teritorija, kurioje vykdoma reguliuojamoji veikla. Pasikeitus licencijoje, leidime ar atestate nurodytiems asmens duomenims ar teritorijai, kurioje vykdoma reguliuojamoji veikla, toks asmuo privalo raštu pranešti licenciją, leidimą ar atestatą išdavusiai institucijai apie šiuos pasikeitimus ne vėliau kaip per 10 darbo dienų nuo pasikeitimų atsiradimo dienos. Asmeniui, siekiančiam pakeisti išduotą energetikos veiklos leidimą ir pateikusiam deklaraciją, laikoma, kad leidimas pakeistas ar patikslintas kitą dieną po deklaracijos pateikimo leidimus išduodančiai institucijai dienos arba nuo deklaracijoje nurodytos dienos, jeigu ši diena yra vėlesnė negu kita diena po deklaracijos pateikimo leidimus išduodančiai institucijai dienos. Atskirus energetikos sektorius reglamentuojančiuose įstatymuose gali būti nustatyti atvejai, kai leidimai negali būti keičiami pasikeitus teritorijai, kurioje vykdoma reguliuojamoji veikla.
+8. Išduoti licencijos, leidimai ar atestatai gali būti keičiami juos išdavusios institucijos iniciatyva, kai pasikeičia įstatymų nustatyti reikalavimai, taikomi reguliuojamajai veiklai, arba asmens, turinčio licenciją, leidimą ar atestatą, iniciatyva, kai pasikeičia licencijoje, leidime ar atestate nurodyti asmens duomenys ar teritorija, kurioje vykdoma reguliuojamoji veikla, ar veiklos sąlygos. Pasikeitus licencijoje, leidime ar atestate nurodytiems asmens duomenims ar teritorijai, kurioje vykdoma reguliuojamoji veikla, toks asmuo privalo raštu pranešti licenciją, leidimą ar atestatą išdavusiai institucijai apie šiuos pasikeitimus ne vėliau kaip per 10 darbo dienų nuo pasikeitimų atsiradimo dienos. Laikoma, kad leidimas asmeniui, siekiančiam pakeisti išduotą energetikos veiklos leidimą ir pateikusiam deklaraciją, pakeistas ar patikslintas kitą dieną po deklaracijos pateikimo leidimus išduodančiai institucijai dienos arba nuo deklaracijoje nurodytos dienos, jeigu ši diena yra vėlesnė negu kita diena po deklaracijos pateikimo leidimus išduodančiai institucijai dienos. Atskirus energetikos sektorius reglamentuojančiuose įstatymuose gali būti nustatyti atvejai, kai leidimai negali būti keičiami pasikeitus teritorijai, kurioje vykdoma reguliuojamoji veikla.
 Straipsnio dalies pakeitimai:
 [Nr. XIV-1003](../../pakeitimai/2022/XIV-633.md), 2022-03-31, paskelbta TAR 2022-04-07, i. k. 2022-07253
+[Nr. XV-1204](../../pakeitimai/2026/XV-1204.md), 2026-09-24, paskelbta TAR 2026-10-01, i. k. 2026-15065
 
 9. Už licencijos, leidimo ar atestato išdavimą ar jų pakeitimą mokama Vyriausybės nustatyto dydžio valstybės rinkliava.
 
@@ -1840,20 +1855,23 @@ Straipsnio dalies pakeitimai:
 
 6. Pastatuose atitiktis nustatytiems energijos vartojimo efektyvumo reikalavimams tikrinama:
 
-1) pastatuose įrengtų šildymo sistemų ir kombinuotųjų šildymo ir vėdinimo sistemų, kurių vardinė atiduodamoji galia didesnė kaip 70 kW, – kartą per penkerius metus;
+1) pastatuose įrengtų šildymo sistemų, vėdinimo sistemų ir oro kondicionavimo sistemų, kurių vardinė atiduodamoji galia didesnė kaip 70 kW, – kartą per penkerius metus;
 
-2) pastatuose įrengtų dujomis kūrenamų katilų – ne rečiau kaip kartą per ketverius metus;
-
-3) pastatuose įrengtų oro kondicionavimo sistemų ir kombinuotųjų oro kondicionavimo ir vėdinimo sistemų, kurių vardinė atiduodamoji galia didesnė kaip 70 kW, – kartą per trejus metus.
+2) pastatuose įrengtų šildymo sistemų, vėdinimo sistemų ir oro kondicionavimo sistemų, kurių vardinė atiduodamoji galia didesnė kaip 290 kW, – kartą per trejus metus.
 
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2867](../../pakeitimai/2020/XIII-2867.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09586
+[Nr. XV-1204](../../pakeitimai/2026/XV-1204.md), 2026-09-24, paskelbta TAR 2026-10-01, i. k. 2026-15065
 
-7. Šio straipsnio 6 dalies 1 ir 2 punktuose nustatytų tikrinimų metu vertinamas šilumos generatoriaus naudingumo koeficientas ir dydis, palyginti su pastato šildymo poreikiais. Šilumos generatoriaus dydžio atitikties pastato šildymo poreikiams vertinimas neturi būti atliekamas pakartotinai, jeigu toje šildymo sistemoje arba kombinuotojoje šildymo ir vėdinimo sistemoje nebuvo atlikta pakeitimų arba per tą laiką nepakito pastato šildymo poreikiai.
+7. Neteko galios nuo 2026-11-01
+Straipsnio dalies naikinimas:
+[Nr. XV-1204](../../pakeitimai/2026/XV-1204.md), 2026-09-24, paskelbta TAR 2026-10-01, i. k. 2026-15065
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2867](../../pakeitimai/2020/XIII-2867.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09586
 
-8. Šio straipsnio 6 dalies 3 punkte nustatytų tikrinimų metu vertinamas oro kondicionavimo sistemos naudingumo koeficientas ir dydis, palyginti su pastato vėsinimo poreikiais. Oro kondicionavimo sistemos dydžio atitikties pastato vėsinimo poreikiams vertinimas neturi būti atliekamas pakartotinai, jeigu toje oro kondicionavimo sistemoje arba kombinuotojoje oro kondicionavimo ir vėdinimo sistemoje nebuvo atlikta pakeitimų arba per tą laiką nepakito pastato vėsinimo poreikiai.
+8. Neteko galios nuo 2026-11-01
+Straipsnio dalies naikinimas:
+[Nr. XV-1204](../../pakeitimai/2026/XV-1204.md), 2026-09-24, paskelbta TAR 2026-10-01, i. k. 2026-15065
 Straipsnio dalies pakeitimai:
 [Nr. XIII-2867](../../pakeitimai/2020/XIII-2867.md), 2020-04-28, paskelbta TAR 2020-05-06, i. k. 2020-09586
 
@@ -1956,6 +1974,45 @@ Papildyta straipsniu:
 TAR pastaba. 29 straipsnio 1 dalyje nustatytas įpareigojimas energetikos įmonėms, kurios šilumos gamybai naudoja energijos išteklių rūšis, kurių dėl gamybos šaltinių techninių ypatybių nėra galimybės kaupti ar palaikyti, sudaryti sutartis su kita toje pačioje aprūpinimo šiluma sistemoje veikiančia šilumos gamybos įmone taikytinas nuo 2014 m. sausio 1 d. (įstatymas Nr. XII-554).
 Straipsnio pakeitimai:
 [Nr. XII-554](../../pakeitimai/2013/XII-554.md), 2013-10-15, Žin., 2013, Nr. 111-5490 (2013-10-24)
+
+291 straipsnis. Elektros energijos ir gamtinių dujų perdavimo ir skirstymo sistemų įrenginių, įrangos ir medžiagų rezervai elektros energijos ir gamtinių dujų perdavimo ir skirstymo saugumui ir patikimumui užtikrinti
+
+1. Elektros energijos ir gamtinių dujų perdavimo saugumui ir patikimumui užtikrinti:
+
+1) elektros energijos perdavimo sistemos operatorius privalo sudaryti ir palaikyti elektros energijos perdavimo tinklų įrenginių, įrangos ir medžiagų rezervą;
+
+2) gamtinių dujų perdavimo sistemos operatorius privalo sudaryti ir palaikyti gamtinių dujų perdavimo sistemos įrenginių, įrangos ir medžiagų rezervą.
+
+2. Elektros energijos ir gamtinių dujų skirstymo saugumui ir patikimumui užtikrinti:
+
+1) daugiau kaip 100 000 vartotojų aptarnaujantis elektros energijos skirstomųjų tinklų operatorius privalo sudaryti ir palaikyti elektros energijos skirstomųjų tinklų įrenginių, įrangos ir medžiagų rezervą;
+
+2) daugiau kaip 100 000 vartotojų aptarnaujantis gamtinių dujų skirstymo sistemos operatorius privalo sudaryti ir palaikyti gamtinių dujų skirstymo sistemos įrenginių, įrangos ir medžiagų rezervą.
+
+3. Šio straipsnio 1 dalies 1 punkte ir 2 dalies 1 punkte nurodytuose rezervuose kaupiami įrenginiai, įranga ir medžiagos gali būti naudojami:
+
+1) elektros energijos perdavimo ar skirstomųjų tinklų veikimui ir elektros energijos perdavimo ir (ar) skirstymo veiklai atkurti po avarijų, sutrikimų, gedimų ir (ar) ekstremaliųjų įvykių;
+
+2) elektros energijos perdavimo ar skirstomųjų tinklų veikimui ir elektros energijos perdavimo ir (ar) skirstymo veiklai atkurti po neteisėto fizinio poveikio, taip pat nuo jo apsaugoti.
+
+4. Šio straipsnio 1 dalies 2 punkte ir 2 dalies 2 punkte nurodytuose rezervuose kaupiami įrenginiai, įranga ir medžiagos gali būti naudojami:
+
+1) gamtinių dujų perdavimo ar skirstymo sistemų veikimui ir gamtinių dujų perdavimo ir (ar) skirstymo veiklai atkurti po avarijų, sutrikimų, gedimų ir (ar) ekstremaliųjų įvykių;
+
+2) gamtinių dujų perdavimo ar skirstymo sistemų veikimui ir gamtinių dujų perdavimo ir (ar) skirstymo veiklai atkurti po neteisėto fizinio poveikio, taip pat nuo jo apsaugoti.
+
+5. Šio straipsnio 1 dalies 1 punkte nurodytame rezerve kaupiami įrenginiai, įranga ir medžiagos taip pat gali būti naudojami stambiems projektams, kaip jie apibrėžiami Lietuvos Respublikos investicijų įstatyme, įgyvendinti, kai prie elektros energijos perdavimo tinklų prijungiami vartotojų ne mažesnės kaip 10 MW leistinos naudoti galios elektros įrenginiai arba vartotojų elektros įrenginių leistina naudoti galia didinama ne mažiau kaip 10 MW.
+
+6. Šio straipsnio 2 dalies 1 punkte nurodytame rezerve kaupiami įrenginiai, įranga ir medžiagos taip pat gali būti naudojami stambiems projektams, kaip jie apibrėžiami Investicijų įstatyme, įgyvendinti, kai prie elektros energijos skirstomųjų tinklų prijungiami vartotojų ne mažesnės kaip 1 MW leistinos naudoti galios elektros įrenginiai arba vartotojų elektros įrenginių leistina naudoti galia didinama ne mažiau kaip 1 MW.
+
+7. Šio straipsnio 1 ir 2 dalyse nurodytų rezervų apimtis ir kiekis turi būti pakankamas avarijų, sutrikimų, gedimų, ekstremaliųjų įvykių ir (ar) neteisėto fizinio poveikio paveiktiems elektros energijos perdavimo ar skirstymo sistemos ir gamtinių dujų perdavimo ar skirstymo sistemos pagrindiniams struktūriniams elementams, komponentams, techninėms sistemoms ir (ar) operatorių veiklos funkcijoms išsaugoti ir (ar) atkurti.
+
+8. Šio straipsnio 1 ir 2 dalyse nurodytų rezervų sudarymo ir panaudojimo tvarka nustatoma energetikos ministro tvirtinamais nacionaliniam saugumui užtikrinti svarbių energetikos įmonių ir nacionaliniam saugumui užtikrinti strateginę ar svarbią reikšmę turinčios energetikos infrastruktūros fizinės ir veiklos apsaugos reikalavimais, o konkreti jų apimtis ir kiekis nustatomi elektros energijos perdavimo sistemos operatoriaus, gamtinių dujų perdavimo sistemos operatoriaus, elektros energijos skirstomųjų tinklų operatoriaus ir gamtinių dujų skirstymo sistemos operatoriaus saugumo planuose, tvirtinamuose vadovaujantis Nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymo 15 straipsnio 2 dalimi.
+
+9. Šio straipsnio 1 ir 2 dalyse nurodytų rezervų įsigijimo, laikymo ir (ar) su rezervų įsigijimu bei palaikymu susijusios sąnaudos Tarybos nustatyta tvarka yra pripažįstamos pagrįstomis elektros energijos perdavimo sistemos operatoriaus, gamtinių dujų perdavimo sistemos operatoriaus, elektros energijos skirstomųjų tinklų operatoriaus, gamtinių dujų skirstymo sistemos operatoriaus reguliuojamos veiklos sąnaudomis ir Tarybos nustatyta tvarka įvertinamos nustatant paslaugų kainų ir (ar) pajamų viršutines ribas. Šio straipsnio 1 ir 2 dalyse nurodyti rezervai gali būti kaupiami, laikomi ir (ar) atnaujinami naudojant Europos Sąjungos finansinės paramos priemones ar kitus finansinės paramos šaltinius. Panaudojus rezerve sukauptus įrenginius, įrangą ir (ar) medžiagas šio straipsnio 5 ir 6 dalyse nurodytiems stambiems projektams, kaip jie apibrėžiami Investicijų įstatyme, įgyvendinti, jų atkūrimo sąnaudos vertinamos ir padengiamos vadovaujantis Elektros energetikos įstatymo 67 straipsnyje nustatyta vartotojų elektros įrenginių prijungimo prie elektros tinklų sąnaudų paskirstymo tvarka.
+
+Papildyta straipsniu:
+[Nr. XV-1204](../../pakeitimai/2026/XV-1204.md), 2026-09-24, paskelbta TAR 2026-10-01, i. k. 2026-15065
 
 30 straipsnis. Energijos apskaita
 
@@ -2580,3 +2637,8 @@ Lietuvos Respublikos energetikos įstatymo Nr. IX-884 22, 23, 24 ir 28 straipsni
 Lietuvos Respublikos Seimas, Įstatymas
 [Nr. XV-1204](../../pakeitimai/2026/XV-1204.md), 2026-09-24, paskelbta TAR 2026-10-01, i. k. 2026-15065
 Lietuvos Respublikos energetikos įstatymo Nr. IX-884 8, 21, 24-1, 24-2, 27, 32, 36 straipsnių, priedo pakeitimo ir Įstatymo papildymo 29-1 straipsniu įstatymas
+
+43.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1195](../../pakeitimai/2026/XV-1195.md), 2026-09-22, paskelbta TAR 2026-10-01, i. k. 2026-15043
+Lietuvos Respublikos energetikos įstatymo Nr. IX-884 16 straipsnio pakeitimo įstatymas
