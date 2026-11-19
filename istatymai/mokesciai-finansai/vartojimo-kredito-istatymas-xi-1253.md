@@ -1,7 +1,7 @@
 Įstatymas paskelbtas: Žin. 2011, Nr. 1-1; Žin. 2011, Nr.45-0, i. k. 1101010ISTA0XI-1253
 
-Nauja redakcija nuo 2012-01-01:
-[Nr. XI-1684](../../pakeitimai/2011/XI-1684.md), 2011-11-17, Žin. 2011, Nr. 146-6830 (2011-12-01), i. k. 1111010ISTA0XI-1684
+Nauja redakcija nuo 2026-11-20:
+[Nr. XV-822](../../pakeitimai/2026/XV-822.md), 2026-04-16, paskelbta TAR 2026-04-28, i. k. 2026-06936
 
 LIETUVOS RESPUBLIKOS
 VARTOJIMO KREDITO
@@ -10,14 +10,12 @@ VARTOJIMO KREDITO
 2010 m. gruodžio 23 d. Nr. XI-1253
 Vilnius
 
-PIRMASIS SKIRSNIS
+I SKYRIUS
 BENDROSIOS NUOSTATOS
 
 1 straipsnis. Įstatymo paskirtis
 
-1. Šio įstatymo paskirtis – nustatyti vartojimo kreditų teikimo sąlygas ir informavimo apie šias sąlygas reikalavimus, vartojimo kredito davėjų, vartojimo kredito tarpininkų ir tarpusavio skolinimo platformos operatoriaus pareigas bei atsakomybę teikiant vartojimo kreditus ir tikrinant vartojimo kredito gavėjų kreditingumą, vartojimo kredito gavėjų teisę grąžinti vartojimo kreditą anksčiau nustatyto termino ir vartojimo kredito davėjų ir paskolos davėjų teisę į kompensaciją išankstinio vartojimo kredito grąžinimo atvejais.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+1. Šio įstatymo paskirtis – nustatyti vartojimo kreditų teikimo sąlygas ir informavimo apie šias sąlygas reikalavimus, vartojimo kredito davėjų, vartojimo kredito tarpininkų, tarpusavio skolinimo platformos operatoriaus pareigas ir atsakomybę teikiant vartojimo kreditus ir tikrinant vartojimo kredito gavėjų kreditingumą, vartojimo kredito gavėjų teisę grąžinti vartojimo kreditą anksčiau nustatyto termino ir vartojimo kredito davėjų ir paskolos davėjų teisę į kompensaciją, kai vartojimo kreditas grąžinamas anksčiau nustatyto termino.
 
 2. Šio įstatymo nuostatos taip pat taikomos sutartims, kurių pobūdis arba tikslas suteiktų galimybę išvengti šio įstatymo nuostatų taikymo.
 
@@ -25,72 +23,91 @@ Straipsnio dalies pakeitimai:
 
 2 straipsnis. Pagrindinės šio įstatymo sąvokos
 
-1. Apsisprendimo laikotarpis – dviejų kalendorinių dienų laikotarpis, per kurį vartojimo kredito gavėjas, nenurodydamas priežasties, gali atsisakyti vartojimo kredito sutarties ir grąžinti vartojimo kredito davėjui arba paskolos davėjui jam išmokėtą vartojimo kredito sumą nemokėdamas palūkanų ir jokių kitų mokesčių, išlaidų ar kompensacijų.
+1. Bendra vartojimo kredito gavėjo mokama suma – bendros vartojimo kredito sumos ir bendros vartojimo kredito kainos, taikomos vartojimo kredito gavėjui, suma.
 
-2. Bendra vartojimo kredito gavėjo mokama suma – bendros vartojimo kredito sumos ir bendros vartojimo kredito kainos suma.
+2. Bendra vartojimo kredito kaina – visos išlaidos, įskaitant palūkanas, komisinius mokesčius ir bet kuriuos kitus su vartojimo kredito sutartimi susijusius mokesčius, kuriuos vartojimo kredito gavėjas turi sumokėti ir kurie yra žinomi vartojimo kredito davėjui arba tarpusavio skolinimo platformos operatoriui, išskyrus atlyginimą notarui. Į bendrą vartojimo kredito kainą taip pat įskaičiuojami mokėjimo sąskaitos, kurioje registruojamos mokėjimo operacijos ir vartojimo kredito lėšų išmokėjimas, administravimo mokesčiai, nebent mokėjimo sąskaitos atidarymas yra neprivalomas ir šios sąskaitos administravimo mokesčiai buvo aiškiai atskirai nurodyti vartojimo kredito sutartyje arba bet kurioje kitoje su vartojimo kredito gavėju sudarytoje sutartyje; mokėjimo priemonių, skirtų mokėjimo operacijoms ir vartojimo kredito lėšoms išmokėti, išlaidos; kitos su mokėjimo operacijomis susijusios išlaidos; su vartojimo kredito sutartimi susijusių papildomų paslaugų išlaidos, pavyzdžiui, draudimo įmokos, jeigu privaloma sudaryti su vartojimo kredito sutartimi susijusią papildomų paslaugų teikimo sutartį, siekiant gauti vartojimo kreditą skelbiamomis sąlygomis.
 
-3. Bendra vartojimo kredito kaina – visos išlaidos, įskaitant palūkanas, komisinius mokesčius ir bet kuriuos kitus su vartojimo kredito sutartimi susijusius mokesčius, kuriuos vartojimo kredito gavėjas turi sumokėti ir kurie yra žinomi vartojimo kredito davėjui arba tarpusavio skolinimo platformos operatoriui, išskyrus atlyginimą notarui. Į bendrą vartojimo kredito kainą taip pat įskaičiuojami sąskaitos, kurioje registruojamos mokėjimo operacijos ir vartojimo kredito lėšų išmokėjimas, administravimo mokesčiai, nebent sąskaitos atidarymas yra neprivalomas ir sąskaitos administravimo mokesčiai buvo aiškiai atskirai nurodyti vartojimo kredito sutartyje arba bet kurioje kitoje su vartotoju sudarytoje sutartyje; mokėjimo priemonių, skirtų mokėjimo operacijoms ir vartojimo kredito lėšoms išmokėti, išlaidos; kitos su mokėjimo operacijomis susijusios išlaidos; su vartojimo kredito sutartimi susijusių papildomų paslaugų išlaidos, pavyzdžiui, draudimo įmokos, jeigu privaloma sudaryti su vartojimo kredito sutartimi susijusią papildomų paslaugų teikimo sutartį, siekiant gauti vartojimo kreditą skelbiamomis sąlygomis.
+3. Bendra vartojimo kredito suma – kredito suma, kuria suteikiama galimybė naudotis pagal vartojimo kredito sutartį.
 
-4. Bendra vartojimo kredito suma – kredito suma, kuria suteikiama galimybė naudotis pagal vartojimo kredito sutartį.
+4. Bendros vartojimo kredito kainos metinė norma – priežiūros institucijos nustatyta tvarka apskaičiuojama bendra vartojimo kredito kaina, išreiškiama metiniu procentų dydžiu.
 
-5 Bendros vartojimo kredito kainos metinė norma – bendra vartojimo kredito kaina, išreikšta metiniu procentų dydžiu.
+5. Fiksuotoji vartojimo kredito palūkanų norma – vartojimo kredito davėjo arba paskolos davėjo ir vartojimo kredito gavėjo susitarta viena vartojimo kredito palūkanų norma, nustatyta visam vartojimo kredito sutarties galiojimo laikotarpiui, arba kelios vartojimo kredito palūkanų normos daliniams laikotarpiams, išimtinai taikant fiksuotą konkrečią palūkanų procentų dalį. Jeigu vartojimo kredito sutartyje nustatytos ne visos vartojimo kredito palūkanų normos, laikoma, kad vartojimo kredito palūkanų norma yra fiksuota tik daliniams laikotarpiams, kurių vartojimo kredito palūkanų normos yra nustatomos išimtinai taikant fiksuotą konkrečią palūkanų procentų dalį, dėl kurios susitarta sudarant vartojimo kredito sutartį.
 
-6. Fiksuotoji vartojimo kredito palūkanų norma – vartojimo kredito davėjo arba paskolos davėjo ir vartojimo kredito gavėjo susitarta viena vartojimo kredito palūkanų norma, nustatyta visai vartojimo kredito sutarties trukmei, arba kelios vartojimo kredito palūkanų normos daliniams laikotarpiams, išimtinai taikant fiksuotą konkrečią palūkanų procentų dalį. Jeigu vartojimo kredito sutartyje nustatytos ne visos vartojimo kredito palūkanų normos, laikoma, kad vartojimo kredito palūkanų norma yra fiksuota tik daliniams laikotarpiams, kurių vartojimo kredito palūkanų normos yra nustatomos išimtinai taikant fiksuotą konkrečią palūkanų procentų dalį, dėl kurios susitarta sudarant vartojimo kredito sutartį.
+6. Ikisutartinė informacija – informacija, pateikiama vartojimo kredito gavėjui prieš sudarant vartojimo kredito sutartį, kad vartojimo kredito gavėjas galėtų palyginti skirtingus vartojimo kredito pasiūlymus ir priimti informacija pagrįstą sprendimą dėl vartojimo kredito sutarties sudarymo.
 
-7. Patvarioji laikmena – laikmena (popierius, kompiuterio diskelis, vienkartinio įrašymo kompaktinis diskas (CD), universalusis skaitmeninis (optinis) diskas (DVD), vartojimo kredito gavėjo kompiuterio standusis diskas, kuriame įrašytas elektroninis paštas ir kita, išskyrus interneto svetaines, jeigu jos neatitinka šioje dalyje nurodytų patvariosios laikmenos požymių), kuri suteikia galimybę vartojimo kredito gavėjui ateityje pasinaudoti nepakitusia joje laikoma informacija ir galimybę jam skirtą informaciją laikyti tiek laiko, kiek reikia pagal informacijos paskirtį, ir taip, kad ja būtų galima pasinaudoti ateityje ir kad būtų galima laikomą informaciją atkurti jos nepakeičiant.
+7. Konsultacinės vartojimo kredito teikimo paslaugos (toliau – konsultacinės paslaugos) – asmeninių rekomendacijų vartojimo kredito gavėjui dėl vieno ar daugiau sandorių, susijusių su vartojimo kredito sutartimis, teikimo veikla, kuri yra atskirta nuo vartojimo kredito davėjo, tarpusavio skolinimo platformos operatoriaus ar vartojimo kredito tarpininko veiklos.
 
-8. Priežiūros institucija – Lietuvos bankas, šio ir kitų įstatymų nustatyta tvarka vykdantis vartojimo kredito davėjų, vartojimo kredito tarpininkų ir tarpusavio skolinimo platformos operatorių veiklos priežiūros funkcijas.
+8. Konsultavimo skolos klausimais paslaugos – nepriklausomų profesionalių veiklos vykdytojų, kurie nėra vartojimo kredito davėjai, tarpusavio skolinimo platformos operatoriai ar vartojimo kredito tarpininkai arba kredito pirkėjai ar kredito administratoriai, teikiama asmeniškai pritaikyta techninė, teisinė ar psichologinė pagalba vartojimo kredito gavėjams, kurie patiria arba, tikėtina, patirs sunkumų, vykdydami savo finansinius įsipareigojimus.
 
-9. Sąskaitos kreditavimo sutartis – aiškiai išreikšta vartojimo kredito sutartis, pagal kurią vartojimo kredito davėjas vartojimo kredito forma suteikia vartojimo kredito gavėjui galimybę disponuoti lėšomis viršijant esamą vartojimo kredito gavėjo sąskaitos likutį.
+9. Papildoma vartojimo kredito teikimo paslauga (toliau – papildoma paslauga) – paslauga, kuri papildomai siūloma vartojimo kredito gavėjui kartu su vartojimo kredito sutartimi.
 
-10. Susietojo vartojimo kredito sutartis – vartojimo kredito sutartis, kai:
+10. Paskolos davėjas – fizinis ar juridinis asmuo, kuris per tarpusavio skolinimo platformą teikia arba įsipareigoja suteikti vartojimo kreditą vartojimo kredito gavėjui.
 
-1) vartojimo kreditas yra skirtas konkrečių prekių tiekimo ar konkrečių paslaugų teikimo sutarčiai finansuoti ir
+11. Patvarioji laikmena – laikmena, įskaitant popierines, taip pat sąveikiąsias, nešiojamąsias ir mašininio skaitymo skaitmenines dokumentų versijas, kuri suteikia galimybę vartojimo kredito gavėjui ateityje pasinaudoti nepakitusia joje laikoma informacija ir galimybę jam skirtą informaciją laikyti tiek laiko, kiek reikia pagal informacijos paskirtį, ir taip, kad ja būtų galima pasinaudoti ateityje ir kad būtų galima laikomą informaciją atkurti jos nepakeičiant.
 
-2) prekių tiekimo ar paslaugų teikimo ir vartojimo kredito sutartys sudaro vieną komercinį sandorį. Laikoma, kad prekių tiekimo ar paslaugų teikimo ir vartojimo kredito sutartys sudaro vieną komercinį sandorį, kai yra bent viena iš šių sąlygų: prekių tiekėjas arba paslaugų teikėjas pats finansuoja vartojimo kredito gavėjui suteikiamą vartojimo kreditą; vartojimo kredito suteikimą finansuoja trečioji šalis, kuri, sudarant ar rengiant vartojimo kredito sutartį, naudojasi prekių tiekėjo ar paslaugų teikėjo paslaugomis; vartojimo kredito sutartyje aiškiai nurodomos konkrečios tiekiamos prekės ar konkrečios teikiamos paslaugos.
+12. Priežiūros institucija – Lietuvos bankas, šio ir kitų finansų rinką reglamentuojančių įstatymų nustatyta tvarka vykdantis vartojimo kredito davėjų, vartojimo kredito tarpininkų ir tarpusavio skolinimo platformos operatorių veiklos priežiūros funkcijas.
 
-11. Tarpusavio skolinimas – veikla, kai per tarpusavio skolinimo platformą asmenys (toliau – paskolos davėjas) teikia arba įsipareigoja suteikti vartojimo kreditus vartojimo kredito gavėjams.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-80](../../pakeitimai/2020/XIV-80.md), 2020-12-15, paskelbta TAR 2020-12-22, i. k. 2020-28127
+13. Profiliavimas – kaip apibrėžiama 2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamento (ES) 2016/679 dėl fizinių asmenų apsaugos tvarkant asmens duomenis ir dėl laisvo tokių duomenų judėjimo ir kuriuo panaikinama Direktyva 95/46/EB (Bendrojo duomenų apsaugos reglamento) 4 straipsnio 4 punkte.
 
-12. Tarpusavio skolinimo platforma – tarpusavio skolinimo platformos operatoriaus administruojama informacinė sistema, per kurią vykdomas tarpusavio skolinimas.
+14. Sąskaitos kreditavimo sutartis – aiškiai išreikšta vartojimo kredito sutartis, pagal kurią vartojimo kredito davėjas vartojimo kredito forma suteikia vartojimo kredito gavėjui galimybę disponuoti lėšomis viršijant esamą vartojimo kredito gavėjo mokėjimo sąskaitos likutį.
 
-13. Tarpusavio skolinimo platformos operatoriaus vadovas – tarpusavio skolinimo platformos operatoriaus teisinę formą reglamentuojančiame įstatyme ir jo steigimo dokumentuose nurodytas vadovas, valdymo ar kito organo (išskyrus dalyvių susirinkimą) narys.
+15. Susietojo vartojimo kredito sutartis – vartojimo kredito sutartis, kai:
 
-14. Tarpusavio skolinimo platformos operatorius – juridinis asmuo, kuris administruoja tarpusavio skolinimo platformą.
+1) vartojimo kreditas arba su vartojimo kreditu susijusios paslaugos yra skirti konkrečių prekių tiekimo ar konkrečių paslaugų teikimo sutarčiai finansuoti ir
 
-15. Užsienio valstybė – ne Europos Sąjungos valstybė narė ir ne Europos ekonominės erdvės (EEE) valstybė.
+2) prekių tiekimo ar paslaugų teikimo ir vartojimo kredito sutartys sudaro vieną komercinį sandorį. Laikoma, kad prekių tiekimo ar paslaugų teikimo ir vartojimo kredito sutartys sudaro vieną komercinį sandorį, kai yra bent viena iš šių sąlygų:
 
-16. Valstybė narė – Europos Sąjungos valstybė narė, taip pat Europos ekonominės erdvės (EEE) valstybė.
+a) prekių tiekėjas arba paslaugų teikėjas pats finansuoja vartojimo kredito gavėjui suteikiamą vartojimo kreditą;
 
-17. Vartojimo kredito davėjas – asmuo, išskyrus fizinį asmenį, kuris verslo tikslais teikia arba įsipareigoja suteikti vartojimo kreditus.
+b) vartojimo kredito suteikimą finansuoja vartojimo kredito davėjas ar paskolos davėjas, kai vartojimo kredito davėjas vartojimo kreditui platinti ir sutarčiai parengti bei sudaryti naudojasi prekių tiekėjo ar paslaugų teikėjo paslaugomis;
 
-18. Vartojimo kredito davėjo vadovas – vartojimo kredito davėjo teisinę formą reglamentuojančiame įstatyme ir jo steigimo dokumentuose nurodytas vadovas, valdymo ar kito organo (išskyrus dalyvių susirinkimą) narys.
+c) vartojimo kredito sutartyje aiškiai nurodomos konkrečios tiekiamos prekės ar konkrečios teikiamos paslaugos.
 
-19. Vartojimo kredito gavėjas (vartotojas) – fizinis asmuo, kuris siekia sudaryti ar sudaro vartojimo kredito sutartį asmeninėms, šeimos, namų ūkio, bet ne verslo ar profesinėms reikmėms.
+16. Tarpusavio skolinimas – veikla, kai per tarpusavio skolinimo platformą paskolos davėjas teikia arba įsipareigoja suteikti vartojimo kreditą vartojimo kredito gavėjui.
 
-20. Vartojimo kredito palūkanų norma – metinė palūkanų norma, išreikšta fiksuotu arba kintamu procentų dydžiu, taikomu išmokėtai vartojimo kredito daliai.
+17. Tarpusavio skolinimo platforma – tarpusavio skolinimo platformos operatoriaus administruojama informacinė sistema, per kurią vykdomas tarpusavio skolinimas.
 
-21. Vartojimo kredito sutarties šalys – vartojimo kredito davėjas arba tarpusavio skolinimo platformos operatorius ir vartojimo kredito gavėjas.
+18. Tarpusavio skolinimo platformos operatoriaus vadovas – tarpusavio skolinimo platformos operatoriaus teisinę formą reglamentuojančiame įstatyme ir jo steigimo dokumentuose nurodytas vadovas, valdymo ar kito organo narys, išskyrus dalyvių susirinkimo narius.
 
-22. Vartojimo kredito sutartis – sutartis, pagal kurią vartojimo kredito davėjas arba paskolos davėjas suteikia arba įsipareigoja suteikti vartojimo kredito gavėjui vartojimo kreditą atidėto mokėjimo, paskolos forma arba kitu panašiu finansiniu būdu, išskyrus sutartis dėl nuolatinio tos pačios rūšies paslaugų teikimo ar tos pačios rūšies prekių tiekimo, kai vartojimo kredito gavėjas už teikiamas paslaugas ar tiekiamas prekes moka dalimis jų teikimo ar tiekimo metu.
+19. Tarpusavio skolinimo platformos operatorius – juridinis asmuo, išskyrus pelno nesiekiantį juridinį asmenį, kuris administruoja tarpusavio skolinimo platformą.
 
-23. Vartojimo kredito tarpininkas – asmuo, kuris nėra vartojimo kredito davėjas arba tarpusavio skolinimo platformos operatorius ir kuris verslo arba profesijos tikslais už atlygį atlieka bent vieną iš šių veiksmų:
+20. Užsienio valstybė – ne Europos ekonominės erdvės (EEE) valstybė.
+
+21. Vartojimo kredito davėjas – asmuo, kuris komerciniais, verslo arba profesijos tikslais teikia arba įsipareigoja suteikti vartojimo kreditus, išskyrus fizinį asmenį ir pelno nesiekiantį juridinį asmenį.
+
+22. Vartojimo kredito davėjo vardu veikiantis vartojimo kredito tarpininkas – vartojimo kredito tarpininkas, kuris veikia vartojimo kredito davėjo vardu ir visiška jo atsakomybe.
+
+23. Vartojimo kredito davėjo ar vartojimo kredito tarpininko vadovas – vartojimo kredito davėjo ar vartojimo kredito tarpininko, kai jis yra juridinis asmuo, teisinę formą reglamentuojančiame įstatyme ir jo steigimo dokumentuose nurodytas juridinio asmens vadovas, valdymo ar kito organo narys, išskyrus dalyvių susirinkimo narius.
+
+24. Vartojimo kredito gavėjas – fizinis asmuo, kuris siekia sudaryti ar sudaro vartojimo kredito sutartį asmeninėms, šeimos ar namų ūkio reikmėms, bet ne komerciniais, verslo ar profesijos tikslais.
+
+25. Vartojimo kredito grąžinimas anksčiau nustatyto termino – visų arba dalies vartojimo kredito gavėjo įsipareigojimų pagal vartojimo kredito sutartį įvykdymas iki joje nustatyto termino.
+
+26. Vartojimo kredito ir kitų finansinių ar draudimo produktų ar paslaugų grupavimas (toliau – grupavimas) – vartojimo kredito ir kitų finansinių ar draudimo produktų ar paslaugų sujungimas į grupę, kai vartojimo kredito sutartis su vartojimo kredito gavėju gali būti sudaroma ir neįtraukiant šių finansinių ar draudimo produktų ar paslaugų, tačiau nebūtinai tomis pačiomis sąlygomis, negu siūloma vartojimo kreditą ir kitus finansinius ar draudimo produktus ar paslaugas sujungus į grupę.
+
+27. Vartojimo kredito ir kitų finansinių ar draudimo produktų ar paslaugų siejimas (toliau – siejimas) – vartojimo kredito ir kitų finansinių ar draudimo produktų ar paslaugų sujungimas, kai vartojimo kredito gavėjas negali atskirai sudaryti vien tik vartojimo kredito sutarties.
+
+28. Vartojimo kredito palūkanų norma – metinė palūkanų norma, išreiškiama fiksuotu arba kintamu procentų dydžiu, taikomu išmokėtai vartojimo kredito lėšų sumai.
+
+29. Vartojimo kredito suma – bendra vartojimo kredito suma arba jos dalis, išmokama vartojimo kredito gavėjui atsižvelgiant į vartojimo kredito sutartyje nustatytas sąlygas.
+
+30. Vartojimo kredito sutarties šalys – vartojimo kredito davėjas arba tarpusavio skolinimo platformos operatorius ir vartojimo kredito gavėjas.
+
+31. Vartojimo kredito sutartis – sutartis, pagal kurią vartojimo kredito davėjas arba paskolos davėjas suteikia arba įsipareigoja suteikti vartojimo kredito gavėjui vartojimo kreditą atidėto įmokų mokėjimo, paskolos forma arba kitu panašiu finansiniu būdu, išskyrus sutartis dėl nuolatinio tos pačios rūšies paslaugų teikimo ar tos pačios rūšies prekių tiekimo, kai vartojimo kredito gavėjas už teikiamas paslaugas ar tiekiamas prekes moka dalimis jų teikimo ar tiekimo metu.
+
+32. Vartojimo kredito tarpininkas – fizinis ar juridinis asmuo, kuris, veikdamas ne kaip vartojimo kredito davėjas, tarpusavio skolinimo platformos operatorius arba notaras, ne tik tiesiogiai ar netiesiogiai pristato vartojimo kredito gavėją vartojimo kredito davėjui arba tarpusavio skolinimo platformos operatoriui, bet ir kuris komerciniais, verslo arba profesijos tikslais už atlygį, mokamą pinigais arba bet kuria kita sutarta finansinio atlygio forma, atlieka bent vieną iš šių veiksmų:
 
 1) pateikia arba siūlo vartojimo kredito sutartį vartojimo kredito gavėjui;
 
-2) padeda vartojimo kredito gavėjui atlikti kitus su vartojimo kredito gavimu susijusius veiksmus, išskyrus šios dalies 1 punkte numatytą veiksmą;
+2) padeda vartojimo kredito gavėjui atlikti kitus su vartojimo kredito gavimu susijusius veiksmus, įskaitant vartojimo kredito sutarčiai sudaryti reikalingus veiksmus, išskyrus šios dalies 1 punkte numatytą veiksmą;
 
 3) vartojimo kredito davėjo arba tarpusavio skolinimo platformos operatoriaus vardu sudaro vartojimo kredito sutartį su vartojimo kredito gavėju.
 
-24. Vartojimo kredito viršijimas – sąskaitos lėšų pereikvojimas, dėl kurio numanomai sutikta vartojimo kredito sutartyje, kai vartojimo kredito davėjas leidžia vartojimo kredito gavėjui disponuoti lėšomis viršijant esamą vartojimo kredito gavėjo sąskaitos likutį arba vartojimo kredito limitą sąskaitoje.
+33. Nepriklausomas vartojimo kredito tarpininkas – vartojimo kredito tarpininkas, kuris veikia išimtinai vartojimo kredito gavėjo interesais už atlygį, gaunamą iš vartojimo kredito gavėjo.
 
-25. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos Lietuvos Respublikos kredito administratorių ir kredito pirkėjų įstatyme.
-Papildyta straipsnio dalimi:
-[Nr. XIV-2896](../../pakeitimai/2024/XIV-2896.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13505
+34. Vartojimo kredito viršijimas – mokėjimo sąskaitos lėšų pereikvojimas, dėl kurio numanomai sutikta vartojimo kredito sutartyje, kai vartojimo kredito davėjas leidžia vartojimo kredito gavėjui disponuoti lėšomis viršijant esamą vartojimo kredito gavėjo mokėjimo sąskaitos likutį arba vartojimo kredito limitą mokėjimo sąskaitoje.
 
-Straipsnio pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+35. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip apibrėžiamos Lietuvos Respublikos finansų įstaigų įstatyme, Lietuvos Respublikos fizinių asmenų bankroto įstatyme, Lietuvos Respublikos įmonių ir įmonių grupių atskaitomybės įstatyme, Lietuvos Respublikos kredito administratorių ir kredito pirkėjų įstatyme, Lietuvos Respublikos mokėjimų įstatyme, Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatyme ir Lietuvos Respublikos viešojo administravimo įstatyme.
 
 3 straipsnis. Įstatymo taikymo sritis
 
@@ -99,43 +116,44 @@ Straipsnio pakeitimai:
 2. Šis įstatymas netaikomas:
 
 1) kredito sutartims, kurių įvykdymas užtikrinamas nekilnojamojo turto hipoteka arba su nekilnojamuoju turtu susijusia teise;
-Straipsnio punkto pakeitimai:
-[Nr. XII-2770](../../pakeitimai/2016/XII-2770.md), 2016-11-10, paskelbta TAR 2016-11-17, i. k. 2016-26969
 
-2) kredito sutartims, kurių paskirtis – įgyti arba išlaikyti teisę į žemės arba kito esamo ar projektuojamo nekilnojamojo turto nuosavybę, išskyrus atvejus, kai vartojimo kredito sutarties sudarymo paskirtis yra esamo gyvenamosios paskirties nekilnojamojo turto atnaujinimas (modernizacija) ar jo vertės padidinimas;
-Straipsnio punkto pakeitimai:
-[Nr. XII-2770](../../pakeitimai/2016/XII-2770.md), 2016-11-10, paskelbta TAR 2016-11-17, i. k. 2016-26969
+2) kredito sutartims, kurių paskirtis – įgyti arba išlaikyti teisę į žemės arba kito esamo ar projektuojamo nekilnojamojo turto, įskaitant komerciniais, verslo ar profesijos tikslais naudojamas patalpas, nuosavybę, išskyrus atvejus, kai vartojimo kredito sutarties sudarymo paskirtis yra esamo gyvenamosios paskirties nekilnojamojo turto atnaujinimas (modernizacija);
 
-3) kredito sutartims, kai bendra suteikiamo kredito suma yra didesnė negu 75 000 eurų, išskyrus kredito sutartis, kurių įvykdymas neužtikrinamas nekilnojamojo turto hipoteka arba su nekilnojamuoju turtu susijusia teise ir kurių paskirtis yra gyvenamosios paskirties nekilnojamojo turto atnaujinimas (modernizacija) ar jo vertės padidinimas. Šis įstatymas visais atvejais netaikomas kredito sutartims, kurios sudaromos pagal Lietuvos Respublikos valstybės paramos daugiabučiams namams atnaujinti (modernizuoti) įstatymą;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1503](../../pakeitimai/2014/XII-1503.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21153
-[Nr. XII-2770](../../pakeitimai/2016/XII-2770.md), 2016-11-10, paskelbta TAR 2016-11-17, i. k. 2016-26969
+3) kredito sutartims, kai bendra suteikiamo kredito suma yra didesnė negu 100 000 eurų, išskyrus kredito sutartis, kurių įvykdymas neužtikrinamas nekilnojamojo turto hipoteka arba su nekilnojamuoju turtu susijusia teise, kai bendra kredito suma yra didesnė negu 100 000 eurų, ir kurių paskirtis yra gyvenamosios paskirties nekilnojamojo turto atnaujinimas (modernizacija). Šis įstatymas visais atvejais netaikomas kredito sutartims, kurios sudaromos pagal Lietuvos Respublikos valstybės paramos daugiabučiams namams atnaujinti (modernizuoti) įstatymą;
 
-4) nuomos ar išperkamosios nuomos sutartims, kai šiose sutartyse ar atskiroje sutartyje nenustatyta pareiga įsigyti sutarties objekto;
+4) nuomos ar išperkamosios nuomos sutartims, kai šiose sutartyse ar atskiroje sutartyje nenustatyta pareiga arba teisė pasirinkti įsigyti sutarties objekto;
 
-5) kredito sutartims, pagal kurias darbdavys, kai kreditavimas yra jo antrinė veikla, suteikia darbuotojams kreditą be palūkanų arba už mažesnę negu rinkoje vyraujanti bendros vartojimo kredito kainos metinę normą ir kurios paprastai nėra siūlomos visuomenei;
+5) kredito sutartims, pagal kurias darbdavys, kai kreditavimas yra jo antrinė veikla, suteikia darbuotojams kreditą be palūkanų arba už mažesnę negu rinkoje vyraujančią bendros vartojimo kredito kainos metinę normą ir kurios nėra siūlomos visuomenei;
 
-6) kredito sutartims, kurios sudaromos su finansų maklerio įmonėmis arba kredito įstaigomis siekiant leisti investuotojui įvykdyti sandorį, susijusį su viena ar daugiau Lietuvos Respublikos finansinių priemonių rinkų įstatyme nurodytų finansinių priemonių, jei kreditą suteikianti finansų maklerio įmonė arba kredito įstaiga dalyvauja tokiame sandoryje;
+6) kredito sutartims, kurios sudaromos su finansų maklerio įmonėmis arba kredito įstaigomis siekiant leisti investuotojui įvykdyti sandorį, susijusį su viena ar daugiau Lietuvos Respublikos finansinių priemonių rinkų įstatyme nurodytų finansinių priemonių, jeigu kreditą suteikianti finansų maklerio įmonė arba kredito įstaiga dalyvauja tokiame sandoryje;
 
-7) kredito sutartims, kurios yra sudarytos pagal susitarimą, pasiektą teisme arba viešojo administravimo institucijoje;
+7) kredito sutartims, kurios yra sudarytos pagal susitarimą, pasiektą teisme arba viešojo administravimo subjekto;
 
 8) kredito sutartims, kurios yra susijusios su nemokamai atidėtu esamos skolos mokėjimu;
 
-9) kredito sutartims, pagal kurias reikalaujama, kad kredito gavėjas savo skolinių įsipareigojimų vykdymą užtikrintų daikto įkeitimu, perduodant jį kredito davėjui, ir kredito gavėjo atsakomybė būtų ribojama tik įkeistu daiktu;
+9) kredito sutartims, pagal kurias reikalaujama, kad vartojimo kredito gavėjas savo skolinių įsipareigojimų vykdymą užtikrintų daikto įkeitimu, perduodamas šį daiktą vartojimo kredito davėjui, ir vartojimo kredito gavėjo atsakomybė būtų ribojama tik įkeistu daiktu;
 
-10) kredito sutartims, pagal kurias teisės aktų nustatytais atvejais, kai siekiama bendro intereso, tam tikrai ribotai visuomenės daliai suteikiamas kreditas taikant mažesnę negu rinkoje vyraujanti palūkanų normą arba visai nemokant palūkanų, arba kitomis sąlygomis, kurios būtų palankesnės kredito gavėjui negu rinkoje vyraujančios sąlygos, ir taikant ne didesnę negu rinkoje vyraujanti palūkanų normą;
+10) kredito sutartims, pagal kurias teisės aktų nustatytais atvejais, kai siekiama bendro intereso, tam tikrai ribotai visuomenės daliai suteikiamas kreditas taikant mažesnę negu rinkoje vyraujančią vartojimo kredito palūkanų normą arba visai nemokant palūkanų, arba kitomis sąlygomis, kurios būtų palankesnės kredito gavėjui negu rinkoje vyraujančios sąlygos;
 
-11) sąskaitos kreditavimo sutartims, kai kreditas turi būti grąžinamas per vieną mėnesį;
+11) atidėtiems įmokų mokėjimams, jeigu tenkinamos visos šios sąlygos:
 
-12) kredito sutartims, pagal kurias kredito davėjas, kurio pagrindinė veikla nėra finansinių paslaugų teikimas, suteikia kredito gavėjui kreditą be palūkanų ir kitų mokesčių, skirtą finansuoti prekėms, kurios yra būtinos norint naudotis kredito davėjo teikiamomis paslaugomis.
-Papildyta straipsnio punktu:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+a) prekių tiekėjas ar paslaugų teikėjas skiria laiko vartojimo kredito gavėjui sumokėti už paties pristatytas prekes ar suteiktas paslaugas, kai trečioji šalis – vartojimo kredito davėjas ar paskolos davėjas – nesuteikia vartojimo kredito;
 
-3. Sudarant sąskaitos kreditavimo sutartis, kai vartojimo kreditas turi būti grąžinamas vartojimo kredito davėjui pareikalavus arba per tris mėnesius, taikomi tik šio įstatymo 1, 2, 3 straipsniai, 4 straipsnio 1 dalies 1, 2 ir 3 punktai, 6, 7, 8, 9, 10 straipsniai, 11 straipsnio 1, 5, 6 ir 8 dalys, 13, 16, 21–38 straipsniai ir priežiūros institucijos nustatyta bendros vartojimo kredito kainos metinės normos apskaičiavimo tvarka.
+b) pristatytų prekių ar suteiktų paslaugų kainai netaikomos palūkanos ir kitos išlaidos, išskyrus šio įstatymo 19 straipsnio 8 dalyje nustatytas netesybas, taikomas vartojimo kredito gavėjui už pavėluotus mokėjimus, ir
 
-4. Vartojimo kredito sutartims, pagal kurias suteikiama teisė viršyti vartojimo kreditą, taikomi tik šio įstatymo 1, 2, 3, 10 straipsniai, 11 straipsnio 8 dalis, 18, 21, 22, 26–38 straipsniai.
+c) mokėjimas turi būti visiškai įvykdomas ne vėliau kaip per 50 dienų nuo prekės pristatymo ar paslaugos suteikimo dienos;
 
-5. Vartojimo kredito sutartims taikomi tik šio įstatymo 1, 2, 3, 4, 6, 7, 9, 10 straipsniai, 11 straipsnio 1 dalis, 2 dalies 1–8, 11 punktai, 5 ir 8 dalys, 12, 14, 17–38 straipsniai ir priežiūros institucijos nustatyta bendros vartojimo kredito kainos metinės normos apskaičiavimo tvarka, kai jas sudaro asmuo, kuris:
+12) atidėtiems įmokų mokėjimams, kuriuos siūlo prekių tiekėjai ar paslaugų teikėjai, kurie nėra labai mažos, mažos ir vidutinės įmonės, kaip tai apibrėžiama Lietuvos Respublikos smulkiojo ir vidutinio verslo plėtros įstatyme, kai jie siūlo informacinės visuomenės paslaugas, kaip tai apibrėžiama Lietuvos Respublikos elektroninių ryšių įstatyme, apimančias nuotolinių sutarčių, kaip tai apibrėžiama Lietuvos Respublikos civilinio kodekso 6.2288 straipsnio 1 dalyje, sudarymą. Šiuo atveju įstatymas netaikomas tik tais atvejais, kai tenkinamos šios sąlygos:
+
+a) trečioji šalis – vartojimo kredito davėjas arba paskolos davėjas – nesiūlo vartojimo kredito prekėms ar paslaugoms finansuoti ir jo neperka;
+
+b) mokėjimas turi būti visiškai įvykdomas ne vėliau kaip per 14 dienų nuo prekės pristatymo ar paslaugos suteikimo dienos;
+
+c) pristatytų prekių ar suteiktų paslaugų kainai netaikomos palūkanos ir kitos išlaidos, išskyrus šio įstatymo 19 straipsnio 8 dalyje nustatytas netesybas, taikomas vartojimo kredito gavėjui už pavėluotus mokėjimus.
+
+3. Vartojimo kredito sutartims, pagal kurias suteikiama teisė viršyti vartojimo kreditą, taikomi tik šio įstatymo 1–3, 15, 17 straipsniai, 19 straipsnio 8 dalis, 21, 23, 24, 29, 30–32, 34, 39–41, 56–62 straipsniai.
+
+4. Vartojimo kredito sutartims taikomi tik šio įstatymo 1–3, 5, 8, 9, 17, 18 straipsniai, 19 straipsnio 1 dalis, 2 dalies 1–8 ir 12 punktai, 6 ir 8 dalys, 20, 21, 23, 24 ir 28–62 straipsniai ir priežiūros institucijos nustatyta bendros vartojimo kredito kainos metinės normos apskaičiavimo tvarka, kai šias sutartis sudaro asmuo, kuris atitinka visas šias sąlygas:
 
 1) įsteigtas siekiant jo narių tarpusavio naudos;
 
@@ -145,25 +163,32 @@ Papildyta straipsnio punktu:
 
 4) gauna ir valdo tik savo narių santaupas ir tik jiems teikia kreditus;
 
-5) suteikdamas kreditą, taiko mažesnę negu rinkoje vyraujanti bendros vartojimo kredito kainos metinę normą arba normą, kurios viršutinė riba nustatyta teisės aktuose;
+5) suteikdamas kreditą, taiko mažesnę negu rinkoje vyraujančią bendros vartojimo kredito kainos metinę normą arba normą, kurios viršutinė riba nustatyta teisės aktuose;
 
-6) kurio nariai gali būti tik asmenys, gyvenantys arba dirbantys tam tikroje teritorijoje, arba konkretaus darbdavio darbuotojai ir į pensiją išėję darbuotojai, arba asmenys, atitinkantys teisės aktuose nustatytus reikalavimus, įrodančius narių tarpusavio ryšių buvimą.
+6) jo nariai gali būti tik asmenys, gyvenantys arba dirbantys tam tikroje teritorijoje, arba konkretaus darbdavio darbuotojai ir į pensiją išėję darbuotojai, arba asmenys, atitinkantys teisės aktuose nustatytus reikalavimus, įrodančius narių tarpusavio ryšių buvimą.
 
-6. Vartojimo kredito sutartims, kuriose numatoma galimybė vartojimo kredito davėjui, paskolos davėjui ir vartojimo kredito gavėjui susitarti dėl atidėto mokėjimo arba keisti kredito grąžinimo metodą, kai vartojimo kredito gavėjas jau nevykdo savo įsipareigojimų pagal pradinę vartojimo kredito sutartį, išskyrus šio straipsnio 3 dalyje nurodytas sutartis, taikomi tik šio įstatymo 1, 2, 3, 4, 6, 7, 9, 10 straipsniai, 11 straipsnio 1 dalis, 2 dalies 1–9, 11, 17 punktai, 5 ir 8 dalys, 12, 14, 17, 18–38 straipsniai ir priežiūros institucijos nustatyta bendros vartojimo kredito kainos metinės normos apskaičiavimo tvarka, jeigu:
+5. Vartojimo kredito sutartims, kuriose numatoma galimybė vartojimo kredito davėjui, paskolos davėjui ir vartojimo kredito gavėjui susitarti dėl atidėto įmokų mokėjimo arba keisti kredito grąžinimo metodą, kai vartojimo kredito gavėjas jau nevykdo savo įsipareigojimų arba, tikėtina, kad jų neįvykdys, pagal pradinę vartojimo kredito sutartį, taikomi tik šio įstatymo 1–3, 5, 8, 9, 17, 18 straipsniai, 19 straipsnio 1 dalis, 2 dalies 1–8 ir 12 punktai, 6 ir 8 dalys, 20, 21, 23, 24 ir 28–62 straipsniai ir priežiūros institucijos nustatyta bendros vartojimo kredito kainos metinės normos apskaičiavimo tvarka, jeigu:
 
-1) tikėtina, kad toks susitarimas padės išvengti skolų išieškojimo dėl įsipareigojimų nevykdymo;
+1) tikėtina, kad toks susitarimas padėtų išvengti skolų išieškojimo dėl įsipareigojimų nevykdymo;
 
 2) tokiu susitarimu vartojimo kredito gavėjui nebūtų nustatytos blogesnės sąlygos, negu tos, kurios nustatytos pradinėje vartojimo kredito sutartyje.
 
-Straipsnio dalies pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+4 straipsnis. Nediskriminavimas
 
-ANTRASIS SKIRSNIS
+1. Vartojimo kredito gavėjas, kuris teisėtai gyvena bet kurioje iš Europos Sąjungos valstybių narių, teikdamas paraišką dėl vartojimo kredito sutarties sudarymo, sudarydamas arba jau vykdydamas tokią sutartį, negali būti diskriminuojamas dėl pilietybės, gyvenamosios vietos arba bet kurios kitos Europos Sąjungos pagrindinių teisių chartijos 21 straipsnyje nurodytos priežasties.
+
+2. Nepažeisdamas šio straipsnio 1 dalies nuostatų, vartojimo kredito davėjas turi teisę vartojimo kredito gavėjui taikyti skirtingas kredito suteikimo sąlygas, jeigu tokių sąlygų taikymas yra tinkamai pagrįstas objektyviais kriterijais.
+
+II SKYRIUS
 INFORMAVIMAS PRIEŠ SUDARANT VARTOJIMO KREDITO SUTARTĮ
 
-4 straipsnis. Vartojimo kredito sutarties reklamai taikomi reikalavimai
+5 straipsnis. Vartojimo kredito reklamai taikomi reikalavimai
 
-1. Vartojimo kredito sutarties reklamoje, kurioje nurodoma palūkanų norma arba bet kokios su vartojimo kreditu susijusios išlaidos, privalo būti aiškiai, glaustai ir pastebimai nurodyta ši standartinė informacija:
+1. Vartojimo kredito reklama, įskaitant rinkodaros pranešimus, (toliau – vartojimo kredito reklama) turi būti teisinga, aiški ir neklaidinanti. Vartojimo kredito reklamoje draudžiama vartoti formuluotes, galinčias vartojimo kredito gavėjui sukelti nepagrįstų lūkesčių dėl vartojimo kredito prieinamumo ar kainos arba bendros vartojimo kredito gavėjo mokamos sumos.
+
+2. Vartojimo kredito reklamoje turi būti aiškiai, glaustai ir gerai matomai pateikiamas įspėjimas: „Dėmesio! Skolintis pinigus kainuoja.“
+
+3. Vartojimo kredito reklamoje, kurioje nurodoma vartojimo kredito palūkanų norma arba su bendra vartojimo kredito kaina susijusi kiekybinė informacija, privalo būti nurodyta ši standartinė informacija apie vartojimo kreditą:
 
 1) fiksuotoji ir (arba) kintamoji vartojimo kredito palūkanų norma ir informacija apie išlaidas, įtrauktas į bendrą vartojimo kredito kainą;
 
@@ -171,27 +196,33 @@ INFORMAVIMAS PRIEŠ SUDARANT VARTOJIMO KREDITO SUTARTĮ
 
 3) bendros vartojimo kredito kainos metinė norma;
 
-4) jeigu taikoma, vartojimo kredito sutarties trukmė;
+4) jeigu taikoma, vartojimo kredito sutarties galiojimo laikotarpis ir vartojimo kredito grąžinimo terminas, kai jie nesutampa;
 
-5) prekių ar paslaugų kaina ir bet kokio išankstinio mokėjimo suma, kai vartojimo kreditas suteikiamas atidedant mokėjimą už konkrečias prekes ar paslaugas;
+5) prekių ar paslaugų kaina ir bet kokio išankstinio mokėjimo suma, kai vartojimo kreditas suteikiamas atidedant įmokų už konkrečias prekes ar paslaugas mokėjimą;
 
 6) jeigu taikoma, bendra vartojimo kredito gavėjo mokama suma ir dalinių mokėjimų suma.
 
-2. Šio straipsnio 1 dalyje nurodyta standartinė informacija turi būti pateikiama tipiniame pavyzdyje.
+4. Šio straipsnio 3 dalies 5 ir 6 punktai netaikomi, kai juose nurodytos informacijos vartojimo kredito reklamoje neįmanoma vizualiai pateikti dėl vartojimo kredito reklamai naudojamų priemonių techninių galimybių.
 
-3. Priežiūros institucija turi teisę uždrausti skleisti neteisingą, klaidinančią ar neaiškią vartojimo kredito sutarčių reklamą ir prireikus įpareigoti jau paskleistą reklamą patikslinti ir (arba) paneigti.
+5. Vartojimo kredito reklamoje pateikiama standartinė informacija apie vartojimo kreditą turi būti aiški (lengvai įskaitoma, gerai girdima), glausta, gerai matoma (lengva pastebėti). Tokia informacija turi būti pritaikyta prie vartojimo kredito reklamai naudojamos priemonės techninių apribojimų ir pateikiama tipiniame pavyzdyje.
 
-4. Jeigu su vartojimo kredito sutartimi susijusios papildomų paslaugų teikimo sutarties sudarymas yra būtinas vartojimo kreditui gauti arba skelbiamoms nuostatoms ir sąlygoms taikyti ir tos paslaugos kainos negalima nustatyti iš anksto, nurodant bendros vartojimo kredito kainos metinę normą, aiškiai ir pastebimai nurodoma pareiga sudaryti su vartojimo kredito sutartimi susijusią papildomų paslaugų teikimo sutartį.
+6. Kai šio straipsnio 3 dalyje nurodytai standartinei informacijai pateikti naudojama elektronine priemone dėl jos techninių galimybių negalima aiškiai ir gerai matomai parodyti visos informacijos, vartojimo kredito gavėjas turi turėti galimybę šio straipsnio 3 dalies 5 ir 6 punktuose nurodytą informaciją gauti naudodamasis spustelėjimo, slinkimo arba braukimo funkcijomis.
 
-5. Lietuvos Respublikos nesąžiningos komercinės veiklos vartotojams draudimo įstatymo ir Lietuvos Respublikos reklamos įstatymo nuostatos vartojimo kredito sutarčių reklamai taikomos tiek, kiek to nereglamentuoja šio straipsnio nuostatos.
+7. Jeigu su vartojimo kredito sutartimi susijusios papildomų paslaugų teikimo sutarties sudarymas yra būtinas vartojimo kreditui gauti arba skelbiamoms nuostatoms ir sąlygoms taikyti ir tos paslaugos kainos negalima nustatyti iš anksto, nurodant bendros vartojimo kredito kainos metinę normą, aiškiai (lengvai įskaitoma, gerai girdima) ir gerai matomai (lengva pastebėti) nurodoma pareiga sudaryti su vartojimo kredito sutartimi susijusią papildomų paslaugų teikimo sutartį.
 
-6. Priežiūros institucija turi teisę detalizuoti šiame straipsnyje nustatytus vartojimo kredito sutarčių reklamos reikalavimus.
+8. Draudžiama vartojimo kredito reklama, kurioje:
 
-7. Draudžiama skleisti vartojimo kredito reklamą:
+1) vartojimo kredito gavėjai skatinami kreiptis dėl vartojimo kredito sutarties sudarymo teigiant, kad vartojimo kreditas pagerintų jų finansinę padėtį;
+
+2) nurodoma, kad neįvykdytos vartojimo kredito sutartys ar duomenų bazėse registruotas vartojimo kreditas nedaro didelės arba jokios įtakos paraiškos gauti vartojimo kreditą vertinimui;
+
+3) teigiama, kad vartojimo kreditas padidina finansinius išteklius, yra taupymo alternatyva arba gali pagerinti vartojimo kredito gavėjo gyvenimo lygį.
+
+9. Vartojimo kredito reklama draudžiama:
 
 1) ugdymo įstaigose, kuriose ugdomi jaunesni kaip 18 metų asmenys;
 
-2) koncertų, sporto, labdaros ir (arba) paramos bei kitų renginių, skirtų asmenims, jaunesniems kaip 18 metų, vietose ir jų reklamoje;
+2) koncertų, sporto, labdaros ir (arba) paramos, kitų renginių, skirtų asmenims, jaunesniems kaip 18 metų, vietose ir jų reklamoje;
 
 3) teatro spektaklių, kino filmų ir videofilmų, skirtų asmenims, jaunesniems kaip 18 metų, demonstravimo vietose ir jų reklamoje;
 
@@ -199,207 +230,376 @@ INFORMAVIMAS PRIEŠ SUDARANT VARTOJIMO KREDITO SUTARTĮ
 
 5) akcijose, konkursuose, skirtuose asmenims, jaunesniems kaip 18 metų, ir jų reklamoje.
 
-Straipsnio pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+10. Lietuvos Respublikos nesąžiningos komercinės veiklos vartotojams draudimo įstatymo ir Lietuvos Respublikos reklamos įstatymo nuostatos vartojimo kredito sutarčių reklamai taikomos tiek, kiek to nereglamentuoja šio straipsnio nuostatos.
 
-5 straipsnis. Informavimo pareiga sudarant vartojimo kredito sutartį
+11. Priežiūros institucija nustato vartojimo kredito reklamos reikalavimų įgyvendinimo tvarką.
 
-1. Per protingą terminą, pakankamą susipažinti su pateikiama informacija, iki vartojimo kredito sutarties sudarymo vartojimo kredito davėjas ir, jei taikoma, vartojimo kredito tarpininkas, remdamiesi vartojimo kredito davėjo siūlomomis vartojimo kredito sąlygomis ir atsižvelgdami į vartojimo kredito gavėjo nurodytus prioritetus ir pateiktą informaciją, pateikia vartojimo kredito gavėjui informaciją tam, kad šis galėtų palyginti skirtingus pasiūlymus, siekdamas priimti informacija pagrįstą sprendimą dėl vartojimo kredito sutarties sudarymo, išskyrus šiame įstatyme nustatytas išimtis. Ši informacija turi būti rašytinė, šio įstatymo 1 priede nustatytos standartinės informacijos apie vartojimo kreditą formos ir pateikiama patvariojoje laikmenoje.
+6 straipsnis. Bendro pobūdžio informacijos apie vartojimo kreditą reikalavimai
 
-2. Nustatytos formos standartinėje informacijoje apie vartojimo kreditą turi būti nurodyta:
+1. Vartojimo kredito davėjas ir, jeigu taikoma, vartojimo kredito tarpininkas privalo užtikrinti, kad vartojimo kredito gavėjui raštu popieriuje arba naudojant kitą vartojimo kredito gavėjo pasirinktą patvariąją laikmeną būtų aiškiai ir suprantamai pateikta bendro pobūdžio informacija apie vartojimo kreditą. Vartojimo kredito davėjas ir, jeigu taikoma, vartojimo kredito tarpininkas savo patalpose bendro pobūdžio informaciją apie vartojimo kreditą privalo pateikti vartojimo kredito gavėjui bent raštu popieriuje.
 
-1) kredito rūšis;
+2. Šio straipsnio 1 dalyje nurodytoje bendro pobūdžio informacijoje apie vartojimo kreditą nurodomi šie duomenys:
 
-2) vartojimo kredito davėjo ir, jei taikoma, vartojimo kredito tarpininko pavadinimas, buveinės adresas; kai vartojimo kredito tarpininkas yra fizinis asmuo, – jo vardas, pavardė, gyvenamosios vietos adresas;
+1) vartojimo kredito davėjo arba, jeigu taikoma, vartojimo kredito tarpininko (juridinio asmens) pavadinimas, buveinės adresas, ryšio numeris ir elektroninio pašto adresas; kai vartojimo kredito tarpininkas yra fizinis asmuo, – jo vardas, pavardė, veiklos vietos adresas, ryšio numeris ir elektroninio pašto adresas;
 
-3) bendra vartojimo kredito suma ir vartojimo kredito išmokėjimo sąlygos;
+2) tikslai, kuriems gali būti naudojamas vartojimo kreditas;
 
-4) vartojimo kredito sutarties trukmė;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+3) vartojimo kredito sutarties galiojimo laikotarpis ir vartojimo kredito grąžinimo terminas, kai jie nesutampa;
 
-5) prekės ar paslaugos ir jų kainos, kai vartojimo kreditas suteikiamas atidedant mokėjimą už konkrečias prekes ar paslaugas, taip pat sudarant susietojo vartojimo kredito sutartis;
+4) siūlomos vartojimo kredito palūkanų normų rūšys (fiksuotoji, kintamoji) arba jų derinys, pateikiant trumpą fiksuotosios ir kintamosios vartojimo kredito palūkanų normų aprašymą ir nurodant galimas palūkanų normų rūšių pasirinkimo pasekmes vartojimo kredito gavėjui;
 
-6) vartojimo kredito palūkanų norma, vartojimo kredito palūkanų normos taikymo sąlygos ir, jei žinomas, pradinei vartojimo kredito palūkanų normai taikomas indeksas arba orientacinė vartojimo kredito palūkanų norma, taip pat vartojimo kredito palūkanų normos keitimo laikotarpiai, sąlygos ir tvarka (jei skirtingomis aplinkybėmis taikoma skirtinga vartojimo kredito palūkanų norma, šiame punkte nurodyta informacija suteikiama apie visas taikomas vartojimo kredito palūkanų normas);
+5) bendros vartojimo kredito sumos, bendros vartojimo kredito kainos, bendros vartojimo kredito gavėjo mokamos sumos ir bendros vartojimo kredito kainos metinės normos tipinis pavyzdys;
 
-7) bendra vartojimo kredito gavėjo mokama suma, bendros vartojimo kredito kainos metinė norma ir kartu pateikiamas tipinis pavyzdys, kuriame būtų paminėtos visos šios normos apskaičiavimo prielaidos; jeigu vartojimo kredito sutartyje numatomi skirtingi lėšų išmokėjimo būdai ir dėl to taikomi skirtingi mokesčiai ar vartojimo kredito palūkanų normos, vartojimo kredito davėjas privalo nurodyti, kad šios rūšies vartojimo kredito sutartyje numatyti skirtingi lėšų išmokėjimo būdai gali lemti didesnę bendros vartojimo kredito kainos metinę normą; jeigu vartojimo kredito gavėjas informuoja vartojimo kredito davėją apie vieną arba kelias jo pasirinkto vartojimo kredito sutarties sąlygas, pavyzdžiui, tokias kaip vartojimo kredito sutarties trukmė arba bendra vartojimo kredito gavėjo mokama suma, vartojimo kredito davėjas atsižvelgia į šias vartojimo kredito gavėjo nurodytas sąlygas;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+6) kitos galimos su vartojimo kredito sutarties sudarymu susijusios išlaidos, neįtrauktos į bendrą vartojimo kredito kainą;
+
+7) įvairios galimybės grąžinti vartojimo kreditą vartojimo kredito davėjui arba paskolos davėjui, įskaitant reguliarių vartojimo kredito įmokų skaičių, periodiškumą ir sumą;
+
+8) su vartojimo kredito grąžinimu anksčiau nustatyto termino tiesiogiai susijusių sąlygų aprašymas;
+
+9) šio įstatymo 26 straipsnyje nustatytos teisės atsisakyti vartojimo kredito sutarties aprašymas;
+
+10) informacija, ar vartojimo kredito gavėjui privaloma įsigyti papildomų paslaugų, siekiant gauti vartojimo kreditą arba jį gauti skelbiamomis sąlygomis, ir, jeigu taikoma, paaiškinimas, kad papildomų paslaugų galima įsigyti iš paslaugų teikėjo, kuris nėra vartojimo kredito davėjas;
+
+11) su vartojimo kredito sutartimi susijusių įsipareigojimų neįvykdymo pasekmės.
+
+7 straipsnis. Informavimo pareiga prieš sudarant vartojimo kredito sutartį
+
+1. Vartojimo kredito davėjas ir, jeigu taikoma, vartojimo kredito tarpininkas iš anksto, iki vartojimo kredito sutarties sudarymo, įskaitant atvejus, kai vartojimo kredito sutarčiai sudaryti naudojamos ryšio priemonės, kaip jos apibrėžiamos Lietuvos Respublikos vartotojų teisių apsaugos įstatyme, (toliau – ryšio priemonės), atsižvelgdami į vartojimo kredito gavėjo nurodytus prioritetus ir remdamiesi vartojimo kredito davėjo siūlomomis vartojimo kredito teikimo sąlygomis, vartojimo kredito gavėjui pateikia aiškią ir suprantamą ikisutartinę informaciją, kad šis galėtų palyginti skirtingus pasiūlymus ir priimti informacija pagrįstą sprendimą dėl vartojimo kredito sutarties sudarymo, išskyrus šiame įstatyme nustatytas išimtis.
+
+2. Kai vartojimo kredito davėjas ikisutartinę informaciją apie vartojimo kreditą vartojimo kredito gavėjui pateikia likus mažiau kaip 1 dienai iki vartojimo kredito sutarties sudarymo, vartojimo kredito davėjas ir, jeigu taikoma, vartojimo kredito tarpininkas pateikia vartojimo kredito gavėjui informaciją apie galimybę atsisakyti vartojimo kredito sutarties ir atsisakymo tvarką pagal šio įstatymo 26 straipsnį. Informacija apie galimybę atsisakyti vartojimo kredito sutarties vartojimo kredito gavėjui pateikiama raštu popieriuje arba naudojant kitą jo pasirinktą ir vartojimo kredito sutartyje nurodytą patvariąją laikmeną ne anksčiau kaip per 1 ir ne vėliau kaip per 7 dienas nuo vartojimo kredito sutarties sudarymo dienos.
+
+3. Šio straipsnio 1 dalyje nurodyta ikisutartinė informacija turi būti pateikiama gerai matomai ir naudojant šio įstatymo 1 priede nustatytą standartinės informacijos apie vartojimo kreditą formą raštu popieriuje arba kitoje vartojimo kredito gavėjo pasirinktoje patvariojoje laikmenoje. Laikoma, kad vartojimo kredito davėjas įvykdė šio straipsnio 1 dalyje ir Vartotojų teisių apsaugos įstatymo 37 straipsnyje nustatytus informacijos pateikimo reikalavimus, jeigu jis vartojimo kredito gavėjui pateikė užpildytą šio įstatymo 1 priede nustatytą standartinės informacijos apie vartojimo kreditą formą.
+
+4. Šio įstatymo 1 priede nustatytos standartinės informacijos apie vartojimo kreditą formos pirmoje dalyje pirmame puslapyje gerai matomai turi būti nurodyta:
+
+1) vartojimo kredito davėjo ir, jeigu taikoma, vartojimo kredito tarpininko (juridinio asmens) pavadinimas; kai vartojimo kredito tarpininkas yra fizinis asmuo, – jo vardas ir pavardė;
+
+2) bendra vartojimo kredito suma;
+
+3) vartojimo kredito sutarties galiojimo laikotarpis ir vartojimo kredito grąžinimo terminas, kai jie nesutampa;
+
+4) vartojimo kredito palūkanų norma arba visos vartojimo kredito palūkanų normos, jeigu skirtingomis aplinkybėmis taikomos skirtingos vartojimo kredito palūkanų normos;
+
+5) bendra vartojimo kredito gavėjo mokama suma ir bendros vartojimo kredito kainos metinė norma;
+
+6) prekės ar paslaugos ir jų kainos, kai vartojimo kreditas suteikiamas atidedant įmokų už konkrečias prekes ar paslaugas mokėjimą, taip pat sudarant susietojo vartojimo kredito sutartis;
+
+7) už pavėluotą įmokų mokėjimą mokamos netesybos ar palūkanos ir jų apskaičiavimo tvarka;
 
 8) įmokų dydis, jų mokėjimo skaičius ir periodiškumas, tam tikrais atvejais įmokų paskirstymo padengiant mokėtinas pagal vartojimo kredito sutartį sumas, kurioms taikoma skirtinga vartojimo kredito palūkanų norma, tvarka;
 
-9) informacija apie tai, kad gali reikėti sumokėti atlyginimą notarui, kai naudojamasi jo paslaugomis;
+9) įspėjimas dėl įmokų mokėjimų nevykdymo ar vėlavimo mokėti įmokas pasekmių;
 
-10) pareiga sudaryti su vartojimo kredito sutartimi susijusią papildomų paslaugų teikimo sutartį, jeigu šios sutarties sudarymas yra privalomas siekiant gauti vartojimo kreditą skelbiamomis sąlygomis;
+10) vartojimo kredito gavėjo teisė atsisakyti vartojimo kredito sutarties ir šios teisės įgyvendinimo tvarka;
 
-11) pavėluoto įmokų mokėjimo atvejais mokamos netesybos ar palūkanos ir jų apskaičiavimo tvarka;
+11) vartojimo kredito gavėjo teisė grąžinti vartojimo kreditą anksčiau nustatyto termino ir informacija apie vartojimo kredito davėjo ir paskolos davėjo teisę į kompensaciją;
 
-12) mokėjimų nevykdymo pasekmės;
+12) vartojimo kredito davėjo arba vartojimo kredito tarpininko (juridinio asmens) buveinės adresas, ryšio numeris ir elektroninio pašto adresas; kai vartojimo kredito tarpininkas yra fizinis asmuo, – jo veiklos vietos adresas, ryšio numeris ir elektroninio pašto adresas.
 
-13) reikalavimas sudaryti prievolės įvykdymo užtikrinimo sutartį, jeigu vartojimo kredito sutartyje tai numatyta;
+5. Jeigu visos šio straipsnio 4 dalyje nurodytos informacijos neįmanoma gerai matomai pateikti viename šio įstatymo 1 priede nustatytos standartinės informacijos apie vartojimo kreditą formos puslapyje, informacija turi būti pateikiama šios formos pirmoje dalyje, bet turi užimti ne daugiau kaip 2 jos puslapius. Tokiu atveju šio straipsnio 4 dalies 1–7 punktuose nurodyta informacija turi būti pateikiama pirmame šio įstatymo 1 priede nustatytos standartinės informacijos apie vartojimo kreditą formos puslapyje.
 
-14) vartojimo kredito gavėjo teisė atsisakyti vartojimo kredito sutarties;
-
-15) vartojimo kredito gavėjo teisė grąžinti vartojimo kreditą anksčiau nustatyto termino ir informacija apie vartojimo kredito davėjo ir paskolos davėjo teisę į kompensaciją, šios kompensacijos apskaičiavimo, atsižvelgiant į šio įstatymo 17 straipsnio nuostatas, tvarka;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
-
-16) vartojimo kredito gavėjo teisė šio įstatymo 9 straipsnio 2 dalyje nurodytais atvejais nedelsiant ir nemokamai gauti informaciją apie rezultatus, gautus registruose ir valstybės bei kitose informacinėse sistemose (toliau – informacinės sistemos) patikrinus vartojimo kredito gavėjo kreditingumą;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
-
-17) vartojimo kredito gavėjo teisė paprašius nemokamai gauti vartojimo kredito sutarties projekto kopiją, kai vartojimo kredito davėjas prašymo pateikimo metu nori sudaryti vartojimo kredito sutartį su vartojimo kredito gavėju;
-
-18) laikotarpis, kuriuo vartojimo kredito davėjas įsipareigoja pagal ikisutartinę informaciją;
-
-19) vienos ar kelių sąskaitų, kuriose registruojamos mokėjimo operacijos ir vartojimo kredito lėšų išmokėjimas, administravimo mokesčiai, išskyrus atvejus, kai sudaryti sąskaitos sutartį neprivaloma, taip pat mokėjimo priemonių, skirtų mokėjimo operacijoms atlikti ir vartojimo kredito lėšoms išmokėti, išlaidos, kitos su vartojimo kredito sutartimi susijusios išlaidos ir sąlygos, kuriomis tie mokesčiai ar išlaidos gali būti keičiami.
-
-3. Kai, siekiant gauti vartojimo kreditą skelbiamomis sąlygomis, privaloma sudaryti su vartojimo kredito sutartimi susijusią papildomų paslaugų teikimo sutartį, vartojimo kredito sutartyje aiškiai nurodomos vartojimo kredito gavėjui taikomos su papildomų paslaugų teikimu susijusios išlaidos.
-
-31. Kai sudaroma vartojimo kredito sutartis susieta su lyginamuoju indeksu, kaip jis apibrėžtas 2016 m. birželio 8 d. Europos Parlamento ir Tarybos reglamento (ES) 2016/1011 dėl indeksų, kurie kaip lyginamieji indeksai naudojami finansinėse priemonėse ir finansinėse sutartyse arba siekiant įvertinti investicinių fondų veiklos rezultatus, kuriuo iš dalies keičiami direktyvos 2008/48/EB ir 2014/17/ES bei Reglamentas (ES) Nr. 596/2014, 3 straipsnio 1 dalies 3 punkte, vartojimo kredito davėjas arba, jeigu taikoma, vartojimo kredito tarpininkas, vartojimo kredito gavėjui atskirame dokumente, kuris gali būti pridėtas prie standartinės informacijos apie vartojimo kreditą formos, pateikia lyginamojo indekso ir jo administratoriaus pavadinimą ir nurodo galimą poveikį vartojimo kredito gavėjui.
-Papildyta straipsnio dalimi:
-[Nr. XII-2770](../../pakeitimai/2016/XII-2770.md), 2016-11-10, paskelbta TAR 2016-11-17, i. k. 2016-26969
-
-4. Bet kokia papildoma informacija, kurią vartojimo kredito davėjas suteikia vartojimo kredito gavėjui, pateikiama atskiru dokumentu, kuris gali būti pridedamas prie standartinės informacijos apie vartojimo kreditą formos.
-
-5. Kai su vartojimo kredito gavėju bendraujama telefonu, pagrindinę informaciją apie finansinę paslaugą sudaro šio straipsnio 2 dalies 3, 4, 5, 6 ir 8 punktuose nurodyta informacija, taip pat bendros vartojimo kredito kainos metinė norma su kartu pateikiamu jos apskaičiavimo pavyzdžiu ir nurodoma bendra vartojimo kredito gavėjo mokama suma.
-
-6. Kai vartojimo kredito sutartis buvo sudaryta vartojimo kredito gavėjo pageidavimu naudojant nuotolinio ryšio priemones, kuriomis informacijos, nurodytos šio straipsnio 2 dalyje, pateikti neįmanoma, taip pat šio straipsnio 5 dalyje nurodytu atveju vartojimo kredito davėjas iš karto po vartojimo kredito sutarties sudarymo pateikia vartojimo kredito gavėjui ikisutartinę informaciją šio įstatymo 1 priede nustatyta standartinės informacijos apie vartojimo kreditą forma.
-
-7. Vartojimo kredito gavėjo prašymu vartojimo kredito davėjas kartu su standartinės informacijos apie vartojimo kreditą forma taip pat nemokamai pateikia vartojimo kredito sutarties projekto kopiją. Ši nuostata netaikoma, jeigu vartojimo kredito davėjas, gavęs vartojimo kredito gavėjo prašymą, nenori sudaryti vartojimo kredito sutarties su vartojimo kredito gavėju.
-
-8. Kai sudaroma vartojimo kredito sutartis, pagal kurią vartojimo kredito gavėjo mokamomis įmokomis nereikia nedelsiant dengti bendros vartojimo kredito sumos ar jos dalies ir šios įmokos kaupiamos vartojimo kredito sutartyje arba papildomoje sutartyje numatytais laikotarpiais ir sąlygomis, tai, atsižvelgiant į šio straipsnio 2 dalį, privalomoje informacijoje aiškiai ir glaustai nurodoma, ar suteikiama visos išmokėtos vartojimo kredito lėšų sumos grąžinimo garantija.
-
-9. Kilus ginčui dėl to, ar vartojimo kredito davėjas ir, jei taikoma, vartojimo kredito tarpininkas suteikė pakankamai informacijos vartojimo kredito gavėjui, kad šis galėtų įvertinti, ar siūloma vartojimo kredito sutartis atitinka jo poreikius ir jo finansinę būklę, įrodinėjimo pareiga tenka vartojimo kredito davėjui ir, jei taikoma, vartojimo kredito tarpininkui. Vartojimo kredito gavėjo prašymu vartojimo kredito davėjas ir, jei taikoma, vartojimo kredito tarpininkas turi paaiškinti informaciją, nurodytą šio straipsnio 2 dalyje, siūlomo vartojimo kredito pagrindines ypatybes ir galimą jo konkretų poveikį vartojimo kredito gavėjui, taip pat pasekmes, jeigu vartojimo kredito gavėjas nevykdytų įsipareigojimų dėl mokėjimų.
-
-6 straipsnis. Informavimo pareiga sudarant tam tikras vartojimo kredito sutartis
-
-1. Per protingą terminą, pakankamą susipažinti su pateikiama informacija, iki vartojimo kredito sutarties, nurodytos šio įstatymo 3 straipsnio 3, 5 ar 6 dalyje, sudarymo vartojimo kredito davėjas ir, jei taikoma, vartojimo kredito tarpininkas, remdamiesi vartojimo kredito davėjo siūlomomis vartojimo kredito nuostatomis ir sąlygomis, atsižvelgdami į vartojimo kredito gavėjo nurodytus prioritetus ir pateiktą informaciją, pateikia vartojimo kredito gavėjui informaciją tam, kad šis galėtų palyginti skirtingus pasiūlymus, siekdamas priimti informacija pagrįstą sprendimą dėl vartojimo kredito sutarties sudarymo.
-
-2. Informacija turi būti vienodai matoma ir pateikiama raštu patvariojoje laikmenoje. Informacija gali būti pateikta šio įstatymo 2 priede nustatyta standartinės informacijos apie tam tikras vartojimo kredito sutartis forma. Joje turi būti nurodyta:
+6. Šio įstatymo 1 priede nustatyta standartinės informacijos apie vartojimo kreditą forma turi būti papildoma žemiau negu šio straipsnio 4 dalyje nurodyti duomenys ir informacija pateikiamais ir aiškiai nuo jų atskiriamais duomenimis ir informacija:
 
 1) kredito rūšis;
 
-2) vartojimo kredito davėjo ir, jei taikoma, vartojimo kredito tarpininko pavadinimas ir buveinės adresas; kai vartojimo kredito tarpininkas yra fizinis asmuo, – jo vardas, pavardė, gyvenamosios vietos adresas;
+2) vartojimo kredito išmokėjimo sąlygos;
 
-3) bendra vartojimo kredito suma;
+3) jeigu skirtingomis aplinkybėmis taikoma skirtinga vartojimo kredito palūkanų norma, nurodoma informacija apie visas taikomas vartojimo kredito palūkanų normas – kiekvienos vartojimo kredito palūkanų normos taikymo sąlygos ir, jeigu žinomas, kiekvienai pradinei vartojimo kredito palūkanų normai taikomas indeksas arba orientacinė vartojimo kredito palūkanų norma, taip pat kiekvienos vartojimo kredito palūkanų normos keitimo laikotarpiai, sąlygos ir tvarka;
 
-4) vartojimo kredito sutarties trukmė;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+4) kai vartojimo kredito sutartyje numatomi skirtingi lėšų išmokėjimo būdai ir dėl to taikomi skirtingi mokesčiai ar vartojimo kredito palūkanų normos ir vartojimo kredito davėjas remiasi šia prielaida – jeigu vartojimo kredito sutartyje vartojimo kredito gavėjui suteikiama teisė pačiam pasirinkti lėšų išmokėjimo būdą, tačiau, išmokant lėšas skirtingais išmokėjimo būdais, taip pat nustatomi vartojimo kredito sumos ir jos išmokėjimo termino apribojimai, laikoma, kad vartojimo kredito suma vartojimo kredito gavėjui išmokama anksčiausią vartojimo kredito sutartyje nurodytą dieną ir laikantis vartojimo kredito sutartyje nustatytų lėšų išmokėjimo apribojimų, – nurodoma, kad atitinkamos rūšies vartojimo kredito sutarčiai taikant kitus lėšų išmokėjimo būdus bendros vartojimo kredito kainos metinė norma gali būti didesnė;
 
-5) vartojimo kredito palūkanų norma ir jos taikymo sąlygos, pradinei vartojimo kredito palūkanų normai taikomas indeksas arba orientacinė vartojimo kredito palūkanų norma, taip pat nuo vartojimo kredito sutarties sudarymo dienos mokamos išlaidos ar taikomi mokesčiai ir sąlygos, kuriomis jie gali būti keičiami;
+5) vienos ar kelių mokėjimo sąskaitų, kuriose registruojamos mokėjimo operacijos ir vartojimo kredito lėšų išmokėjimas, administravimo mokesčiai, išskyrus atvejus, kai sudaryti mokėjimo sąskaitos sutarties neprivaloma, taip pat mokėjimo priemonių, skirtų mokėjimo operacijoms atlikti ir vartojimo kredito lėšoms išmokėti, išlaidos, kitos su vartojimo kredito sutartimi susijusios išlaidos ir sąlygos, kuriomis tie mokesčiai ar išlaidos gali būti keičiami;
 
-6) bendros vartojimo kredito kainos metinė norma ir kartu pateikiamas tipinis pavyzdys, kuriame būtų paminėtos visos šios normos apskaičiavimo prielaidos;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+6) tipinis pavyzdys, kuriame nurodoma bendra vartojimo kredito gavėjo mokama suma, bendros vartojimo kredito kainos metinė norma ir visos šios normos apskaičiavimo prielaidos. Jeigu vartojimo kredito gavėjas vartojimo kredito davėją informuoja apie vieną arba kelias pasirinkto vartojimo kredito sutarties sąlygas, kurioms jis teikia pirmenybę, pavyzdžiui, vartojimo kredito sutarties galiojimo laikotarpį, bendrą vartojimo kredito gavėjo mokamą sumą ir kitas vartojimo kredito sutarties sąlygas, vartojimo kredito davėjas atsižvelgia į šias vartojimo kredito gavėjo nurodytas sąlygas;
 
-7) vartojimo kredito sutarties nutraukimo sąlygos ir tvarka;
+7) informacija apie bet kokias išlaidas, kurias vartojimo kredito gavėjas turi apmokėti notarui, kai sudarant vartojimo kredito sutartį naudojamasi jo paslaugomis;
 
-8) kai sudaromos šio įstatymo 3 straipsnio 3 dalyje nurodytos vartojimo kredito sutartys, – vartojimo kredito davėjo teisė bet kuriuo metu paprašyti kredito gavėjo grąžinti visą vartojimo kredito sumą;
+8) pareiga sudaryti su vartojimo kredito sutartimi susijusią papildomų paslaugų teikimo sutartį, jeigu šios sutarties sudarymas privalomas siekiant gauti vartojimo kreditą skelbiamomis sąlygomis;
 
-9) pavėluoto įmokų mokėjimo atvejais mokamos netesybos ar palūkanos ir jų apskaičiavimo tvarka;
+9) reikalavimas užtikrinti prievolės įvykdymą, jeigu vartojimo kredito sutartyje tai numatyta;
 
-10) vartojimo kredito gavėjo teisė šio įstatymo 9 straipsnio 2 dalyje nurodytais atvejais nedelsiant ir nemokamai gauti informaciją apie rezultatus, gautus registruose ir informacinėse sistemose patikrinus vartojimo kredito gavėjo kreditingumą;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+10) kompensacijos vartojimo kredito davėjui ar paskolos davėjui apskaičiavimo tvarka, kai vartojimo kreditas grąžinamas anksčiau nustatyto termino;
 
-11) kai sudaromos šio įstatymo 3 straipsnio 3 dalyje nurodytos vartojimo kredito sutartys, – informacija apie mokamas išlaidas ar taikomus mokesčius nuo tokių vartojimo kredito sutarčių sudarymo ir jų keitimo sąlygos;
+11) vartojimo kredito gavėjo teisė šio įstatymo 16 straipsnio 14 dalyje nurodytais atvejais nedelsiant, ne vėliau kaip per 3 darbo dienas ir nemokamai gauti informaciją apie rezultatus, gautus registrų informacinėse sistemose ir valstybės informacinėse sistemose, kaip jie suprantami pagal Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymą, bei privačiose duomenų bazėse (toliau kartu – registrai ir informacinės sistemos) patikrinus jo kreditingumą;
 
-12) laikotarpis, kuriuo vartojimo kredito davėjas įsipareigoja pagal ikisutartinę informaciją.
+12) vartojimo kredito gavėjo teisė paprašius nemokamai raštu popieriuje arba kitoje patvariojoje laikmenoje gauti vartojimo kredito sutarties projekto kopiją, kai vartojimo kredito davėjas vartojimo kredito gavėjo prašymo pateikimo metu nori sudaryti vartojimo kredito sutartį su vartojimo kredito gavėju;
 
-3. Kai sudaromos šio įstatymo 3 straipsnio 5 ir 6 dalyse nurodytos vartojimo kredito sutartys, teikiant vartojimo kredito gavėjui informaciją pagal šio straipsnio 2 dalį, taip pat nurodoma:
+13) informacija, kad bendra vartojimo kredito kaina ar jos dalis yra asmeniškai pritaikyta remiantis automatizuotu asmens duomenų tvarkymu, įskaitant profiliavimą;
 
-1) įmokų dydis, jų mokėjimo skaičius ir periodiškumas, tam tikrais atvejais įmokų paskirstymo padengiant neapmokėtas sumas, kurioms taikoma skirtinga palūkanų norma, tvarka;
+14) laikotarpis, kuriuo vartojimo kredito davėjas įsipareigoja pagal ikisutartinę informaciją;
 
-2) vartojimo kredito gavėjo teisė grąžinti vartojimo kreditą anksčiau nustatyto termino ir informacija apie vartojimo kredito davėjo ir paskolos davėjo teisę į kompensaciją, šios kompensacijos apskaičiavimo, atsižvelgiant į šio įstatymo 17 straipsnio nuostatas, tvarka.
-Straipsnio punkto pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+15) ginčų sprendimo ne teisme tvarka ir žalos atlyginimo tvarka;
 
-4. Kai su vartojimo kredito gavėju bendraujama telefonu ir jis pageidauja, kad vartojimo kreditas pagal sąskaitos kreditavimo sutartį būtų suteiktas nedelsiant, pagrindinių finansinės paslaugos ypatybių apibūdinimą sudaro informacija, nurodyta šio straipsnio 2 dalies 3, 5, 6 ir 8 punktuose, taip pat bendros vartojimo kredito kainos metinė norma kartu su pateikiamu jos apskaičiavimo pavyzdžiu ir nurodoma bendra vartojimo kredito gavėjo mokama suma. Šio straipsnio 3 dalyje nurodytų vartojimo kredito sutarčių finansinių paslaugų pagrindinių ypatybių apibūdinimas apima ir vartojimo kredito sutarties trukmės nurodymą.
+16) įspėjimas ir paaiškinimas dėl kitų įsipareigojimų pagal vartojimo kredito sutartį nevykdymo teisinių ir finansinių pasekmių;
 
-5. Nepažeidžiant šio įstatymo 3 straipsnio 2 dalies 11 punkto nuostatos, sąskaitos kreditavimo sutartims, pagal kurias vartojimo kreditas turi būti grąžintas per vieną mėnesį, taikomi šio straipsnio 4 dalyje nustatyti reikalavimai.
+17) įmokų mokėjimo grafikas, kuriame nurodomi visi įmokų mokėjimai ir grąžinimai vartojimo kredito sutarties galiojimo laikotarpiu, įskaitant mokėjimus ir grąžinimus už papildomas paslaugas, ir pagal kurį įmokų mokėjimai ir grąžinimai, jeigu skirtingomis aplinkybėmis taikomos skirtingos vartojimo kredito palūkanų normos, grindžiami pagrįstais vartojimo kredito palūkanų normos didėjimo pokyčiais.
 
-6. Vartojimo kredito gavėjo prašymu, be šio straipsnio 2, 3 ir 4 dalyse nurodytos informacijos, nemokamai pateikiama vartojimo kredito sutarties kopija. Ši nuostata netaikoma, jeigu vartojimo kredito davėjas, gavęs vartojimo kredito gavėjo prašymą, nenori sudaryti vartojimo kredito sutarties su vartojimo kredito gavėju.
+7. Kai, siekiant gauti vartojimo kreditą skelbiamomis sąlygomis, privaloma sudaryti su vartojimo kredito sutartimi susijusią papildomų paslaugų teikimo sutartį, vartojimo kredito sutartyje aiškiai nurodomos vartojimo kredito gavėjui taikomos su papildomų paslaugų teikimu susijusios išlaidos.
 
-7. Kai vartojimo kredito sutartis buvo sudaryta vartojimo kredito gavėjo pageidavimu naudojant nuotolinio ryšio priemones, kuriomis informacijos, nurodytos šio straipsnio 2 ir 3 dalyse, pateikti neįmanoma, įskaitant šio straipsnio 4 dalyje nurodytus atvejus, vartojimo kredito davėjas iš karto po vartojimo kredito sutarties sudarymo, vykdydamas savo įsipareigojimą pagal šio straipsnio 2 ir 3 dalis, suteikia informaciją apie vartojimo kredito sutartį pagal šio įstatymo 11 straipsnyje nustatytus reikalavimus.
+8. Kai sudaroma vartojimo kredito sutartis susieta su lyginamuoju indeksu, kaip jis apibrėžiamas 2016 m. birželio 8 d. Europos Parlamento ir Tarybos reglamento (ES) 2016/1011 dėl indeksų, kurie kaip lyginamieji indeksai naudojami finansinėse priemonėse ir finansinėse sutartyse arba siekiant įvertinti investicinių fondų veiklos rezultatus, kuriuo iš dalies keičiami direktyvos 2008/48/EB ir 2014/17/ES bei Reglamentas (ES) Nr. 596/2014, su visais pakeitimais 3 straipsnio 1 dalies 3 punkte, vartojimo kredito davėjas arba, jeigu taikoma, vartojimo kredito tarpininkas, vartojimo kredito gavėjui atskirame dokumente, kuris gali būti pridėtas prie šio įstatymo 1 priede nustatytos standartinės informacijos apie vartojimo kreditą formos, pateikia lyginamojo indekso ir jo administratoriaus pavadinimą ir nurodo galimą poveikį vartojimo kredito gavėjui.
 
-7 straipsnis. Išimtys dėl informacijos suteikimo prieš sudarant vartojimo kredito sutartis
+9. Šio įstatymo 1 priede nustatytoje standartinės informacijos apie vartojimo kreditą formoje pateikiama informacija turi būti nuosekli ir lengvai įskaitoma. Pateikiant šią informaciją turi būti atsižvelgiama į priemonių, kuriomis ji rodoma, techninius apribojimus. Informacija turi būti rodoma aiškiai ir laikantis šiame įstatyme nustatytų reikalavimų įvairiais kanalais, atsižvelgiant į jų sąveikumą.
 
-Šio įstatymo 5 ir 6 straipsniai netaikomi prekių tiekėjams arba paslaugų teikėjams, kurie vartojimo kredito tarpininko funkcijas atlieka kaip papildomas funkcijas. Ši nuostata nepanaikina vartojimo kredito davėjo pareigos užtikrinti, kad, prieš sudarydamas vartojimo kredito sutartį, vartojimo kredito gavėjas gautų šio įstatymo 5 ir 6 straipsniuose nurodytą informaciją.
+10. Bet kokia papildoma informacija, kurią vartojimo kredito davėjas suteikia vartojimo kredito gavėjui, turi būti nuosekli, lengvai įskaitoma ir pateikiama atskiru dokumentu, kuris gali būti pridedamas prie šio įstatymo 1 priede nustatytos standartinės informacijos apie vartojimo kreditą formos.
 
-TREČIASIS SKIRSNIS  VARTOJIMO KREDITO GAVĖJO KREDITINGUMO VERTINIMAS
+11. Neatsižvelgiant į šio straipsnio 6 dalį, kai su vartojimo kredito gavėju bendraujama telefonu ar kitomis telekomunikacijų (balso) ryšio priemonėmis, pagrindinę informaciją apie finansinę paslaugą sudaro bent šio straipsnio 4 dalyje nurodyta informacija.
 
-Pakeistas skirsnio pavadinimas:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+12. Jeigu vartojimo kredito sutartis buvo sudaryta su vartojimo kredito gavėju bendraujant telefonu ar kitomis telekomunikacijų (balso) ryšio priemonėmis, šio straipsnio 11 dalyje nurodytu atveju vartojimo kredito davėjas arba, jeigu taikoma, vartojimo kredito tarpininkas iš karto po to, kai sudaroma vartojimo kredito sutartis, raštu popieriuje arba kitoje patvariojoje laikmenoje pateikia jam ikisutartinę informaciją užpildytoje šio įstatymo 1 priede nustatytoje standartinės informacijos apie vartojimo kreditą formoje.
 
-8 straipsnis. Pareiga įvertinti vartojimo kredito gavėjo kreditingumą
+13. Vartojimo kredito gavėjo prašymu vartojimo kredito davėjas arba, jeigu taikoma, vartojimo kredito tarpininkas kartu su šio įstatymo 1 priede nustatyta standartinės informacijos apie vartojimo kreditą forma taip pat nemokamai pateikia jam vartojimo kredito sutarties projekto kopiją raštu popieriuje arba kitoje patvariojoje laikmenoje, jeigu vartojimo kredito davėjas vartojimo kredito gavėjo prašymo pateikimo metu tebenori sudaryti vartojimo kredito sutartį su vartojimo kredito gavėju.
 
-1. Prieš vartojimo kredito sutarties sudarymą vartojimo kredito davėjas, vadovaudamasis atsakingojo skolinimo principu, privalo įvertinti vartojimo kredito gavėjo kreditingumą, remdamasis pakankama informacija, gauta iš vartojimo kredito gavėjo, ir atlikęs patikrinimą kreditingumui vertinti naudojamuose registruose ir informacinėse sistemose arba pagrįsdamas vartojimo kredito gavėjo pateiktą informaciją kitais įrodymais.
+14. Kai sudaroma vartojimo kredito sutartis, pagal kurią vartojimo kredito gavėjo mokamomis įmokomis nereikia nedelsiant dengti bendros vartojimo kredito sumos ar jos dalies ir šios įmokos kaupiamos vartojimo kredito sutartyje arba papildomoje sutartyje numatytais laikotarpiais ir sąlygomis, vartojimo kredito davėjas ir, jeigu taikoma, vartojimo kredito tarpininkas, pateikdami šio straipsnio 4 dalyje nurodytą ikisutartinę informaciją, aiškiai ir glaustai nurodo, ar suteikiama visos išmokėtos vartojimo kredito lėšų sumos grąžinimo garantija.
 
-2. Jeigu vartojimo kredito sutarties šalys po vartojimo kredito sutarties sudarymo susitaria pakeisti bendrą vartojimo kredito sumą, prieš kiekvieną svarbesnį bendros vartojimo kredito sumos padidinimą vartojimo kredito davėjas atnaujina turimą finansinę informaciją apie vartojimo kredito gavėją ir iš naujo įvertina jo kreditingumą.
+15. Kilus ginčui dėl to, ar vartojimo kredito davėjas ir, jeigu taikoma, vartojimo kredito tarpininkas suteikė pakankamai informacijos vartojimo kredito gavėjui, kad šis galėtų įvertinti, ar siūloma vartojimo kredito sutartis atitinka jo poreikius ir jo finansinę būklę, įrodinėjimo pareiga tenka vartojimo kredito davėjui ir, jeigu taikoma, vartojimo kredito tarpininkui. Vartojimo kredito gavėjo prašymu vartojimo kredito davėjas ir, jeigu taikoma, vartojimo kredito tarpininkas turi paaiškinti informaciją, nurodytą šio straipsnio 4 ir 6 dalyse, siūlomo vartojimo kredito pagrindines ypatybes ir galimą jo konkretų poveikį vartojimo kredito gavėjui, taip pat pasekmes, jeigu vartojimo kredito gavėjas nevykdytų įsipareigojimų dėl mokėjimų.
 
-3. Vartojimo kredito gavėjų kreditingumo vertinimo tikslais naudojami asmens duomenys tvarkomi Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymo nustatyta tvarka.
+8 straipsnis. Informavimo pareiga prieš sudarant tam tikras vartojimo kredito sutartis
 
-4. Vartojimo kredito gavėjų kreditingumo vertinimo taisyklės rengiamos vadovaujantis šiais vartojimo kredito gavėjų kreditingumo vertinimo reikalavimais:
+1. Kai sudaromos šio įstatymo 3 straipsnio 4 ir 5 dalyse nurodytos vartojimo kredito sutartys, kiek tai susiję su šio įstatymo 7 straipsnio 1 dalimi, ikisutartinė informacija turi būti aiški ir suprantama ir pateikiama gerai matomai šio įstatymo 2 priede nustatytoje standartinės informacijos apie tam tikras vartojimo kredito sutartis formoje raštu popieriuje arba kitoje vartojimo kredito gavėjo pasirinktoje patvariojoje laikmenoje. Laikoma, kad vartojimo kredito davėjas yra įvykdęs šioje dalyje ir Vartotojų teisių apsaugos įstatymo 37 straipsnyje nustatytus informacijos pateikimo reikalavimus, jeigu jis vartojimo kredito gavėjui yra pateikęs užpildytą šio įstatymo 2 priede nustatytą standartinės informacijos apie tam tikras vartojimo kredito sutartis formą.
+
+2. Šio įstatymo 2 priede nustatytos standartinės informacijos apie tam tikras vartojimo kredito sutartis formos pirmoje dalyje pirmame puslapyje gerai matomai turi būti nurodoma:
+
+1) vartojimo kredito davėjo ir, jeigu taikoma, vartojimo kredito tarpininko (juridinio asmens) pavadinimas; kai vartojimo kredito tarpininkas yra fizinis asmuo, – jo vardas, pavardė;
+
+2) bendra vartojimo kredito suma;
+
+3) vartojimo kredito sutarties galiojimo laikotarpis ir vartojimo kredito grąžinimo terminas, kai jie nesutampa;
+
+4) vartojimo kredito palūkanų norma arba visos vartojimo kredito palūkanų normos, jeigu skirtingomis aplinkybėmis taikomos skirtingos vartojimo kredito palūkanų normos;
+
+5) bendra vartojimo kredito gavėjo mokama suma ir bendros vartojimo kredito kainos metinė norma;
+
+6) prekės ar paslaugos ir jų kainos, kai vartojimo kreditas suteikiamas atidedant įmokų už konkrečias prekes ar paslaugas mokėjimą, taip pat sudarant susietojo vartojimo kredito sutartis;
+
+7) už pavėluotą įmokų mokėjimą mokamos netesybos ar palūkanos ir jų apskaičiavimo tvarka;
+
+8) įmokų dydis, jų mokėjimo skaičius ir periodiškumas, tam tikrais atvejais įmokų paskirstymo padengiant mokėtinas pagal vartojimo kredito sutartį sumas, kurioms taikoma skirtinga vartojimo kredito palūkanų norma, tvarka;
+
+9) įspėjimas dėl įmokų mokėjimų nevykdymo ar vėlavimo mokėti įmokas pasekmių;
+
+10) vartojimo kredito gavėjo teisė grąžinti vartojimo kreditą anksčiau nustatyto termino ir informacija apie vartojimo kredito davėjo ir paskolos davėjo teisę į kompensaciją;
+
+11) vartojimo kredito davėjo arba, jeigu taikoma, vartojimo kredito tarpininko (juridinio asmens) buveinės adresas, ryšio numeris ir elektroninio pašto adresas; kai vartojimo kredito tarpininkas yra fizinis asmuo, – jo veiklos vietos adresas, ryšio numeris ir elektroninio pašto adresas.
+
+3. Jeigu visos šio straipsnio 2 dalyje nurodytos informacijos neįmanoma gerai matomai pateikti viename šio įstatymo 2 priede nustatytos standartinės informacijos apie tam tikras vartojimo kredito sutartis formos puslapyje, informacija turi būti pateikiama šios formos pirmoje dalyje, bet turi užimti ne daugiau kaip 2 jos puslapius. Tokiu atveju šio straipsnio 2 dalies 1–7 punktuose nurodyta informacija turi būti pateikiama pirmame šio įstatymo 2 priede nustatytos standartinės informacijos apie tam tikras vartojimo kredito sutartis formos puslapyje.
+
+4. Šio įstatymo 2 priede nustatyta standartinės informacijos apie tam tikras vartojimo kredito sutartis forma turi būti papildoma žemiau negu šio straipsnio 2 dalyje nurodyti duomenys ir informacija pateikiamais ir aiškiai nuo jų atskiriamais duomenimis ir informacija:
+
+1) kredito rūšis;
+
+2) jeigu skirtingomis aplinkybėmis taikoma skirtinga vartojimo kredito palūkanų norma, nurodoma informacija apie visas taikomas vartojimo kredito palūkanų normas – kiekvienos vartojimo kredito palūkanų normos taikymo sąlygos ir kiekvienai pradinei vartojimo kredito palūkanų normai taikomas indeksas arba orientacinė vartojimo kredito palūkanų norma, taip pat išlaidos, taikomos nuo vartojimo kredito sutarties sudarymo dienos ir, jeigu taikoma, jų keitimo sąlygos ir tvarka;
+
+3) tipinis pavyzdys, kuriame nurodoma bendros vartojimo kredito kainos metinė norma ir visos šios normos apskaičiavimo prielaidos, bendra vartojimo kredito gavėjo mokama suma;
+
+4) vartojimo kredito sutarties nutraukimo sąlygos ir tvarka;
+
+5) kompensacijos vartojimo kredito davėjui ar paskolos davėjui apskaičiavimo tvarka, kai vartojimo kreditas grąžinamas anksčiau nustatyto termino;
+
+6) informacija, kad vartojimo kredito gavėjo bet kuriuo metu gali būti paprašyta grąžinti visą suteikto vartojimo kredito sumą;
+
+7) vartojimo kredito gavėjo teisė šio įstatymo 16 straipsnio 14 dalyje nurodytais atvejais nedelsiant, ne vėliau kaip per 3 darbo dienas nemokamai gauti informaciją apie rezultatus, gautus registruose ir informacinėse sistemose patikrinus jo kreditingumą;
+
+8) informacija, kad bendra vartojimo kredito kaina ar jos dalis asmeniškai pritaikyta remiantis automatizuotu asmens duomenų tvarkymu, įskaitant profiliavimą;
+
+9) laikotarpis, kuriuo vartojimo kredito davėjas įsipareigoja pagal ikisutartinę informaciją;
+
+10) ginčų sprendimo ne teisme tvarka ir žalos atlyginimo tvarka;
+
+11) įspėjimas ir paaiškinimas dėl kitų įsipareigojimų pagal vartojimo kredito sutartį nevykdymo teisinių ir finansinių pasekmių;
+
+12) įmokų mokėjimo grafikas, kuriame nurodomi visi įmokų mokėjimai ir grąžinimai vartojimo kredito sutarties galiojimo laikotarpiu, įskaitant mokėjimus ir grąžinimus už papildomas paslaugas, ir pagal kurį įmokų mokėjimai ir grąžinimai, jeigu skirtingomis aplinkybėmis taikomos skirtingos vartojimo kredito palūkanų normos, grindžiami pagrįstais vartojimo kredito palūkanų normos didėjimo pokyčiais.
+
+5. Šio įstatymo 2 priede nustatytoje standartinės informacijos apie tam tikras vartojimo kredito sutartis formoje pateikiama informacija turi būti nuosekli ir lengvai įskaitoma. Pateikiant šią informaciją turi būti atsižvelgiama į priemonių, kuriomis ji rodoma, techninius apribojimus. Informacija turi būti rodoma aiškiai ir laikantis šiame įstatyme nustatytų reikalavimų įvairiais kanalais, atsižvelgiant į jų sąveikumą.
+
+6. Neatsižvelgiant į šio straipsnio 4 dalį, kai su vartojimo kredito gavėju bendraujama telefonu ar kitomis telekomunikacijų (balso) ryšio priemonėmis, pagrindinę informaciją apie finansinę paslaugą sudaro bent šio straipsnio 2 dalyje nurodyta informacija.
+
+7. Jeigu vartojimo kredito sutartis buvo sudaryta su vartojimo kredito gavėju bendraujant telefonu ar kitomis telekomunikacijų (balso) ryšio priemonėmis, šio straipsnio 6 dalyje nurodytu atveju vartojimo kredito davėjas arba, jeigu taikoma, vartojimo kredito tarpininkas iš karto po to, kai sudaroma vartojimo kredito sutartis, popieriuje arba kitoje patvariojoje laikmenoje pateikia jam ikisutartinę informaciją šio įstatymo 2 priede nustatytoje standartinės informacijos apie tam tikras vartojimo kredito sutartis formoje.
+
+8. Vartojimo kredito gavėjo prašymu vartojimo kredito davėjas ir, jeigu taikoma, vartojimo kredito tarpininkas kartu su užpildyta šio įstatymo 2 priede nustatyta standartinės informacijos apie tam tikras vartojimo kredito sutartis forma nemokamai raštu popieriuje ar kitoje patvariojoje laikmenoje pateikia vartojimo kredito gavėjui vartojimo kredito sutarties projekto kopiją, jeigu vartojimo kredito davėjas vartojimo kredito gavėjo prašymo pateikimo metu tebenori sudaryti vartojimo kredito sutartį su vartojimo kredito gavėju.
+
+9 straipsnis. Išimtys dėl informacijos suteikimo prieš sudarant vartojimo kredito sutartis
+
+Šio įstatymo 7 ir 8 straipsniai netaikomi prekių tiekėjams arba paslaugų teikėjams, kurie vartojimo kredito tarpininko funkcijas atlieka kaip papildomas funkcijas. Ši nuostata nepanaikina vartojimo kredito davėjo arba, jeigu taikoma, vartojimo kredito tarpininko pareigos užtikrinti, kad, prieš sudarydamas vartojimo kredito sutartį, vartojimo kredito gavėjas gautų šio įstatymo 7 ir 8 straipsniuose nurodytą informaciją.
+
+10 straipsnis. Tinkami paaiškinimai
+
+Vartojimo kredito davėjas ir, jeigu taikoma, vartojimo kredito tarpininkas privalo vartojimo kredito gavėjui pateikti tinkamus paaiškinimus apie siūlomas vartojimo kredito sutarties sąlygas ir papildomas paslaugas, kad vartojimo kredito gavėjas galėtų įvertinti, ar siūloma vartojimo kredito sutartis ir papildomos paslaugos atitinka jo poreikius ir galimybes prisiimti konkretų finansinį įsipareigojimą. Tokie paaiškinimai turi būti pateikiami nemokamai prieš sudarant vartojimo kredito sutartį ir turi apimti:
+
+1) informacijos, nurodytos šio įstatymo 7 straipsnio 1–14 dalyse, 8 ir 47 straipsniuose, turinio paaiškinimus;
+
+2) siūlomų vartojimo kredito sutarčių arba papildomų paslaugų esminių savybių paaiškinimus;
+
+3) konkretaus poveikio, kurį vartojimo kredito gavėjui gali sukelti siūloma vartojimo kredito sutartis arba siūlomos papildomos paslaugos, įskaitant finansinių įsipareigojimų pagal vartojimo kredito sutartį neįvykdymo ar pavėluoto įmokų mokėjimo pasekmes, paaiškinimus;
+
+4) kai pagal vartojimo kredito sutartį atliekamas grupavimas, informaciją apie tai, ar galima nutraukti sutartį atskirai dėl kiekvienos į šią grupę įtrauktos sudedamosios dalies ir kokios būtų šios sutarties nutraukimo pasekmės vartojimo kredito gavėjui.
+
+11 straipsnis. Remiantis automatizuotu asmens duomenų tvarkymu asmeniškai pritaikyti pasiūlymai
+
+Vartojimo kredito davėjai ir vartojimo kredito tarpininkai, nepažeisdami Reglamento (ES) 2016/679 nuostatų, privalo aiškiai ir suprantamai informuoti vartojimo kredito gavėjus, kai šiems pateikiami asmeniškai pritaikyti pasiūlymai, parengti remiantis automatizuotu asmens duomenų tvarkymu.
+
+III SKYRIUS
+SIEJIMAS IR GRUPAVIMAS, NUMANOMAS SUTIKIMAS, KONSULTACINĖS PASLAUGOS IR NEPAGEIDAUJAMO VARTOJIMO KREDITO SUTEIKIMAS
+
+12 straipsnis. Siejimas ir grupavimas
+
+1. Vartojimo kredito davėjas turi teisę taikyti grupavimą.
+
+2. Siejimas yra draudžiamas, išskyrus šio straipsnio 3 ir 4 dalyse nustatytas išimtis.
+
+3. Vartojimo kredito davėjas turi teisę reikalauti, kad vartojimo kredito gavėjas, sudarydamas vartojimo kredito sutartį, turėtų riboto naudojimo mokėjimo sąskaitą, skirtą tik grąžinamoms vartojimo kredito lėšoms kaupti ir (arba) vartojimo kreditui administruoti. Tokia mokėjimo sąskaita atidaroma, tvarkoma, uždaroma ir su ja susijusios paslaugos, skirtos grąžinamoms vartojimo kredito lėšoms kaupti arba vartojimo kreditui administruoti, turi būti teikiamos nemokamai.
+
+4. Vartojimo kredito davėjas, vadovaudamasis proporcingumo principu, turi teisę reikalauti, kad vartojimo kredito gavėjas, sudarydamas vartojimo kredito sutartį, sudarytų draudimo sutartį, susijusią su vartojimo kredito gavėjo įsipareigojimų pagal vartojimo kredito sutartį įvykdymo užtikrinimu, arba kilnojamojo turto (daikto), susijusio su vartojimo kredito sutartimi, draudimo sutartį (toliau kartu – su vartojimo kredito sutartimi susijusi draudimo sutartis). Šiuo atveju vartojimo kredito gavėjas turi teisę sudaryti draudimo sutartį su kita negu vartojimo kredito davėjo pasiūlyta draudimo įmone, jeigu ta draudimo sutartimi suteikiama apsauga yra lygiavertė draudimo apsaugai, kurią, nekeičiant vartojimo kredito gavėjui siūlomos vartojimo kredito sutarties sąlygų, suteiktų vartojimo kredito davėjo pasiūlytos draudimo įmonės draudimo sutartis.
+
+5. Vertinant draudimo riziką pagal su vartojimo kredito sutartimi susijusią draudimo sutartį draudžiama naudoti asmens duomenis, susijusius su vartojimo kredito gavėjui diagnozuota onkologine liga, jeigu nuo vartojimo kredito gavėjui suteikto medicininio gydymo pabaigos yra praėję daugiau kaip 10 metų.
+
+6. Prieš sudarant šio straipsnio 4 dalyje nurodytą su vartojimo kredito sutartimi susijusią draudimo sutartį, vartojimo kredito davėjas privalo suteikti vartojimo kredito gavėjui ne trumpesnį kaip 3 dienų apsvarstymo laikotarpį, per kurį vartojimo kredito gavėjas galėtų palyginti skirtingus draudimo sutarčių pasiūlymus. Vartojimo kredito davėjas, pateikdamas su vartojimo kredito sutartimi susijusios draudimo sutarties pasiūlymą, privalo vartojimo kredito gavėją informuoti apie apsvarstymo laikotarpį. Vartojimo kredito gavėjas gali sudaryti su vartojimo kredito sutartimi susijusią draudimo sutartį per trumpesnį negu šioje dalyje nustatytą laikotarpį. Apsvarstymo laikotarpiu vartojimo kredito davėjo vartojimo kredito gavėjui pateiktas draudimo sutarties pasiūlymas įpareigoja sudaryti su vartojimo kredito sutartimi susijusią draudimo sutartį pasiūlyme nustatytomis sąlygomis nekeičiant vartojimo kredito gavėjui siūlomos vartojimo kredito sutarties sąlygų, jeigu vartojimo kredito gavėjas nusprendžia sudaryti vartojimo kredito sutartį.
+
+13 straipsnis. Numanomas sutikimas dėl vartojimo kredito sutarties sudarymo arba papildomų paslaugų įsigijimo
+
+1. Vartojimo kredito davėjas arba vartojimo kredito tarpininkas negali preziumuoti vartojimo kredito gavėjo sutikimo sudaryti vartojimo kredito sutartį ar įsigyti papildomų paslaugų, jeigu sutikimas išreikštas naudojant numatytąsias pasirinkimo galimybes, tokias kaip iš anksto pažymėti laukai.
+
+2. Vartojimo kredito gavėjo sutikimas sudaryti vartojimo kredito sutartį arba įsigyti papildomų paslaugų, išreikštas pažymint atitinkamus laukus, turi būti vienareikšmiškas ir aiškus patvirtinimas, kuriuo vartojimo kredito gavėjas laisva valia išreiškia konkretų, pagrįstą informacija ir aiškų pritarimą atitinkamo lauko turiniui ir esmei.
+
+14 straipsnis. Konsultacinės paslaugos
+
+1. Vartojimo kredito davėjas arba, jeigu taikoma, vartojimo kredito tarpininkas turi aiškiai informuoti vartojimo kredito gavėją, ar jam yra arba gali būti teikiamos konsultacinės paslaugos.
+
+2. Vartojimo kredito davėjas arba, jeigu taikoma, vartojimo kredito tarpininkas, prieš teikdamas konsultacines paslaugas arba prieš sudarydamas tokių paslaugų teikimo sutartį, privalo raštu popieriuje arba kitoje vartojimo kredito gavėjo pasirinktoje patvariojoje laikmenoje pateikti jam šią informaciją:
+
+1) ar asmeninė rekomendacija bus parengta remiantis tik vartojimo kredito davėjo arba vartojimo kredito tarpininko produktų analize pagal šio straipsnio 4 dalies 3 punktą, ar įvairių visoje vartojimo kredito rinkoje siūlomų produktų analize, kad vartojimo kredito gavėjas galėtų suprasti, kuo remiantis parengta asmeninė rekomendacija;
+
+2) už konsultacines paslaugas vartojimo kredito gavėjo mokamo atlygio, jeigu toks taikomas, dydį arba, jeigu teikiant informaciją tikslios sumos nustatyti neįmanoma, taikomą atlygio apskaičiavimo tvarką.
+
+3. Šio straipsnio 2 dalyje nurodyta informacija vartojimo kredito gavėjui gali būti pateikiama kaip papildoma ikisutartinė informacija, kaip tai numatyta šio įstatymo 7 straipsnio 10 dalyje.
+
+4. Kai vartojimo kredito gavėjui teikiamos konsultacinės paslaugos, vartojimo kredito davėjas arba, jeigu taikoma, vartojimo kredito tarpininkas privalo laikytis šių reikalavimų:
+
+1) surinkti reikiamą informaciją apie vartojimo kredito gavėjo finansinę padėtį, pageidavimus ir tikslus, susijusius su vartojimo kredito sutartimi, kad galėtų rekomenduoti jam tinkamas vartojimo kredito sutartis;
+
+2) įvertinti vartojimo kredito gavėjo finansinę padėtį ir poreikius, vadovaudamasis gauta naujausia informacija, nurodyta šios dalies 1 punkte, ir atsižvelgdamas į pagrįstas prielaidas dėl vartojimo kredito gavėjo finansinei padėčiai kylančios rizikos siūlomos vartojimo kredito sutarties ar sutarčių galiojimo laikotarpiu;
+
+3) išanalizuoti pakankamai savo siūlomų vartojimo kredito produktų sutarčių ir rekomenduoti tinkamą vieną ar kelias vartojimo kredito sutartis atsižvelgdamas į vartojimo kredito gavėjo finansinę padėtį, pageidavimus ir tikslus;
+
+4) rinkdamas informaciją apie vartojimo kredito gavėjo finansinę padėtį, pageidavimus ir tikslus ir rekomenduodamas tinkamas vartojimo kredito sutartis pagal šios dalies 1–3 punktus, turi veikti geriausiais vartojimo kredito gavėjo interesais;
+
+5) pateikti asmeninę rekomendaciją vartojimo kredito gavėjui raštu popieriuje arba kitoje vartojimo kredito gavėjo pasirinktoje ir konsultacinių paslaugų teikimo sutartyje nurodytoje patvariojoje laikmenoje.
+
+5. Nepriklausomas vartojimo kredito tarpininkas turi išanalizuoti pakankamai rinkoje siūlomų vartojimo kredito sutarčių ir rekomenduoti tinkamą vieną arba kelias vartojimo kredito sutartis atsižvelgdamas į vartojimo kredito gavėjo finansinę padėtį, pageidavimus ir tikslus.
+
+6. Nepriklausomam vartojimo kredito tarpininkui už konsultacinių paslaugų vartojimo kredito gavėjams teikimą ir (arba) šio įstatymo 2 straipsnio 32 dalyje nurodytos vartojimo kredito tarpininko veiklos vykdymą draudžiama gauti komisinį atlyginimą iš vieno ar kelių vartojimo kredito davėjų. Kai nepriklausomas vartojimo kredito tarpininkas konsultacines paslaugas teikia laikydamasis šio straipsnio 5 ir šioje dalyje nustatytų reikalavimų, laikoma, kad teikiama nepriklausoma konsultacija.
+
+7. Vartojimo kredito davėjas ir, jeigu taikoma, vartojimo kredito tarpininkas privalo nedelsdami, ne vėliau negu per 3 dienas nuo aplinkybių paaiškėjimo dienos raštu popieriumi arba kita patvariąja laikmena informuoti vartojimo kredito gavėją, kai atsižvelgiant į jo finansinę padėtį vartojimo kredito gavėjui dėl vartojimo kredito sutarties sudarymo ir vykdymo gali kilti konkreti rizika.
+
+8. Konsultacines paslaugas, susijusias su vartojimo kredito sutartimis, turi teisę teikti vartojimo kredito davėjas, vartojimo kredito tarpininkas ir asmuo, atitinkantis bent vieną iš šių sąlygų:
+
+1) konsultacinės paslaugos teikiamos atsitiktiniais atvejais kartu vykdant profesinę veiklą, kuri reguliuojama konkrečiai profesinei veiklai taikomais teisės aktais arba etikos kodeksu, nedraudžiančiais teikti tokių paslaugų;
+
+2) konsultacines paslaugas teikia fizinių asmenų bankroto administratoriai;
+
+3) konsultacines paslaugas, susijusias su esamos skolos valdymu, teikia šio įstatymo 31 straipsnyje nurodyti konsultavimo skolos klausimais paslaugų teikėjai, vykdantys veiklą nekomerciniais tikslais.
+
+15 straipsnis. Draudimas suteikti nepageidaujamą vartojimo kreditą
+
+Draudžiama teikti vartojimo kreditą iš anksto negavus vartojimo kredito gavėjo prašymo ir aiškiai išreikšto sutikimo.
+
+IV SKYRIUS
+VARTOJIMO KREDITO GAVĖJO KREDITINGUMO VERTINIMAS
+
+16 straipsnis. Pareiga įvertinti vartojimo kredito gavėjo kreditingumą
+
+1. Prieš vartojimo kredito sutarties sudarymą vartojimo kredito davėjas, vadovaudamasis atsakingojo skolinimo principais ir pagal šio straipsnio 17 dalį priimtu priežiūros institucijos teisės aktu, privalo išsamiai įvertinti vartojimo kredito gavėjo kreditingumą.
+
+2. Vartojimo kredito gavėjo kreditingumo vertinimas turi būti grindžiamas šiais atsakingojo skolinimo principais:
 
 1) vartojimo kredito gavėjo kreditingumo vertinimo tikslas yra įvertinti vartojimo kredito gavėjo galimybes prisiimti konkretų finansinį įsipareigojimą, kurį kartu su jau turimais finansiniais įsipareigojimais vartojimo kredito gavėjas būtų pajėgus įvykdyti;
 
-2) vartojimo kredito davėjas privalo įvertinti visus objektyviai numanomus reikšmingus veiksnius, atsižvelgdamas į vartojimo kredito gavėjo pateiktą, iš kreditingumui vertinti naudojamų registrų ir informacinių sistemų gautą informaciją ir kitą vartojimo kredito davėjui prieinamą informaciją, galinčius turėti įtakos vartojimo kredito gavėjo kreditingumui, ypač tokius kaip tvarios vartojimo kredito gavėjo pajamos, jo kredito istorija, pajamų kitimo potencialas;
+2) vartojimo kredito davėjas, atsižvelgdamas į vartojimo kredito gavėjo pateiktą, iš kreditingumui vertinti naudojamų registrų ir informacinių sistemų gautą informaciją ir kitą vartojimo kredito davėjui prieinamą informaciją, privalo įvertinti visus objektyviai numanomus reikšmingus veiksnius, galinčius turėti įtakos vartojimo kredito gavėjo kreditingumui, ypač tokius kaip tvarios vartojimo kredito gavėjo pajamos, jo kredito istorija, pajamų kitimo potencialas;
 
-3) skolinimas grindžiamas (atsižvelgiama į istorinius duomenis, ekonomikos cikliškumą) visų vartojimo kredito gavėjo įsipareigojimų pagal vartojimo kredito ir kitas sutartis su finansų įstaigomis vidutinės įmokos dydžio ir pajamų santykio ribojimu;
+3) skolinimas grindžiamas visų vartojimo kredito gavėjo įsipareigojimų pagal vartojimo kredito ir kitas sutartis su finansų įstaigomis vidutinės įmokos dydžio ir pajamų santykio ribojimu;
 
 4) vartojimo kredito gavėjo kreditingumo vertinimas, remiantis tuo metu turima informacija, turi būti pagrįstas prielaida, kad vartojimo kredito gavėjas galės vykdyti prisiimtus finansinius įsipareigojimus visą vartojimo kredito sutarties laikotarpį.
 
-5. Šio straipsnio 4 dalyje nustatytus reikalavimus detalizuoja priežiūros institucija.
+3. Vartojimo kredito gavėjo kreditingumas vertinamas remiantis pakankama, aktualia, tikslia informacija apie vartojimo kredito gavėjo pajamas, išlaidas ir kitas finansines bei ekonomines aplinkybes, kuri yra būtina ir proporcinga atsižvelgiant į vartojimo kredito rūšį, vartojimo kredito sutarties galiojimo laikotarpį, bendrą vartojimo kredito sumą ir vartojimo kredito gavėjui kylančią kredito riziką. Vartojimo kredito davėjas vartojimo kredito gavėjo kreditingumui įvertinti būtiną informaciją turi surinkti iš registrų ir informacinių sistemų, kitų šaltinių, įskaitant vartojimo kredito gavėją. Vartojimo kredito davėjas privalo patikrinti vartojimo kredito gavėjo pateiktą informaciją, atlikdamas patikrinimą registruose ir informacinėse sistemose arba remdamasis pateiktą informaciją pagrindžiančiais dokumentais ar kitais įrodymais. Vartojimo kredito gavėjo kreditingumo vertinimo tikslais nerenkami ir nevertinami Reglamento (ES) 2016/679 9 straipsnio 1 dalyje nurodyti specialių kategorijų asmens duomenys ir socialiniuose tinkluose pateikiama informacija apie vartojimo kredito gavėją.
 
-6. Vartojimo kredito gavėjas privalo pateikti vartojimo kredito davėjo prašomą informaciją, reikalingą vartojimo kredito gavėjo kreditingumui įvertinti.
+4. Vartojimo kredito gavėjas privalo pateikti vartojimo kredito davėjo prašomą teisingą ir išsamią informaciją, būtiną vartojimo kredito gavėjo kreditingumui įvertinti.
 
-7. Palūkanos, netesybos ir mokesčiai pavėluoto įmokų mokėjimo atvejais vartojimo kredito gavėjui netaikomi, jeigu vartojimo kredito davėjas ne dėl vartojimo kredito gavėjo kaltės netinkamai įvertino vartojimo kredito gavėjo kreditingumą.
+5. Vartojimo kredito tarpininkas vartojimo kredito davėjui pateikia iš vartojimo kredito gavėjo gautą informaciją, būtiną vartojimo kredito gavėjo kreditingumui įvertinti.
 
-Straipsnio pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+6. Vartojimo kredito gavėjo asmens duomenys kreditingumo vertinimo tikslais tvarkomi vadovaujantis Reglamentu (ES) 2016/679, Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymu ir kitais teisės aktais, reglamentuojančiais asmens duomenų tvarkymą.
 
-9 straipsnis. Registrai ir informacinės sistemos
+7. Vartojimo kredito davėjas, vadovaudamasis atsakingojo skolinimo principais ir pagal šio straipsnio 17 dalį priimtu priežiūros institucijos teisės aktu, privalo patvirtinti vartojimo kredito gavėjų kreditingumo vertinimo ir atsakingojo skolinimo taisykles, kuriose būtų nustatytos vartojimo kredito gavėjų kreditingumo vertinimo procedūros ir nurodyta informacija, kuria remiantis vertinamas kreditingumas, ir jų laikytis vykdydamas vartojimo kreditų teikimo veiklą.
 
-1. Lietuvos Respublikoje įsisteigusių vartojimo kredito davėjų naudojamų vartojimo kredito gavėjų kreditingumui vertinti naudojamų registrų ir informacinių sistemų tvarkytojai privalo nediskriminacinėmis sąlygomis teikti duomenis kitose valstybėse narėse įsisteigusiems vartojimo kredito davėjams.
+8. Vartojimo kredito davėjas vartojimo kredito gavėjo kreditingumo vertinimo metu surinktą (vertintą) informaciją, duomenis ir dokumentus privalo saugoti 10 metų nuo įsipareigojimų pagal vartojimo kredito sutartį įvykdymo dienos, kad prireikus galėtų pateikti įrodymus, kad tinkamai įvertino vartojimo kredito gavėjo kreditingumą.
 
-2. Jeigu prašymas gauti vartojimo kreditą atmetamas remiantis vartojimo kredito gavėjo kreditingumo patikrinimo registruose ir informacinėse sistemose metu gautais rezultatais, vartojimo kredito davėjas nedelsdamas ir nemokamai informuoja vartojimo kredito gavėją apie šio patikrinimo rezultatus ir pateikia informaciją apie registrus ir informacines sistemas, kuriuose atliktas jo kreditingumo patikrinimas.
+9. Jeigu vartojimo kredito gavėjai yra 2 ar daugiau asmenų (bendraskoliai), visų jų pajamos, išlaidos ir įsipareigojimai finansų įstaigoms vertinami kartu.
 
-3. Šio straipsnio 2 dalyje nurodyta informacija neteikiama, kai pateikti tokią informaciją draudžiama pagal kitus teisės aktus arba kai tokios informacijos pateikimas prieštarauja viešosios tvarkos ar visuomenės saugumo tikslams.
+10. Vartojimo kredito davėjas turi teisę vartojimo kreditą vartojimo kredito gavėjui suteikti tik tuo atveju, kai jo kreditingumo vertinimo rezultatai leidžia daryti pagrįstą išvadą, kad vartojimo kredito gavėjo įsipareigojimai pagal vartojimo kredito sutartį, tikėtina, bus įvykdyti laikantis vartojimo kredito sutartyje nustatytų sąlygų.
 
-4. Priežiūros institucija, vadovaudamasi asmens duomenų teisinę apsaugą reglamentuojančiais teisės aktais, savo nustatyta tvarka turi teisę tvarkyti duomenis apie vartojimo kredito gavėjus. Vartojimo kredito davėjai privalo priežiūros institucijai teikti duomenis apie vartojimo kredito gavėjus ir turi teisę naudotis šiais duomenimis priežiūros institucijos teisės aktų nustatyta tvarka.
+11. Vartojimo kredito davėjui draudžiama nutraukti vartojimo kredito sutartį arba pakeisti jos sąlygas vartojimo kredito gavėjo nenaudai, remiantis tuo, kad buvo netinkamai įvertintas vartojimo kredito gavėjo kreditingumas, išskyrus atvejus, kai vartojimo kredito davėjas įrodo, kad vartojimo kredito gavėjas sąmoningai nuslėpė arba suklastojo informaciją, reikalingą vartojimo kredito gavėjo kreditingumui įvertinti.
 
-Straipsnio pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+12. Jeigu vartojimo kredito gavėjo kreditingumas vertinamas remiantis automatizuotu asmens duomenų tvarkymu, vartojimo kredito gavėjas turi teisę iš vartojimo kredito davėjo reikalauti įgalioto vartojimo kredito davėjo darbuotojo įsikišimo – apie šią teisę jį turi informuoti vartojimo kredito davėjas – ir:
 
-KETVIRTASIS SKIRSNIS VARTOJIMO KREDITO SUTARTIS
+1) paprašęs gauti vartojimo kredito davėjo aiškų ir suprantamą atlikto kreditingumo vertinimo paaiškinimą, įskaitant su automatizuotu asmens duomenų tvarkymu susijusią logiką ir riziką, automatizuoto asmens duomenų tvarkymo reikšmę ir įtaką vartojimo kredito davėjo sprendimui dėl vartojimo kredito suteikimo;
 
-10 straipsnis. Vartojimo kredito sutarties sudarymo nuotoliniu būdu ypatumai
+2) pareikšti vartojimo kredito davėjui nuomonę dėl atlikto kreditingumo vertinimo ir priimto sprendimo;
+
+3) reikalauti, kad atliktas kreditingumo vertinimas ir vartojimo kredito davėjo sprendimas dėl vartojimo kredito suteikimo būtų peržiūrėti įgalioto vartojimo kredito davėjo darbuotojo.
+
+13. Vartojimo kredito davėjas, remdamasis automatizuotu asmens duomenų tvarkymu priėmęs sprendimą atsisakyti suteikti vartojimo kreditą, nedelsdamas, ne vėliau kaip per 3 darbo dienas nuo sprendimo priėmimo dienos ir nemokamai raštu popieriumi arba kita patvariąja laikmena vartojimo kredito gavėją informuoja apie priimtą sprendimą, taip pat apie tai, kad jis priimtas naudojantis automatizuotu asmens duomenų tvarkymu, ir nurodo vartojimo kredito gavėjo teisę reikalauti, kad kreditingumo vertinimą atliktų įgaliotas vartojimo kredito davėjo darbuotojas, ir sprendimo atsisakyti suteikti vartojimo kreditą apskundimo tvarką. Vartojimo kredito davėjas, priėmęs sprendimą atsisakyti suteikti vartojimo kreditą, taip pat, kai aktualu, informuoja, kur vartojimo kredito gavėjas gali kreiptis dėl konsultavimo skolos klausimais paslaugų.
+
+14. Jeigu vartojimo kredito davėjas, remdamasis duomenų patikrinimo registruose ir informacinėse sistemose rezultatais, priima sprendimą atsisakyti suteikti vartojimo kreditą, jis nedelsdamas, ne vėliau kaip per 3 darbo dienas nuo sprendimo priėmimo dienos ir nemokamai raštu popieriumi arba kita patvariąja laikmena vartojimo kredito gavėją informuoja apie priimtą sprendimą ir nurodo registrus ir informacines sistemas, kuriuose atliktas duomenų patikrinimas, ir duomenų, į kuriuos buvo atsižvelgta, kategorijas.
+
+15. Jeigu vartojimo kredito sutarties šalys, sudariusios vartojimo kredito sutartį, susitaria pakeisti bendrą vartojimo kredito sumą, vartojimo kredito davėjas, laikydamasis atsakingojo skolinimo principų, prieš kiekvieną reikšmingą bendros vartojimo kredito sumos padidinimą atnaujina turimą informaciją apie vartojimo kredito gavėją ir, remdamasis atnaujinta informacija, iš naujo išsamiai įvertina vartojimo kredito gavėjo kreditingumą.
+
+16. Palūkanos, netesybos ir kitos išlaidos už pavėluotą įmokų mokėjimą vartojimo kredito gavėjui netaikomi, jeigu vartojimo kredito davėjas ne dėl vartojimo kredito gavėjo kaltės netinkamai įvertino vartojimo kredito gavėjo kreditingumą.
+
+17. Priežiūros institucija nustato vartojimo kredito gavėjo kreditingumo vertinimo ir atsakingojo skolinimo reikalavimų įgyvendinimo tvarką.
+
+17 straipsnis. Registrai ir informacinės sistemos
+
+1. Lietuvos Respublikoje įsisteigusių vartojimo kredito davėjų naudojamų vartojimo kredito gavėjų kreditingumui vertinti registrų ir informacinių sistemų tvarkytojai privalo nediskriminacinėmis sąlygomis teikti duomenis kitose valstybėse narėse įsisteigusiems vartojimo kredito davėjams.
+
+2. Šio įstatymo įgyvendinimo tikslais priežiūros institucija, vadovaudamasi asmens duomenų teisinę apsaugą reglamentuojančiais teisės aktais, savo nustatyta tvarka turi teisę tvarkyti duomenis apie vartojimo kredito gavėjus. Vartojimo kredito davėjai privalo priežiūros institucijai teikti duomenis apie vartojimo kredito gavėjus ir turi teisę naudotis šiais duomenimis priežiūros institucijos teisės aktų nustatyta tvarka.
+
+3. Šio straipsnio 1 dalyje nurodytuose registruose ir informacinėse sistemose, kuriuose laikoma informacija apie vartojimo kredito sutartis, turi būti saugomi duomenys apie vartojimo kredito gavėjų pradelstus mokėjimus, kredito rūšį ir vartojimo kredito davėjo tapatybę – vartojimo kredito davėjo pavadinimą ir juridinio asmens kodą.
+
+4. Vartojimo kredito davėjai ir vartojimo kredito tarpininkai netvarko Reglamento (ES) 2016/679 9 straipsnio 1 dalyje nurodytų specialių kategorijų asmens duomenų ir socialiniuose tinkluose pateikiamų asmens duomenų, kurie gali būti laikomi šio straipsnio 1 dalyje nurodytuose registruose ir informacinėse sistemose.
+
+5. Registrų ir informacinių sistemų valdytojai turi įdiegti procesus, kuriais užtikrinamas registruose ir informacinėse sistemose esančios informacijos apie vartojimo kredito sutartis tikslumas ir atnaujinimas.
+
+6. Vartojimo kredito davėjai vartojimo kredito gavėjus turi informuoti apie:
+
+1) bet kokių vartojimo kredito pradelstų įmokų mokėjimų įregistravimą registruose ir informacinėse sistemose, išskyrus šio straipsnio 7 dalyje nurodytą atvejį, kai pradelstų įmokų mokėjimai įregistruojami Lietuvos banko tvarkomoje Paskolų rizikos duomenų bazėje, per 30 dienų nuo jų įregistravimo dienos;
+
+2) jų teises pagal Reglamentą (ES) 2016/679.
+
+7. Vartojimo kredito davėjai privalo informuoti per šio straipsnio 6 dalies 1 punkte nustatytą terminą vartojimo kredito gavėjus apie Lietuvos banko tvarkomoje Paskolų rizikos duomenų bazėje įregistruotus vartojimo kredito pradelstų įmokų mokėjimus, kai mokėjimai pradelsti ilgiau kaip 30 kalendorinių dienų, ir jų teises pagal Reglamentą (ES) 2016/679.
+
+V SKYRIUS
+VARTOJIMO KREDITO SUTARTIS
+
+18 straipsnis. Vartojimo kredito sutarties sudarymo nuotoliniu būdu ypatumai
 
 1. Vartojimo kredito sutartis gali būti sudaroma nuotoliniu būdu su vartojimo kredito gavėju, jeigu vartojimo kredito davėjas įsitikina tokia vartojimo kredito gavėjo valia.
 
 2. Vartojimo kredito sutartis gali būti sudaroma nuotoliniu būdu su vartojimo kredito gavėju, kuris nėra vartojimo kredito davėjo, į kurį jis kreipiasi dėl vartojimo kredito sutarties sudarymo, klientas, tik įstatymų nustatyta tvarka nustačius to vartojimo kredito gavėjo tapatybę. Jeigu vartojimo kredito gavėjo tapatybė nenustatyta įstatymų nustatyta tvarka, vartojimo kredito sutartis negali būti sudaroma nuotoliniu būdu.
 
-11 straipsnis. Vartojimo kredito sutarties forma ir turinys
+19 straipsnis. Vartojimo kredito sutarties forma ir turinys
 
-1. Vartojimo kredito sutartis sudaroma raštu patvariojoje laikmenoje. Vartojimo kredito sutarties šalys turi gauti po vieną vartojimo kredito sutarties egzempliorių.
+1. Vartojimo kredito sutartis ir bet kokie šios sutarties pakeitimai sudaromi raštu popieriuje arba kitoje patvariojoje laikmenoje. Vartojimo kredito sutarties šalys turi gauti po vieną vartojimo kredito sutarties egzempliorių.
 
 2. Vartojimo kredito sutartyje aiškiai ir glaustai nurodoma:
 
 1) kredito rūšis;
 
-2) vartojimo kredito gavėjo ir vartojimo kredito tarpininko, jeigu taikoma ir jis yra fizinis asmuo, vardas, pavardė, gyvenamosios vietos adresas; vartojimo kredito davėjo ir, jeigu taikoma, vartojimo kredito tarpininko pavadinimas, buveinės adresas;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+2) vartojimo kredito gavėjo ir, jeigu taikoma, vartojimo kredito tarpininko (fizinio asmens) vardas, pavardė, gyvenamosios (veiklos) vietos adresas, elektroninio pašto adresas, ryšio numeris; vartojimo kredito davėjo ir, jeigu taikoma, vartojimo kredito tarpininko (juridinio asmens) pavadinimas, buveinės adresas, elektroninio pašto adresas, ryšio numeris;
 
-3) vartojimo kredito sutarties trukmė ir vartojimo kredito grąžinimo terminas (kai jie nesutampa);
+3) bendra vartojimo kredito suma ir vartojimo kredito lėšų išmokėjimo sąlygos;
 
-4) bendra vartojimo kredito suma ir vartojimo kredito lėšų išmokėjimo sąlygos;
+4) vartojimo kredito sutarties galiojimo laikotarpis ir vartojimo kredito grąžinimo terminas, kai jie nesutampa;
 
-5) prekės ar paslaugos ir jų kainos, kai vartojimo kreditas suteikiamas atidedant mokėjimą už konkrečias prekes ar paslaugas, taip pat sudarant susietojo vartojimo kredito sutartis;
+5) prekės ar paslaugos ir jų kainos, kai vartojimo kreditas suteikiamas atidedant įmokų už konkrečias prekes ar paslaugas mokėjimą, taip pat sudarant susietojo vartojimo kredito sutartis;
 
-6) vartojimo kredito palūkanų norma, vartojimo kredito palūkanų normos taikymo sąlygos ir, jei žinomas, pradinei vartojimo kredito palūkanų normai taikomas indeksas arba orientacinė vartojimo kredito palūkanų norma, taip pat vartojimo kredito palūkanų normos keitimo laikotarpiai, sąlygos ir tvarka (jei skirtingomis aplinkybėmis taikoma skirtinga vartojimo kredito palūkanų norma, šiame punkte nurodyta informacija suteikiama apie visas taikomas vartojimo kredito palūkanų normas);
+6) vartojimo kredito palūkanų norma, vartojimo kredito palūkanų normos taikymo sąlygos ir, jeigu žinomas, pradinei vartojimo kredito palūkanų normai taikomas indeksas arba orientacinė vartojimo kredito palūkanų norma, taip pat vartojimo kredito palūkanų normos keitimo laikotarpiai, sąlygos ir tvarka. Jeigu skirtingomis aplinkybėmis taikoma skirtinga vartojimo kredito palūkanų norma, šiame punkte nurodyta informacija suteikiama apie visas taikomas vartojimo kredito palūkanų normas;
 
 7) bendra vartojimo kredito gavėjo mokama suma, bendros vartojimo kredito kainos metinė norma ir visos šios normos apskaičiavimo prielaidos;
 
@@ -409,115 +609,97 @@ Straipsnio punkto pakeitimai:
 
 10) jeigu pagal vartojimo kredito sutartį išlaidos ir palūkanos mokamos nedengiant bendros vartojimo kredito sumos, – palūkanų mokėjimo grafikas, kuriame nurodomi palūkanų ir susijusių periodinių ir vienkartinių išlaidų mokėjimo laikotarpiai ir sąlygos;
 
-11) pavėluoto įmokų mokėjimo atvejais mokamos netesybos ar palūkanos ir jų apskaičiavimo tvarka;
+11) vienos ar kelių mokėjimo sąskaitų, kuriose registruojamos mokėjimo operacijos ir vartojimo kredito lėšų išmokėjimas, administravimo mokesčiai, išskyrus atvejus, kai sudaryti mokėjimo sąskaitos sutarties neprivaloma, taip pat mokėjimo priemonių, skirtų mokėjimo operacijoms atlikti ir vartojimo kredito lėšoms išmokėti, išlaidos, kitos su vartojimo kredito sutartimi susijusios išlaidos ir sąlygos, kuriomis tie mokesčiai ar išlaidos gali būti keičiami;
 
-12) mokėjimų nevykdymo pasekmės;
+12) už pavėluotą įmokų mokėjimą mokamos netesybos ar palūkanos ir jų apskaičiavimo tvarka;
 
-13) informacija apie tai, kad gali reikėti sumokėti atlyginimą notarui, kai naudojamasi jo paslaugomis;
+13) įspėjimas apie įmokų mokėjimų nevykdymo ar vėlavimo mokėti įmokas pasekmes;
 
-14) reikalavimas sudaryti prievolės įvykdymo užtikrinimo ir draudimo sutartis, jeigu vartojimo kredito sutartyje tai numatyta;
+14) informacija apie išlaidas, kurias vartojimo kredito gavėjas turi apmokėti notarui, kai sudarant vartojimo kredito sutartį naudojamasi jo paslaugomis;
 
-141) vartojimo kredito gavėjo teisė apsisprendimo laikotarpiu atsisakyti vartojimo kredito sutarties, šios teisės įgyvendinimo tvarka, taip pat informacija apie vartojimo kredito gavėjo pareigą grąžinti išmokėtą vartojimo kredito sumą;
-Papildyta straipsnio punktu:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+15) reikalavimas sudaryti prievolės įvykdymo užtikrinimo ir draudimo sutartis, jeigu vartojimo kredito sutartyje tai numatyta;
 
-15) vartojimo kredito gavėjo teisė atsisakyti vartojimo kredito sutarties, šios teisės įgyvendinimo tvarka, taip pat informacija apie vartojimo kredito gavėjo pareigą grąžinti išmokėtą vartojimo kredito sumą ir sumokėti palūkanas šio įstatymo 15 straipsnio 2 dalies 2 punkte nurodytais atvejais;
+16) vartojimo kredito gavėjo teisė atsisakyti vartojimo kredito sutarties, šios teisės įgyvendinimo tvarka, kartu nurodant, kokia patvarioji laikmena bus naudojama vartojimo kredito davėjui pranešti apie vartojimo kredito gavėjo priimtą sprendimą pasinaudoti teise atsisakyti vartojimo kredito sutarties pagal šio įstatymo 26 straipsnio 5 dalies 1 punktą, informacija apie vartojimo kredito gavėjo pareigą grąžinti išmokėtą vartojimo kredito sumą ir sumokėti palūkanas šio įstatymo 26 straipsnio 5 dalies 2 punkte nurodytais atvejais;
 
-16) šio įstatymo 16 straipsnyje nustatytos teisės ir naudojimosi tomis teisėmis sąlygos;
+17) patvarioji laikmena, kurioje vartojimo kredito gavėjas pasirenka gauti:
 
-17) vartojimo kredito gavėjo teisė grąžinti vartojimo kreditą anksčiau nustatyto termino ir jo grąžinimo tvarka, informacija apie vartojimo kredito davėjo ir paskolos davėjo teisę į kompensaciją ir šios kompensacijos apskaičiavimo, atsižvelgiant į šio įstatymo 17 straipsnio nuostatas, tvarka;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+a) šio įstatymo 7 straipsnio 2 dalyje nurodytą informaciją;
 
-18) teisė nutraukti vartojimo kredito sutartį ir jos įgyvendinimo tvarka;
+b) su vartojimo kredito sutarties sąlygų pakeitimais susijusią informaciją pagal šio įstatymo 22 straipsnį;
 
-19) ginčų sprendimo ne teisme tvarka ir žalos atlyginimo tvarka;
+c) su vartojimo kredito palūkanų normos pokyčiu susijusią informaciją pagal šio įstatymo 21 straipsnio 1 dalį;
 
-20) priežiūros institucijos pavadinimas ir adresas;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+d) šio įstatymo 23 straipsnio 1–3 dalyse nurodytą informaciją;
 
-21) vienos ar kelių sąskaitų, kuriose registruojamos mokėjimo operacijos ir vartojimo kredito lėšų išmokėjimas, administravimo mokesčiai, išskyrus atvejus, kai sudaryti sąskaitos sutartį neprivaloma, taip pat mokėjimo priemonių, skirtų mokėjimo operacijoms atlikti ir vartojimo kredito lėšoms išmokėti, išlaidos, kitos su vartojimo kredito sutartimi susijusios išlaidos ir sąlygos, kuriomis tie mokesčiai ar išlaidos gali būti keičiami;
+e) su teise nutraukti neterminuotą vartojimo kredito sutartį susijusią informaciją pagal šio įstatymo 24 straipsnio 2 ir 3 dalis;
 
-22) kitos vartojimo kredito sutarties sąlygos.
+18) šio įstatymo 27 straipsnyje nustatytos teisės ir naudojimosi tomis teisėmis sąlygos;
 
-3. Jeigu, siekiant gauti vartojimo kreditą skelbiamomis sąlygomis, privaloma sudaryti su vartojimo kredito sutartimi susijusią papildomų paslaugų teikimo sutartį, vartojimo kredito sutartyje aiškiai nurodomos vartojimo kredito gavėjui taikomos su papildomų paslaugų teikimu susijusios išlaidos.
+19) vartojimo kredito gavėjo teisė grąžinti vartojimo kreditą anksčiau nustatyto termino ir jo grąžinimo tvarka, informacija apie vartojimo kredito davėjo ir paskolos davėjo teisę į kompensaciją ir šios kompensacijos apskaičiavimo atsižvelgiant į šio įstatymo 28 straipsnio nuostatas tvarka;
 
-4. Šio straipsnio 2 dalies 9 punkte nurodytame įmokų mokėjimo grafike pateikiama informacija apie vartojimo kredito gavėjo mokamas įmokas ir nurodoma, kokia kiekvienos įmokos dalis skiriama bendrai vartojimo kredito sumai grąžinti, pagal vartojimo kredito palūkanų normą apskaičiuotoms palūkanoms ir visoms papildomoms išlaidoms padengti. Jeigu vartojimo kredito palūkanų norma nėra fiksuotoji arba vartojimo kredito sutartyje numatyta, kad gali būti keičiamos papildomos išlaidos, vartojimo kredito įmokų mokėjimo grafike taip pat aiškiai ir glaustai nurodoma, kad pateikti duomenys galioja tik iki kito vartojimo kredito palūkanų normos arba papildomų išlaidų pakeitimo.
+20) teisė nutraukti vartojimo kredito sutartį ir jos įgyvendinimo tvarka;
 
-5. Kai sudaroma vartojimo kredito sutartis, pagal kurią vartojimo kredito gavėjo mokamomis įmokomis nereikia nedelsiant dengti bendros vartojimo kredito sumos ar jos dalies ir šios įmokos kaupiamos vartojimo kredito sutartyje arba papildomoje sutartyje numatytais laikotarpiais ir sąlygomis, tai, atsižvelgiant į šio straipsnio 2 dalies nuostatas, vartojimo kredito sutartyje privalo būti aiškiai ir glaustai nurodyta, ar suteikiama visos išmokėtos vartojimo kredito lėšų sumos grąžinimo garantija.
+21) ginčų sprendimo ne teisme tvarka ir žalos atlyginimo tvarka;
 
-6. Šio įstatymo 3 straipsnio 3 dalyje nurodytoje sąskaitos kreditavimo sutartyje aiškiai ir glaustai nurodoma:
+22) priežiūros institucijos pavadinimas ir adresas;
 
-1) kredito rūšis;
+23) rekomendacija vartojimo kredito gavėjui, kilus sunkumų, susijusių su vartojimo kredito sutartyje nustatytų finansinių įsipareigojimų vykdymu, kreiptis į konsultavimo skolos klausimais paslaugų teikėjus ir tokių paslaugų teikėjų kontaktiniai duomenys;
 
-2) vartojimo kredito davėjo ir, jei taikoma, vartojimo kredito tarpininko pavadinimas ir buveinės adresas; vartojimo kredito gavėjo ir vartojimo kredito tarpininko, jei taikoma ir jis yra fizinis asmuo, vardas, pavardė, gyvenamosios vietos adresas;
+24) kitos vartojimo kredito sutarties sąlygos.
 
-3) vartojimo kredito sutarties trukmė ir vartojimo kredito grąžinimo terminas (kai jie nesutampa);
+3. Šio straipsnio 2 dalyje nurodyta informacija turi būti lengvai įskaitoma, pateikiama aiškiai ir laikantis šiame įstatyme nustatytų reikalavimų įvairiais kanalais ir pritaikyta prie jai teikti naudojamos priemonės techninių apribojimų.
 
-4) bendra vartojimo kredito suma ir vartojimo kredito lėšų išmokėjimo sąlygos;
+4. Jeigu, siekiant gauti vartojimo kreditą skelbiamomis sąlygomis, privaloma sudaryti su vartojimo kredito sutartimi susijusią papildomų paslaugų teikimo sutartį, vartojimo kredito sutartyje aiškiai nurodomos vartojimo kredito gavėjui taikomos su papildomų paslaugų teikimu susijusios išlaidos.
 
-5) vartojimo kredito palūkanų norma, vartojimo kredito palūkanų normos taikymo sąlygos ir, jei žinomas, pradinei vartojimo kredito palūkanų normai taikomas indeksas arba orientacinė vartojimo kredito palūkanų norma, taip pat vartojimo kredito palūkanų normos keitimo laikotarpiai, sąlygos ir tvarka (jei skirtingomis aplinkybėmis taikoma skirtinga vartojimo kredito palūkanų norma, šiame punkte nurodyta informacija suteikiama apie visas taikomas vartojimo kredito palūkanų normas);
+5. Šio straipsnio 2 dalies 9 punkte nurodytame įmokų mokėjimo grafike pateikiama informacija apie vartojimo kredito gavėjo mokamas įmokas ir nurodoma, kokia kiekvienos įmokos dalis skiriama bendrai vartojimo kredito sumai grąžinti, pagal vartojimo kredito palūkanų normą apskaičiuotoms palūkanoms ir visoms papildomoms išlaidoms padengti, taip pat nurodomi šių įmokų mokėjimo terminai ir sąlygos. Jeigu vartojimo kredito palūkanų norma nėra fiksuotoji arba vartojimo kredito sutartyje numatyta, kad gali būti keičiamos papildomos išlaidos, vartojimo kredito įmokų mokėjimo grafike taip pat aiškiai ir glaustai nurodoma, kad pateikti duomenys galioja tik iki kito vartojimo kredito palūkanų normos arba papildomų išlaidų pakeitimo.
 
-6) bendra vartojimo kredito kaina, bendros vartojimo kredito kainos metinė norma ir visos šios normos apskaičiavimo prielaidos;
+6. Kai sudaroma vartojimo kredito sutartis, pagal kurią vartojimo kredito gavėjo mokamomis įmokomis nereikia nedelsiant dengti bendros vartojimo kredito sumos ar jos dalies ir šios įmokos kaupiamos vartojimo kredito sutartyje arba papildomoje sutartyje numatytais laikotarpiais ir sąlygomis, tai, atsižvelgiant į šio straipsnio 2 dalies nuostatas, vartojimo kredito sutartyje privalo būti aiškiai ir glaustai nurodyta, ar suteikiama visos išmokėtos vartojimo kredito lėšų sumos grąžinimo garantija.
 
-7) vartojimo kredito davėjo teisė bet kuriuo metu paprašyti vartojimo kredito gavėją grąžinti visą vartojimo kredito sumą;
+7. Jeigu vartojimo kredito sutartyje pateikta ne visa pagal šį straipsnį privaloma pateikti informacija arba jeigu vartojimo kredito sutartyje nurodyta informacija yra klaidinanti ir tai turėjo esminės įtakos vartojimo kredito gavėjo sprendimui sudaryti vartojimo kredito sutartį, kurios jis kitomis aplinkybėmis nebūtų sudaręs, vartojimo kredito gavėjas turi teisę atsisakyti vartojimo kredito sutarties, vartojimo kredito davėjui pranešdamas apie vartojimo kredito sutarties atsisakymą raštu popieriumi arba kita patvariąja laikmena prieš 30 dienų. Šiuo atveju vartojimo kredito gavėjas turi vartojimo kreditą grąžinti mokėdamas vartojimo kredito sutartyje nustatyto dydžio įmokas, tačiau jis neprivalo mokėti vartojimo kredito sutartyje nustatytų palūkanų ir kitų išlaidų.
 
-8) teisė nutraukti vartojimo kredito sutartį ir šios teisės įgyvendinimo tvarka;
+8. Už pavėluotą įmokų mokėjimą vartojimo kredito gavėjui taikomos netesybos negali būti didesnės kaip 0,05 procento pradelstos sumokėti sumos už kiekvieną pradelstą dieną. Netesybos negali būti skaičiuojamos už ilgesnį kaip 180 dienų laikotarpį. Jokios kitos netesybos ir mokesčiai už vartojimo kredito sutartyje numatytų finansinių įsipareigojimų nevykdymą vartojimo kredito gavėjui negali būti taikomi.
 
-9) informacija apie mokamas išlaidas ar taikomus mokesčius nuo vartojimo kredito sutarties sudarymo ir jų keitimo sąlygos.
-
-7. Jeigu vartojimo kredito sutartyje pateikta ne visa pagal šį straipsnį privaloma pateikti informacija arba jeigu vartojimo kredito sutartyje nurodyta informacija yra klaidinanti ir tai turėjo esminės įtakos vartojimo kredito gavėjo sprendimui sudaryti vartojimo kredito sutartį, kurios jis kitomis aplinkybėmis nebūtų sudaręs, vartojimo kredito gavėjas turi teisę atsisakyti vartojimo kredito sutarties, pranešdamas vartojimo kredito davėjui apie vartojimo kredito sutarties atsisakymą raštu patvariojoje laikmenoje prieš 30 kalendorinių dienų. Šiuo atveju vartojimo kredito gavėjas turi vartojimo kreditą grąžinti mokėdamas vartojimo kredito sutartyje nustatyto dydžio įmokas, tačiau jis neprivalo mokėti vartojimo kredito sutartyje nustatytų palūkanų ir kitų išlaidų.
-
-8. Pavėluoto įmokų mokėjimo atvejais vartojimo kredito gavėjui taikomos netesybos negali būti didesnės kaip 0,05 procento pradelstos sumokėti sumos už kiekvieną pradelstą dieną. Netesybos negali būti skaičiuojamos už ilgesnį kaip 180 dienų laikotarpį. Jokios kitos netesybos ir mokesčiai už vartojimo kredito sutartyje numatytų finansinių įsipareigojimų nevykdymą vartojimo kredito gavėjui negali būti taikomi.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
-
-111 straipsnis. Vartojimo kredito sutarčių sudarymo ribojimai
+20 straipsnis. Vartojimo kredito sutarčių sudarymo ribojimai
 
 1. Vartojimo kredito sutartis negali būti sudaroma su jaunesniu kaip 18 metų asmeniu.
 
-2. Vartojimo kredito sutartis negali būti sudaroma su neveiksniu tam tikroje srityje asmeniu, ribotai veiksniu tam tikroje srityje asmeniu arba asmeniu, kuris sprendimus tam tikroje srityje priima naudodamasis pagalba, išskyrus atvejus, kai vartojimo kredito davėjas ar vartojimo kredito tarpininkas turi pagrindžiančius dokumentus, kad neveiksnaus tam tikroje srityje asmens vardu vartojimo kredito sutartį sudaro jo globėjas, ribotai veiksnus tam tikroje srityje asmuo vartojimo kredito sutarčiai sudaryti turi rūpintojo sutikimą arba asmuo, kuris sprendimus tam tikroje srityje priima naudodamasis pagalba, sudarydamas vartojimo kredito sutartį naudojasi pagalba toje srityje. Asmuo, kuris vartojimo kredito sutarties sudarymo metu įstatymų nustatyta tvarka yra pripažintas neveiksniu tam tikroje srityje, ribotai veiksniu tam tikroje srityje arba asmeniu, kuris sprendimus tam tikroje srityje priima naudodamasis pagalba, yra atleidžiamas nuo išmokėtos vartojimo kredito sumos grąžinimo, palūkanų, netesybų ir kitų mokesčių mokėjimo, išskyrus atvejus, kai vartojimo kredito davėjas ar vartojimo kredito tarpininkas turi pagrindžiančius dokumentus, kad neveiksnaus tam tikroje srityje asmens vardu vartojimo kredito sutartį sudarė jo globėjas, ribotai veiksnus tam tikroje srityje asmuo vartojimo kredito sutarčiai sudaryti turėjo rūpintojo sutikimą arba asmuo, kuris sprendimus tam tikroje srityje priima naudodamasis pagalba, sudarydamas vartojimo kredito sutartį naudojosi pagalba toje srityje.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2770](../../pakeitimai/2016/XII-2770.md), 2016-11-10, paskelbta TAR 2016-11-17, i. k. 2016-26969
+2. Vartojimo kredito sutartis negali būti sudaroma su neveiksniu tam tikroje srityje asmeniu, ribotai veiksniu tam tikroje srityje asmeniu arba asmeniu, kuris sprendimus tam tikroje srityje priima naudodamasis pagalba, išskyrus atvejus, kai vartojimo kredito davėjas ar vartojimo kredito tarpininkas turi pagrindžiančius dokumentus, kad neveiksnaus tam tikroje srityje asmens vardu vartojimo kredito sutartį sudaro jo globėjas, ribotai veiksnus tam tikroje srityje asmuo vartojimo kredito sutarčiai sudaryti turi rūpintojo sutikimą arba asmuo, kuris sprendimus tam tikroje srityje priima naudodamasis pagalba, sudarydamas vartojimo kredito sutartį naudojasi pagalba toje srityje. Asmuo, kuris vartojimo kredito sutarties sudarymo metu Civilinio kodekso nustatyta tvarka yra pripažintas neveiksniu tam tikroje srityje, ribotai veiksniu tam tikroje srityje arba asmeniu, kuris sprendimus tam tikroje srityje priima naudodamasis pagalba, yra atleidžiamas nuo išmokėtos vartojimo kredito sumos grąžinimo, palūkanų, netesybų ir kitų mokesčių mokėjimo, išskyrus atvejus, kai vartojimo kredito davėjas ar vartojimo kredito tarpininkas turi pagrindžiančius dokumentus, kad neveiksnaus tam tikroje srityje asmens vardu vartojimo kredito sutartį sudarė jo globėjas, ribotai veiksnus tam tikroje srityje asmuo vartojimo kredito sutarčiai sudaryti turėjo rūpintojo sutikimą arba asmuo, kuris sprendimus tam tikroje srityje priima naudodamasis pagalba, sudarydamas vartojimo kredito sutartį naudojosi pagalba toje srityje.
 
 3. Vartojimo kredito sutartys negali būti sudaromos nuo 22 valandos iki 7 valandos.
 
-Papildyta straipsniu:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+21 straipsnis. Informavimas apie vartojimo kredito palūkanų normos pakeitimus
 
-12 straipsnis. Informavimas apie vartojimo kredito palūkanų normos pasikeitimus
+1. Vartojimo kredito davėjas turi raštu popieriuje arba kitoje vartojimo kredito sutartyje nurodytoje patvariojoje laikmenoje pateikiamu pranešimu informuoti vartojimo kredito gavėją apie vartojimo kredito palūkanų normos pakeitimus, jeigu pagal vartojimo kredito sutartį leidžiama keisti vartojimo kredito palūkanų normą. Šis pranešimas vartojimo kredito gavėjui pateikiamas ne vėliau kaip likus 3 dienoms iki vartojimo kredito palūkanų normos pakeitimo įsigaliojimo ir jame turi būti nurodytas įmokų dydis įsigaliojus pakeistai vartojimo kredito palūkanų normai ir, jeigu keičiamas įmokų mokėjimo skaičius ir periodiškumas, pateikiami atitinkami duomenys.
 
-1. Vartojimo kredito gavėjas patvariojoje laikmenoje pateikiamu rašytiniu pranešimu informuojamas apie vartojimo kredito palūkanų normos pakeitimus. Ši informacija pateikiama iki vartojimo kredito palūkanų normos pakeitimo įsigaliojimo ir joje turi būti nurodyta mokėtina suma įsigaliojus pakeistai vartojimo kredito palūkanų normai ir, jei keičiasi įmokų mokėjimo skaičius ir periodiškumas, pateikti atitinkami duomenys.
+2. Šio straipsnio 1 dalyje nurodyta informacija toje dalyje nurodytu būdu vartojimo kredito gavėjui teikiama periodiškai, vartojimo kredito sutartyje nustatytu dažnumu, jeigu tenkinamos visos šios sąlygos:
 
-2. Vartojimo kredito sutarties šalys vartojimo kredito sutartyje gali numatyti, kad šio straipsnio 1 dalyje nurodyta informacija vartojimo kredito gavėjui periodiškai pateikiama tais atvejais, kai vartojimo kredito palūkanų norma keičiasi dėl orientacinės vartojimo kredito palūkanų normos pakeitimo, o nauja orientacinė vartojimo kredito palūkanų norma viešai paskelbiama nurodytomis vartojimo kredito sutartyje tinkamomis priemonėmis ir informaciją apie naują orientacinę vartojimo kredito palūkanų normą taip pat galima gauti vartojimo kredito davėjo verslo patalpose.
+1) vartojimo kredito sutarties šalys vartojimo kredito sutartyje yra sutarusios dėl tokio informavimo;
 
-121 straipsnis. Informavimas apie vartojimo kredito sutarties sąlygų pakeitimą
+2) vartojimo kredito palūkanų norma keičiasi dėl orientacinės vartojimo kredito palūkanų normos pakeitimo;
 
-1. Vartojimo kredito davėjas, prieš vienašališkai pakeisdamas vartojimo kredito sutarties sąlygas, vartojimo kredito gavėjui turi pateikti patvariojoje laikmenoje šią informaciją:
+3) vartojimo kredito sutartyje nurodytomis priemonėmis viešai ir laiku paskelbiama apie pakeistą orientacinę vartojimo kredito palūkanų normą;
 
-1) siūlomo vartojimo kredito sutarties sąlygas ir sąlygų pakeitimo aprašymą, nurodydamas, ar sutarties sąlygoms pakeisti reikalingas vartojimo kredito gavėjo sutikimas;
+4) informaciją apie naują orientacinę vartojimo kredito palūkanų normą taip pat galima gauti vartojimo kredito davėjo verslo patalpose, vartojimo kredito davėjo interneto svetainėje arba mobiliojoje programoje.
+
+22 straipsnis. Informavimas apie vartojimo kredito sutarties sąlygų pakeitimą
+
+Vartojimo kredito davėjas, likus ne mažiau kaip 30 dienų iki vienašališko vartojimo kredito sutarties sąlygų pakeitimo dienos, raštu popieriuje arba kitoje vartojimo kredito sutartyje nurodytoje patvariojoje laikmenoje vartojimo kredito gavėjui turi pateikti šią informaciją:
+
+1) siūlomo vartojimo kredito sutarties sąlygas ir sąlygų pakeitimo aprašymą arba vartojimo kredito sutarties sąlygų pakeitimų, atliekamų dėl šio ir kitų finansų rinką reglamentuojančių įstatymų pakeitimų, paaiškinimą, nurodydamas, ar sutarties sąlygoms pakeisti reikalingas vartojimo kredito gavėjo sutikimas;
 
 2) vartojimo kredito sutarties sąlygų pakeitimo įsigaliojimo terminus;
 
 3) skundų dėl šios dalies 1 punkte nurodyto pakeitimo pateikimo tvarką, įskaitant skundo pateikimo būdus ir apskundimo terminą, ir priežiūros institucijos, kuriai skundas gali būti pateiktas, pavadinimą ir adresą.
 
-2. Kredito davėjas tais atvejais, kai reikalingas kredito gavėjo sutikimas, privalo kredito gavėjui suteikti ne trumpesnį kaip 30 dienų apsvarstymo laikotarpį, skirtą informacija pagrįstam sprendimui dėl kredito sutarties sąlygų pakeitimo priimti.
+23 straipsnis. Sąskaitos kreditavimo sutarties galiojimo laikotarpiu teikiama informacija
 
-3. Apsvarstymo laikotarpis pradedamas skaičiuoti kitą dieną po tos dienos, kai kredito davėjas pateikia kredito gavėjui šio straipsnio 1 dalyje nurodytą informaciją apie kredito sutarties sąlygų pakeitimą.
+1. Kai vartojimo kreditas suteikiamas pagal sąskaitos kreditavimo sutartį, vartojimo kredito gavėjas periodiškai, bet ne rečiau kaip kartą per mėnesį, informuojamas raštu popieriuje arba kitoje vartojimo kredito sutartyje nurodytoje patvariojoje laikmenoje pateikiant mokėjimo sąskaitos išrašą, kuriame turi būti nurodyti šie duomenys:
 
-Papildyta straipsniu:
-[Nr. XIV-2896](../../pakeitimai/2024/XIV-2896.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13505
-
-13 straipsnis. Sąskaitos kreditavimo sutarties galiojimo metu teikiama informacija
-
-1. Kai vartojimo kreditas suteikiamas pagal sąskaitos kreditavimo sutartį, vartojimo kredito gavėjas periodiškai informuojamas raštu patvariojoje laikmenoje pateikiant sąskaitos išrašą, kuriame turi būti nurodyti šie duomenys:
-
-1) tikslus laikotarpis, kurio duomenys pateikti išraše;
+1) tikslus laikotarpis, kurio duomenys pateikiami išraše;
 
 2) išmokamų lėšų sumos ir išmokėjimo datos;
 
-3) likutis pagal ankstesnį sąskaitos išrašą ir jo data;
+3) likutis pagal ankstesnį mokėjimo sąskaitos išrašą ir jo data;
 
 4) naujas likutis pagal šio išrašo datą;
 
@@ -529,136 +711,119 @@ Papildyta straipsniu:
 
 8) mažiausia mokėtina suma, jeigu numatyta.
 
-2. Vartojimo kredito gavėjas patvariojoje laikmenoje pateikiamu rašytiniu pranešimu informuojamas apie vartojimo kredito palūkanų normos ir bet kurių mokėtinų mokesčių ar išlaidų pasikeitimą. Ši informacija pateikiama iki pasikeitimo įsigaliojimo.
+2. Kai vartojimo kreditas suteikiamas pagal sąskaitos kreditavimo sutartį, vartojimo kredito gavėjas raštu popieriuje arba kitoje vartojimo kredito sutartyje nurodytoje patvariojoje laikmenoje pateikiamu pranešimu informuojamas apie padidėjusią vartojimo kredito palūkanų normą ir bet kurių mokėtinų mokesčių ar išlaidų pasikeitimą. Ši informacija pateikiama likus ne mažiau kaip 14 dienų iki pasikeitimo įsigaliojimo dienos.
 
-3. Sąskaitos kreditavimo sutarčiai taip pat taikomos šio įstatymo 12 straipsnio 2 dalies nuostatos.
+3. Sąskaitos kreditavimo sutarčiai taip pat mutatis mutandis taikomos šio įstatymo 21 straipsnio 2 dalies nuostatos.
 
-14 straipsnis. Neterminuotos vartojimo kredito sutarties nutraukimas
+4. Vartojimo kredito davėjas vartojimo kredito gavėją vartojimo kredito sutartyje sutartu būdu informuoja apie bendros vartojimo kredito sumos pagal sąskaitos kreditavimo sutartį sumažinimą arba panaikinimą ne vėliau kaip prieš 30 dienų iki faktinio bendros vartojimo kredito sumos sumažinimo arba panaikinimo dienos.
 
-1. Vartojimo kredito gavėjas, nepatirdamas papildomų išlaidų, turi teisę bet kuriuo metu nutraukti neterminuotą vartojimo kredito sutartį, išskyrus atvejus, kai vartojimo kredito gavėjas ir vartojimo kredito davėjas yra susitarę dėl išankstinio pranešimo laikotarpio. Šis laikotarpis negali būti ilgesnis kaip vienas mėnuo.
+5. Šio straipsnio 4 dalyje nurodytais atvejais vartojimo kredito davėjas, prieš pradėdamas bendros vartojimo kredito sumos pagal sąskaitos kreditavimo sutartį sumažinimą arba panaikinimą, netaikydamas papildomų mokesčių, sudaro vartojimo kredito gavėjui sąlygas vienodomis mėnesio įmokomis per 12 mėnesių laikotarpį grąžinti iki bendros vartojimo kredito sumos sumažinimo arba panaikinimo vartojimo kredito gavėjo faktiškai pasiskolintą ir negrąžintą vartojimo kredito sumą taikant sąskaitos kreditavimo sutartyje nustatytą vartojimo kredito palūkanų normą, išskyrus atvejus, kai vartojimo kredito gavėjas nusprendžia grąžinti vartojimo kreditą anksčiau nustatyto termino.
 
-2. Vartojimo kredito sutarties šalys sutartyje gali numatyti, kad vartojimo kredito davėjas turi teisę nutraukti neterminuotą vartojimo kredito sutartį bent prieš du mėnesius pateikdamas vartojimo kredito gavėjui patvariojoje laikmenoje parengtą rašytinį pranešimą apie vartojimo kredito sutarties nutraukimą.
+24 straipsnis. Neterminuotos vartojimo kredito sutarties nutraukimas
 
-3. Vartojimo kredito sutarties šalys sutartyje gali numatyti, kad vartojimo kredito davėjas turi teisę dėl objektyviai pagrįstų priežasčių nutraukti lėšų išmokėjimą pagal neterminuotą vartojimo kredito sutartį. Vartojimo kredito davėjas turi pranešti vartojimo kredito gavėjui apie lėšų išmokėjimo nutraukimą ir nurodyti to priežastis patvariojoje laikmenoje parengtu rašytiniu pranešimu, jei įmanoma, prieš lėšų išmokėjimo nutraukimą arba nedelsiant po to, išskyrus atvejus, kai pateikti tokią informaciją draudžiama pagal kitus teisės aktus arba kai tokios informacijos pateikimas prieštarauja viešosios tvarkos arba visuomenės saugumo tikslams.
+1. Vartojimo kredito gavėjas, nepatirdamas papildomų išlaidų, turi teisę bet kuriuo metu nutraukti neterminuotą vartojimo kredito sutartį, išskyrus atvejus, kai vartojimo kredito gavėjas ir vartojimo kredito davėjas yra susitarę dėl įspėjimo termino. Šis laikotarpis negali būti ilgesnis kaip 1 mėnuo.
 
-141 straipsnis. Apsisprendimo laikotarpis
+2. Vartojimo kredito sutarties šalys sutartyje gali numatyti, kad vartojimo kredito davėjas turi teisę nutraukti neterminuotą vartojimo kredito sutartį bent prieš 2 mėnesius pateikdamas vartojimo kredito gavėjui raštu popieriuje arba kitoje vartojimo kredito sutartyje nurodytoje patvariojoje laikmenoje parengtą pranešimą apie vartojimo kredito sutarties nutraukimą.
 
-1. Apsisprendimo laikotarpiu vartojimo kredito gavėjas, nenurodydamas priežasties, gali atsisakyti vartojimo kredito sutarties ir grąžinti vartojimo kredito davėjui arba paskolos davėjui jam išmokėtą vartojimo kredito sumą nemokėdamas palūkanų ir jokių kitų mokesčių, išlaidų ar kompensacijų. Apsisprendimo laikotarpis prasideda nuo lėšų pagal sudarytą vartojimo kredito sutartį vartojimo kredito gavėjui išmokėjimo dienos.
+3. Vartojimo kredito sutarties šalys sutartyje gali numatyti, kad vartojimo kredito davėjas turi teisę dėl objektyviai pagrįstų priežasčių nutraukti vartojimo kredito lėšų išmokėjimą pagal neterminuotą vartojimo kredito sutartį. Vartojimo kredito davėjas vartojimo kredito gavėjui turi pranešti apie vartojimo kredito lėšų išmokėjimo nutraukimą ir nurodyti to priežastis raštu popieriuje arba kitoje vartojimo kredito sutartyje nurodytoje patvariojoje laikmenoje parengtu pranešimu, jeigu įmanoma, prieš nutraukdamas lėšų išmokėjimą arba iš karto, kai nutraukia lėšų išmokėjimą, išskyrus atvejus, kai pateikti tokią informaciją draudžiama pagal kitus teisės aktus arba kai tokios informacijos pateikimas prieštarauja viešosios tvarkos arba visuomenės saugumo tikslams.
 
-2. Vartojimo kredito gavėjas, norėdamas apsisprendimo laikotarpiu pasinaudoti teise atsisakyti vartojimo kredito sutarties, ne vėliau kaip iki šio laikotarpio pabaigos praneša apie tai vartojimo kredito davėjui ir grąžina vartojimo kredito davėjui arba paskolos davėjui jam išmokėtą vartojimo kredito sumą. Tokiu atveju vartojimo kredito davėjas ir paskolos davėjas neturi teisės iš vartojimo kredito gavėjo reikalauti palūkanų ar jokių kitų mokesčių, išlaidų ar kompensacijų.
+25 straipsnis. Vartojimo kredito davėjų pareiga nemokamai teikti informaciją vartojimo kredito gavėjams
 
-3. Jeigu vartojimo kredito gavėjas apsisprendimo laikotarpiu pasinaudoja teise atsisakyti vartojimo kredito sutarties, be jokių papildomų įsipareigojimų nutrūksta ir su vartojimo kredito sutartimi susijusi papildomų paslaugų, kurias teikia vartojimo kredito davėjas arba trečioji šalis pagal jos ir vartojimo kredito davėjo sutartį, teikimo sutartis.
+Vartojimo kredito davėjų, vartojimo kredito tarpininkų ir tarpusavio skolinimo platformos operatorių vartojimo kredito gavėjui teikiama šiame įstatyme nustatyta informacija – ikisutartinė ir bendro pobūdžio informacija apie vartojimo kreditą, tinkami paaiškinimai, informacija apie patikrinimą registruose ir informacinėse sistemose, taip pat informacija apie vartojimo kredito sutartis, tų sutarčių pakeitimus ir vartojimo kredito palūkanų normų pokyčius – vartojimo kredito gavėjui teikiama nemokamai, neatsižvelgiant į tai, kokioje laikmenoje ji pateikiama.
 
-4. Nutraukus vartojimo kredito sutartį, pirkimo–pardavimo sutartis gali būti nutraukta kitų teisės aktų nustatyta tvarka.
+26 straipsnis. Teisė atsisakyti vartojimo kredito sutarties
 
-5. Tais atvejais, kai vartojimo kredito gavėjas atsisako vartojimo kredito sutarties apsisprendimo laikotarpiu, Lietuvos Respublikos civilinio kodekso nuostatos dėl pirkėjo teisės atsisakyti sutarties, sudarytos ne prekybai skirtose patalpose, ir Lietuvos Respublikos vartotojų teisių apsaugos įstatymo nuostatos dėl vartotojų teisės atsisakyti finansinių paslaugų sutarties, sudarytos nuotolinio ryšio priemonėmis, netaikomos.
-
-6. Kai apsisprendimo laikotarpiu vartojimo kredito gavėjas naudojasi teise atsisakyti vartojimo kredito sutarties, šio įstatymo 15 straipsnio nuostatos netaikomos.
-
-Papildyta straipsniu:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
-
-15 straipsnis. Teisė atsisakyti vartojimo kredito sutarties
-
-1. Vartojimo kredito gavėjas, nenurodydamas priežasties, gali atsisakyti vartojimo kredito sutarties per 14 kalendorinių dienų:
+1. Vartojimo kredito gavėjas, nenurodydamas priežasties, gali atsisakyti vartojimo kredito sutarties per 14 dienų:
 
 1) nuo vartojimo kredito sutarties sudarymo dienos;
 
-2) nuo dienos, kurią vartojimo kredito gavėjas gavo vartojimo kredito sutarties nuostatas ir sąlygas bei informaciją pagal šio įstatymo 11 straipsnį, jeigu ta diena yra vėlesnė už šios dalies 1 punkte nurodytąją.
+2) nuo dienos, kurią vartojimo kredito gavėjas yra gavęs vartojimo kredito sutarties sąlygas ir informaciją pagal šio įstatymo 19 straipsnį, jeigu ta diena yra vėlesnė už šios dalies 1 punkte nurodytą datą.
 
-2. Jeigu vartojimo kredito gavėjas pasinaudoja teise atsisakyti vartojimo kredito sutarties, jis:
+2. Laikoma, kad šio straipsnio 1 dalyje nurodyto termino laikomasi, jeigu šio straipsnio 5 dalies 1 punkte nurodytą pranešimą vartojimo kredito gavėjas išsiunčia vartojimo kredito davėjui iki to termino pabaigos.
 
-1) vartojimo kredito sutarties atsisako iki šio straipsnio 1 dalyje nustatyto termino, praneša apie tai vartojimo kredito davėjui, vadovaudamasis vartojimo kredito davėjo pagal šio įstatymo 11 straipsnio 2 dalies 15 punktą suteikta informacija ir naudodamasis priemonėmis, kuriomis galima įrodyti, kad pranešimas buvo išsiųstas. Laikoma, kad vartojimo kredito gavėjas tinkamai įvykdė šiame punkte nustatytą pareigą informuoti, jeigu šis pranešimas, pateiktas raštu patvariojoje laikmenoje, išsiunčiamas iki šio straipsnio 1 dalyje nustatyto termino pabaigos;
+3. Jeigu vartojimo kredito gavėjui informacija pagal šio įstatymo 19 straipsnį nepateikiama, vartojimo kredito sutarties atsisakymo laikotarpis baigiasi praėjus 12 mėnesių ir 14 dienų nuo vartojimo kredito sutarties sudarymo dienos. Kai vartojimo kredito gavėjui nepateikiama informacija apie jo teisę atsisakyti vartojimo kredito sutarties pagal šio įstatymo 19 straipsnio 2 dalies 16 punktą, vartojimo kredito gavėjas turi teisę atsisakyti vartojimo kredito sutarties neribotą laiką.
 
-2) nedelsdamas, bet ne vėliau kaip per 30 kalendorinių dienų nuo pranešimo apie vartojimo kredito sutarties atsisakymą išsiuntimo vartojimo kredito davėjui arba paskolos davėjui dienos, grąžina vartojimo kredito davėjui arba paskolos davėjui vartojimo kreditą ir palūkanas, susikaupusias nuo dienos, kurią buvo išmokėtas vartojimo kreditas, iki vartojimo kredito grąžinimo dienos. Šios palūkanos apskaičiuojamos pagal sutartą vartojimo kredito palūkanų normą. Vartojimo kredito sutarties atsisakymo atveju vartojimo kredito davėjas ir paskolos davėjas neturi teisės iš vartojimo kredito gavėjo gauti jokios kitos kompensacijos, išskyrus kompensaciją už viešojo administravimo įstaigoms sumokėtus negrąžinamus mokesčius.
-Straipsnio punkto pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+4. Kai sudaroma susietojo vartojimo kredito sutartis dėl prekės pirkimo, įskaitant prekės grąžinimo politiką, kuria užtikrinamas visiškas prekės grąžinimas per tam tikrą laikotarpį, viršijantį 14 dienų, vartojimo kredito sutarties atsisakymo laikotarpis pratęsiamas taip, kad atitiktų tokios grąžinimo politikos trukmę.
 
-3. Jeigu vartojimo kredito gavėjas pagal šį straipsnį pasinaudoja teise atsisakyti vartojimo kredito sutarties, be jokių papildomų įsipareigojimų nutrūksta ir su vartojimo kredito sutartimi susijusi papildomų paslaugų, kurias teikia vartojimo kredito davėjas arba trečioji šalis pagal jos ir vartojimo kredito davėjo sutartį, teikimo sutartis.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+5. Jeigu vartojimo kredito gavėjas pasinaudoja teise atsisakyti vartojimo kredito sutarties, jis:
 
-4. Nutraukus vartojimo kredito sutartį, pirkimo–pardavimo sutartis gali būti nutraukta kitų teisės aktų nustatyta tvarka.
+1) vartojimo kredito sutarties atsisako per šio straipsnio 1 dalyje nustatytą terminą ir apie tai raštu popieriumi arba kita vartojimo kredito gavėjo pasirinkta ir vartojimo kredito sutartyje nurodyta patvariąja laikmena praneša vartojimo kredito davėjui, vadovaudamasis vartojimo kredito davėjo pagal šio įstatymo 19 straipsnio 2 dalies 16 punktą suteikta informacija;
 
-5. Tais atvejais, kai vartojimo kredito gavėjas atsisako vartojimo kredito sutarties pagal šio straipsnio 1, 2 ir 3 dalis, netaikomos Lietuvos Respublikos civilinio kodekso nuostatos dėl pirkėjo teisės atsisakyti sutarties, sudarytos ne prekybai skirtose patalpose, ir Lietuvos Respublikos vartotojų teisių apsaugos įstatymo nuostatos dėl vartotojų teisės atsisakyti finansinių paslaugų sutarties, sudarytos nuotolinio ryšio priemonėmis.
+2) nedelsdamas, ne vėliau kaip per 30 dienų nuo šios dalies 1 punkte nurodyto pranešimo apie vartojimo kredito sutarties atsisakymą išsiuntimo dienos grąžina vartojimo kredito davėjui arba paskolos davėjui vartojimo kreditą ir palūkanas, susikaupusias nuo dienos, kurią buvo išmokėtas vartojimo kreditas, iki vartojimo kredito grąžinimo dienos. Šios palūkanos apskaičiuojamos pagal sutartą vartojimo kredito palūkanų normą. Jeigu vartojimo kredito sutarties atsisakoma, vartojimo kredito davėjas ir paskolos davėjas neturi teisės iš vartojimo kredito gavėjo gauti jokios kitos kompensacijos, išskyrus kompensaciją už viešojo administravimo subjektams sumokėtus negrąžinamus mokesčius.
 
-16 straipsnis. Susietojo vartojimo kredito sutartys
-Pakeistas straipsnio pavadinimas:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+6. Jeigu vartojimo kredito gavėjas pagal šį straipsnį pasinaudoja teise atsisakyti vartojimo kredito sutarties, be jokių papildomų įsipareigojimų nutrūksta ir su vartojimo kredito sutartimi susijusi papildomų paslaugų, kurias teikia vartojimo kredito davėjas arba papildomos paslaugos teikėjas pagal savo ir vartojimo kredito davėjo sutartį, teikimo sutartis.
+
+7. Kai vartojimo kredito gavėjas atsisako vartojimo kredito sutarties pagal šio straipsnio 1, 2, 5 ir 6 dalis, netaikomos Vartotojų teisių apsaugos įstatymo nuostatos dėl vartotojo teisės atsisakyti nuotolinės finansinių paslaugų sutarties.
+
+8. Atsisakius vartojimo kredito sutarties, prekių pirkimo–pardavimo sutartis gali būti nutraukiama kitų teisės aktų, reglamentuojančių prekių pirkimo–pardavimo sutarčių sąlygas, nustatyta tvarka.
+
+27 straipsnis. Susietojo vartojimo kredito sutartys
 
 1. Kai vartojimo kredito gavėjas pasinaudoja teise atsisakyti prekių pirkimo–pardavimo ar paslaugų teikimo sutarties, be jokių papildomų įsipareigojimų nutrūksta ir susietojo vartojimo kredito sutartis.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
 
-2. Jeigu pardavėjas ar paslaugos teikėjas netiekia prekių ar neteikia paslaugų arba jos tiekiamos (teikiamos) tik iš dalies, arba jos neatitinka prekių pirkimo–pardavimo ar paslaugų teikimo sutarties, vartojimo kredito gavėjas turi teisę:
+2. Jeigu pardavėjas ar paslaugos teikėjas netiekia prekių ar neteikia paslaugų arba jos tiekiamos ar teikiamos tik iš dalies, arba jos neatitinka prekių pirkimo–pardavimo ar paslaugų teikimo sutarties, vartojimo kredito gavėjas turi teisę:
 
 1) sustabdyti savo prievolių pagal susietojo vartojimo kredito sutartį vykdymą;
 
 2) reikalauti, kad vartojimo kredito davėjas grąžintų jam sumokėtas įmokas.
 
-Straipsnio dalies pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+3. Vartojimo kredito gavėjas gali pasinaudoti šio straipsnio 2 dalyje nustatytomis teisėmis tik tada, kai jis buvo kreipęsis į pardavėją ar paslaugų teikėją su prašymu tinkamai įvykdyti sutartį, tačiau per vieną mėnesį po tokio kreipimosi dienos prekių pirkimo–pardavimo ar paslaugų teikimo sutarties sąlygos nebuvo įvykdytos ir:
 
-3. Vartojimo kredito gavėjas gali pasinaudoti šio straipsnio 2 dalyje nustatytomis teisėmis tik po to, kai jis kreipėsi į pardavėją ar paslaugų teikėją su prašymu tinkamai įvykdyti sutartį, tačiau per vieną mėnesį po tokio kreipimosi prekių pirkimo–pardavimo ar paslaugų teikimo sutarties sąlygos nebuvo įvykdytos ir:
+1) vartojimo kredito gavėjas savo pasirinkimu yra pateikęs vartojimo kredito davėjui valstybės ar savivaldybių institucijos arba eksperto išvadą dėl netinkamos prekės kokybės, jeigu prekių pirkimo–pardavimo sutartis buvo nutraukta dėl netinkamos prekės kokybės, ir
 
-1) vartojimo kredito gavėjas savo pasirinkimu pateikė vartojimo kredito davėjui valstybės ar savivaldybių institucijos arba trečiosios šalies išvadą dėl netinkamos prekės kokybės, jeigu prekių pirkimo–pardavimo sutartis buvo nutraukta dėl netinkamos prekės kokybės, ir
+2) vartojimo kredito gavėjas yra grąžinęs vartojimo kredito davėjui tai, ką gavo pasibaigusios prekių pirkimo–pardavimo ar paslaugų teikimo sutarties pagrindu, išskyrus atvejus, kai prekių pirkimo–pardavimo ar paslaugų teikimo sutartis nutraukiama dėl to, kad pardavėjas ar paslaugos teikėjas netiekia prekių ar neteikia paslaugų.
 
-2) vartojimo kredito gavėjas grąžino vartojimo kredito davėjui tai, ką gavo pasibaigusios prekių pirkimo–pardavimo ar paslaugų teikimo sutarties pagrindu, išskyrus atvejus, kai prekių pirkimo–pardavimo ar paslaugų teikimo sutartis nutraukiama dėl to, kad pardavėjas ar paslaugos teikėjas netiekia prekių ar neteikia paslaugų.
+4. Kai vartojimo kredito gavėjas įvykdo šio straipsnio 3 dalyje nurodytas sąlygas, vartojimo kredito davėjas nedelsdamas, ne vėliau kaip per 10 darbo dienų grąžina vartojimo kredito gavėjui šio sumokėtas įmokas ir įgyja į pardavėją ar paslaugos teikėją atgręžtinio reikalavimo teisę dėl vartojimo kredito gavėjui grąžintų įmokų ir kitų patirtų nuostolių atlyginimo.
 
-4. Vartojimo kredito davėjas po to, kai vartojimo kredito gavėjas įvykdo šio straipsnio 3 dalyje nurodytas sąlygas, nedelsdamas, bet ne vėliau kaip per 10 darbo dienų, grąžina vartojimo kredito gavėjui jo sumokėtas įmokas ir įgyja į pardavėją ar paslaugos teikėją atgręžtinio reikalavimo teisę dėl vartojimo kredito gavėjui grąžintų įmokų ir kitų patirtų nuostolių atlyginimo.
+28 straipsnis. Vartojimo kredito grąžinimas anksčiau nustatyto termino
 
-17 straipsnis. Vartojimo kredito grąžinimas anksčiau nustatyto termino
+1. Vartojimo kredito gavėjas turi teisę grąžinti vartojimo kreditą anksčiau nustatyto termino bet kuriuo metu. Tai padaręs, jis turi teisę į bendros vartojimo kredito kainos sumažinimą, kurį sudaro visos likusio vartojimo kredito sutarties galiojimo laikotarpio, skaičiuojamo nuo vartojimo kredito grąžinimo dienos, vartojimo kredito davėjo ir paskolos davėjo vartojimo kredito gavėjui taikomos išlaidos.
 
-1. Vartojimo kredito gavėjas turi teisę bet kuriuo metu įvykdyti visus arba dalį savo įsipareigojimų pagal vartojimo kredito sutartį. Tai padaręs, jis turi teisę į bendros vartojimo kredito kainos sumažinimą, kurį sudaro likusio vartojimo kredito sutarties trukmės laikotarpio, skaičiuojamo nuo vartojimo kredito ar jo dalies grąžinimo dienos, palūkanos ir išlaidos.
+2. Kai vartojimo kreditas grąžinamas anksčiau nustatyto termino, vartojimo kredito davėjas ir paskolos davėjas turi teisę į teisingą ir objektyviai pagrįstą kompensaciją už galimas išlaidas, tiesiogiai susijusias su vartojimo kredito grąžinimu anksčiau nustatyto termino, atliekamu tuo laikotarpiu, kuriam nustatyta fiksuotoji vartojimo kredito palūkanų norma. Vartojimo kredito davėjas ir paskolos davėjas gali reikalauti šios kompensacijos, tik kai anksčiau nustatyto termino grąžinamas vartojimo kreditas ar jo dalis viršija 2 800 eurų per bet kurį 12 mėnesių laikotarpį.
 
-2. Vartojimo kredito grąžinimo anksčiau nustatyto termino atveju vartojimo kredito davėjas ir paskolos davėjas turi teisę į teisingą ir objektyviai pagrįstą kompensaciją už galimas išlaidas, tiesiogiai susijusias su vartojimo kredito grąžinimu anksčiau nustatyto termino, atliekamu tuo laikotarpiu, kuriam nustatyta fiksuotoji vartojimo kredito palūkanų norma. Vartojimo kredito davėjas ir paskolos davėjas gali reikalauti šios kompensacijos tik tuo atveju, kai anksčiau nustatyto termino grąžinamas vartojimo kreditas ar jo dalis viršija 2 320 eurų per bet kurį dvylikos mėnesių laikotarpį.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1503](../../pakeitimai/2014/XII-1503.md), 2014-12-18, paskelbta TAR 2014-12-31, i. k. 2014-21153
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+3. Šio straipsnio 2 dalyje nurodyta kompensacija vartojimo kredito davėjui ir paskolos davėjui negali viršyti 1 procento anksčiau nustatyto termino grąžinamos vartojimo kredito sumos, viršijančios šio straipsnio 2 dalyje nurodytą 2 800 eurų sumą, jeigu laikotarpis nuo vartojimo kredito grąžinimo anksčiau nustatyto termino datos iki sutartos vartojimo kredito sutarties pabaigos datos yra ilgesnis kaip 1 metai. Kitais atvejais kompensacija vartojimo kredito davėjui ir paskolos davėjui negali viršyti 0,5 procento anksčiau nustatyto termino grąžinamos vartojimo kredito sumos, viršijančios šio straipsnio 2 dalyje nurodytą 2 800 eurų sumą.
 
-3. Šio straipsnio 2 dalyje numatyta kompensacija vartojimo kredito davėjui ir paskolos davėjui negali viršyti vieno procento anksčiau nustatyto termino grąžinamos vartojimo kredito dalies, jeigu laikotarpis nuo vartojimo kredito grąžinimo anksčiau nustatyto termino datos iki sutartos vartojimo kredito sutarties pabaigos datos yra ilgesnis kaip vieni metai. Kitais atvejais kompensacija vartojimo kredito davėjui ir paskolos davėjui negali viršyti 0,5 procento anksčiau nustatyto termino grąžinamos vartojimo kredito dalies.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+4. Kompensacijos dėl anksčiau nustatyto termino grąžinamo vartojimo kredito negalima reikalauti, kai tenkinama kuri nors iš šių sąlygų:
 
-4. Kompensacijos dėl anksčiau nustatyto termino grąžinamo vartojimo kredito negalima reikalauti, kai:
+1) vartojimo kreditas grąžinamas pagal draudimo sutartį, kuria suteikiama vartojimo kredito grąžinimo garantija;
 
-1) vartojimo kreditas ar jo dalis grąžinama pagal draudimo sutartį, kuria suteikiama vartojimo kredito grąžinimo garantija;
+2) vartojimo kreditas grąžinamas pagal sąskaitos kreditavimo sutartį;
 
-2) vartojimo kreditas ar jo dalis grąžinama pagal sąskaitos kreditavimo sutartį;
+3) vartojimo kreditas grąžinamas anksčiau nustatyto termino tuo laikotarpiu, kai vartojimo kredito palūkanų norma yra kintamoji.
 
-3) vartojimo kreditas grąžinamas anksčiau nustatyto termino tuo laikotarpiu, kai vartojimo kredito palūkanų norma yra kintama.
+5. Vartojimo kredito davėjas ir paskolos davėjas išimtiniais atvejais gali reikalauti didesnės, negu nurodyta šio straipsnio 3 dalyje, kompensacijos, jeigu gali įrodyti, kad nuostoliai, kuriuos jis yra patyręs dėl anksčiau nustatyto termino grąžinamo vartojimo kredito, didesni už sumą, apskaičiuotą pagal šio straipsnio 3 dalies nuostatas.
 
-5. Vartojimo kredito davėjas ir paskolos davėjas išimtiniais atvejais gali reikalauti didesnės, negu nurodyta šio straipsnio 3 dalyje, kompensacijos, jeigu gali įrodyti, kad nuostoliai, kuriuos jis patyrė dėl anksčiau nustatyto termino grąžinamo vartojimo kredito, didesni už sumą, apskaičiuotą pagal šio straipsnio 3 dalies nuostatas.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
-
-6. Jeigu vartojimo kredito davėjo ir paskolos davėjo reikalaujama kompensacija didesnė už jo patirtus nuostolius, vartojimo kredito gavėjas gali reikalauti atitinkamai sumažinti kompensaciją. Tokiu atveju nuostolius sudaro sudarant vartojimo kredito sutartį sutartos palūkanų normos ir palūkanų normos, už kurią vartojimo kredito davėjas ir paskolos davėjas gali skolinti rinkoje anksčiau termino grąžinamą vartojimo kreditą ar jo dalį, atsižvelgiant į administracines išlaidas dėl išankstinio grąžinimo, skirtumas.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+6. Jeigu vartojimo kredito davėjo ir paskolos davėjo reikalaujama kompensacija didesnė už jo patirtus nuostolius, vartojimo kredito gavėjas gali reikalauti atitinkamai sumažinti kompensaciją. Tokiu atveju nuostolius sudaro sudarant vartojimo kredito sutartį sutartos palūkanų normos ir palūkanų normos, už kurią vartojimo kredito davėjas ir paskolos davėjas gali skolinti rinkoje anksčiau nustatyto termino grąžinamą vartojimo kredito sumą, skirtumas atsižvelgiant į administracines išlaidas dėl grąžinimo anksčiau nustatyto termino.
 
 7. Kompensacija vartojimo kredito davėjui ir paskolos davėjui neturi viršyti palūkanų sumos, kurią vartojimo kredito gavėjas būtų sumokėjęs, jeigu vartojimo kreditą grąžintų vartojimo kredito sutartyje nurodytu laiku.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
 
-18 straipsnis. Vartojimo kredito viršijimas
+29 straipsnis. Vartojimo kredito viršijimas
 
-1. Sudarant sutartį dėl banko sąskaitos atidarymo, kai yra galimybė, kad vartojimo kredito gavėjui bus leista viršyti sąskaitos likutį arba vartojimo kreditą, šioje sutartyje taip pat pateikiama šio įstatymo 6 straipsnio 2 dalies 5 punkte nurodyta informacija. Tokios sutarties galiojimo metu vartojimo kredito davėjas taip pat periodiškai teikia raštu patvariojoje laikmenoje parengtą vartojimo kredito gavėjui šio įstatymo 6 straipsnio 2 dalies 5 punkte nurodytą informaciją.
+1. Sudarant sutartį dėl mokėjimo sąskaitos atidarymo, kai yra galimybė, kad vartojimo kredito gavėjui bus leidžiama viršyti mokėjimo sąskaitos likutį, šioje sutartyje, be šio įstatymo 7 straipsnio 4 dalies 4 punkte ir 7 straipsnio 6 dalies 3 punkte nurodytos informacijos, taip pat turi būti nurodoma galimybė viršyti mokėjimo sąskaitos likutį, jeigu tokia galimybė taikoma, informacija apie vartojimo kredito palūkanų normą ir jos taikymą reglamentuojančios sąlygos, pradinei vartojimo kredito palūkanų normai galimai taikomas indeksas arba orientacinė palūkanų norma, mokesčiai, kurie taikomi nuo vartojimo kredito sutarties sudarymo dienos, ir, jeigu taikoma, sąlygos, kuriomis tokie mokesčiai gali būti keičiami. Tokios sutarties galiojimo laikotarpiu vartojimo kredito davėjas periodiškai teikia informaciją vartojimo kredito gavėjui raštu popieriuje arba kitoje vartojimo kredito gavėjo pasirinktoje ir sutartyje dėl mokėjimo sąskaitos atidarymo nurodytoje patvariojoje laikmenoje.
 
-2. Kai vartojimo kreditas viršijamas žymiai ir tai trunka ilgiau kaip vieną mėnesį, vartojimo kredito davėjas nedelsdamas patvariojoje laikmenoje parengtu rašytiniu pranešimu informuoja vartojimo kredito gavėją:
+2. Kai vartojimo kreditas viršijamas žymiai ir tai trunka ilgiau kaip 1 mėnesį, vartojimo kredito davėjas nedelsdamas raštu popieriuje arba kitoje vartojimo kredito gavėjo pasirinktoje ir vartojimo kredito sutartyje nurodytoje patvariojoje laikmenoje pateikia vartojimo kredito gavėjui informaciją apie:
 
-1) apie vartojimo kredito viršijimą;
+1) vartojimo kredito viršijimą;
 
-2) kokia suma viršyta;
+2) viršytą sumą;
 
-3) apie vartojimo kredito palūkanų normą;
+3) vartojimo kredito palūkanų normą;
 
-4) apie pavėluoto įmokų mokėjimo atvejais mokėtinas netesybas ar palūkanas.
+4) pavėluoto įmokų mokėjimo atvejais mokėtinas netesybas ar palūkanas;
 
-3. Vartojimo kredito davėjas turi teisę pasiūlyti kitą vartojimo kredito paslaugą, kai vartojimo kredito viršijimo laikotarpis yra pakankamai ilgas.
+5) vartojimo kredito grąžinimo terminą.
 
-181 straipsnis. Įsipareigojimų pagal vartojimo kredito sutartį vykdymo atidėjimas
+3. Jeigu vartojimo kreditas viršijamas nuolatos, vartojimo kredito davėjas privalo pasiūlyti vartojimo kredito gavėjui konsultacines paslaugas, jeigu tokios paslaugos yra teikiamos, ir netaikydamas papildomo mokesčio nemokamai pasiūlyti vartojimo kredito gavėjui kreiptis į konsultavimo skolos klausimais paslaugų teikėjus.
 
-1. Vartojimo kredito davėjas arba paskolos davėjas (tarpusavio skolinimo atveju) privalo vartojimo kredito gavėjo prašymu, pateiktu raštu popieriuje ar kitoje patvariojoje laikmenoje, vartojimo kredito sutarties galiojimo laikotarpiu vartojimo kredito gavėjui atidėti įmokų, išskyrus palūkanas, mokėjimą vartojimo kredito gavėjo prašyme nurodytam, bet ne ilgesniam kaip 3 mėnesių, laikotarpiui, kai vartojimo kredito gavėjas nebetenkina pagal šio įstatymo 8 straipsnio 5 dalį priimtame priežiūros institucijos teisės akte nustatytų kreditingumo vertinimo ir atsakingojo skolinimo reikalavimų, susijusių su vartojimo kredito gavėjo įsipareigojimų pagal vartojimo kredito ir kitas sutartis su finansų įstaigomis vidutinės įmokos dydžio ir pajamų santykiu, ir yra bent viena iš šių aplinkybių:
+4. Vartojimo kredito davėjas turi teisę pasiūlyti kitą vartojimo kredito paslaugą, kai vartojimo kredito viršijimo laikotarpis yra ilgas ir trunka ilgiau kaip 1 mėnesį.
+
+5. Vartojimo kredito davėjas vartojimo kredito sutartyje sutartu būdu vartojimo kredito gavėją informuoja apie galimybės viršyti mokėjimo sąskaitos likutį panaikinimą arba sumažinimą ne vėliau kaip 30 dienų iki faktinio galimybės viršyti mokėjimo sąskaitos likutį panaikinimo arba sumažinimo dienos.
+
+6. Šio straipsnio 5 dalyje nurodytu atveju vartojimo kredito davėjas, prieš pradėdamas faktinio galimybės viršyti mokėjimo sąskaitos likutį panaikinimo arba sumažinimo procedūras, netaikydamas papildomų mokesčių, sudaro vartojimo kredito gavėjui sąlygas grąžinti iki galimybės viršyti mokėjimo sąskaitos likutį panaikinimo arba sumažinimo dienos vartojimo kredito gavėjo faktiškai pasiskolintą ir negrąžintą vartojimo kredito sumą taikant vartojimo kredito sutartyje nustatytą vartojimo kredito palūkanų normą viršijamam mokėjimo sąskaitos likučiui. Pasiskolinta suma turi būti grąžinta vienodomis įmokomis per 12 mėnesių laikotarpį, išskyrus atvejus, kai vartojimo kredito gavėjas nusprendžia grąžinti vartojimo kreditą anksčiau nustatyto termino.
+
+30 straipsnis. Įsipareigojimų pagal vartojimo kredito sutartį vykdymo atidėjimas
+
+1. Vartojimo kredito davėjas arba paskolos davėjas privalo vartojimo kredito gavėjo prašymu, pateiktu raštu popieriuje ar kitoje patvariojoje laikmenoje, vartojimo kredito sutarties galiojimo laikotarpiu vartojimo kredito gavėjui atidėti įmokų, išskyrus palūkanas, mokėjimą vartojimo kredito gavėjo prašyme nurodytam, bet ne ilgesniam kaip 3 mėnesių laikotarpiui, kai vartojimo kredito gavėjas nebetenkina pagal šio įstatymo 16 straipsnio 17 dalį priimtame priežiūros institucijos teisės akte nustatytų kreditingumo vertinimo ir atsakingojo skolinimo reikalavimų, susijusių su vartojimo kredito gavėjo įsipareigojimų pagal vartojimo kredito ir kitas sutartis su finansų įstaigomis vidutinės įmokos dydžio ir pajamų santykiu, ir yra bent viena iš šių aplinkybių:
 
 1) nutrūksta vartojimo kredito gavėjo santuoka;
 
@@ -667,78 +832,70 @@ Straipsnio dalies pakeitimai:
 3) vartojimo kredito gavėjas ar jo sutuoktinis tampa bedarbiu arba netenka ne mažiau kaip trečdalio pajamų;
 
 4) vartojimo kredito gavėjui nustatomas neįgalumo lygis arba 55 procentų ar mažesnis dalyvumo lygis Lietuvos Respublikos asmens su negalia teisių apsaugos pagrindų įstatyme nustatyta tvarka;
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2737](../../pakeitimai/2024/XIV-2737.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11574
 
-5) vartojimo kredito gavėjas atlieka nuolatinę privalomąją pradinę karo tarnybą.
-
-TAR pastaba: straipsnio 1 dalies 5 p. redakcija nuo 2026-01-01:
 5) vartojimo kredito gavėjas atlieka privalomąją pradinę karo tarnybą, išskyrus organizuojamą dalimis, arba alternatyviąją krašto apsaugos tarnybą.
-Straipsnio punkto pakeitimai:
-[Nr. XIV-2737](../../pakeitimai/2024/XIV-2737.md), 2024-06-13, paskelbta TAR 2024-06-26, i. k. 2024-11574
 
 2. Atidėjus įmokų mokėjimą, bendru vartojimo kredito sutarties šalių sutarimu perskaičiuojamos atidėtos įmokos ir sudaromas atnaujintas įmokų mokėjimo grafikas.
 
 3. Šio straipsnio 1 dalyje nurodytu laikotarpiu apskaičiuotos palūkanos mokamos vartojimo kredito sutarties šalių susitarimu.
 
 4. Vartojimo kredito sutarties šalių susitarimu gali būti nustatytas ilgesnis, negu šio straipsnio 1 dalyje nurodytas, įmokų mokėjimo atidėjimo laikotarpis.
-TAR pastaba. 181 straipsnio nuostatos taikomos ir iki įstatymo Nr. XIII-2816 įsigaliojimo dienos (2020-03-19) sudarytoms vartojimo kredito sutartims.
 
-Papildyta straipsniu:
-[Nr. XIII-2816](../../pakeitimai/2020/XIII-2816.md), 2020-03-17, paskelbta TAR 2020-03-18, i. k. 2020-05696
+31 straipsnis. Konsultavimo skolos klausimais paslaugos
 
-19 straipsnis. Vartojimo kredito sutarties nutraukimas vartojimo kredito davėjo reikalavimu ir pareiga bendradarbiauti
+1. Vartojimo kredito gavėjams, kurie patiria arba, tikėtina, patirs sunkumų, vykdydami savo finansinius įsipareigojimus, teikiamos nepriklausomos konsultavimo skolos klausimais paslaugos, už kurias šių paslaugų teikėjas gali nustatyti tik nedidelį atlygį, neviršijantį 1 procento Lietuvos Respublikos socialinės paramos išmokų atskaitos rodiklių ir bazinio bausmių ir nuobaudų dydžio nustatymo įstatymo nustatyta tvarka nustatyto minimalių vartojimo poreikių dydžio už vieną konsultaciją.
 
-1. Prieš nutraukiant vartojimo kredito sutartį vartojimo kredito davėjo reikalavimu, vartojimo kredito davėjas, įvertinęs turimus duomenis apie vartojimo kredito gavėją, vartojimo kredito gavėjo prašymu turi pasiūlyti galimus vartojimo kredito gavėjo įsipareigojimų pagal vartojimo kredito sutartį tolesnio vykdymo būdus ir (arba) priemones, kurios gali apimti vartojimo kredito refinansavimą, įsipareigojimų pagal vartojimo kredito sutartį vykdymo atidėjimą, vartojimo kredito sutarties termino pratęsimą ar kitus vartojimo kredito restruktūrizavimo būdus.
+2. Vartojimo kredito davėjai turi nustatyti finansinių sunkumų patiriančių vartojimo kredito gavėjų ankstyvo nustatymo procesus ir politiką.
+
+3. Vartojimo kredito davėjai vartojimo kredito gavėjams, kurie patiria arba, tikėtina, patirs sunkumų, vykdydami savo finansinius įsipareigojimus pagal vartojimo kredito sutartis, turi pasiūlyti lengvai šiems pasiekiamą konsultavimo skolos klausimais paslaugos teikėją.
+
+32 straipsnis. Vartojimo kredito sutarties nutraukimas vartojimo kredito davėjo reikalavimu ir pareiga bendradarbiauti
+
+1. Prieš nutraukiant vartojimo kredito sutartį vartojimo kredito davėjo reikalavimu, vartojimo kredito davėjas, įvertinęs turimus duomenis apie vartojimo kredito gavėją, vartojimo kredito gavėjo prašymu turi pasiūlyti galimus vartojimo kredito gavėjo įsipareigojimų pagal vartojimo kredito sutartį tolesnio vykdymo būdus ir (arba) priemones, kurios gali apimti vartojimo kredito refinansavimą, įsipareigojimų pagal vartojimo kredito sutartį vykdymo atidėjimą, vartojimo kredito sutarties galiojimo laikotarpio pratęsimą ar kitus vartojimo kredito restruktūrizavimo būdus.
 
 2. Vartojimo kredito davėjas turi teisę nutraukti vartojimo kredito sutartį, kai yra visos šios sąlygos:
 
-1) vartojimo kredito gavėjas yra patvariojoje laikmenoje parengtu rašytiniu pranešimu informuotas apie pradelstą mokėjimą, įskaitant apie šio straipsnio 1 dalyje nurodytą vartojimo kredito gavėjo galimybę kreiptis į vartojimo kredito davėją su prašymu gauti pasiūlymą dėl galimų vartojimo kredito gavėjo įsipareigojimų pagal vartojimo kredito sutartį tolesnio vykdymo būdus ir (arba) priemones;
+1) vartojimo kredito gavėjas yra raštu popieriuje arba kitoje patvariojoje laikmenoje parengtu pranešimu informuotas apie pradelstą mokėjimą, įskaitant informaciją apie šio straipsnio 1 dalyje nurodytą vartojimo kredito gavėjo galimybę kreiptis į vartojimo kredito davėją su prašymu gauti pasiūlymą dėl galimų vartojimo kredito gavėjo įsipareigojimų pagal vartojimo kredito sutartį tolesnio vykdymo būdų ir (arba) priemonių;
 
-2) mokėjimas pradelstas ilgiau kaip vieną mėnesį ir jo suma yra ne mažesnė kaip 10 procentų negrąžintos vartojimo kredito sumos arba mokėjimas yra pradelstas ilgiau kaip tris mėnesius iš eilės;
+2) mokėjimas pradelstas ilgiau kaip 1 mėnesį, o jo suma yra ne mažesnė kaip 10 procentų negrąžintos vartojimo kredito sumos arba mokėjimas yra pradelstas ilgiau kaip 3 mėnesius iš eilės;
 
-3) pradelstas mokėjimas nebuvo padengtas per dvi savaites nuo papildomo patvariojoje laikmenoje parengto rašytinio pranešimo įteikimo vartojimo kredito gavėjui;
+3) pradelstas mokėjimas nebuvo padengtas per 2 savaites nuo papildomo raštu popieriuje arba kitoje patvariojoje laikmenoje parengto pranešimo įteikimo vartojimo kredito gavėjui dienos;
 
-4) buvo išnaudotos visos objektyviai įmanomos galimybės užtikrinti, kad būtų vykdomi kredito sutartyje nustatyti įsipareigojimai.
+4) buvo išnaudotos visos objektyviai įmanomos galimybės užtikrinti, kad būtų vykdomi vartojimo kredito sutartyje nustatyti įsipareigojimai.
 
-3. Vartojimo kredito davėjas privalo nustatyti vartojimo kredito sutarties nevykdymo ar netinkamo vykdymo valdymo procedūras ir priemones, taikomas visoms neveiksnioms kredito sutartims.
+3. Vartojimo kredito davėjas privalo nustatyti vartojimo kredito sutarties nevykdymo ar netinkamo vykdymo valdymo procedūras ir priemones.
 
 4. Vartojimo kredito gavėjas, pagal vartojimo kredito sutartį nevykdantis įsipareigojimų ar netinkamai juos vykdantis, privalo bendradarbiauti su vartojimo kredito davėju.
 
-Straipsnio pakeitimai:
-[Nr. XIV-2896](../../pakeitimai/2024/XIV-2896.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13505
+5. Vartojimo kredito davėjas neprivalo vartojimo kredito gavėjui pakartotinai siūlyti įsipareigojimų pagal vartojimo kredito sutartį tolesnio vykdymo būdų ir (arba) priemonių, išskyrus atvejus, kai tai yra būtina atsižvelgiant į individualias vartojimo kredito gavėjo aplinkybes, vartojimo kredito gavėjo interesus ir teises, jo gebėjimą grąžinti vartojimo kreditą ir pagrįstus pragyvenimo išlaidų poreikius.
 
-20 straipsnis. Vekselių, čekių ir skolos raštų naudojimas
+6. Vartojimo kredito davėjas neprivalo atlikti kreditingumo vertinimo, kaip tai nustatyta šio įstatymo 16 straipsnyje, kai galiojančios vartojimo kredito sutarties sąlygos keičiamos taikant šio straipsnio 1 dalyje nurodytus tolesnio vartojimo kredito sutarties vykdymo būdus ir (arba) priemones ir jeigu, keičiant vartojimo kredito sutartį, bendra vartojimo kredito gavėjo mokama suma reikšmingai nepadidėja.
+
+7. Vartojimo kredito sutarties šalys gali susitarti, kad vartojimo kredito grąžinimu gali būti laikomas susietojo vartojimo kredito sutartyje nurodytų prekių arba už tas prekes gautų pajamų perdavimas vartojimo kredito davėjui.
+
+33 straipsnis. Vekselių, čekių ir skolos raštų naudojimas
 
 1. Vartojimo kredito davėjui ir paskolos davėjui draudžiama priimti įmokas iš vartojimo kredito gavėjo vekseliais, čekiais ar skolos raštais.
 
 2. Vartojimo kredito davėjas ir paskolos davėjas, pažeidę šio straipsnio 1 dalyje nustatytą draudimą, turi atlyginti vartojimo kredito gavėjui visus nuostolius, susijusius su tolesniu vekselių, čekių ar skolos raštų naudojimu.
 
 3. Vartojimo kredito davėjas ir paskolos davėjas neturi teisės priimti vekselių iš vartojimo kredito gavėjo ir kitų asmenų, siekdami užtikrinti, kad vartojimo kredito gavėjo įsipareigojimai pagal vartojimo kredito sutartį bus įvykdyti.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1609](../../pakeitimai/2018/XIII-1609.md), 2018-11-08, paskelbta TAR 2018-11-15, i. k. 2018-18505
 
-Straipsnio pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
-
-21 straipsnis. Bendrai vartojimo kredito kainai taikomi reikalavimai
+34 straipsnis. Bendros vartojimo kredito kainos reikalavimai
 
 1. Bendra vartojimo kredito kaina turi būti protinga, pagrįsta, atitikti sąžiningos verslo praktikos reikalavimus ir nepažeisti vartojimo kredito gavėjo, vartojimo kredito davėjo ir paskolos davėjo interesų pusiausvyros.
 
 2. Preziumuojama, kad bendra vartojimo kredito kaina neatitinka šio straipsnio 1 dalyje nustatytų reikalavimų, jeigu vartojimo kredito sutarties sudarymo, keitimo arba pratęsimo momentu:
 
-1) vartojimo kredito sutartyje nustatyta vartojimo kredito palūkanų norma yra didesnė kaip 75 procentai, o visos kitos išlaidos, kurios įskaičiuojamos į bendrą vartojimo kredito kainą, išskyrus palūkanas, tenkančios vienai vartojimo kredito dienai, yra didesnės kaip 0,04 procento bendros vartojimo kredito sumos;
+1) vartojimo kredito sutartyje nustatyta vartojimo kredito palūkanų norma yra didesnė kaip 40 procentų, o visos kitos vienai vartojimo kredito dienai tenkančios išlaidos, kurios įskaičiuojamos į bendrą vartojimo kredito kainą, išskyrus palūkanas, yra didesnės kaip 0,04 procento bendros vartojimo kredito sumos;
 
 2) bendra vartojimo kredito kaina didesnė už bendrą vartojimo kredito sumą.
 
 3. Teismas, įvertinęs šalių sutartinių santykių pobūdį, prievolės vertę, kreditoriaus išlaidas, vartojimo kredito sutarties sudarymo ir kitas reikšmingas aplinkybes, gali sumažinti bendrą vartojimo kredito kainą.
 
-Straipsnio pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+35 straipsnis. Prašymas neleisti arba uždrausti sudaryti vartojimo kredito sutartis
 
-211 straipsnis. Prašymas neleisti arba uždrausti sudaryti vartojimo kredito sutartis
-
-1. Kiekvienas fizinis asmuo (toliau šiame straipsnyje – asmuo) turi teisę priežiūros institucijai pateikti prašymą neleisti jam sudaryti vartojimo kredito sutarčių, pakeisti šį prašymą ar jo atsisakyti. Prašyme neleisti sudaryti vartojimo kredito sutarčių turi būti nurodytas terminas, per kurį asmeniui nebūtų leidžiama sudaryti minėtų sutarčių. Prašymų neleisti sudaryti vartojimo kredito sutarčių pateikimo, šių prašymų pakeitimo ir atsisakymo tvarką nustato priežiūros institucija.
+1. Kiekvienas fizinis asmuo (toliau šiame straipsnyje – asmuo) turi teisę priežiūros institucijai pateikti prašymą neleisti jam sudaryti vartojimo kredito sutarčių, pakeisti šį prašymą ar jo atsisakyti. Prašyme neleisti sudaryti vartojimo kredito sutarčių turi būti nurodomas terminas, per kurį asmeniui nebūtų leidžiama sudaryti minėtų sutarčių. Prašymų neleisti sudaryti vartojimo kredito sutarčių pateikimo, šių prašymų pakeitimo ir atsisakymo tvarką nustato priežiūros institucija.
 
 2. Prašymą neleisti sudaryti vartojimo kredito sutarčių pateikęs asmuo nedelsiant įrašomas į priežiūros institucijos tvarkomą Asmenų, dėl kurių yra pateikti prašymai neleisti jiems sudaryti vartojimo kredito sutarčių, sąrašą (toliau šiame straipsnyje – Sąrašas). Pasibaigus šio straipsnio 4 dalyje nurodytam terminui, asmuo, kuriam neleidžiama sudaryti minėtų sutarčių, išbraukiamas iš Sąrašo.
 
@@ -748,357 +905,441 @@ Straipsnio pakeitimai:
 
 5. Asmeniui, piktnaudžiaujančiam teise sudaryti vartojimo kredito sutartis, teismas įstatymų nustatyta tvarka gali uždrausti sudaryti vartojimo kredito sutartis. Prašymą uždrausti asmeniui sudaryti vartojimo kredito sutartis arba prašymą panaikinti draudimą sudaryti vartojimo kredito sutartis turi teisę teismui pateikti asmens sutuoktinis, tėvai, pilnamečiai vaikai, globos (rūpybos) institucija arba prokuroras. Kreiptis į teismą dėl draudimo sudaryti vartojimo kredito sutartis panaikinimo turi teisę taip pat ir asmuo, kuriam buvo uždrausta sudaryti vartojimo kredito sutartis. Prašymai uždrausti asmeniui, piktnaudžiaujančiam šia teise, sudaryti vartojimo kredito sutartis arba prašymai panaikinti draudimą sudaryti vartojimo kredito sutartis mutatis mutandis nagrinėjami Lietuvos Respublikos civilinio proceso kodekso V dalies XXVIII skyriuje nustatyta tvarka. Teismas per 3 darbo dienas nuo teismo sprendimo uždrausti asmeniui, piktnaudžiaujančiam šia teise, sudaryti vartojimo kredito sutartis arba panaikinti draudimą sudaryti vartojimo kredito sutartis įsiteisėjimo dienos privalo išsiųsti sprendimo kopiją priežiūros institucijai. Priežiūros institucija gauto teismo sprendimo pagrindu asmenis įrašo į Sąrašą teismo sprendime nurodytam laikotarpiui arba išbraukia iš jo.
 
-6. Vartojimo kredito davėjams ir vartojimo kredito tarpininkams draudžiama sudaryti vartojimo kredito sutartį su įrašytu į Sąrašą asmeniu. Patikra, ar asmuo nėra įrašytas į Sąrašą, atliekama sprendimo dėl vartojimo kredito suteikimo priėmimo momentu. Vartojimo kredito sutartis, sudaryta su į Sąrašą įrašytu asmeniu, laikoma negaliojančia.
+6. Vartojimo kredito davėjams ir vartojimo kredito tarpininkams draudžiama sudaryti vartojimo kredito sutartį su įrašytu į Sąrašą asmeniu. Patikra, ar asmuo yra įrašytas į Sąrašą, atliekama sprendimo dėl vartojimo kredito suteikimo priėmimo momentu. Vartojimo kredito sutartis, sudaryta su į Sąrašą įrašytu asmeniu, laikoma negaliojančia.
 
 7. Vartojimo kredito davėjai ir vartojimo kredito tarpininkai turi teisę naudotis asmenų, įtrauktų į Sąrašą, duomenimis priežiūros institucijos teisės aktų nustatyta tvarka.
 
-Papildyta straipsniu:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+36 straipsnis. Skundų nagrinėjimas
 
-212 straipsnis. Skundų nagrinėjimas
+1. Vartojimo kredito davėjai ir nepriklausomi vartojimo kredito tarpininkai privalo priežiūros institucijos nustatyta tvarka nagrinėti vartotojų skundus (prašymus), susijusius su vartojimo kredito davėjų ir nepriklausomų vartojimo kredito tarpininkų teikiamomis paslaugomis, (toliau – skundai).
 
-1. Vartojimo kredito davėjai privalo priežiūros institucijos nustatyta tvarka nagrinėti vartojimo kredito gavėjų skundus (prašymus), susijusius su vartojimo kredito davėjų teikiamomis paslaugomis (toliau – skundai).
+2. Vartojimo kredito davėjas ir nepriklausomas vartojimo kredito tarpininkas privalo išnagrinėti rašytinį vartotojo skundą ir ne vėliau kaip per 15 darbo dienų nuo skundo gavimo dienos pateikti išsamų, motyvuotą, dokumentais pagrįstą atsakymą raštu popieriuje ar naudodamas kitą patvariąją laikmeną, jeigu dėl to susitarė vartotojas ir vartojimo kredito davėjas arba nepriklausomas vartojimo kredito tarpininkas. Išskirtiniais atvejais, kai dėl priežasčių, kurių vartojimo kredito davėjas arba nepriklausomas vartojimo kredito tarpininkas negali kontroliuoti, atsakymo neįmanoma pateikti per 15 darbo dienų, jis turi išsiųsti negalutinį atsakymą aiškiai nurodęs atsakymo į skundą vėlavimo priežastis ir terminą, iki kurio vartotojas gaus galutinį atsakymą. Bet kuriuo atveju galutinio atsakymo pateikimo terminas neturi viršyti 35 darbo dienų nuo skundo gavimo dienos. Vartojimo kredito davėjas ir nepriklausomas vartojimo kredito tarpininkas vartotojų skundus nagrinėja neatlygintinai.
 
-2. Vartojimo kredito davėjas privalo išnagrinėti rašytinį vartojimo kredito gavėjo skundą ir ne vėliau kaip per 15 darbo dienų nuo skundo gavimo dienos pateikti išsamų, motyvuotą, dokumentais pagrįstą atsakymą raštu popieriuje ar naudodamas kitą patvariąją laikmeną, jeigu dėl to susitarė vartojimo kredito gavėjas ir vartojimo kredito davėjas. Išskirtiniais atvejais, kai dėl priežasčių, kurių vartojimo kredito davėjas negali kontroliuoti, atsakymo neįmanoma pateikti per 15 darbo dienų, jis turi išsiųsti negalutinį atsakymą aiškiai nurodęs atsakymo į skundą vėlavimo priežastis ir terminą, iki kurio vartojimo kredito gavėjas gaus galutinį atsakymą. Bet kuriuo atveju galutinio atsakymo pateikimo terminas neturi viršyti 35 darbo dienų nuo skundo gavimo dienos. Vartojimo kredito davėjas vartojimo kredito gavėjų skundus nagrinėja neatlygintinai.
+3. Registrų ir informacinių sistemų valdytojai privalo nagrinėti vartojimo kredito gavėjų skundus, susijusius su registruose ir informacinėse sistemose esančia vartojimo kredito sutarčių informacija, įskaitant informaciją, kurią gali gauti trečiosios šalys – asmenys, turintys teisę gauti duomenis iš registrų ir informacinių sistemų.
 
-Papildyta straipsniu:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
+VI SKYRIUS
+VARTOJIMO KREDITO DAVĖJŲ IR VARTOJIMO KREDITO TARPININKŲ PAREIGOS IR REIKALAVIMAI DARBUOTOJAMS
 
-PENKTASIS SKIRSNIS  VARTOJIMO KREDITO DAVĖJŲ, VARTOJIMO KREDITO TARPININKŲ IR TARPUSAVIO SKOLINIMO PLATFORMOS OPERATORIŲ VEIKLOS PRIEŽIŪRA
+37 straipsnis. Vartojimo kredito davėjo ir vartojimo kredito tarpininko pareigos teikiant paslaugas vartojimo kredito gavėjams ir atlyginimų politika
 
-Pakeistas skirsnio pavadinimas:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+1. Sudarydami vartojimo kredito produktus, juos reklamuodami pagal šio įstatymo 5 straipsnyje nustatytus reikalavimus, vykdydami vartojimo kreditų teikimo arba vartojimo kredito tarpininko veiklą, teikdami konsultacines paslaugas ar su vartojimo kredito sutartimi susijusias papildomas paslaugas arba vykdydami vartojimo kredito sutartį, vartojimo kredito davėjas ir vartojimo kredito tarpininkas privalo veikti sąžiningai, teisingai, skaidriai ir profesionaliai, atsižvelgdami į vartojimo kredito gavėjų teises ir interesus. Vartojimo kreditų teikimo, vartojimo kredito tarpininko veikla vykdoma arba konsultacinės paslaugos teikiamos remiantis informacija apie vartojimo kredito gavėjo aplinkybes, finansinę padėtį, visus poreikius, apie kuriuos praneša vartojimo kredito gavėjas, ir atsižvelgiant į pagrįstas prielaidas dėl rizikos, susijusios su vartojimo kredito gavėjo finansine padėtimi vartojimo kredito sutarties galiojimo laikotarpiu. Kai teikiamos konsultacinės paslaugos, papildomai turi būti remiamasi informacija, nurodyta šio įstatymo 14 straipsnio 4 dalies 1 punkte.
 
-22 straipsnis. Viešasis vartojimo kredito davėjų sąrašas
+2. Vartojimo kredito davėjo nustatyta atlyginimų politika, taikoma jo darbuotojams ir vartojimo kredito tarpininkams, ir vartojimo kredito tarpininko nustatyta atlyginimų politika, taikoma jo darbuotojams, negali trukdyti jiems vykdyti šio straipsnio 1 dalyje nustatytų pareigų.
 
-1. Teisę verstis vartojimo kreditų teikimo veikla asmuo turi tik tada, kai priežiūros institucija įrašo jį į viešąjį vartojimo kredito davėjų sąrašą. Teisės verstis vartojimo kreditų teikimo veikla neturi fiziniai asmenys ir pelno nesiekiantys asmenys.
+3. Vartojimo kredito davėjas, nustatydamas atlyginimų politiką ir taikydamas ją savo darbuotojams, atsakingiems už vartojimo kredito gavėjų kreditingumo vertinimą, atsižvelgdamas į vartojimo kredito davėjo dydį, vidaus struktūrą, vartojimo kreditų teikimo veiklos pobūdį, apimtį ir sudėtingumą, privalo laikytis šių principų:
 
-2. Vartojimo kredito davėjo vadovu, fiziniu arba juridiniu asmeniu ar kartu veikiančiu asmeniu, kuriam tiesiogiai ar netiesiogiai priklausančių balsavimo teisių arba įstatinio kapitalo dalis yra lygi arba viršija 20 procentų arba kuris gali daryti tiesioginį ir (arba) netiesioginį lemiamą poveikį, kaip tai apibrėžta Lietuvos Respublikos įmonių grupių konsoliduotosios atskaitomybės įstatyme, vartojimo kredito davėjo veiklai, negali būti asmuo, atitinkantis bent vieną iš šių sąlygų:
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1477](../../pakeitimai/2022/XIV-1477.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23022
+1) atlyginimų politika turi būti suderinta su patikima ir veiksminga rizikos valdymo politika ir skatinti tokį valdymą, bet neskatinti prisiimti rizikos, kuri viršytų vartojimo kredito davėjui priimtinos rizikos lygį;
 
-1) fizinis asmuo yra pripažintas kaltu padaręs sunkų, labai sunkų nusikaltimą arba nusikaltimą ar baudžiamąjį nusižengimą nuosavybei, turtinėms teisėms ir turtiniams interesams, ekonomikai ir verslo tvarkai, finansų sistemai, visuomenės saugumui, valstybės tarnybai ir viešiesiems interesams ar juos atitinkančias nusikalstamas veikas pagal kitų valstybių baudžiamuosius įstatymus, jeigu jo teistumas už pirmiau nurodytus nusikaltimus nėra išnykęs ar panaikintas arba nepraėjo 3 metai nuo teismo nuosprendžio, kuriuo fizinis asmuo yra pripažintas kaltu dėl šiame punkte nurodytų baudžiamųjų nusižengimų padarymo, įsiteisėjimo;
+2) atlyginimų politika turi būti suderinta su vartojimo kredito davėjo verslo strategija, tikslais, vertybėmis ir ilgalaikiais interesais ir apimti interesų konfliktų vengimo priemones, turi būti nustatyta, kad darbuotojo atlyginimas nepriklauso nuo patvirtintų paraiškų sudaryti vartojimo kredito sutartį skaičiaus ar jų santykinės dalies.
 
-2) juridiniam asmeniui yra įsiteisėjęs apkaltinamasis teismo nuosprendis už šios dalies 1 punkte nurodytas nusikalstamas veikas ir nepraėjo 3 metai nuo teismo nuosprendžio įsiteisėjimo;
+4. Vartojimo kredito davėjas arba vartojimo kredito tarpininkas, teikiantis konsultacines paslaugas, turi užtikrinti, kad atlyginimų šioje veikloje dalyvaujantiems darbuotojams struktūra neturėtų įtakos jų gebėjimui veikti geriausiais vartojimo kredito gavėjo interesais ir nepriklausytų nuo vartojimo kredito sutarčių ir kitų finansinių produktų ar paslaugų pardavimo planų.
 
-3) jam už šiurkštų įstatymo ar kito teisės akto, reglamentuojančio finansinių paslaugų teikimą arba finansų įstaigų veiklą, reikalavimo pažeidimą, Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatymo pažeidimą pritaikyta administracinė nuobauda arba kita įstatymuose nustatyta poveikio priemonė, jeigu nuo sprendimo taikyti administracinę nuobaudą arba kitą įstatymuose nustatytą poveikio priemonę įsigaliojimo dienos nepraėjo 3 metai;
+38 straipsnis. Vartojimo kredito davėjo ir vartojimo kredito tarpininko darbuotojai
 
-4) jis tiesiogiai ar netiesiogiai valdo arba valdė kvalifikuotąją įstatinio kapitalo ir (arba) balsavimo teisių dalį arba dalį, leidžiančią daryti tiesioginį ir (arba) netiesioginį lemiamą poveikį juridiniam asmeniui, arba yra ar buvo vadovu juridinio asmens, kuriam buvo panaikinta teisė verstis finansinių paslaugų teikimu arba už šiurkštų įstatymo ar kito teisės akto, reglamentuojančio finansinių paslaugų teikimą arba finansų įstaigų veiklą, reikalavimo pažeidimą buvo pritaikyta kita poveikio priemonė, jeigu nepraėjo 3 metai nuo sprendimo taikyti poveikio priemonę įsigaliojimo dienos, arba tam juridiniam asmeniui yra įsiteisėjęs apkaltinamasis teismo nuosprendis už šios dalies 1 punkte nurodytas nusikalstamas veikas ir nepraėjo 3 metai nuo teismo nuosprendžio įsiteisėjimo.
+1. Vartojimo kredito davėjo ir vartojimo kredito tarpininko darbuotojai, vartojimo kredito tarpininkai (fiziniai asmenys), kurių funkcijos tiesiogiai susijusios su vartojimo kredito sutarties rengimu, siūlymu ir (arba) sudarymu bei konsultacinių paslaugų teikimu, privalo turėti jiems pavestų funkcijų ir šiame įstatyme nustatytų reikalavimų vykdymą užtikrinančių žinių ir gebėjimų vartojimo kreditų teikimo ir, jeigu taikoma, tarpininkavimo veiklą reglamentuojančių teisės aktų srityje, vartojimo kredito produktus, vartojimo kredito sutarčių sąlygas, papildomas paslaugas, kai jos siūlomos pagal vartojimo kredito sutartį, vartotojų teisių apsaugą, vartojimo kredito gavėjų kreditingumo vertinimo procesą reglamentuojančių teisės aktų srityje, skundų ir ginčų nagrinėjimo ne teisme tvarką reglamentuojančių teisės aktų srityje ir reguliariai gilinti turimas žinias ir gebėjimus.
 
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
+2. Vartojimo kredito davėjas ir vartojimo kredito tarpininkas privalo užtikrinti, kad jų darbuotojai visada atitiktų šiame straipsnyje nurodytų žinių ir gebėjimų reikalavimus.
 
-21. Taikant šio straipsnio 2 dalies nuostatas, šiurkščiu įstatymo ar kito teisės akto, reglamentuojančio finansinių paslaugų teikimą arba finansų įstaigų veiklą, reikalavimo pažeidimu laikomi veiksmai, kuriais pažeidžiamos įstatymo ar kito teisės akto, reglamentuojančio finansinių paslaugų teikimą arba finansų įstaigų veiklą, nuostatos ir dėl kurių už pažeidimą atsakingas asmuo savo ar kitų asmenų naudai išvengė didelės turtinės žalos arba gavo didelės turtinės naudos, arba padarė didelės turtinės žalos kitiems asmenims, arba kilo grėsmė finansų rinkos stabilumui ir patikimumui. Turtinė žala yra didelė ir turtinė nauda yra didelė, kai jų vertė viršija 250 bazinių bausmių ir nuobaudų dydžių sumą.
-Papildyta straipsnio dalimi:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
+3. Šiame straipsnyje nurodytos žinios ir gebėjimai vertinami vartojimo kredito davėjo ir vartojimo kredito tarpininko nustatyta tvarka.
 
-3. Šio straipsnio 2 dalyje nurodytais kartu veikiančiais asmenimis laikomi du arba daugiau asmenų, kurie, remdamiesi aiškiai sudarytu ar numanomu žodiniu arba rašytiniu susitarimu, įgyvendina arba siekia įgyvendinti savo teises, turimas pagal šioje dalyje nurodytą vartojimo kredito davėjo įstatinio kapitalo ir (arba) balsavimo teisių dalį.
+4. Vartojimo kredito davėjas ir vartojimo kredito tarpininkas priežiūros institucijos reikalavimu privalo pateikti informaciją ir dokumentus, kuriais įrodomos šio straipsnio 1 dalyje nustatytos jų darbuotojų žinios ir gebėjimai.
 
-31. Jeigu vartojimo kredito davėjo kvalifikuotąją įstatinio kapitalo ir (arba) balsavimo teisių dalį turi juridinis asmuo, šio juridinio asmens organų, išskyrus dalyvių susirinkimą, nariu negali būti asmuo, atitinkantis šio straipsnio 2 dalies 1 punkte nurodytą sąlygą.
-Papildyta straipsnio dalimi:
-[Nr. XIV-1477](../../pakeitimai/2022/XIV-1477.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23022
+VII SKYRIUS
+VARTOJIMO KREDITO DAVĖJŲ, VARTOJIMO KREDITO TARPININKŲ IR TARPUSAVIO SKOLINIMO PLATFORMOS OPERATORIŲ VEIKLOS PRIEŽIŪRA
 
-4. Fizinis arba juridinis asmuo ar kartu veikiantys asmenys, nusprendę įsigyti vartojimo kredito davėjo balsavimo teisių ir (arba) įstatinio kapitalo dalį, lygią arba viršijančią 20 procentų, arba tokią dalį, kuri leistų fiziniam arba juridiniam asmeniui ar kartu veikiantiems asmenims daryti tiesioginį ir (arba) netiesioginį lemiamą poveikį vartojimo kredito davėjo veiklai, privalo pateikti priežiūros institucijai informaciją, reikalingą įvertinti, ar šie asmenys atitinka šio straipsnio 2 dalyje nustatytus reikalavimus. Vartojimo kredito davėjo balsavimo teisių arba įstatinio kapitalo dalies, lygios arba viršijančios 20 procentų, arba tokios dalies, kuri leistų fiziniam arba juridiniam asmeniui ar kartu veikiantiems asmenims daryti tiesioginį ir (arba) netiesioginį lemiamą poveikį vartojimo kredito davėjo veiklai, negali įsigyti fizinis arba juridinis asmuo ar kartu veikiantys asmenys, jeigu jie atitinka bent vieną iš šio straipsnio 2 dalies 1–4 punktuose nurodytų sąlygų ir jeigu negautas priežiūros institucijos pritarimas įsigijimo sandoriui.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1477](../../pakeitimai/2022/XIV-1477.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23022
+39 straipsnis. Viešasis vartojimo kredito davėjų sąrašas
 
-41. Vartojimo kredito davėjas privalo pranešti priežiūros institucijai apie būsimą vartojimo kredito davėjo vadovo pasikeitimą ir pateikti informaciją, reikalingą įvertinti, ar naujai skiriamas arba planuojamas rinkti vartojimo kredito davėjo vadovas atitinka šio straipsnio 2 dalyje nustatytus reikalavimus. Vartojimo kredito davėjo vadovas gali pradėti eiti pareigas, jeigu jis atitinka šio straipsnio 2 dalyje nustatytus reikalavimus ir tik po to, kai priežiūros institucija pritaria jo kandidatūrai.
-Papildyta straipsnio dalimi:
-[Nr. XIV-1477](../../pakeitimai/2022/XIV-1477.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23022
+1. Teisę verstis vartojimo kreditų teikimo veikla asmuo turi tik tada, kai priežiūros institucija įrašo jį į viešąjį vartojimo kredito davėjų sąrašą.
 
-5. Šio straipsnio 4 ir 41 dalyse nurodyti priežiūros institucijos pritarimai išduodami šio straipsnio 7 dalyje nustatyta tvarka.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1477](../../pakeitimai/2022/XIV-1477.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23022
-
-51. Priežiūros institucija atsisako pritarti vartojimo kredito davėjo vadovo kandidatūrai arba įsigijimo sandoriui, jeigu asmuo:
-
-1) atitinka bent vieną iš šio straipsnio 2 dalies 1–4 punktuose nustatytų sąlygų;
-
-2) priežiūros institucijai paprašius pateikti trūkstamus ar patikslintus dokumentus, duomenis ir (arba) informaciją, reikalingus sprendimui priimti, per priežiūros institucijos nurodytą terminą nepateikia šiame straipsnyje ir jo nuostatas detalizuojančiuose teisės aktuose nurodytų dokumentų, duomenų ir (arba) informacijos ar pateikia neteisingus dokumentus, duomenis ir (arba) informaciją.
-
-Papildyta straipsnio dalimi:
-[Nr. XIV-1477](../../pakeitimai/2022/XIV-1477.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23022
-
-6. Asmuo gali būti įrašytas į viešąjį vartojimo kredito davėjų sąrašą, jeigu jis atitinka šio įstatymo ir priežiūros institucijos teisės aktų reikalavimus ir pateikia priežiūros institucijai šiuos dokumentus, duomenis ir informaciją:
+2. Asmuo, išskyrus šio straipsnio 6–8 dalyse nurodytus asmenis, gali būti įrašomas į viešąjį vartojimo kredito davėjų sąrašą, jeigu jis atitinka šiame įstatyme nustatytus vartojimo kredito davėjams taikomus reikalavimus ir priežiūros institucijai pateikia šioje dalyje nurodytus dokumentus, duomenis ir (arba) informaciją:
 
 1) prašymą įrašyti jį į viešąjį vartojimo kredito davėjų sąrašą;
 
-2) informaciją apie viešąjį registrą, kuriame priežiūros institucija gali patikrinti pagrindinius asmens duomenis. Priežiūros institucija prireikus turi teisę prašyti pateikti išplėstinį viešojo registro išrašą;
+2) informaciją apie registrą, kuriame priežiūros institucija gali patikrinti asmens pagrindinius duomenis (juridinio asmens pavadinimą, juridinio asmens kodą, teisinę formą, teisinį statusą, buveinės adresą, įregistravimo datą, vadovų tapatybės duomenis (vardą ir pavardę)). Priežiūros institucija prireikus turi teisę prašyti pateikti išplėstinį registro išrašą;
 
-3) informaciją apie šio straipsnio 2 dalyje nurodytus asmenis, dokumentus ir duomenis, patvirtinančius, kad jie atitinka šio straipsnio 2 dalyje nurodytus reikalavimus;
+3) informaciją apie šio įstatymo 41 straipsnio 1 ir 4 dalyse nurodytus asmenis, dokumentus ir duomenis, kuriais patvirtinama, kad šie asmenys atitinka šio įstatymo 41 straipsnio 1, 4 ir 6 dalyse nurodytus reikalavimus;
 
-4) vartojimo kredito gavėjų kreditingumo vertinimo taisykles;
+4) savo patvirtintas vartojimo kredito gavėjų kreditingumo vertinimo ir atsakingojo skolinimo taisykles pagal šio įstatymo 16 straipsnį.
 
-5) informaciją apie registrus ir informacines sistemas, kuriuose tikrinamas vartojimo kredito gavėjų kreditingumas.
+3. Priežiūros institucija, išnagrinėjusi asmens prašymą įrašyti jį į viešąjį vartojimo kredito davėjų sąrašą ir pateiktus dokumentus, duomenis ir (arba) informaciją, ne vėliau kaip per 30 darbo dienų nuo prašymo ir visų reikalingų dokumentų, duomenų ir (arba) informacijos gavimo dienos priima sprendimą įrašyti arba atsisakyti įrašyti asmenį į viešąjį vartojimo kredito davėjų sąrašą ir apie tai raštu praneša pareiškėjui. Jeigu pateikti ne visi dokumentai, duomenys ir (arba) informacija ar pateikti dokumentai, duomenys ir (arba) informacija yra neišsamūs ir netikslūs, priežiūros institucija paprašo per jos nustatytą terminą pateikti trūkstamus ar patikslintus dokumentus, duomenis ir (arba) informaciją, reikalingus sprendimui priimti. Sprendimą įrašyti arba atsisakyti įrašyti asmenį į viešąjį vartojimo kredito davėjų sąrašą priežiūros institucija priima ne vėliau kaip per 30 darbo dienų nuo trūkstamų ar patikslintų dokumentų, duomenų ir (arba) informacijos gavimo dienos. Asmuo įrašomas į viešąjį vartojimo kredito davėjų sąrašą ne vėliau kaip per 2 darbo dienas nuo priežiūros institucijos sprendimo priėmimo dienos.
 
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
+4. Priežiūros institucija atsisako įrašyti asmenį į viešąjį vartojimo kredito davėjų sąrašą, jeigu:
 
-7. Priežiūros institucija, išnagrinėjusi asmens prašymą ir pateiktus dokumentus, duomenis ir informaciją, ne vėliau kaip per 30 darbo dienų nuo prašymo gavimo dienos priima sprendimą įrašyti arba atsisakyti įrašyti asmenį į viešąjį vartojimo kredito davėjų sąrašą ir apie tai raštu praneša pareiškėjui. Jeigu priežiūros institucija paprašo papildomų dokumentų, duomenų ir (arba) informacijos, reikalingų sprendimui priimti, arba juos savo iniciatyva pateikia prašymą dėl įrašymo į viešąjį vartojimo kredito davėjų sąrašą pateikęs asmuo ir (arba) priežiūros institucija dėl dokumentų, duomenų ir (arba) informacijos pateikimo kreipiasi į šio įstatymo 222 straipsnyje nurodytus asmenis, sprendimą įrašyti arba atsisakyti įrašyti asmenį į viešąjį vartojimo kredito davėjų sąrašą priežiūros institucija priima ne vėliau kaip per 30 darbo dienų nuo papildomų dokumentų, duomenų ir (arba) informacijos gavimo dienos.
+1) asmens patvirtintos vartojimo kredito gavėjų kreditingumo vertinimo ir atsakingojo skolinimo taisyklės neatitinka šio įstatymo 16 straipsnyje nustatytų reikalavimų ir jų įgyvendinimo tvarką nustatančių priežiūros institucijos teisės aktų;
 
-8. Priežiūros institucija atsisako įrašyti asmenį į viešąjį vartojimo kredito davėjų sąrašą, jeigu asmuo arba jo parengtos vartojimo kredito gavėjų kreditingumo vertinimo taisyklės neatitinka šiame įstatyme nustatytų reikalavimų ir juos detalizuojančių priežiūros institucijos teisės aktų, nepateikia teisės aktuose nurodytų dokumentų, duomenų ir (arba) informacijos, pateikia ne visus dokumentus, duomenis ir (arba) informaciją ir per nustatytą terminą dokumentų, duomenų ir (arba) informacijos nepapildo, pateikia neteisingus dokumentus, duomenis ir (arba) informaciją.
+2) asmuo neatitinka šiame įstatyme nustatytų vartojimo kredito davėjams taikomų reikalavimų ir jų įgyvendinimo tvarką nustatančių priežiūros institucijos teisės aktų;
 
-9. Vartojimo kredito davėjas nedelsdamas privalo pateikti priežiūros institucijai informaciją apie aplinkybių, buvusių įrašant asmenį į viešąjį vartojimo kredito davėjų sąrašą, ir teisės aktuose nurodytų dokumentų, duomenų ir (arba) informacijos pasikeitimus, kai tik šie pasikeitimai įvyksta, išskyrus šio straipsnio 6 dalies 6 punkte nurodytos informacijos pasikeitimus.
-Straipsnio dalies pakeitimai:
-[Nr. XII-2770](../../pakeitimai/2016/XII-2770.md), 2016-11-10, paskelbta TAR 2016-11-17, i. k. 2016-26969
+3) asmuo nepateikia šio straipsnio 2 dalyje nurodytų dokumentų, duomenų ir (arba) informacijos, pateikia ne visus dokumentus, duomenis ir (arba) informaciją ir per priežiūros institucijos nustatytą terminą dokumentų, duomenų ir (arba) informacijos nepapildo, pateikia neteisingus, neišsamius ir netikslius dokumentus, duomenis ir (arba) informaciją.
 
-91. Priežiūros institucija vartojimo kredito davėją, turintį priežiūros institucijos išduotą kredito įstaigos veiklos licenciją, įrašo į viešąjį vartojimo kredito davėjų sąrašą licencijos išdavimo dieną, o vartojimo kredito davėją, turintį kitos valstybės narės priežiūros institucijos išduotą licenciją, – kitos valstybės narės priežiūros institucijos pranešimo, gauto Lietuvos Respublikos bankų įstatymo 20 straipsnyje nustatyta tvarka, gavimo dieną.
-Papildyta straipsnio dalimi:
-[Nr. XIV-1477](../../pakeitimai/2022/XIV-1477.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23022
+5. Vartojimo kredito davėjas apie pagal šį straipsnį pateiktų dokumentų, duomenų ir (arba) informacijos, išskyrus šio straipsnio 2 dalies 4 punkte nurodytas vartojimo kredito gavėjų kreditingumo vertinimo ir atsakingojo skolinimo taisykles, pakeitimą privalo nedelsdamas, ne vėliau kaip per 10 darbo dienų nuo pakeitimo paaiškėjimo dienos raštu informuoti priežiūros instituciją.
 
-10. Vartojimo kredito davėjas išbraukiamas iš viešojo vartojimo kredito davėjų sąrašo paties vartojimo kredito davėjo prašymu arba priežiūros institucijos iniciatyva, kai yra šiame straipsnyje nurodyti pagrindai.
+6. Priežiūros institucija vartojimo kredito davėją, turintį priežiūros institucijos išduotą kredito įstaigos veiklos licenciją pagal Lietuvos Respublikos bankų įstatymą, Lietuvos Respublikos centrinių kredito unijų įstatymą ir Lietuvos Respublikos kredito unijų įstatymą, įrašo į viešąjį vartojimo kredito davėjų sąrašą licencijos išdavimo dieną, o vartojimo kredito davėją, turintį kitos valstybės narės priežiūros institucijos išduotą licenciją, – kitos valstybės narės priežiūros institucijos pranešimo, gauto Bankų įstatymo 20 straipsnyje nustatyta tvarka, gavimo dieną.
 
-11. Nebevykdantis vartojimo kreditų teikimo veiklos arba nepradėjęs jos vykdyti per 6 mėnesius nuo jo įrašymo į viešąjį vartojimo kredito davėjų sąrašą dienos vartojimo kredito davėjas apie tai nedelsdamas privalo pranešti priežiūros institucijai ir pateikti:
+7. Priežiūros institucija vartojimo kredito davėją, turintį priežiūros institucijos išduotą mokėjimo įstaigos licenciją ar mokėjimo įstaigos ribotos veiklos licenciją pagal Lietuvos Respublikos mokėjimo įstaigų įstatymą teikti Lietuvos Respublikos mokėjimų įstatymo 5 straipsnio 4 punkte nurodytas paslaugas, įrašo į viešąjį vartojimo kredito davėjų sąrašą licencijos išdavimo dieną.
+
+8. Priežiūros institucija vartojimo kredito davėją, turintį priežiūros institucijos išduotą elektroninių pinigų įstaigos licenciją arba elektroninių pinigų įstaigos ribotos veiklos licenciją pagal Lietuvos Respublikos elektroninių pinigų ir elektroninių pinigų įstaigų įstatymą teikti Elektroninių pinigų ir elektroninių pinigų įstaigų įstatymo 12 straipsnio 1 dalies 1 punkte nurodytą paskolą, įrašo į viešąjį vartojimo kredito davėjų sąrašą licencijos išdavimo dieną.
+
+9. Priežiūros institucija viešąjį vartojimo kredito davėjų sąrašą skelbia savo interneto svetainėje. Viešasis vartojimo kredito davėjų sąrašas tvarkomas priežiūros institucijos teisės aktuose nustatyta tvarka.
+
+10. Šio straipsnio 2 dalyje nurodytų pateikiamų dokumentų turinio ir formos reikalavimus nustato priežiūros institucija.
+
+40 straipsnis. Išbraukimas iš viešojo vartojimo kredito davėjų sąrašo
+
+1. Vartojimo kredito davėjas išbraukiamas iš viešojo vartojimo kredito davėjų sąrašo priežiūros institucijos sprendimu:
+
+1) vartojimo kredito davėjo prašymu;
+
+2) jeigu pastaruosius 12 mėnesių vartojimo kredito davėjas nebevykdo vartojimo kreditų teikimo veiklos arba nepradeda jos vykdyti per 12 mėnesių nuo jo įrašymo į viešąjį vartojimo kredito davėjų sąrašą dienos;
+
+3) jeigu vartojimo kredito davėjui yra iškelta bankroto byla arba pradėtas bankroto procesas ne teismo tvarka, jis likviduojamas ar pasibaigia kitais įstatymų nustatytais pagrindais;
+
+4) jeigu vartojimo kredito davėjui taikoma šio įstatymo 59 straipsnio 5 punkte nustatyta poveikio priemonė;
+
+5) šio straipsnio 6–8 dalyse nurodytais atvejais.
+
+2. Vartojimo kredito davėjas turi teisę kreiptis į priežiūros instituciją dėl jo išbraukimo iš viešojo vartojimo kredito davėjų sąrašo ir privalo pateikti:
 
 1) prašymą išbraukti jį iš viešojo vartojimo kredito davėjų sąrašo;
 
-2) informaciją apie galiojančias vartojimo kredito sutartis, jeigu tokių yra;
+2) informaciją apie galiojančias vartojimo kredito sutartis – likusią grąžinti vartojimo kredito sumą pagal galiojančias vartojimo kredito sutartis ir bendrą galiojančių vartojimo kredito sutarčių skaičių, – jeigu tokių yra;
 
 3) informaciją apie teisių ir pareigų pagal galiojančias vartojimo kredito sutartis, jeigu tokių yra, perleidimą kitam vartojimo kredito davėjui.
 
-12. Priežiūros institucija išbraukia vartojimo kredito davėją, nebevykdantį vartojimo kreditų teikimo veiklos arba nepradėjusį jos vykdyti per 6 mėnesius nuo jo įrašymo į viešąjį vartojimo kredito davėjų sąrašą dienos, iš viešojo vartojimo kredito davėjų sąrašo, jeigu vartojimo kredito davėjas neturi galiojančių vartojimo kredito sutarčių arba teisės ir pareigos pagal galiojančias vartojimo kredito sutartis yra perleistos kitam vartojimo kredito davėjui.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
+3. Vartojimo kredito davėjas, pastaruosius 12 mėnesių nebevykdantis vartojimo kreditų teikimo veiklos arba nepradėjęs jos vykdyti per 12 mėnesių nuo jo įrašymo į viešąjį vartojimo kredito davėjų sąrašą dienos, privalo apie tai nedelsdamas, ne vėliau kaip per 3 darbo dienas raštu pranešti priežiūros institucijai ir pateikti šio straipsnio 2 dalyje nurodytą informaciją.
 
-13. Priežiūros institucija turi teisę motyvuotu sprendimu išbraukti vartojimo kredito davėją iš viešojo vartojimo kredito davėjų sąrašo kitais negu šio straipsnio 12 dalyje nurodytais pagrindais, jeigu:
+4. Šio straipsnio 1 dalies 1–3 punktuose nurodytais atvejais priežiūros institucija vartojimo kredito davėją išbraukia iš viešojo vartojimo kredito davėjų sąrašo, jeigu vartojimo kredito davėjas neturi galiojančių vartojimo kredito sutarčių arba teisės ir pareigos pagal galiojančias vartojimo kredito sutartis yra perleistos kitam vartojimo kredito davėjui.
 
-1) vartojimo kredito davėjui yra iškelta bankroto byla, jis likviduojamas ar pasibaigia kitais įstatymų nustatytais pagrindais;
+5. Vartojimo kredito davėjas, priežiūros institucijos sprendimu išbrauktas iš viešojo vartojimo kredito davėjų sąrašo šio straipsnio 1 dalies 1 punkte nurodytu atveju, gali būti vėl įrašytas į šį sąrašą šio įstatymo 39 straipsnyje nustatyta tvarka. Vartojimo kredito davėjas, priežiūros institucijos sprendimu išbrauktas iš viešojo vartojimo kredito davėjų sąrašo šio straipsnio 1 dalies 2 punkte nurodytu atveju, gali būti vėl įrašytas į šį sąrašą ne anksčiau kaip po 1 metų nuo sprendimo išbraukti jį iš viešojo vartojimo kredito davėjų sąrašo priėmimo dienos. Vartojimo kredito davėjas, išbrauktas iš viešojo vartojimo kredito davėjų sąrašo šio straipsnio 1 dalies 4 punkte nurodytu atveju, gali būti vėl įrašytas į šį sąrašą ne anksčiau kaip po 3 metų nuo sprendimo išbraukti jį iš viešojo vartojimo kredito davėjų sąrašo priėmimo dienos.
 
-2) kitais šiame įstatyme nurodytais pagrindais.
+6. Priežiūros institucija išbraukia iš viešojo vartojimo kredito davėjų sąrašo vartojimo kredito davėją, turintį priežiūros institucijos išduotą kredito įstaigos veiklos licenciją, kredito įstaigos licencijos atšaukimo dieną, o vartojimo kredito davėją, turintį kitos valstybės narės priežiūros institucijos išduotą kredito įstaigos veiklos licenciją, – pranešimo apie teisės vykdyti kredito įstaigos veiklą netekimą gavimo dieną.
 
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
+7. Priežiūros institucija išbraukia iš viešojo vartojimo kredito davėjų sąrašo vartojimo kredito davėją, turintį priežiūros institucijos išduotą mokėjimo įstaigos licenciją ar mokėjimo įstaigos ribotos veiklos licenciją teikti Mokėjimų įstatymo 5 straipsnio 4 punkte nurodytas paslaugas, mokėjimo įstaigos licencijos ar mokėjimo įstaigos ribotos veiklos licencijos galiojimo panaikinimo dieną.
 
-14. Vartojimo kredito davėjas, priežiūros institucijos sprendimu išbrauktas iš viešojo vartojimo kredito davėjų sąrašo šio straipsnio 12 dalyje nurodytais pagrindais, gali būti vėl įrašytas į viešąjį vartojimo kredito davėjų sąrašą ne anksčiau kaip po vienų metų nuo sprendimo išbraukti jį iš viešojo vartojimo kredito davėjų sąrašo priėmimo dienos. Vartojimo kredito davėjas, išbrauktas iš viešojo vartojimo kredito davėjų sąrašo kitais šiame įstatyme nurodytais pagrindais, gali būti vėl įrašytas į viešąjį vartojimo kredito davėjų sąrašą ne anksčiau kaip po 3 metų nuo sprendimo išbraukti jį iš viešojo vartojimo kredito davėjų sąrašo priėmimo dienos. Vartotojų ginčai su išbrauktu iš viešojo vartojimo kredito davėjų sąrašo asmeniu toliau nagrinėjami Lietuvos Respublikos Lietuvos banko įstatyme nustatyta tvarka.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
+8. Priežiūros institucija išbraukia iš viešojo vartojimo kredito davėjų sąrašo vartojimo kredito davėją, turintį priežiūros institucijos išduotą elektroninių pinigų įstaigos licenciją ar elektroninių pinigų įstaigos ribotos veiklos licenciją teikti Elektroninių pinigų ir elektroninių pinigų įstaigų įstatymo 12 straipsnio 1 dalies 1 punkte nurodytą paskolą, elektroninių pinigų įstaigos licencijos ar elektroninių pinigų įstaigos ribotos veiklos licencijos galiojimo panaikinimo dieną.
 
-15. Priežiūros institucija viešąjį vartojimo kredito davėjų sąrašą skelbia priežiūros institucijos interneto svetainėje. Viešasis vartojimo kredito davėjų sąrašas tvarkomas priežiūros institucijos teisės aktuose nustatyta tvarka.
+41 straipsnis. Reikalavimai vartojimo kredito davėjo, vartojimo kredito tarpininko vadovams ir vartojimo kredito davėjo dalyviams
 
-Straipsnio pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+1. Vartojimo kredito davėjo ir vartojimo kredito tarpininko vadovu, taip pat fiziniu arba juridiniu asmeniu ar kartu veikiančiu asmeniu, kuriam tiesiogiai ar netiesiogiai priklausančių vartojimo kredito davėjo įstatinio kapitalo ir (arba) balsavimo teisių dalis yra lygi 20 procentų arba juos viršija arba kuris gali daryti tiesioginį ir (arba) netiesioginį lemiamą poveikį vartojimo kredito davėjo veiklai, negali būti asmuo, atitinkantis bent vieną iš šių sąlygų:
 
-221 straipsnis. Teisių ir pareigų pagal vartojimo kredito sutartis perleidimas
+1) fizinis asmuo yra pripažintas kaltu padaręs sunkų, labai sunkų nusikaltimą arba nusikaltimą ar baudžiamąjį nusižengimą nuosavybei, turtinėms teisėms ir turtiniams interesams, ekonomikai ir verslo tvarkai, finansų sistemai, visuomenės saugumui, valstybės tarnybai ir viešiesiems interesams ar juos atitinkančias nusikalstamas veikas pagal kitų valstybių baudžiamuosius įstatymus, jeigu jo teistumas už pirmiau nurodytus nusikaltimus nėra išnykęs ar panaikintas arba nėra praėję 3 metai nuo teismo nuosprendžio, kuriuo fizinis asmuo yra pripažintas kaltu dėl šiame punkte nurodytų baudžiamųjų nusižengimų padarymo, įsiteisėjimo dienos;
+
+2) juridiniam asmeniui yra įsiteisėjęs apkaltinamasis teismo nuosprendis už šios dalies 1 punkte nurodytas nusikalstamas veikas ir nėra praėję 3 metai nuo teismo nuosprendžio įsiteisėjimo dienos;
+
+3) jam už šiurkštų įstatymo ar kito teisės akto, reglamentuojančio finansinių paslaugų teikimą arba finansų įstaigų veiklą, reikalavimo pažeidimą, Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatymo pažeidimą pritaikyta administracinė nuobauda arba kita įstatymuose nustatyta poveikio priemonė, jeigu nuo sprendimo taikyti administracinę nuobaudą arba kitą įstatymuose nustatytą poveikio priemonę įsigaliojimo dienos nėra praėję 3 metai;
+
+4) jis tiesiogiai ar netiesiogiai valdo arba valdė kvalifikuotąją įstatinio kapitalo ir (arba) balsavimo teisių dalį arba dalį, leidžiančią daryti tiesioginį ir (arba) netiesioginį lemiamą poveikį juridiniam asmeniui, arba yra ar buvo vadovas juridinio asmens, kuriam buvo panaikinta teisė verstis finansinių paslaugų teikimu arba už šiurkštų įstatymo ar kito teisės akto, reglamentuojančio finansinių paslaugų teikimą arba finansų įstaigų veiklą, reikalavimo pažeidimą buvo pritaikyta kita poveikio priemonė, jeigu nėra praėję 3 metai nuo sprendimo taikyti poveikio priemonę įsigaliojimo dienos, arba tam juridiniam asmeniui yra įsiteisėjęs apkaltinamasis teismo nuosprendis už šios dalies 1 punkte nurodytas nusikalstamas veikas ir nėra praėję 3 metai nuo teismo nuosprendžio įsiteisėjimo dienos.
+
+2. Taikant šio straipsnio 1 dalies nuostatas, šiurkščiu įstatymo ar kito teisės akto, reglamentuojančio finansinių paslaugų teikimą arba finansų įstaigų veiklą, reikalavimo pažeidimu laikomi veiksmai, kuriais pažeidžiamos įstatymo ar kito teisės akto, reglamentuojančio finansinių paslaugų teikimą arba finansų įstaigų veiklą, nuostatos ir dėl kurių už pažeidimą atsakingas asmuo savo ar kitų asmenų naudai išvengė didelės turtinės žalos arba gavo didelę turtinę naudą, arba padarė didelę turtinę žalą kitiems asmenims, arba kilo grėsmė finansų rinkos stabilumui ir patikimumui. Turtinė žala ir turtinė nauda yra didelė, kai kiekvienos jų vertė viršija 250 Lietuvos Respublikos Vyriausybės tvirtinamų bazinių bausmių ir nuobaudų dydžių sumą.
+
+3. Šio straipsnio 1 ir 5 dalyse nurodytais kartu veikiančiais asmenimis laikomi 2 arba daugiau asmenų, kurie, remdamiesi aiškiai sudarytu ar numanomu žodiniu arba rašytiniu susitarimu, įgyvendina arba siekia įgyvendinti savo teises, turimas pagal šio straipsnio 1 ir 5 dalyse nurodytą vartojimo kredito davėjo įstatinio kapitalo ir (arba) balsavimo teisių dalį.
+
+4. Jeigu vartojimo kredito davėjo įstatinio kapitalo ir (arba) balsavimo teisių dalį, lygią 20 procentų arba juos viršijančią, arba dalį, leidžiančią daryti tiesioginį ir (arba) netiesioginį lemiamą poveikį vartojimo kredito davėjo veiklai, turi juridinis asmuo, šio juridinio asmens organų, išskyrus dalyvių susirinkimą, nariu negali būti asmuo, atitinkantis bent vieną iš šio straipsnio 1 dalyje nurodytų sąlygų.
+
+5. Fizinis arba juridinis asmuo ar kartu veikiantys asmenys, nusprendę įsigyti vartojimo kredito davėjo įstatinio kapitalo ir (arba) balsavimo teisių dalį, lygią 20 procentų arba juos viršijančią, arba tokią dalį, kuri leistų fiziniam arba juridiniam asmeniui ar kartu veikiantiems asmenims daryti tiesioginį ir (arba) netiesioginį lemiamą poveikį vartojimo kredito davėjo veiklai, privalo pateikti priežiūros institucijai informaciją, reikalingą įvertinti, ar šie asmenys atitinka šio straipsnio 1 dalyje nustatytus reikalavimus. Vartojimo kredito davėjo įstatinio kapitalo ir (arba) balsavimo teisių dalies, lygios 20 procentų arba juos viršijančios, arba tokios dalies, kuri leistų fiziniam arba juridiniam asmeniui ar kartu veikiantiems asmenims daryti tiesioginį ir (arba) netiesioginį lemiamą poveikį vartojimo kredito davėjo veiklai, negali įsigyti fizinis arba juridinis asmuo ar kartu veikiantys asmenys, jeigu jie atitinka bent vieną iš šio straipsnio 1 dalyje nurodytų sąlygų ir jeigu nėra gautas priežiūros institucijos pritarimas įsigijimo sandoriui.
+
+6. Naujai paskirtas arba išrinktas vartojimo kredito davėjo ir vartojimo kredito tarpininko vadovas turi turėti kvalifikaciją ir patirtį, užtikrinančias šiame įstatyme nustatytų pareigų vykdymą. Vartojimo kredito davėjo ir vartojimo kredito tarpininko vadovo kvalifikacija ir patirtis vertinamos atsižvelgiant į asmens išsilavinimo lygį ir pobūdį, kvalifikacijos tobulinimą, profesinės veiklos ar darbo patirties pobūdį ir trukmę bei kitus veiksnius, kurie gali turėti įtakos asmens kvalifikacijai ir patirčiai. Vartojimo kredito davėjo ir vartojimo kredito tarpininko vadovo kvalifikacijos ir patirties reikalavimai vertinami priežiūros institucijos teisės aktų nustatyta tvarka.
+
+7. Vartojimo kredito davėjo vardu veikiančio vartojimo kredito tarpininko vadovas gali pradėti eiti pareigas, jeigu atitinka šio straipsnio 1 ir 6 dalyse nustatytus reikalavimus.
+
+8. Naujai paskirtas arba išrinktas vartojimo kredito davėjo ar nepriklausomo vartojimo kredito tarpininko vadovas gali pradėti eiti pareigas, jeigu atitinka šio straipsnio 1 ir 6 dalyse nustatytus reikalavimus ir tik kai priežiūros institucija pritaria jo kandidatūrai.
+
+9. Priežiūros institucija privalo priimti sprendimą pritarti arba atsisakyti pritarti vartojimo kredito davėjo arba nepriklausomo vartojimo kredito tarpininko vadovo kandidatūrai arba vartojimo kredito davėjo įstatinio kapitalo ir (arba) balsavimo teisių dalies įsigijimo sandoriui per 30 darbo dienų nuo informacijos pateikimo ir visų reikalingų dokumentų, duomenų ir (arba) informacijos gavimo dienos. Jeigu pateikti ne visi sprendimui priimti reikalingi dokumentai, duomenys ir (arba) informacija ar pateikti dokumentai, duomenys ir (arba) informacija yra neišsamūs ir netikslūs, priežiūros institucija paprašo per jos nustatytą terminą pateikti trūkstamus ar patikslintus dokumentus, duomenis ir (arba) informaciją, reikalingus sprendimui priimti. Tokiu atveju priežiūros institucija sprendimą pritarti arba atsisakyti pritarti vartojimo kredito davėjo ar nepriklausomo vartojimo kredito tarpininko vadovo kandidatūrai arba įsigijimo sandoriui priima ne vėliau kaip per 30 darbo dienų nuo trūkstamų ar patikslintų dokumentų, duomenų ir (arba) informacijos gavimo dienos.
+
+10. Priežiūros institucija atsisako pritarti vartojimo kredito davėjo vadovo kandidatūrai arba įsigijimo sandoriui ar nepriklausomo vartojimo kredito tarpininko vadovo kandidatūrai, jeigu asmuo:
+
+1) neatitinka šio straipsnio 1 dalyje ir, jeigu taikoma, 4 ar 6 dalyje nustatytų reikalavimų;
+
+2) priežiūros institucijai paprašius pateikti trūkstamus ar patikslintus dokumentus, duomenis ir (arba) informaciją, reikalingus sprendimui priimti, per jos nustatytą terminą jų nepateikia ar pateikia neteisingus dokumentus, duomenis ir (arba) informaciją.
+
+11. Vartojimo kredito davėjas ir nepriklausomas vartojimo kredito tarpininkas privalo priežiūros institucijai pranešti apie būsimą vadovo pasikeitimą, išskyrus šio straipsnio 12 dalyje nurodytus atvejus, kai pranešimas nėra reikalingas, ir pateikti informaciją, reikalingą įvertinti, ar naujai skiriamas arba planuojamas rinkti vadovas atitinka šio straipsnio 1 ir 6 dalyse nustatytus reikalavimus.
+
+12. Laikoma, kad priežiūros institucija pritaria naujai skiriamo arba planuojamo rinkti vartojimo kredito davėjo ir nepriklausomo vartojimo kredito tarpininko vadovo kandidatūrai, jeigu:
+
+1) asmuo skiriamas arba renkamas į naujas pareigas tame pačiame vartojimo kredito davėjuje ar nepriklausomame vartojimo kredito tarpininke, kuriame jo kandidatūra jau buvo įvertinta priežiūros institucijos ir jai pritarta, arba pakartotinai skiriamas arba renkamas į tas pačias pareigas tame pačiame vartojimo kredito davėjuje ar nepriklausomame vartojimo kredito tarpininke ir paskyrimo arba išrinkimo į naujas ar tas pačias pareigas metu atitinka šio straipsnio 1 ir 6 dalyse nustatytus reikalavimus;
+
+2) asmuo skiriamas arba renkamas tuo atveju, kai saugiai ir patikimai vartojimo kredito davėjo ar nepriklausomo vartojimo kredito tarpininko veiklai užtikrinti būtina nedelsiant paskirti arba išrinkti jo vadovą ir dėl to vartojimo kredito davėjas ar nepriklausomas vartojimo kredito tarpininkas negali iš anksto pranešti priežiūros institucijai apie numatomą vadovo pasikeitimą.
+
+13. Vartojimo kredito davėjas ir nepriklausomas vartojimo kredito tarpininkas, šio straipsnio 12 dalyje nurodytais atvejais paskyręs arba išrinkęs vadovą, apie tai turi pranešti priežiūros institucijai jos nustatyta tvarka ir terminais.
+
+14. Šio straipsnio nuostatos netaikomos vartojimo kredito davėjų, turinčių priežiūros institucijos arba kitos valstybės narės priežiūros institucijos išduotą kredito įstaigos, mokėjimo įstaigos ar elektroninių pinigų įstaigos, kaip nurodyta šio įstatymo 39 straipsnio 6–8 dalyse, veiklos licenciją, vadovams ir dalyviams.
+
+15. Šio straipsnio nuostatos mutatis mutandis taikomos fiziniams asmenims, vykdantiems vartojimo kredito tarpininko veiklą.
+
+16. Šio straipsnio 1 ir 6 dalyse nustatyti reikalavimai netaikomi prekių tiekėjams arba paslaugų teikėjams, kurie vartojimo kredito tarpininko funkcijas atlieka kaip papildomas funkcijas.
+
+17. Priežiūros institucija teisės aktuose, reglamentuojančiuose asmens duomenų apsaugą, nustatyta tvarka tvarko vadovų ir dalyvių asmens duomenis, įskaitant specialių kategorijų asmens duomenis, šio straipsnio 1, 4 ir 6 dalyse nurodytų reikalavimų atitikčiai įvertinti.
+
+18. Priežiūros institucija nustato šiame straipsnyje nustatytų reikalavimų vadovams ir dalyviams vertinimo ir pritarimo šių asmenų kandidatūroms ir įsigijimo sandoriams įgyvendinimo tvarką.
+
+42 straipsnis. Teisių ir pareigų pagal vartojimo kredito sutartis perleidimas
 
 1. Vartojimo kredito davėjas turi teisę perleisti teises ir pareigas pagal galiojančias vartojimo kredito sutartis tik į viešąjį vartojimo kredito davėjų sąrašą įrašytam asmeniui, išskyrus šio straipsnio 4 ir 5 dalyse nustatytus atvejus ir kai Kredito administratorių ir kredito pirkėjų įstatymo nustatyta tvarka yra perleidžiamos kreditoriaus teisės ir pareigos pagal galiojančias neveiksnias vartojimo kredito sutartis.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-2896](../../pakeitimai/2024/XIV-2896.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13505
 
-2. Priežiūros institucija, priimdama sprendimą išbraukti vartojimo kredito davėją iš viešojo vartojimo kredito davėjų sąrašo vadovaudamasi šio įstatymo 331 straipsnio 5 punktu, įpareigoja vartojimo kredito davėją perleisti teises ir pareigas pagal galiojančias vartojimo kredito sutartis kitam į viešąjį vartojimo kredito davėjų sąrašą įrašytam asmeniui.
+2. Priežiūros institucija, priimdama sprendimą vadovaujantis šio įstatymo 59 straipsnio 5 punktu išbraukti vartojimo kredito davėją iš viešojo vartojimo kredito davėjų sąrašo, įpareigoja vartojimo kredito davėją perleisti teises ir pareigas pagal galiojančias vartojimo kredito sutartis kitam į viešąjį vartojimo kredito davėjų sąrašą įrašytam asmeniui.
 
 3. Teisių ir pareigų pagal vartojimo kredito sutartis perleidimo tvarką nustato priežiūros institucija.
 
 4. Šio straipsnio 1 dalyje nustatytas reikalavimas netaikomas, kai specialiosios paskirties bendrovė ar bet koks ne Lietuvos Respublikoje įsteigtas subjektas iš kredito davėjo perima teises ir pareigas pagal kredito sutartis, kaip nustatyta Lietuvos Respublikos pakeitimo vertybiniais popieriais ir padengtųjų obligacijų įstatyme.
 
-5. Šio straipsnio 1 dalyje nustatytas reikalavimas netaikomas vartojimo kredito davėjo teisių ir pareigų pagal vartojimo kredito sutartis perleidimui Lietuvos bankui, Europos Centriniam Bankui ir kitiems Europos centrinių bankų sistemos nacionaliniams centriniams bankams, kai jie atlieka savo funkcijas ir operacijas, nustatytas jų veiklą reglamentuojančiuose teisės aktuose (toliau šiame straipsnyje – funkcijos ir operacijos).
+5. Šio straipsnio 1 dalyje nustatytas reikalavimas netaikomas perleidžiant vartojimo kredito davėjo teises ir pareigas pagal vartojimo kredito sutartis Lietuvos bankui, Europos Centriniam Bankui ir kitiems Europos centrinių bankų sistemos nacionaliniams centriniams bankams, kai jie atlieka savo funkcijas ir operacijas, nustatytas jų veiklą reglamentuojančiuose teisės aktuose, (toliau šiame straipsnyje – funkcijos ir operacijos).
 
 6. Lietuvos bankui, Europos Centriniam Bankui ir kitiems Europos centrinių bankų sistemos nacionaliniams centriniams bankams, kai jie, atlikdami savo funkcijas ir operacijas, perima teises ir pareigas pagal vartojimo kredito sutartis, taikomos tik šio įstatymo nuostatos, reglamentuojančios vartojimo kredito davėjo pareigų vykdymą ir vartojimo kredito gavėjo teisių įgyvendinimą.
-TAR pastaba. 221 straipsnis taikomas iki įstatymo Nr. XIV-1477 įsigaliojimo dienos (2022-12-01) sudarytoms vartojimo kredito sutartims.
 
-Straipsnio pakeitimai:
-[Nr. XIV-1477](../../pakeitimai/2022/XIV-1477.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23022
+43 straipsnis. Vartojimo kredito davėjų pareiga teikti informaciją
 
-222 straipsnis. Neteko galios nuo 2018-06-15
-Straipsnio naikinimas:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
+1. Vartojimo kredito davėjai ne rečiau kaip kartą per metus privalo pateikti priežiūros institucijai informaciją apie vykdomą vartojimo kreditų teikimo veiklą priežiūros institucijos nustatytais terminais ir tvarka, įskaitant informaciją apie suteiktų vartojimo kreditų rūšis, skaičių ir mastą, vidutines vartojimo kreditų sumas, vidutinę bendros vartojimo kredito kainos metinę normą, metinę vartojimo kredito palūkanų normą, vartojimo kredito sutarčių įvykdymo užtikrinimo priemones, vartojimo kredito gavėjų pradelstų mokėjimų sumas. Šią informaciją priežiūros institucija apibendrinusi skelbia viešai savo teisės aktuose nustatyta tvarka.
 
-23 straipsnis. Vartojimo kredito davėjų pareiga teikti informaciją
+2. Šio straipsnio 1 dalyje nurodytos informacijos teikimo dažnį, konkretų turinį ir mastą nustato priežiūros institucija.
 
-1. Vartojimo kredito davėjai ne rečiau kaip kartą per vienus metus privalo pateikti priežiūros institucijai informaciją apie vykdomą vartojimo kreditų teikimo veiklą priežiūros institucijos nustatytais terminais ir tvarka, įskaitant informaciją apie suteiktų vartojimo kreditų rūšis, skaičių ir mastą, vidutines vartojimo kreditų sumas, vidutinę bendros vartojimo kredito kainos metinę normą, metinę vartojimo kredito palūkanų normą, vartojimo kredito sutarčių įvykdymo užtikrinimo priemones, vartotojų pradelstų mokėjimų sumas. Šią informaciją priežiūros institucija apibendrinusi skelbia viešai priežiūros institucijos teisės aktuose nustatyta tvarka.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+44 straipsnis. Vartojimo kredito davėjo finansinių ataskaitų rinkiniai
 
-2. Šio straipsnio 1 dalyje nurodytos informacijos teikimo dažnį, konkretų turinį, mastą ir teikimo taisykles nustato priežiūros institucija.
+1. Jeigu pagal Įmonių ir įmonių grupių atskaitomybės įstatymą vartojimo kredito davėjas privalo sudaryti metinių finansinių ataskaitų rinkinius, jie turi būti audituojami.
 
-231 straipsnis. Vartojimo kredito davėjo finansinių ataskaitų rinkiniai
+2. Metinių finansinių ataskaitų rinkinio sudarymui, finansinių ataskaitų auditui ir jo atlikimo tvarkai mutatis mutandis taip pat taikomi Lietuvos Respublikos finansinių ataskaitų audito ir kitų užtikrinimo paslaugų įstatyme ir Finansų įstaigų įstatyme nustatyti reikalavimai.
 
-1. Jeigu pagal Lietuvos Respublikos įmonių atskaitomybės įstatymą vartojimo kredito davėjas privalo sudaryti metinius finansinių ataskaitų rinkinius, jie turi būti audituoti.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1477](../../pakeitimai/2022/XIV-1477.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23022
+45 straipsnis. Viešasis nepriklausomų vartojimo kredito tarpininkų sąrašas
 
-2. Metinių finansinių ataskaitų rinkinio sudarymui, auditui ir jo atlikimo tvarkai taikomi Lietuvos Respublikos įstatymai ir kiti teisės aktai.
+1. Asmuo turi teisę vykdyti vartojimo kredito tarpininko veiklą, veikdamas kaip nepriklausomas vartojimo kredito tarpininkas, tik tada, kai priežiūros institucija jį įrašo į viešąjį nepriklausomų vartojimo kredito tarpininkų sąrašą.
 
-Papildyta straipsniu:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+2. Asmuo gali būti įrašytas į viešąjį nepriklausomų vartojimo kredito tarpininkų sąrašą, jeigu jis atitinka šiame įstatyme nustatytus nepriklausomiems vartojimo kredito tarpininkams taikomus reikalavimus ir priežiūros institucijai pateikia šioje dalyje nurodytus dokumentus, duomenis ir (arba) informaciją:
 
-24 straipsnis. Viešieji vartojimo kredito tarpininkų sąrašai
+1) prašymą įrašyti jį į viešąjį nepriklausomų vartojimo kredito tarpininkų sąrašą;
 
-1. Asmuo turi teisę verstis vartojimo kredito tarpininko veikla, veikdamas kaip nepriklausomas vartojimo kredito tarpininkas, tik tada, kai priežiūros institucija jį įrašo į viešąjį nepriklausomų vartojimo kredito tarpininkų sąrašą.
-TAR pastaba. Asmenys, po Nr. XII-1989 (2015-11-05) įstatymo įsigaliojimo dienos (2016-02-01) ketinantys verstis vartojimo kredito tarpininko veikla, veikdami kaip nepriklausomi vartojimo kredito tarpininkai, privalo per vieną mėnesį nuo įstatymo Nr. XII-1989 (2015-11-05) įsigaliojimo dienos (2016-02-01) pateikti priežiūros institucijai prašymą įrašyti juos į 24 straipsnio 1 dalyje nurodytą viešąjį nepriklausomų vartojimo kredito tarpininkų sąrašą.
-TAR pastaba. Įstatymo Nr. XII-1989 (2015-11-05) įsigaliojimo dieną (2016-02-01) į viešąjį vartojimo kredito tarpininkų sąrašą įrašyti asmenys, bet neįrašyti į 24 straipsnio 1 arba 2 dalyje nurodytą sąrašą, vartojimo kredito tarpininko veikla turi teisę verstis vieną mėnesį nuo įstatymo Nr. XII-1989 (2015-11-05) įsigaliojimo dienos (2016-02-01). Priežiūros institucija vieną mėnesį nuo įstatymo Nr. XII-1989 (2015-11-05) įsigaliojimo dienos (2016-02-01) skelbia viešąjį vartojimo kredito tarpininkų sąrašą.
+2) informaciją apie registrą, kuriame priežiūros institucija gali patikrinti asmens pagrindinius duomenis – juridinio asmens pavadinimą, juridinio asmens kodą, teisinę formą, teisinį statusą, buveinės adresą, įregistravimo datą, vadovų tapatybės duomenis (vardą ir pavardę). Priežiūros institucija prireikus turi teisę prašyti pateikti išplėstinį registro išrašą;
 
-2. Asmuo turi teisę verstis vartojimo kredito tarpininko veikla, veikdamas vieno arba kelių vartojimo kredito davėjų vardu, t. y. kaip priklausomas tarpininkas, tik tada, kai vartojimo kredito davėjas jį įrašo į viešąjį vartojimo kredito davėjo vardu veikiančių tarpininkų sąrašą. Kiekvienas vartojimo kredito davėjas privalo tvarkyti viešąjį jo vardu veikiančių vartojimo kredito tarpininkų sąrašą ir užtikrinti, kad asmenys jo vardu veiktų tik tada, kai šio straipsnio 3 dalyje nustatyta tvarka buvo įrašyti į viešąjį vartojimo kredito tarpininkų sąrašą.
-TAR pastaba. Asmenys, po įstatymo Nr. XII-1989 (2015-11-05) įsigaliojimo dienos (2016-02-01) ketinantys verstis vartojimo kredito tarpininko veikla, veikdami kaip priklausomi vartojimo kredito tarpininkai, privalo per vieną mėnesį nuo įstatymo Nr. XII-1989 (2015-11-05) įsigaliojimo dienos (2016-02-01) įgyvendinti 24 straipsnio 2 dalyje nustatytus reikalavimus.
-TAR pastaba. Įstatymo Nr. XII-1989 (2015-11-05) įsigaliojimo dieną (2016-02-01) į viešąjį vartojimo kredito tarpininkų sąrašą įrašyti asmenys, bet neįrašyti į 24 straipsnio 1 arba 2 dalyje nurodytą sąrašą, vartojimo kredito tarpininko veikla turi teisę verstis vieną mėnesį nuo įstatymo Nr. XII-1989 (2015-11-05) įsigaliojimo dienos (2016-02-01). Priežiūros institucija vieną mėnesį nuo įstatymo Nr.  XII-1989 (2015-11-05) įsigaliojimo dienos (2016-02-01) skelbia viešąjį vartojimo kredito tarpininkų sąrašą.
+3) dokumentus, patvirtinančius, kad nepriklausomo vartojimo kredito tarpininko vadovas atitinka šio įstatymo 41 straipsnio 1 ir 6 dalyse nustatytus reikalavimus, išskyrus šio įstatymo 41 straipsnio 16 dalyje nustatytus atvejus.
 
-3. Asmuo gali būti įrašytas į šio straipsnio 1 ir 2 dalyse nurodytus viešuosius vartojimo kredito tarpininkų sąrašus, kai pateikia priežiūros institucijai arba vartojimo kredito davėjui informaciją apie viešąjį registrą, kuriame priežiūros institucija arba vartojimo kredito davėjas gali patikrinti pagrindinius asmens duomenis. Priežiūros institucija arba vartojimo kredito davėjas prireikus turi teisę prašyti asmenį pateikti išplėstinį viešojo registro išrašą. Priežiūros institucija arba vartojimo kredito davėjas per 3 darbo dienas raštu informuoja asmenį apie priimtą sprendimą neįrašyti asmens į šio straipsnio 1 arba 2 dalyje nurodytą sąrašą.
+3. Priežiūros institucija, išnagrinėjusi asmens prašymą įrašyti jį į viešąjį nepriklausomų vartojimo kredito tarpininkų sąrašą ir pateiktus dokumentus, duomenis ir (arba) informaciją, ne vėliau kaip per 30 darbo dienų nuo prašymo ir visų reikalingų dokumentų, duomenų ir (arba) informacijos gavimo dienos priima sprendimą įrašyti arba atsisakyti įrašyti asmenį į viešąjį nepriklausomų vartojimo kredito tarpininkų sąrašą ir apie tai raštu praneša pareiškėjui. Jeigu pateikti ne visi dokumentai, duomenys ir (arba) informacija ar pateikti dokumentai, duomenys ir (arba) informacija yra neišsamūs ir netikslūs, priežiūros institucija per jos nustatytą terminą paprašo pateikti trūkstamus ar patikslintus dokumentus, duomenis ir (arba) informaciją, reikalingus sprendimui priimti. Sprendimą įrašyti arba atsisakyti įrašyti asmenį į viešąjį nepriklausomų vartojimo kredito tarpininkų sąrašą priežiūros institucija priima ne vėliau kaip per 30 darbo dienų nuo trūkstamų ar patikslintų dokumentų, duomenų ir (arba) informacijos gavimo dienos. Asmuo įrašomas į viešąjį nepriklausomų vartojimo kredito tarpininkų sąrašą ne vėliau kaip per 2 darbo dienas nuo priežiūros institucijos sprendimo priėmimo dienos.
 
-4. Priežiūros institucija ir vartojimo kredito davėjai apie asmens įrašymą į šio straipsnio 1 ir 2 dalyse nurodytus sąrašus skelbia ir šią informaciją periodiškai atnaujina savo interneto svetainėse. Viešieji sąrašai tvarkomi priežiūros institucijos teisės aktuose nustatyta tvarka.
+4. Priežiūros institucija atsisako įrašyti asmenį į šio straipsnio 1 dalyje nurodytą viešąjį sąrašą, jeigu asmuo:
 
-Straipsnio pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+1) neatitinka šio straipsnio 2 dalyje nustatytų reikalavimų;
 
-25 straipsnis. Vartojimo kredito tarpininkų pareiga teikti informaciją
+2) nepateikia šio straipsnio 2 dalyje nurodytų dokumentų, duomenų ir (arba) informacijos, pateikia ne visus dokumentus, duomenis ir (arba) informaciją ir per priežiūros institucijos nustatytą terminą nepateikia trūkstamų dokumentų, duomenų ir (arba) informacijos arba pateikia neteisingus, neišsamius ir netikslius dokumentus, duomenis ir (arba) informaciją.
+
+5. Nepriklausomas vartojimo kredito tarpininkas apie informacijos, dokumentų ir (arba) duomenų, pateiktų pagal šio straipsnio reikalavimus, pakeitimą privalo nedelsdamas, ne vėliau kaip per 10 darbo dienų nuo pakeitimo paaiškėjimo dienos raštu informuoti priežiūros instituciją.
+
+6. Nepriklausomas vartojimo kredito tarpininkas išbraukiamas iš viešojo nepriklausomų vartojimo kredito tarpininkų sąrašo priežiūros institucijos sprendimu:
+
+1) nepriklausomo vartojimo kredito tarpininko prašymu;
+
+2) jeigu pastaruosius 12 mėnesių nepriklausomas vartojimo kredito tarpininkas nebevykdo vartojimo kredito tarpininko veiklos ir nebeteikia konsultacinių paslaugų arba nepradeda vykdyti nepriklausomo vartojimo kredito tarpininko veiklos ir teikti konsultacinių paslaugų per 12 mėnesių nuo jo įrašymo į viešąjį nepriklausomų vartojimo kredito tarpininkų sąrašą dienos;
+
+3) jeigu nepriklausomam vartojimo kredito tarpininkui yra iškelta bankroto byla arba bankroto procesas pradėtas ne teismo tvarka, jis likviduojamas ar pasibaigia kitais įstatymų nustatytais pagrindais;
+
+4) jeigu nepriklausomam vartojimo kredito tarpininkui taikoma šio įstatymo 59 straipsnio 5 punkte nustatyta poveikio priemonė.
+
+7. Nepriklausomas vartojimo kredito tarpininkas, priežiūros institucijos sprendimu išbrauktas iš viešojo nepriklausomų vartojimo kredito tarpininkų sąrašo šio straipsnio 6 dalies 1 punkte nurodytu atveju, gali būti vėl įrašytas į šį sąrašą šiame straipsnyje nustatyta tvarka. Nepriklausomas vartojimo kredito tarpininkas, priežiūros institucijos sprendimu išbrauktas iš viešojo nepriklausomų vartojimo kredito tarpininkų sąrašo šio straipsnio 6 dalies 2 punkte nurodytu atveju, gali būti vėl įrašytas į šį sąrašą ne anksčiau kaip po 1 metų nuo sprendimo išbraukti jį iš viešojo nepriklausomų vartojimo kredito tarpininkų sąrašo priėmimo dienos. Nepriklausomas vartojimo kredito tarpininkas, priežiūros institucijos sprendimu išbrauktas iš viešojo nepriklausomų vartojimo kredito tarpininkų sąrašo šio straipsnio 6 dalies 4 punkte nurodytu atveju, gali būti vėl įrašytas į šį sąrašą ne anksčiau kaip po 3 metų nuo sprendimo išbraukti jį iš viešojo nepriklausomų vartojimo kredito tarpininkų sąrašo priėmimo dienos.
+
+8. Nepriklausomas vartojimo kredito tarpininkas, nepradėjęs vykdyti vartojimo kredito tarpininko veiklos ir teikti konsultacinių paslaugų per 12 mėnesių nuo jo įrašymo į viešąjį nepriklausomų vartojimo kredito tarpininkų sąrašą dienos arba pastaruosius 12 mėnesių nebevykdantis vartojimo kredito tarpininko veiklos ir nebeteikiantis konsultacinių paslaugų, privalo apie tai nedelsdamas, ne vėliau kaip per 3 darbo dienas, praėjus nustatytam 12 mėnesių terminui, raštu pranešti priežiūros institucijai ir pateikti prašymą išbraukti jį iš viešojo nepriklausomų vartojimo kredito tarpininkų sąrašo.
+
+9. Priežiūros institucija viešąjį nepriklausomų vartojimo kredito tarpininkų sąrašą skelbia savo interneto svetainėje. Viešasis nepriklausomų vartojimo kredito tarpininkų sąrašas tvarkomas priežiūros institucijos teisės aktuose nustatyta tvarka.
+
+10. Šio straipsnio 2 dalyje nurodytų pateikiamų dokumentų turinio ir formos reikalavimus nustato priežiūros institucija.
+
+46 straipsnis. Viešasis vartojimo kredito davėjo vardu veikiančių vartojimo kredito tarpininkų sąrašas
+
+1. Asmuo turi teisę verstis vartojimo kredito tarpininko veikla, veikdamas vieno arba kelių vartojimo kredito davėjų vardu, t. y. kaip priklausomas tarpininkas, tik tada, kai vartojimo kredito davėjas jį įrašo į viešąjį vartojimo kredito davėjo vardu veikiančių vartojimo kredito tarpininkų sąrašą.
+
+2. Vartojimo kredito davėjas asmenį įrašo į viešąjį vartojimo kredito davėjo vardu veikiančių vartojimo kredito tarpininkų sąrašą nustatęs, kad šis asmuo, kai jis yra fizinis asmuo, arba šio asmens vadovai atitinka šio įstatymo 41 straipsnio 1 ir 6 dalyse nustatytus reikalavimus, išskyrus šio įstatymo 41 straipsnio 16 dalyje nustatytus atvejus.
+
+3. Kiekvienas vartojimo kredito davėjas privalo tvarkyti viešąjį jo vardu veikiančių vartojimo kredito tarpininkų sąrašą ir užtikrinti, kad jo vardu veiktų tik tokie asmenys, kurie šio straipsnio 2 dalyje nustatyta tvarka buvo įrašyti į jo tvarkomą viešąjį vartojimo kredito davėjo vardu veikiančių vartojimo kredito tarpininkų sąrašą.
+
+4. Vartojimo kredito davėjas viešąjį jo vardu veikiančių vartojimo kredito tarpininkų sąrašą skelbia savo interneto svetainėje. Pakeitus šio viešojo sąrašo duomenis, vartojimo kredito davėjas privalo atlikti atitinkamus pakeitimus savo interneto svetainėje ne vėliau kaip per 5 darbo dienas nuo duomenų pakeitimo dienos.
+
+5. Vartojimo kredito davėjas viešąjį vartojimo kredito davėjo vardu veikiančių vartojimo kredito tarpininkų sąrašą tvarko priežiūros institucijos nustatyta tvarka.
+
+47 straipsnis. Vartojimo kredito tarpininkų pareiga teikti informaciją
 
 1. Vartojimo kredito tarpininkai reklamoje ir dokumentuose, skirtuose vartojimo kredito gavėjams, privalo nurodyti savo įgaliojimų ribas, informuoti, ar teikia paslaugas veikdami išimtinai su vienu ar su keliais vartojimo kredito davėjais, ar yra nepriklausomi.
 
-2. Vartojimo kredito gavėjas turi būti informuotas apie vartojimo kredito tarpininkui mokamą atlygį. Susitarimas dėl šio atlygio turi būti sudarytas raštu patvariojoje laikmenoje prieš sudarant vartojimo kredito sutartį.
+2. Vartojimo kredito gavėjas turi būti informuotas apie vartojimo kredito tarpininkui mokamą atlygį. Susitarimas dėl šio atlygio turi būti sudaromas raštu popieriuje arba kitoje patvariojoje laikmenoje prieš sudarant vartojimo kredito sutartį.
 
 3. Vartojimo kredito tarpininkas apie vartojimo kredito gavėjo mokamą atlygį už jo paslaugas praneša vartojimo kredito davėjui, kad šis atlygį įtrauktų į bendros vartojimo kredito kainos metinę normą.
 
-251 straipsnis. Viešasis tarpusavio skolinimo platformos operatorių sąrašas
+48 straipsnis. Viešasis tarpusavio skolinimo platformos operatorių, veikiančių pagal šį įstatymą, sąrašas
 
-1. Teisę verstis tarpusavio skolinimo platformos operatoriaus veikla asmuo turi tik tada, kai priežiūros institucija įrašo jį į viešąjį tarpusavio skolinimo platformos operatorių sąrašą. Teisės verstis tarpusavio skolinimo platformos operatoriaus veikla neturi fiziniai asmenys ir pelno nesiekiantys asmenys.
+1. Teisę verstis tarpusavio skolinimo platformos operatoriaus veikla asmuo turi tik tada, kai priežiūros institucija įrašo jį į viešąjį tarpusavio skolinimo platformos operatorių, veikiančių pagal šį įstatymą, sąrašą (toliau – viešasis tarpusavio skolinimo platformos operatorių sąrašas).
 
-2. Tarpusavio skolinimo platformos operatoriaus vadovu, fiziniu arba juridiniu asmeniu ar kartu veikiančiu asmeniu, kuriam tiesiogiai ar netiesiogiai priklausančių balsavimo teisių arba įstatinio kapitalo dalis yra lygi arba viršija 20 procentų arba kuris gali daryti tiesioginį ir (arba) netiesioginį lemiamą poveikį, kaip tai apibrėžta Įmonių grupių konsoliduotosios atskaitomybės įstatyme, tarpusavio skolinimo platformos operatoriaus veiklai, negali būti asmuo, atitinkantis bent vieną iš šio įstatymo 22 straipsnio 2 dalyje nustatytų sąlygų.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
-[Nr. XIV-1477](../../pakeitimai/2022/XIV-1477.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23022
-
-3. Šio straipsnio 2 dalyje nurodytais kartu veikiančiais asmenimis laikomi du arba daugiau asmenų, kurie, remdamiesi aiškiai sudarytu ar numanomu žodiniu arba rašytiniu susitarimu, įgyvendina arba siekia įgyvendinti savo teises, turimas pagal šioje dalyje nurodytą tarpusavio skolinimo platformos operatoriaus įstatinio kapitalo ir (arba) balsavimo teisių dalį.
-
-31. Jeigu tarpusavio skolinimo platformos operatoriaus kvalifikuotąją įstatinio kapitalo ir (arba) balsavimo teisių dalį turi juridinis asmuo, šio juridinio asmens organų, išskyrus dalyvių susirinkimą, nariu negali būti asmuo, atitinkantis šio įstatymo 22 straipsnio 2 dalies 1 punkte nurodytą sąlygą.
-Papildyta straipsnio dalimi:
-[Nr. XIV-1477](../../pakeitimai/2022/XIV-1477.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23022
-
-4. Fizinis arba juridinis asmuo ar kartu veikiantys asmenys, nusprendę įsigyti tarpusavio skolinimo platformos operatoriaus balsavimo teisių ir (arba) įstatinio kapitalo dalį, lygią arba viršijančią 20 procentų, arba tokią dalį, kuri leistų fiziniam arba juridiniam asmeniui ar kartu veikiantiems asmenims daryti tiesioginį ir (arba) netiesioginį lemiamą poveikį tarpusavio skolinimo platformos operatoriaus veiklai, privalo pateikti priežiūros institucijai informaciją, reikalingą įvertinti, ar šie asmenys atitinka šio straipsnio 2 dalyje nustatytus reikalavimus. Tarpusavio skolinimo platformos operatoriaus balsavimo teisių arba įstatinio kapitalo dalies, lygios arba viršijančios 20 procentų, arba tokios dalies, kuri leistų fiziniam arba juridiniam asmeniui ar kartu veikiantiems asmenims daryti tiesioginį ir (arba) netiesioginį lemiamą poveikį tarpusavio skolinimo platformos operatoriaus veiklai, negali įsigyti fizinis arba juridinis asmuo ar kartu veikiantys asmenys, jeigu jie neatitinka šio straipsnio 2 dalyje nustatytų reikalavimų ir jeigu negautas priežiūros institucijos pritarimas įsigijimo sandoriui.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1477](../../pakeitimai/2022/XIV-1477.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23022
-
-41. Tarpusavio skolinimo platformos operatorius privalo pranešti priežiūros institucijai apie būsimą tarpusavio skolinimo platformos operatoriaus vadovo pasikeitimą ir pateikti informaciją, reikalingą įvertinti, ar naujai skiriamas arba planuojamas rinkti tarpusavio skolinimo platformos operatoriaus vadovas atitinka šio straipsnio 2 dalyje nustatytus reikalavimus. Tarpusavio skolinimo platformos operatoriaus vadovas gali pradėti eiti pareigas, jeigu jis atitinka šio straipsnio 2 dalyje nustatytus reikalavimus ir tik po to, kai priežiūros institucija pritaria jo kandidatūrai.
-Papildyta straipsnio dalimi:
-[Nr. XIV-1477](../../pakeitimai/2022/XIV-1477.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23022
-
-5. Šio straipsnio 4 ir 41 dalyse nurodyti priežiūros institucijos pritarimai išduodami šio įstatymo 22 straipsnio 51 ir 7 dalyse nustatyta tvarka.
-Straipsnio dalies pakeitimai:
-[Nr. XIV-1477](../../pakeitimai/2022/XIV-1477.md), 2022-11-03, paskelbta TAR 2022-11-16, i. k. 2022-23022
-
-6. Asmuo gali būti įrašytas į viešąjį tarpusavio skolinimo platformos operatorių sąrašą, jeigu jis atitinka šio įstatymo ir priežiūros institucijos teisės aktų reikalavimus ir pateikia priežiūros institucijai šiuos dokumentus, duomenis ir informaciją:
+2. Asmuo gali būti įrašytas į viešąjį tarpusavio skolinimo platformos operatorių sąrašą, jeigu jis atitinka šiame įstatyme nustatytus tarpusavio skolinimo platformos operatoriui taikomus reikalavimus ir priežiūros institucijai pateikia šioje dalyje nurodytus dokumentus, duomenis ir (arba) informaciją:
 
 1) prašymą įrašyti jį į viešąjį tarpusavio skolinimo platformos operatorių sąrašą;
 
-2) informaciją apie viešąjį registrą, kuriame priežiūros institucija gali patikrinti pagrindinius asmens duomenis. Priežiūros institucija prireikus turi teisę prašyti pateikti išplėstinį viešojo registro išrašą;
+2) informaciją apie registrą, kuriame priežiūros institucija gali patikrinti asmens pagrindinius duomenis – juridinio asmens pavadinimą, juridinio asmens kodą, teisinę formą, teisinį statusą, buveinės adresą, įregistravimo datą, vadovų tapatybės duomenis (vardą ir pavardę). Priežiūros institucija prireikus turi teisę prašyti pateikti išplėstinį registro išrašą;
 
-3) informaciją apie šio straipsnio 2 dalyje nurodytus asmenis ir dokumentus bei duomenis, patvirtinančius, kad jie atitinka šio straipsnio 2 dalyje nurodytus reikalavimus;
+3) informaciją apie šio įstatymo 41 straipsnio 1 ir 4 dalyse nurodytus asmenis, dokumentus ir duomenis, patvirtinančius, kad jie atitinka šio įstatymo 41 straipsnio 1, 4 ir 6 dalyse nustatytus reikalavimus;
 
-4) informaciją apie įstatinio kapitalo reikalavimų tenkinimą;
+4) informaciją apie nuosavo kapitalo reikalavimų, nustatytų šio įstatymo 53 straipsnyje, atitiktį;
 
-5) veiklos tęstinumo planą;
+5) tarpusavio skolinimo platformos operatoriaus veiklos modelio aprašymą;
 
-6) vartojimo kredito gavėjų kreditingumo vertinimo taisykles;
+6) veiklos tęstinumo planą, nurodytą šio įstatymo 52 straipsnio 6 punkte;
 
-7) informaciją apie registrus ir informacines sistemas, kuriuose tikrinamas vartojimo kredito gavėjų kreditingumas;
+7) vartojimo kredito gavėjų kreditingumo vertinimo ir atsakingojo skolinimo taisykles.
 
-8) tarpusavio skolinimo platformos operatoriaus vardu veikiančių vartojimo kredito tarpininkų sąrašą, jeigu asmuo naudojasi vartojimo kredito tarpininkų paslaugomis.
+3. Priežiūros institucija, išnagrinėjusi asmens prašymą įrašyti jį į viešąjį tarpusavio skolinimo platformos operatorių sąrašą ir pateiktus dokumentus, duomenis ir (arba) informaciją, ne vėliau kaip per 30 darbo dienų nuo prašymo ir visų reikalingų dokumentų, duomenų ir (arba) informacijos gavimo dienos priima sprendimą įrašyti arba atsisakyti įrašyti asmenį į viešąjį tarpusavio skolinimo platformos operatorių sąrašą ir apie tai raštu praneša pareiškėjui. Jeigu pateikti ne visi dokumentai, duomenys ir (arba) informacija ar pateikti dokumentai, duomenys ir (arba) informacija yra neišsamūs ir netikslūs, priežiūros institucija paprašo per jos nustatytą terminą pateikti trūkstamus ar patikslintus dokumentus, duomenis ir (arba) informaciją, reikalingus sprendimui priimti. Sprendimą įrašyti arba atsisakyti įrašyti asmenį į viešąjį tarpusavio skolinimo platformos operatorių sąrašą priežiūros institucija priima ne vėliau kaip per 30 darbo dienų nuo trūkstamų ar patikslintų dokumentų, duomenų ir (arba) informacijos gavimo dienos.
 
-Papildyta straipsniu:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+4. Priežiūros institucija atsisako įrašyti asmenį į viešąjį tarpusavio skolinimo platformos operatorių sąrašą, jeigu:
 
-PENKTASIS1 SKIRSNIS
+1) asmens parengtos vartojimo kredito gavėjų kreditingumo vertinimo ir atsakingojo skolinimo taisyklės neatitinka šio įstatymo 16 straipsnyje nustatytų reikalavimų ir jų įgyvendinimo tvarką nustatančių priežiūros institucijos teisės aktų;
+
+2) asmuo neatitinka šiame įstatyme nustatytų tarpusavio skolinimo platformos operatoriui taikomų reikalavimų ir jų įgyvendinimo tvarką nustatančių priežiūros institucijos teisės aktų;
+
+3) asmuo nepateikia šio straipsnio 2 dalyje nurodytų dokumentų, duomenų ir (arba) informacijos, pateikia ne visus dokumentus, duomenis ir (arba) informaciją ir per priežiūros institucijos nustatytą terminą dokumentų, duomenų ir (arba) informacijos nepapildo, pateikia neteisingus, neišsamius ir netikslius dokumentus, duomenis ir (arba) informaciją.
+
+5. Tarpusavio skolinimo platformos operatorius apie pagal šį straipsnį pateiktų dokumentų, duomenų ir (arba) informacijos, išskyrus šio straipsnio 2 dalies 4 punkte nurodytą informaciją apie nuosavo kapitalo reikalavimų, nustatytų šio įstatymo 53 straipsnyje, atitiktį, šio straipsnio 2 dalies 5 punkte nurodytą tarpusavio skolinimo platformos operatoriaus veiklos modelio aprašymą ir šio straipsnio 2 dalies 7 punkte nurodytas vartojimo kredito gavėjų kreditingumo vertinimo ir atsakingojo skolinimo taisykles, pakeitimą privalo nedelsdamas, ne vėliau kaip per 10 darbo dienų nuo pakeitimo paaiškėjimo dienos raštu informuoti priežiūros instituciją.
+
+6. Priežiūros institucija viešąjį tarpusavio skolinimo platformos operatorių sąrašą skelbia savo interneto svetainėje. Viešasis tarpusavio skolinimo platformos operatorių sąrašas tvarkomas priežiūros institucijos teisės aktuose nustatyta tvarka.
+
+7. Šio straipsnio 2 dalyje nurodytų pateikiamų dokumentų turinio ir formos reikalavimus nustato priežiūros institucija.
+
+49 straipsnis. Išbraukimas iš viešojo tarpusavio skolinimo platformos operatorių sąrašo
+
+1. Tarpusavio skolinimo platformos operatorius išbraukiamas iš viešojo tarpusavio skolinimo platformos operatorių sąrašo priežiūros institucijos sprendimu:
+
+1) tarpusavio skolinimo platformos operatoriaus prašymu;
+
+2) jeigu pastaruosius 12 mėnesių tarpusavio skolinimo platformos operatorius nebevykdo tarpusavio skolinimo platformos administravimo veiklos arba nepradeda jos vykdyti per 12 mėnesių nuo jo įrašymo į viešąjį tarpusavio skolinimo platformos operatorių sąrašą dienos;
+
+3) tarpusavio skolinimo platformos operatoriui yra iškelta bankroto byla arba bankroto procesas pradėtas ne teismo tvarka, jis likviduojamas ar pasibaigia kitais įstatymų, reglamentuojančių juridinių asmenų veiklą, nustatytais pagrindais;
+
+4) tarpusavio skolinimo platformos operatoriui taikoma šio įstatymo 59 straipsnio 5 punkte nustatyta poveikio priemonė.
+
+2. Tarpusavio skolinimo platformos operatorius turi teisę kreiptis į priežiūros instituciją dėl jo išbraukimo iš viešojo tarpusavio skolinimo platformos operatorių sąrašo ir privalo pateikti:
+
+1) prašymą išbraukti jį iš viešojo tarpusavio skolinimo platformos operatorių sąrašo;
+
+2) informaciją apie galiojančias vartojimo kredito sutartis – likusią grąžinti vartojimo kredito sumą pagal galiojančias vartojimo kredito sutartis ir bendrą galiojančių vartojimo kredito sutarčių skaičių, – jeigu tokių yra;
+
+3) informaciją apie teisių ir pareigų pagal galiojančias vartojimo kredito sutartis, jeigu tokių yra, perleidimą kitam tarpusavio skolinimo platformos operatoriui.
+
+3. Tarpusavio skolinimo platformos operatorius, pastaruosius 12 mėnesių nebevykdantis tarpusavio skolinimo platformos administravimo veiklos arba nepradėjęs jos vykdyti per 12 mėnesių nuo jo įrašymo į viešąjį tarpusavio skolinimo platformos operatorių sąrašą dienos, privalo apie tai nedelsdamas raštu pranešti priežiūros institucijai ir pateikti šio straipsnio 2 dalyje nurodytą informaciją.
+
+4. Šio straipsnio 1 dalies 1–3 punktuose nurodytais atvejais priežiūros institucija tarpusavio skolinimo platformos operatorių išbraukia iš viešojo tarpusavio skolinimo platformos operatorių sąrašo, jeigu tarpusavio skolinimo platformos operatorius neturi galiojančių vartojimo kredito sutarčių arba tarpusavio skolinimo platformos operatoriaus teisės ir pareigos pagal galiojančias vartojimo kredito sutartis yra perleistos kitam tarpusavio skolinimo platformos operatoriui.
+
+5. Tarpusavio skolinimo platformos operatorius, priežiūros institucijos sprendimu išbrauktas iš viešojo tarpusavio skolinimo platformos operatorių sąrašo šio straipsnio 1 dalies 1 punkte nurodytu atveju, gali būti vėl įrašytas į šį sąrašą šio įstatymo 48 straipsnyje nustatyta tvarka. Tarpusavio skolinimo platformos operatorius, priežiūros institucijos sprendimu išbrauktas iš viešojo tarpusavio skolinimo platformos operatorių sąrašo šio straipsnio 1 dalies 2 punkte nurodytu atveju, gali būti vėl įrašytas į šį sąrašą ne anksčiau kaip po 1 metų nuo sprendimo išbraukti jį iš viešojo tarpusavio skolinimo platformos operatorių sąrašo priėmimo dienos. Tarpusavio skolinimo platformos operatorius, išbrauktas iš viešojo tarpusavio skolinimo platformos operatorių sąrašo šio straipsnio 1 dalies 4 punkte nurodytu atveju, gali būti vėl įrašytas į šį sąrašą ne anksčiau kaip po 3 metų nuo sprendimo išbraukti jį iš viešojo tarpusavio skolinimo platformos operatorių sąrašo priėmimo dienos.
+
+VIII SKYRIUS
 TARPUSAVIO SKOLINIMAS
 
-252 straipsnis. Tarpusavio skolinimo reikalavimai
+50 straipsnis. Tarpusavio skolinimo reikalavimai
 
 1. Kai paskolos davėjas yra fizinis asmuo, jo vienam vartojimo kredito gavėjui vienoje tarpusavio skolinimo platformoje suteiktų ir negrąžintų vartojimo kreditų bendra suma negali viršyti 1 000 eurų.
 
 2. Šio straipsnio 1 dalyje nustatyto reikalavimo laikymąsi tarpusavio skolinimo platformoje privalo užtikrinti tos tarpusavio skolinimo platformos operatorius.
 
-Straipsnio pakeitimai:
-[Nr. XII-2770](../../pakeitimai/2016/XII-2770.md), 2016-11-10, paskelbta TAR 2016-11-17, i. k. 2016-26969
-[Nr. XV-822](../../pakeitimai/2026/XV-822.md), 2026-04-16, paskelbta TAR 2026-04-28, i. k. 2026-06936
+51 straipsnis. Reikalavimai tarpusavio skolinimo platformos operatoriui
 
-253 straipsnis. Reikalavimai tarpusavio skolinimo platformos operatoriui
+1. Tarpusavio skolinimo platformos operatoriui mutatis mutandis taikomos šio įstatymo nuostatos, kurios taikomos vartojimo kredito davėjui, išskyrus šio įstatymo 39 ir 40 straipsnių nuostatas.
 
-1. Tarpusavio skolinimo platformos operatoriui mutatis mutandis taikomos visos šiame įstatyme ir jo įgyvendinamuosiuose priežiūros institucijos teisės aktuose vartojimo kredito davėjui taikomos nuostatos, išskyrus šio įstatymo 22 straipsnio 1, 3, 4, 5 ir 6 dalių nuostatas.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
+2. Tarpusavio skolinimo platformos operatoriaus vadovui ir dalyviui mutatis mutandis taikomos šio įstatymo 41 straipsnio nuostatos, taikomos vartojimo kredito davėjo vadovui ir dalyviui.
 
-2. Tarpusavio skolinimo platformos operatoriui kiti įstatymai, reglamentuojantys finansinių paslaugų teikimą ir finansų įstaigų veiklą, jeigu tarpusavio skolinimo platformos operatorius yra finansų įstaiga, taip pat atitinkamos teisinės formos, kurios pagrindu tarpusavio skolinimo platformos operatorius veikia, asmeniui taikomi tiek, kiek šis įstatymas nenustato kitaip.
+3. Kiti įstatymai, reglamentuojantys finansinių paslaugų teikimą ir finansų įstaigų veiklą, jeigu tarpusavio skolinimo platformos operatorius yra finansų įstaiga, tarpusavio skolinimo platformos operatoriui, taip pat atitinkamos teisinės formos, kurios pagrindu tarpusavio skolinimo platformos operatorius veikia, asmeniui taikomi tiek, kiek šis įstatymas nenustato kitaip.
 
-3. Tarpusavio skolinimo platformos operatoriaus įstatinis kapitalas turi būti ne mažesnis kaip 40 000 eurų.
-TAR pastaba. 253 straipsnio 3 dalyje nurodyto įstatinio kapitalo reikalavimui nustatomas pereinamasis laikotarpis, t. y. iki 2016 m. gruodžio 31 d. tarpusavio skolinimo platformos operatoriaus įstatinis kapitalas turi būti ne mažesnis kaip 20 000 eurų, o nuo 2017 m. sausio 1 d. – 40 000 eurų.
+4. Ne mažiau kaip 50 procentų tarpusavio skolinimo platformos operatoriui paskolos davėjo ir (arba) vartojimo kredito gavėjo mokamo atlygio turi būti mokama išdėstant šiuos mokėjimus proporcingai iki vartojimo kredito sutarties galiojimo laikotarpio pabaigos. Šios dalies nuostatos netaikomos šio straipsnio 5 dalyje nurodytu atveju.
 
-4. Tarpusavio skolinimo platformos operatorius privalo parengti ir patvirtinti veiklos tęstinumo planą, numatantį priemones ir procedūras, skirtas užtikrinti, kad tarpusavio skolinimo platformos operatoriaus veikla būtų vykdoma nuolat ir nenutrūkstamai, taip pat užtikrinančias sklandų vartojimo kredito sutarčių administravimą ir nepertraukiamą sutartinių įsipareigojimų vykdymą nenumatytų aplinkybių atvejais.
+5. Šio straipsnio 4 dalyje nustatytas reikalavimas dėl atlygio mokėjimo netaikomas, kai tarpusavio skolinimo platformos operatorius kiekvienam vartojimo kredito gavėjui suteikia ne mažiau kaip 12 procentų bendros vartojimo kredito sumos ir užtikrina, kad per visą vartojimo kredito sutarties galiojimo laikotarpį tarpusavio skolinimo platformos operatoriaus pagal konkrečią vartojimo kredito sutartį vartojimo kredito gavėjui suteikta bendros vartojimo kredito sumos dalis sudarys ne mažiau kaip 12 procentų negrąžintos bendros vartojimo kredito sumos.
 
-5. Tarpusavio skolinimo platformos operatorius privalo nuolat laikytis šių reikalavimų:
+6. Jeigu vartojimo kredito gavėjas bankrutuoja, vartojimo kredito gavėjui dalį vartojimo kredito sumos suteikusio tarpusavio skolinimo platformos operatoriaus, kaip kreditoriaus, reikalavimai vartojimo kredito gavėjui tenkinami, kai visiškai patenkinami paskolos davėjų reikalavimai.
 
-1) sąžiningai, teisingai ir profesionaliai veikti geriausiomis paskolos davėjui ir vartojimo kredito gavėjui sąlygomis ir jų interesais, taip pat nediskriminuoti vartojimo kredito gavėjų ir paskolos davėjų;
+52 straipsnis. Tarpusavio skolinimo platformos operatoriaus veiklos reikalavimai
 
-2) veikti rūpestingai, profesionaliai ir atsargiai;
+Tarpusavio skolinimo platformos operatorius privalo:
 
-3) turėti ir naudoti veiklai reikalingas bei patikimas priemones ir procedūras;
+1) sąžiningai, rūpestingai, teisingai ir profesionaliai veikti geriausiomis paskolos davėjui ir vartojimo kredito gavėjui sąlygomis ir jų interesais;
 
-4) paskolos davėjui ir vartojimo kredito gavėjui pakankamai atskleisti su jais susijusią ir jiems reikalingą informaciją;
+2) nediskriminuoti vartojimo kredito gavėjų ir paskolos davėjų;
 
-5) įgyvendinti ir taikyti veiksmingas organizacines ir administracines priemones, skirtas užkirsti kelią interesų konfliktams, kurie galėtų neigiamai paveikti paskolos davėjų ir vartojimo kredito gavėjų interesus;
+3) turėti ir naudoti tarpusavio skolinimo platformos operatoriaus veiklai reikalingas patikimas priemones ir procedūras, kuriomis užtikrinama sklandi tarpusavio skolinimo veikla;
 
-6) vykdyti priežiūros institucijos nurodymus.
+4) atskleisti paskolos davėjui ir vartojimo kredito gavėjui su jų teisėmis ir pareigomis pagal sudarytas vartojimo kredito sutartis susijusią ir jiems reikalingą informaciją;
 
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
+5) turėti ir taikyti veiksmingas organizacines ir administracines interesų konfliktų, kurie galėtų neigiamai paveikti paskolos davėjų ir vartojimo kredito gavėjų interesus, vengimo, nustatymo ir valdymo priemones;
 
-6. Ne mažiau kaip 50 procentų tarpusavio skolinimo platformos operatoriui paskolos davėjo ir (arba) vartojimo kredito gavėjo mokamo atlygio turi būti mokama išdėstant šiuos mokėjimus proporcingai iki vartojimo kredito sutarties galiojimo laikotarpio pabaigos. Šios dalies nuostatos netaikomos šio straipsnio 61 dalyje nurodytu atveju.
-Straipsnio dalies pakeitimai:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
-[Nr. XV-822](../../pakeitimai/2026/XV-822.md), 2026-04-16, paskelbta TAR 2026-04-28, i. k. 2026-06936
+6) parengti ir patvirtinti veiklos tęstinumo planą, numatantį priemones ir procedūras, skirtas užtikrinti, kad tarpusavio skolinimo platformos operatoriaus veikla būtų vykdoma nuolat ir nenutrūkstamai, įskaitant sklandų vartojimo kredito sutarčių administravimą ir nepertraukiamą sutartinių įsipareigojimų vykdymą nenumatytomis aplinkybėmis;
 
-61. Šio straipsnio 6 dalyje nustatytas atlygio mokėjimo reikalavimas netaikomas tuo atveju, kai tarpusavio skolinimo platformos operatorius kiekvienam vartojimo kredito gavėjui suteikia ne mažiau kaip 12 procentų bendros vartojimo kredito sumos ir užtikrina, kad per visą vartojimo kredito sutarties galiojimo laikotarpį tarpusavio skolinimo platformos operatoriaus pagal konkrečią vartojimo kredito sutartį vartojimo kredito gavėjui suteikta bendros vartojimo kredito sumos dalis sudarys ne mažiau kaip 12 procentų negrąžintos bendros vartojimo kredito sumos. Vartojimo kredito gavėjo bankroto atveju tarpusavio skolinimo platformos operatoriaus, kaip kreditoriaus, reikalavimai vartojimo kredito gavėjui tenkinami po to, kai visiškai patenkinami paskolos davėjų reikalavimai.
-Papildyta straipsnio dalimi:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
-Straipsnio dalies pakeitimai:
-[Nr. XV-822](../../pakeitimai/2026/XV-822.md), 2026-04-16, paskelbta TAR 2026-04-28, i. k. 2026-06936
+7) nustatyti naudojimosi tarpusavio skolinimo platforma tvarką;
 
-7. Tarpusavio skolinimo platformos operatorius savo interneto svetainėje privalo skelbti šią informaciją:
+8) užtikrinti, kad informacija, duomenys ir dokumentai apie paskolos davėją, taip pat ikisutartinė, vartojimo kredito sutartyje pateikiama ir tarpusavio skolinimo platformos operatoriaus susirašinėjimo su paskolos davėju ir vartojimo kredito gavėju informacija, duomenys ir dokumentai, patvirtinantys gautus paskolos davėjo ir vartojimo kredito gavėjo sutikimus, patvirtinimo dokumentus ir kitą su vartojimo kredito suteikimu susijusią informaciją, būtų saugomi 10 metų nuo įsipareigojimų pagal vartojimo kredito sutartį įvykdymo dienos;
 
-1) tarpusavio skolinimo platformos operatoriaus pavadinimą, buveinės adresą ir duomenis ryšiui palaikyti;
+9) nustatyti antrinės rinkos tarpusavio skolinimo platformoje taisykles, jeigu jis ketina vykdyti antrinę rinką.
 
-2) informaciją apie organizacines ir administracines priemones, skirtas užkirsti kelią interesų konfliktams;
+53 straipsnis. Tarpusavio skolinimo platformos operatoriaus nuosavo kapitalo reikalavimai
 
-3) detalią išieškojimo vykdymo procedūrą vartojimo kredito gavėjui laiku nevykdant vartojimo kredito sutartyje numatytų finansinių įsipareigojimų;
+1. Asmuo, siekiantis būti įrašytas į viešąjį tarpusavio skolinimo platformos operatorių sąrašą, taip pat tarpusavio skolinimo platformos operatorius visą veiklos laikotarpį privalo atitikti reikalavimus, nustatytus šio straipsnio 2 dalyje.
 
-4) kitą priežiūros institucijos teisės aktuose nurodytą informaciją.
+2. Tarpusavio skolinimo platformos operatoriaus, kurio teisinė forma yra akcinė arba uždaroji akcinė bendrovė, nuosavas kapitalas, kurio sudėtis nustatyta Lietuvos Respublikos akcinių bendrovių įstatyme, turi būti ne mažesnis už didesnį iš šių dydžių:
 
-254 straipsnis. Papildomi informavimo sudarant vartojimo kredito sutartį reikalavimai
+1) 40 000 eurų;
+
+2) šio straipsnio 3 dalyje nustatyta tvarka apskaičiuotą nuosavo kapitalo poreikį.
+
+3. Tarpusavio skolinimo platformos operatorius pasibaigus kiekvieniems finansiniams metams privalo apskaičiuoti nuosavo kapitalo poreikį. Nuosavo kapitalo poreikis lygus 0,2 procento per tarpusavio skolinimo platformą suteiktų ir paskolos davėjams dar negrąžintų vartojimo kredito sumų dydžio.
+
+4. Jeigu tarpusavio skolinimo platformos operatorius, turintis priežiūros institucijos išduotą licenciją teikti kitas finansines paslaugas, išskyrus šio straipsnio 5 dalyje nurodytą atvejį, jas teikia ir savo prievoles užtikrina atitikdamas šio straipsnio 2 dalies nuostatas, jo nuosavas kapitalas, apskaičiuotas pagal kitas licencines finansines paslaugas reglamentuojančių teisės aktų reikalavimus, turi būti ne mažesnis už didesnį iš šių dydžių:
+
+1) 40 000 eurų;
+
+2) šio straipsnio 3 dalyje nustatyta tvarka apskaičiuotą nuosavo kapitalo poreikį;
+
+3) pagal kitas licencijuojamas finansines paslaugas reglamentuojančius teisės aktus apskaičiuotą kapitalo reikalavimų dydį.
+
+5. Šio straipsnio 1 dalis netaikoma, jeigu tarpusavio skolinimo platformos operatorius veikia pagal Mokėjimo įstaigų įstatymo ar Elektroninių pinigų ir elektroninių pinigų įstaigų įstatymo nustatyta tvarka išduotą licenciją ir jam pagal šiuos įstatymus taikomi šiuose įstatymuose nustatyti nuosavo kapitalo reikalavimai.
+
+6. Priežiūros institucija nustato šiame straipsnyje nurodytų reikalavimų patvirtinimo dokumentų ir informacijos teikimo priežiūros institucijai tvarką.
+
+54 straipsnis. Informacijos skelbimo reikalavimai
+
+1. Tarpusavio skolinimo platformos operatorius savo interneto svetainėje privalo skelbti šią informaciją:
+
+1) savo pavadinimą, buveinės adresą, duomenis ryšiui palaikyti ir aktyvią nuorodą į priežiūros institucijos interneto svetainėje skelbiamą viešąjį tarpusavio skolinimo platformos operatorių sąrašą;
+
+2) informaciją apie organizacines ir administracines interesų konfliktų, kurie galėtų neigiamai paveikti paskolos davėjų ir vartojimo kredito gavėjų interesus, vengimo, nustatymo ir valdymo priemones;
+
+3) savo patvirtintą naudojimosi tarpusavio skolinimo platforma tvarkos aprašą;
+
+4) savo patvirtintas antrinės rinkos tarpusavio skolinimo platformoje taisykles, jeigu jis ketina vykdyti antrinę rinką;
+
+5) savo taikomas klientų skundų nagrinėjimo taisykles, įskaitant informaciją apie galimybę dėl skundo ar ginčo nagrinėjimo kreiptis į kompetentingas institucijas, kartu pateikti aktyvią nuorodą į priežiūros institucijos interneto svetainėje skelbiamas vartotojų ir finansų rinkos dalyvių ginčų nagrinėjimo taisykles;
+
+6) detalią skolų išieškojimo vykdymo procedūrą, jeigu vartojimo kredito gavėjas nevykdo vartojimo kredito sutartyje nustatytų įsipareigojimų arba netinkamai juos vykdo;
+
+7) kitą priežiūros institucijos teisės aktuose nurodytą informaciją.
+
+2. Tarpusavio skolinimo platformos operatorius privalo užtikrinti, kad tarpusavio skolinimo platformoje skelbiama informacija būtų aiški, neklaidinanti ir aktuali.
+
+55 straipsnis. Papildomi informavimo sudarant vartojimo kredito sutartį reikalavimai
 
 1. Iki vartojimo kredito sutarties sudarymo tarpusavio skolinimo platformos operatorius, be kitos šiame įstatyme nurodytos informacijos, paskolos davėjui privalo pateikti šią informaciją:
 
-1) paskolos davėjui tarpusavio skolinimo platformos operatoriaus taikomus visus mokesčius ir kitus mokėjimus;
+1) paskolos davėjui tarpusavio skolinimo platformos operatoriaus taikomus mokėjimus ir kitas išlaidas;
 
-2) vartojimo kredito gavėjo kreditingumo vertinimo rezultatus;
+2) tarpusavio skolinimo platformos operatoriaus atlikto vartojimo kredito gavėjo kreditingumo vertinimo rezultatus;
 
-3) detalią išieškojimo vykdymo procedūrą vartojimo kredito gavėjui laiku nevykdant vartojimo kredito sutartyje numatytų finansinių įsipareigojimų;
+3) detalią skolų išieškojimo vykdymo procedūrą, jeigu vartojimo kredito gavėjas nevykdo vartojimo kredito sutartyje nustatytų įsipareigojimų arba juos vykdo netinkamai;
 
-4) informaciją apie tarpusavio skolinimo platformos operatoriaus veiklos tęstinumo planą;
+4) tarpusavio skolinimo platformos operatoriaus veiklos tęstinumo planą;
 
-5) informaciją apie tai, ar paskolos davėjas turi teisę perleisti reikalavimą ar jo dalį kitam asmeniui;
+5) reikalavimo ar jo dalies perleidimo pagal vartojimo kredito sutartį aplinkybes ir (arba) sąlygas;
 
-6) kitas paskolos davėjo, vartojimo kredito gavėjo ir tarpusavio skolinimo platformos operatoriaus teises ir pareigas, susijusias su tarpusavio skolinimu.
+6) apie kitas paskolos davėjo, vartojimo kredito gavėjo ir tarpusavio skolinimo platformos operatoriaus teises ir pareigas, susijusias su tarpusavio skolinimu.
 
-2. Iki vartojimo kredito sutarties sudarymo tarpusavio skolinimo platformos operatorius privalo supažindinti paskolos davėją su paskolos davėjo prisiimama rizika (operatoriaus nemokumo rizika, pasitraukimo iš veiklos rizika, interesų konflikto rizika, vartojimo kredito gavėjo nemokumo rizika, netinkamo vartojimo kredito sutarties vykdymo rizika ir kitomis konkrečiam tarpusavio skolinimo platformos operatoriui ir jo veiklai būdingomis rizikos rūšimis).
+2. Iki vartojimo kredito sutarties sudarymo tarpusavio skolinimo platformos operatorius privalo paskolos davėją supažindinti su paskolos davėjo prisiimama rizika – operatoriaus nemokumo rizika, pasitraukimo iš veiklos rizika, interesų konflikto rizika, vartojimo kredito gavėjo nemokumo rizika, netinkamo vartojimo kredito sutarties vykdymo rizika ir kitų konkrečiam tarpusavio skolinimo platformos operatoriui ir jo veiklai būdingų rūšių rizika.
 
 3. Iki vartojimo kredito sutarties sudarymo tarpusavio skolinimo platformos operatorius, be kitos šiame įstatyme nurodytos informacijos, vartojimo kredito gavėjui privalo pateikti informaciją apie vartojimo kredito gavėjo, paskolos davėjo ir tarpusavio skolinimo platformos operatoriaus teises ir pareigas, susijusias su tarpusavio skolinimu.
 
-4. Priežiūros institucija turi teisę detalizuoti tarpusavio skolinimo, tarpusavio skolinimo platformos ir tarpusavio skolinimo platformos operatoriaus veiklos reikalavimus.
+4. Priežiūros institucija turi teisę nustatyti tarpusavio skolinimo, tarpusavio skolinimo platformos ir tarpusavio skolinimo platformos operatoriaus veiklos reikalavimų įgyvendinimo tvarką.
 
-Papildyta skirsniu:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+IX SKYRIUS
+VARTOJIMO KREDITO DAVĖJŲ, VARTOJIMO KREDITO TARPININKŲ IR TARPUSAVIO SKOLINIMO PLATFORMOS OPERATORIŲ VEIKLOS PRIEŽIŪRA IR ATSAKOMYBĖ UŽ ŠIO ĮSTATYMO PAŽEIDIMUS
 
-šeštasis SKIRSNIS
-ATSAKOMYBĖ UŽ ŠIO ĮSTATYMO PAŽEIDIMUS IR ŠIO ĮSTATYMO PAŽEIDIMŲ NAGRINĖJIMO TVARKA
+56 straipsnis. Priežiūros institucijos funkcijos, teisės ir pareigos
 
-26 straipsnis. Neteko galios nuo 2018-06-15
-Straipsnio naikinimas:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
+1. Priežiūros institucija atlieka vartojimo kreditų teikimo veiklos, vartojimo kredito tarpininko veiklos ir tarpusavio skolinimo platformos operatoriaus veiklos priežiūrą.
 
-27 straipsnis. Neteko galios nuo 2018-06-15
-Straipsnio naikinimas:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
+2. Priežiūros institucija nevykdo šiame įstatyme ir kituose teisės aktuose nustatytų asmens duomenų apsaugos užtikrinimo reikalavimų ir su registrais ir informacinėmis sistemomis susijusių reikalavimų laikymosi priežiūros.
 
-28 straipsnis. Priežiūros institucijos funkcijos, teisės ir pareigos
-
-1. Priežiūros institucija atlieka vartojimo kredito teikimo veiklos, vartojimo kredito tarpininko veiklos ir tarpusavio skolinimo platformos operatoriaus veiklos priežiūrą. Ši priežiūra neapima kitos į viešąjį vartojimo kredito davėjų, viešąjį nepriklausomų vartojimo kredito tarpininkų, viešąjį vartojimo kredito davėjo vardu veikiančių tarpininkų arba viešąjį tarpusavio skolinimo platformos operatorių sąrašą įrašytų asmenų vykdomos veiklos, kurios nereglamentuoja šis įstatymas.
-
-2. Priežiūros institucija, vykdydama šio straipsnio 1 dalyje nurodytą priežiūrą, atlieka šias funkcijas:
+3. Priežiūros institucija, vykdydama šio straipsnio 1 dalyje nurodytą priežiūrą, atlieka šias funkcijas:
 
 1) įrašo asmenis į viešąjį vartojimo kredito davėjų sąrašą ir iš jo išbraukia;
 
@@ -1110,66 +1351,37 @@ Straipsnio naikinimas:
 
 5) tvarko Asmenų, dėl kurių yra pateikti prašymai neleisti jiems sudaryti vartojimo kredito sutarčių, sąrašą;
 
-6) atlieka kitas šiame ir kituose įstatymuose nustatytas funkcijas.
+6) atlieka kitas šiame ir kituose finansų rinką reglamentuojančiuose įstatymuose nustatytas funkcijas.
 
-3. Priežiūros institucija, nustačiusi ar turėdama pagrindą įtarti teisės aktų, kurių laikymosi priežiūra priskirta jos kompetencijai, pažeidimus, vartojimo kredito davėjo, jo tarpininko arba tarpusavio skolinimo platformos operatoriaus veiklos trūkumus, taip pat jei kyla grėsmė visuomenės ir (arba) vartojimo kredito gavėjų interesams, Lietuvos banko įstatymo nustatyta tvarka vartojimo kredito davėjui, vartojimo kredito tarpininkui arba tarpusavio skolinimo platformos operatoriui duoda šiuos privalomus nurodymus:
+4. Priežiūros institucija, nustačiusi ar turėdama pagrindą įtarti šio įstatymo ir kitų finansų rinką reglamentuojančių teisės aktų, kurių laikymosi priežiūra priskirta jos kompetencijai, pažeidimų, vartojimo kredito davėjo, jo tarpininko arba tarpusavio skolinimo platformos operatoriaus veiklos trūkumų, taip pat jeigu kyla grėsmė visuomenės ir (arba) vartojimo kredito gavėjų interesams, Lietuvos Respublikos Lietuvos banko įstatymo nustatyta tvarka vartojimo kredito davėjui, vartojimo kredito tarpininkui arba tarpusavio skolinimo platformos operatoriui duoda šiuos privalomus nurodymus:
 
 1) per priežiūros institucijos nustatytą terminą pašalinti teisės aktų pažeidimus arba veiklos trūkumus;
 
-2) atkurti iki teisės aktų pažeidimo buvusią padėtį;
+2) atkurti iki šio įstatymo ir kitų finansų rinką reglamentuojančių teisės aktų, kurių laikymosi priežiūra priskirta jos kompetencijai, pažeidimo buvusią padėtį;
 
 3) laikinai uždrausti vartojimo kredito davėjui, vartojimo kredito tarpininkui arba tarpusavio skolinimo platformos operatoriui sudaryti vartojimo kredito sutartis;
 
-4) priežiūros institucijai pateikti papildomą informaciją arba teikti dažniau, negu nustatyta teisės aktuose, informaciją, reikalingą priežiūros funkcijoms atlikti;
+4) jai pateikti papildomą informaciją arba teikti dažniau, negu nustatyta teisės aktuose, informaciją, reikalingą priežiūros funkcijoms atlikti;
 
 5) viešai atskleisti papildomą informaciją;
 
 6) atlikti kitus veiksmus arba neatlikti tam tikrų veiksmų, kad būtų pašalinti teisės aktų pažeidimai arba veiklos trūkumai.
 
-4. Vartojimo kredito davėjai, vartojimo kredito tarpininkai ir tarpusavio skolinimo platformos operatoriai privalo vykdyti šio straipsnio 3 dalyje nustatytus privalomus nurodymus priežiūros institucijos nustatytais terminais ir nedelsdami, ne vėliau kaip kitą darbo dieną po nurodymo įvykdymo, apie tai raštu pranešti priežiūros institucijai.
+5. Vartojimo kredito davėjai, vartojimo kredito tarpininkai ir tarpusavio skolinimo platformos operatoriai privalo vykdyti šio straipsnio 4 dalyje nustatytus privalomus nurodymus priežiūros institucijos nustatytais terminais ir nedelsdami, ne vėliau kaip kitą darbo dieną po nurodymo įvykdymo apie tai raštu pranešti priežiūros institucijai.
 
-Straipsnio pakeitimai:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
+6. Priežiūros institucija nustato bendros vartojimo kredito kainos metinės normos apskaičiavimo tvarką.
 
-281 straipsnis. Priežiūros tikslu gautos informacijos apsauga
+57 straipsnis. Priežiūros tikslu gautos informacijos apsauga
 
 Informacijos, kurią priežiūros institucija gauna priežiūros tikslu, apsaugai taikomos Lietuvos banko įstatymo 43 straipsnio nuostatos.
 
-Papildyta straipsniu:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
-
-282 straipsnis. Priežiūros institucijos atliekami patikrinimai
+58 straipsnis. Priežiūros institucijos atliekami patikrinimai
 
 1. Priežiūros institucija organizuoja ir atlieka patikrinimus, kad nustatytų, ar laikomasi šio įstatymo ir kitų teisės aktų, kurių laikymosi priežiūra priskirta jos kompetencijai.
 
-2. Reikalavimai priežiūros institucijos rengiamiems patikrinimams yra numatyti Lietuvos banko įstatymo 421 straipsnyje. Atlikdami patikrinimą, priežiūros institucijos tarnautojai turi Lietuvos banko įstatyme ir šiame įstatyme nustatytas teises.
+2. Priežiūros institucijos atliekamų patikrinimų reikalavimai nustatyti Lietuvos banko įstatymo 421 straipsnyje. Atlikdami patikrinimą, priežiūros institucijos tarnautojai turi Lietuvos banko įstatyme ir šiame įstatyme nustatytas teises.
 
-Papildyta straipsniu:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
-
-29 straipsnis. Neteko galios nuo 2018-06-15
-Straipsnio naikinimas:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
-
-30 straipsnis. Neteko galios nuo 2018-06-15
-Straipsnio naikinimas:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
-
-31 straipsnis. Neteko galios nuo 2018-06-15
-Straipsnio naikinimas:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
-
-32 straipsnis. Neteko galios nuo 2018-06-15
-Straipsnio naikinimas:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
-
-33 straipsnis. Neteko galios nuo 2018-06-15
-Straipsnio naikinimas:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
-Straipsnio pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
-
-331 straipsnis. Priežiūros institucijos taikomos poveikio priemonės
+59 straipsnis. Priežiūros institucijos taikomos poveikio priemonės
 
 Priežiūros institucija taiko asmenims šias poveikio priemones:
 
@@ -1179,37 +1391,31 @@ Priežiūros institucija taiko asmenims šias poveikio priemones:
 
 3) skiria šio įstatymo nustatytas pinigines baudas;
 
-4) įpareigoja vartojimo kredito davėją arba tarpusavio skolinimo platformos operatorių pakeisti vadovą;
+4) įpareigoja vartojimo kredito davėją, vartojimo kredito tarpininką arba tarpusavio skolinimo platformos operatorių pakeisti vadovą;
 
-5) išbraukia asmenį iš viešojo vartojimo kredito davėjų, viešojo nepriklausomų vartojimo kredito tarpininkų arba viešojo tarpusavio skolinimo platformos operatorių sąrašo.
+5) išbraukia asmenį iš viešojo vartojimo kredito davėjų sąrašo, viešojo nepriklausomų vartojimo kredito tarpininkų sąrašo arba viešojo tarpusavio skolinimo platformos operatorių sąrašo.
 
-Papildyta straipsniu:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
-
-332 straipsnis. Poveikio priemonių taikymo pagrindai ir tvarka
+60 straipsnis. Poveikio priemonių taikymo pagrindai ir tvarka
 
 1. Šiame įstatyme nustatytos poveikio priemonės taikomos, kai yra bent vienas iš šių pagrindų:
 
-1) vartojimo kredito teikimo veikla vykdoma asmens, neįrašyto į viešąjį vartojimo kredito davėjų, viešąjį nepriklausomų vartojimo kredito tarpininkų, viešąjį vartojimo kredito davėjo vardu veikiančių tarpininkų arba viešąjį tarpusavio skolinimo platformos operatorių sąrašą, arba atliekami kiti veiksmai ar veikla, kuriuos draudžia šis įstatymas;
+1) vartojimo kreditų teikimo veikla vykdoma asmens, neįrašyto į viešąjį vartojimo kredito davėjų, viešąjį nepriklausomų vartojimo kredito tarpininkų, viešąjį vartojimo kredito davėjo vardu veikiančių vartojimo kredito tarpininkų arba viešąjį tarpusavio skolinimo platformos operatorių sąrašą, arba atliekami kiti veiksmai ar vykdoma veikla, kuriuos draudžia šis įstatymas;
 
 2) vartojimo kredito davėjas, vartojimo kredito tarpininkas arba tarpusavio skolinimo platformos operatorius į viešąjį vartojimo kredito davėjų, viešąjį nepriklausomų vartojimo kredito tarpininkų arba viešąjį tarpusavio skolinimo platformos operatorių sąrašą buvo įrašytas priežiūros institucijai pateikus klaidingą informaciją arba pasinaudojus kitomis neteisėtomis priemonėmis;
 
-3) nustatytais terminais nepateikiama šio įstatymo, kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, nustatyta ar priežiūros institucijos pareikalauta informacija arba pateikiama neišsami, neteisinga arba netiksli informacija;
+3) nustatytais terminais nepateikiama šio įstatymo, kitų finansų rinką reglamentuojančių teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, nustatyta ar priežiūros institucijos pareikalauta informacija arba pateikiama neišsami, neteisinga arba netiksli informacija;
 
-4) nustatyta tvarka nevykdomi arba netinkamai vykdomi priežiūros institucijos pagal šio įstatymo 28 straipsnį duoti privalomi nurodymai;
+4) nustatyta tvarka nevykdomi arba netinkamai vykdomi priežiūros institucijos pagal šio įstatymo 56 straipsnio 4 dalį duoti privalomi nurodymai;
 
 5) nebetenkinamos sąlygos, kuriomis remiantis asmuo buvo įrašytas į viešąjį vartojimo kredito davėjų, viešąjį nepriklausomų vartojimo kredito tarpininkų arba viešąjį tarpusavio skolinimo platformos operatorių sąrašą;
 
 6) trukdoma priežiūros institucijai arba jos įgaliotiems asmenims atlikti patikrinimus;
 
-7) padaromi kiti šio įstatymo arba kitų teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, pažeidimai.
+7) padaroma kitų šio įstatymo arba kitų finansų rinką reglamentuojančių teisės aktų, kurių laikymosi priežiūra priskirta priežiūros institucijos kompetencijai, pažeidimų.
 
 2. Poveikio priemonių taikymo tvarką nustato Lietuvos banko įstatymas.
 
-Papildyta straipsniu:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
-
-34 straipsnis. Baudos
+61 straipsnis. Baudos
 
 1. Priežiūros institucija skiria baudas:
 
@@ -1217,325 +1423,294 @@ Papildyta straipsniu:
 
 2) juridinio asmens vadovams ir kitiems fiziniams asmenims - iki 25 000 eurų.
 
-2. Juridinio asmens bendrosios metinės pajamos, pagal kurias nustatomas skiriamos baudos dydis, nustatomos pagal paskutinių sudarytų (pasirašytų) metinių finansinių ataskaitų duomenis. Jeigu juridinis asmuo priklauso patronuojančiajai įmonei, kaip ji apibrėžta Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymo 2 straipsnio 22 dalyje, bendrosios metinės pajamos, pagal kurias nustatomas skiriamos baudos dydis, yra pajamos, nurodytos pagrindinės patronuojančiosios įmonės paskutinėse sudarytose (pasirašytose) metinėse konsoliduotosiose finansinėse ataskaitose.
+2. Juridinio asmens bendrosios metinės pajamos, pagal kurias nustatomas skiriamos baudos dydis, nustatomos pagal juridinio asmens paskutinių sudarytų (pasirašytų) metinių finansinių ataskaitų duomenis. Jeigu juridinis asmuo priklauso patronuojančiajai įmonei, bendrosios metinės pajamos, pagal kurias nustatomas skiriamos baudos dydis, yra pajamos, nurodytos pagrindinės patronuojančiosios įmonės paskutinėse sudarytose (pasirašytose) metinėse konsoliduotosiose finansinėse ataskaitose.
 
-3. Jeigu dėl šio įstatymo 332 straipsnio 1 dalyje išvardytų pažeidimų buvo neteisėtai gauta pajamų, kitokios turtinės naudos, išvengta nuostolių ar padaryta žalos ir šių pajamų, kitokios turtinės naudos, išvengtų nuostolių ar padarytos žalos dydis, jeigu jį įmanoma nustatyti, viršijo šio straipsnio 1 arba 4 dalyje nurodytus baudų dydžius, priežiūros institucija skiria baudą iki dvigubo neteisėtai gautų pajamų, kitokios turtinės naudos, išvengtų nuostolių ar padarytos žalos dydžio.
+3. Jeigu dėl šio įstatymo 60 straipsnio 1 dalyje išvardytų pažeidimų buvo neteisėtai gauta pajamų, kitokios turtinės naudos, išvengta nuostolių ar padaryta žalos ir šių pajamų, kitokios turtinės naudos, išvengtų nuostolių ar padarytos žalos dydis, jeigu jį įmanoma nustatyti, viršijo šio straipsnio 1 arba 4 dalyje nurodytus baudų dydžius, priežiūros institucija skiria baudą iki dvigubo neteisėtai gautų pajamų, kitokios turtinės naudos, išvengtų nuostolių ar padarytos žalos dydžio.
 
-4. Tais atvejais, kai sunku ar neįmanoma nustatyti juridinio asmens bendrųjų metinių pajamų arba kai juridinio asmens bendrosios metinės pajamos yra mažesnės negu vienas milijonas eurų, priežiūros institucija vietoj šio straipsnio 1 dalies 1 punkte nurodytos baudos juridiniam asmeniui skiria iki 100 000 eurų baudą.
+4. Kai sunku nustatyti juridinio asmens bendrąsias metines pajamas ar jų nustatyti neįmanoma arba kai juridinio asmens bendrosios metinės pajamos yra mažesnės negu 1 milijonas eurų, priežiūros institucija vietoj šio straipsnio 1 dalies 1 punkte nurodytos baudos juridiniam asmeniui skiria iki 100 000 eurų baudą.
 
-5. Šio įstatymo 332 straipsnio 1 dalies 4 punkte nurodytais atvejais priežiūros institucija už kiekvieną privalomo nurodymo nevykdymo ar netinkamo vykdymo dieną skiria baudą iki vieno procento bendrųjų metinių pajamų, o tais atvejais, kai sunku ar neįmanoma nustatyti bendrųjų metinių pajamų, – iki 1 500 eurų.
+5. Šio įstatymo 60 straipsnio 1 dalies 4 punkte nurodytais atvejais priežiūros institucija už kiekvieną privalomo nurodymo nevykdymo ar netinkamo vykdymo dieną skiria baudą iki 1 procento bendrųjų metinių pajamų, o tais atvejais, kai sunku nustatyti bendrąsias metines pajamas ar jų nustatyti neįmanoma, – iki 1 500 eurų.
 
 6. Baudos apskaičiuojamos vadovaujantis Lietuvos banko įstatymo 433 straipsnyje nustatyta tvarka.
 
-Straipsnio pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
+X SKYRIUS
+BAIGIAMOSIOS NUOSTATOS
 
-35 straipsnis. Neteko galios nuo 2018-06-15
-Straipsnio naikinimas:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
-Straipsnio pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
-
-36 straipsnis. Neteko galios nuo 2018-06-15
-Straipsnio naikinimas:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
-Straipsnio pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
-
-37 straipsnis. Neteko galios nuo 2018-06-15
-Straipsnio naikinimas:
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
-Straipsnio pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
-
-SEPTINTASIS SKIRSNIS BAIGIAMOSIOS NUOSTATOS
-
-38 straipsnis. Šiame įstatyme nustatytų teisių atsisakymo negaliojimas ir kreipimasis į ginčus nagrinėjančias institucijas
+62 straipsnis. Šiame įstatyme nustatytų teisių atsisakymo negaliojimas ir kreipimasis į ginčus nagrinėjančias institucijas
 
 1. Šiame įstatyme vartojimo kredito gavėjams suteiktų teisių atsisakymas negalioja.
 
-2. Vartotojų ginčai su vartojimo kredito davėju, vartojimo kredito tarpininku ir tarpusavio skolinimo platformos operatoriumi nagrinėjami Lietuvos banko įstatyme nustatyta tvarka.
-Straipsnio dalies pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
-[Nr. XIII-1241](../../pakeitimai/2018/XIII-1241.md), 2018-06-05, paskelbta TAR 2018-06-14, i. k. 2018-09853
+2. Vartotojų ginčai su vartojimo kredito davėju, vartojimo kredito tarpininku, tarpusavio skolinimo platformos operatoriumi nagrinėjami Lietuvos banko įstatyme nustatyta tvarka.
 
-39 straipsnis. Užsienio valstybės teisės taikymas vartojimo kredito sutartims
+63 straipsnis. Užsienio valstybės teisės taikymas vartojimo kredito sutartims
 
 Aplinkybė, kad vartojimo kredito sutarties šalys susitarimu pasirinko vartojimo kredito sutarčiai taikytiną užsienio valstybės teisę, nėra pagrindas atsisakyti šiame įstatyme nustatytos vartojimo kredito gavėjų apsaugos, jeigu vartojimo kredito sutartis yra susijusi su vienos ar daugiau valstybių narių teritorija.
-
-40 straipsnis. Nuostatos, susijusios su naryste Europos Sąjungoje
-
-1. Priežiūros institucija Europos Komisiją turi informuoti apie:
-
-1) tai, kad Lietuvos Respublikoje prašymus dėl šio įstatymo pažeidimų nagrinėja ir poveikio priemones už šio įstatymo pažeidimus taiko priežiūros institucija;
-Straipsnio punkto pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
-
-2) šio įstatymo 3 straipsnio 5 ir 6 dalių, 17 straipsnio 4 dalies nuostatas.
-
-2. Priežiūros institucija savo interneto svetainėje skelbia informaciją apie valstybių narių sprendimus pasinaudoti išimtimis, numatytomis 2008 m. balandžio 23 d. Europos Parlamento ir Tarybos direktyvoje 2008/48/EB dėl vartojimo kredito sutarčių ir panaikinančioje Tarybos direktyvą 87/102/EEB.
-
-41 straipsnis. Įstatymo įgyvendinimas
-
-Šio įstatymo nuostatos netaikomos vartojimo kredito sutartims, sudarytoms iki 2011 m. balandžio 1 d., išskyrus šio įstatymo 12, 13, 14 straipsnių nuostatas, 18 straipsnio 1 dalies nuostatą dėl vartojimo kredito gavėjui periodiškai teikiamos šio įstatymo 6 straipsnio 2 dalies 5 punkte nurodytos informacijos ir 18 straipsnio 2 dalies nuostatas, kurios taikomos iki 2011 m. balandžio 1 d. sudarytoms neterminuotoms vartojimo kredito sutartims.
-
-42 straipsnis. Bendros vartojimo kredito kainos metinės normos apskaičiavimo tvarka
-
-Bendros vartojimo kredito kainos metinės normos apskaičiavimo tvarką nustato priežiūros institucija.
 
 Skelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.
 
 RESPUBLIKOS PREZIDENTĖ                                                      DALIA GRYBAUSKAITĖ
 
-Lietuvos Respublikos vartojimo kredito įstatymo
+Lietuvos Respublikos
+vartojimo kredito įstatymo
 1 priedas
+
+(Standartinės informacijos apie vartojimo kreditą forma)
 
 STANDARTINĖ INFORMACIJA APIE VARTOJIMO KREDITĄ
 
-1. Standartinės informacijos apie vartojimo kreditą formos laukeliuose su nuoroda „jei taikoma“ vartojimo kredito davėjas privalo įrašyti atitinkamą konkrečią informaciją apie siūlomą vartojimo kreditą, o kai informacija su nuoroda „jei taikoma“ siūlomam vartojimo kreditui netinka, ją išbraukti (dalį ar visą). Laužtiniuose skliaustuose vartojimo kredito davėjui pateikiami paaiškinimai, kokią informaciją atitinkamame formos laukelyje reikia pateikti. Ženklu * pažymėtos informacijos vartojimo kredito davėjas neprivalo teikti.
+1. Standartinės informacijos apie vartojimo kreditą formos laukuose su nuoroda „jeigu taikoma“ vartojimo kredito davėjas privalo įrašyti konkrečią informaciją apie siūlomą vartojimo kreditą, o kai informacija su nuoroda „jeigu taikoma“ siūlomam vartojimo kreditui netinka, ją išbraukti (dalį ar visą). Kursyvu pateikti paaiškinimai skirti padėti vartojimo kredito gavėjui geriau suprasti pateikiamus skaičius. Laužtiniuose skliaustuose vartojimo kredito davėjui arba vartojimo kredito tarpininkui pateikiami paaiškinimai, kokią informaciją reikia pateikti atitinkamame formos lauke. Ženklu * pažymėtos informacijos vartojimo kredito davėjas neprivalo teikti.
 
-2. Standartinės informacijos apie vartojimo kreditą formoje turi būti nurodyta:
+2. Standartinės informacijos apie vartojimo kreditą formos pirmame puslapyje turi būti nurodyta:
 
-2.1. vartojimo kredito davėjo ir (ar) vartojimo kredito tarpininko pavadinimas ir buveinės adresas; kai vartojimo kredito tarpininkas yra fizinis asmuo, – jo vardas, pavardė, gyvenamosios vietos adresas:
-
- Vartojimo kredito davėjas   Adresas   Telefono numeris* Elektroninio pašto adresas* Fakso numeris* Interneto svetainė*
- [Pavadinimas]   [Adresas, kurį turi naudoti vartojimo kredito gavėjas]
-
- Jei taikoma
-
- Vartojimo kredito tarpininkas
- [Vardas ir pavardė (pavadinimas)]
-
- Adresas   Telefono numeris* Elektroninio pašto adresas* Fakso numeris* Interneto svetainė*
- [Adresas, kurį turi naudoti vartojimo kredito gavėjas]
-
-2.2. vartojimo kredito pagrindinių ypatybių apibūdinimas:
-
- Kredito rūšis
-
- Bendra vartojimo kredito suma   Limitas arba suma, kurią galima naudoti pagal vartojimo kredito sutartį
-
- Lėšų išmokėjimo sąlygos   Kokiu būdu ir kada Jums išmokės vartojimo kreditą
-
- Vartojimo kredito sutarties trukmė
-
- Dalinių įmokų mokėjimas ir (tam tikrais atvejais) paskirstymo tvarka
- Jūs turėsite sumokėti: [Vartojimo kredito gavėjui privalomų įmokų dydis, jų skaičius ir periodiškumas]   Palūkanos ir (arba) mokesčiai mokami tokia tvarka:
-
- Bendra vartojimo kredito suma, kurią Jūs turėsite sumokėti   Suteiktas vartojimo kreditas ir taikomos palūkanos, taip pat kitos su vartojimo kreditu susijusios Jūsų išlaidos
- [Bendra vartojimo kredito suma ir bendra vartojimo kredito kaina]
-
- Jei taikoma   Vartojimo kreditas suteikiamas atidedant mokėjimą už prekes ar paslaugas arba yra susijęs su konkrečių prekių tiekimu ar konkrečių paslaugų teikimu   Prekių ar paslaugų pavadinimas   Kaina grynaisiais pinigais
-
- Jei taikoma
-
- Reikalaujamas prievolių įvykdymo užtikrinimas   Su vartojimo kredito sutartimi susijusio prievolių įvykdymo užtikrinimo, kurį Jūs privalote pateikti, apibūdinimas
- [Prievolių įvykdymo užtikrinimo rūšis]
-
- Jei taikoma   Vartojimo kredito įmokos nepadengia bendros vartojimo kredito sumos
-
-2.3. bendra vartojimo kredito kaina:
-
- Vartojimo kredito palūkanų norma arba, jei taikoma, skirtingos vartojimo kredito palūkanų normos
- [Procentais: – fiksuotoji ar – kintamoji (kartu nurodomas pradinei vartojimo kredito palūkanų normai taikomas indeksas arba orientacinė palūkanų norma) – palūkanų nustatymo laikotarpiai]
-
- Bendros vartojimo kredito kainos metinė norma (MN)   Bendra vartojimo kredito kaina, išreikšta metiniu procentų dydžiu   MN nurodoma siekiant padėti Jums palyginti skirtingus pasiūlymus.
- [Procentais, tipinis pavyzdys, kuriame nurodomos visos čia nustatytos normos apskaičiavimo prielaidos]
-
- Ar tam, kad būtų suteiktas vartojimo kreditas ar vartojimo kreditui būtų taikomos skelbiamos sąlygos, būtina: – apdrausti vartojimo kreditą ar   – sudaryti kitą papildomų paslaugų teikimo sutartį.   Jeigu vartojimo kredito davėjas nežino šių paslaugų kainos, ji neįtraukiama į MN.
-       Taip (ne) [Jei taip, nurodyti draudimo rūšis]   Taip (ne) [Jei taip, nurodyti papildomų paslaugų rūšis]
-
- Su vartojimo kredito sutartimi susijusios išlaidos
-
- Jei taikoma   Būtina turėti vieną ar kelias banko sąskaitas tam, kad būtų registruojamos mokėjimo operacijos ir išmokamos lėšos
-
- Jei taikoma   Konkrečių mokėjimo priemonių (pvz., vartojimo kredito kortelių) naudojimo išlaidų suma
-
- Jei taikoma   Kitos išlaidos, susijusios su vartojimo kredito sutartimi
-
- Jei taikoma   Šioje formoje nurodytų išlaidų, susijusių su vartojimo kredito sutartimi, keitimo sąlygos
-
- Jei taikoma   Pareiga sumokėti atlyginimą notarui
-
- Išlaidos pavėluoto įmokų mokėjimo atvejais   Įmokų nemokėjimas Jums gali turėti rimtų pasekmių (pvz., priverstinis pardavimas) ir gali pasunkinti vartojimo kredito gavimą.
-     Dėl įmokų nemokėjimo Jūs turėsite sumokėti [taikoma palūkanų norma ir jos tikslinimo tvarka ir, kai taikoma, netesybos už įsipareigojimų nevykdymą].
-
-Punkto pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
-
-2.4. kiti svarbūs aspektai:
-
- Teisė atsisakyti sutarties   Jūs turite teisę per 14 kalendorinių dienų atsisakyti vartojimo kredito sutarties.
-
- Išankstinis grąžinimas   Jūs turite teisę bet kuriuo metu anksčiau nustatyto termino grąžinti visą vartojimo kreditą arba jo dalį.   Vartojimo kredito davėjas ir paskolos davėjas, jei taikoma, išankstinio vartojimo kredito grąžinimo atveju turi teisę gauti kompensaciją.
-             [Kompensacijos nustatymas (apskaičiavimo metodas) pagal Lietuvos Respublikos vartojimo kredito įstatymo 17 straipsnį]
-
- Kreditingumo tikrinimas registruose ir informacinėse sistemose   Vartojimo kredito davėjas privalo nedelsdamas nemokamai pranešti Jums apie kreditingumo patikrinimo registruose ir informacinėse sistemose rezultatus, jeigu Jūsų prašymas gauti vartojimo kreditą buvo atmestas remiantis tokiu patikrinimu. Tai netaikoma, kai suteikti informaciją draudžiama pagal kitus teisės aktus arba tai prieštarauja viešosios tvarkos ar visuomenės saugumo tikslams.
-
- Teisė gauti vartojimo kredito sutarties projektą   Pateikęs prašymą, Jūs turite teisę nemokamai gauti vartojimo kredito sutarties projekto kopiją. Ši nuostata netaikoma, jei vartojimo kredito davėjas, gavęs Jūsų prašymą, nenori su Jumis sudaryti vartojimo kredito sutarties.
-
- Jei taikoma   Laikotarpis, kuriuo vartojimo kredito davėjas įsipareigoja pagal ikisutartinę informaciją.
-     Ši informacija galioja nuo ... iki ... .
-
-Punkto pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
-
-2.5. jei taikoma, papildoma informacija, kai finansinė paslauga teikiama pagal sutartį, sudaromą naudojant nuotolinio ryšio priemones:
-
- 2.5.1. su vartojimo kredito davėju susijusi informacija
-
- Jei taikoma
-
- Vartojimo kredito davėjo atstovas Jūsų gyvenamosios vietos valstybėje narėje
- [Pavadinimas]
-
- Adresas   Telefono numeris* Elektroninio pašto adresas* Fakso numeris* Interneto svetainė*
- [Adresas, kurį turi naudoti vartojimo kredito gavėjas]
-
- Jei taikoma   Registravimas
-     [Juridinių asmenų registras ar kitas atitinkamas registras kitoje valstybėje, į kurį yra įrašytas vartojimo kredito davėjas, jo registracijos numeris ar tolygios vartojimo kredito davėjo identifikavimo tame registre priemonės]
-
- Jei taikoma   Priežiūros institucija
-
- 2.5.2. su vartojimo kredito sutartimi susijusi informacija
-
- Jei taikoma   Teisės atsisakyti vartojimo kredito sutarties įgyvendinimas
-     [Praktiniai nurodymai, susiję su teisės atsisakyti vartojimo kredito sutarties įgyvendinimu, įskaitant inter alia naudojimosi teise laikotarpį, adresą, kuriuo turėtų būti siunčiamas pranešimas apie sutarties atsisakymą, ir nesinaudojimo šia teise pasekmes]
-
- Jei taikoma   Teisės aktas, kuris taikomas Jūsų ir vartojimo kredito davėjo santykiams iki vartojimo kredito sutarties sudarymo
-
- Jei taikoma   Nuostata dėl vartojimo kredito sutarčiai taikytinos teisės ir (arba) dėl kompetentingo teismo
-     [Čia išdėstoma atitinkama nuostata]
-
- Jei taikoma   Vartojama kalba
-     Informacija ir sutarties sąlygos bus pateiktos [konkrečia kalba]. Vartojimo kredito sutarties galiojimo metu vartojimo kredito gavėjo sutikimu ketiname bendrauti [konkrečia kalba (kalbomis)].
-
- 2.5.3. su žalos atlyginimu susijusi informacija
-
- Ginčų sprendimo ne teisme tvarka ir žalos atlyginimo tvarka
- [Ar vartojimo kredito gavėjui, kuris yra nuotolinio ryšio priemonėmis sudaromos sutarties šalis, yra numatyta ginčų sprendimo ne teisme tvarka, žalos atlyginimo tvarka ir, jei taip, naudojimosi ja būdai]
-
-Lietuvos Respublikos vartojimo kredito įstatymo
-2 priedas
-
-STANDARTINĖ INFORMACIJA APIE TAM TIKRAS VARTOJIMO KREDITO SUTARTIS
-
-1. Kai vartojimo kredito sutartys yra susijusios su sąskaitos kreditavimu, skolos perskaičiavimu arba yra sudaromos vadovaujantis Lietuvos Respublikos vartojimo kredito įstatymo 3 straipsnio 5 dalimi, standartinės informacijos apie tam tikras vartojimo kredito sutartis formos laukeliuose su nuoroda „jei taikoma“ vartojimo kredito davėjas privalo įrašyti atitinkamą konkrečią informaciją apie vartojimo kreditą, o kai informacija su nuoroda „jei taikoma“ siūlomam vartojimo kreditui netinka, ją išbraukti (dalį ar visą). Laužtiniuose skliaustuose vartojimo kredito davėjui pateikiami paaiškinimai, kokią informaciją tame formos laukelyje reikia pateikti. Ženklu * pažymėtos informacijos vartojimo kredito davėjas neprivalo teikti.
-
-2. Kai vartojimo kredito sutartys yra susijusios su sąskaitos kreditavimu, skolos perskaičiavimu arba yra sudaromos vadovaujantis Lietuvos Respublikos vartojimo kredito įstatymo 3 straipsnio 5 dalimi, standartinės informacijos apie tam tikras vartojimo kredito sutartis formoje nurodoma:
-
-2.1. vartojimo kredito davėjo ir (ar) vartojimo kredito tarpininko pavadinimas ir buveinės adresas; kai vartojimo kredito tarpininkas yra fizinis asmuo, – jo vardas, pavardė, gyvenamosios vietos adresas:
+2.1. vartojimo kredito davėjo ir (ar) vartojimo kredito tarpininko (juridinio asmens) pavadinimas; kai vartojimo kredito tarpininkas yra fizinis asmuo, – jo vardas, pavardė, bendra vartojimo kredito suma, vartojimo kredito sutarties galiojimo laikotarpis ir vartojimo kredito grąžinimo terminas, kai jie nesutampa, vartojimo kredito palūkanų norma arba visos vartojimo kredito palūkanų normos, jeigu skirtingomis aplinkybėmis taikomos skirtingos vartojimo kredito palūkanų normos, bendros vartojimo kredito kainos metinė norma ir bendra vartojimo kredito gavėjo mokama suma, jeigu vartojimo kreditas yra suteikiamas atidedant įmokų už konkrečias prekes arba paslaugas mokėjimą arba yra susietas su konkrečių prekių tiekimu ar paslaugų teikimu, prekės arba paslaugos pavadinimas ir jų kaina, už pavėluotą įmokų mokėjimą mokamos netesybos ar palūkanos ir jų apskaičiavimo tvarka:
 
  Vartojimo kredito davėjas
  [Pavadinimas]
 
- Adresas   Telefono numeris* Elektroninio pašto adresas* Fakso numeris* Interneto svetainė*
- [Adresas, kurį turi naudoti vartojimo kredito gavėjas]
+ Jeigu taikoma   Vartojimo kredito tarpininkas
+     [Pavadinimas arba vardas ir pavardė]
 
- Jei taikoma
+ Bendra vartojimo kredito suma   Limitas arba suma, kuriuos galima naudoti pagal vartojimo kredito sutartį
 
- Vartojimo kredito tarpininkas
- [Vardas ir pavardė (pavadinimas)]
+ Vartojimo kredito sutarties galiojimo laikotarpis ir vartojimo kredito grąžinimo terminas (kai jie nesutampa)
 
- Adresas   Telefono numeris* Elektroninio pašto adresas* Fakso numeris* Interneto svetainė*
- [Adresas, kurį turi naudoti vartojimo kredito gavėjas]
+ Vartojimo kredito palūkanų norma arba, jeigu taikoma, vartojimo kredito sutarčiai taikomos skirtingos vartojimo kredito palūkanų normos
+ [Procentais: – fiksuotoji ar – kintamoji  – palūkanų nustatymo laikotarpiai]
 
-2.2. vartojimo kredito pagrindinių ypatybių apibūdinimas:
+ Bendros vartojimo kredito kainos metinė norma (BVKKMN)   Bendra vartojimo kredito kaina, išreikšta metiniu bendros vartojimo kredito sumos procentų dydžiu   BVKKMN nurodoma siekiant padėti Jums palyginti skirtingus pasiūlymus
+
+ Bendra vartojimo kredito gavėjo mokama suma, kurią turėsite sumokėti   Suteiktas vartojimo kreditas ir taikomos palūkanos, taip pat kitos su vartojimo kreditu susijusios Jūsų išlaidos
+ [Bendros vartojimo kredito sumos ir bendros vartojimo kredito kainos suma]
+
+ Jeigu taikoma   Vartojimo kreditas suteikiamas atidedant mokėjimą už prekes ar paslaugas arba yra susijęs su konkrečių prekių tiekimu ar konkrečių paslaugų teikimu   Prekių ar paslaugų pavadinimas   Prekių ar paslaugų kaina
+
+ Už pavėluotą įmokų mokėjimą mokamos netesybos ar palūkanos
+ Jeigu pavėluosite mokėti įmokas, turėsite sumokėti [taikoma vartojimo kredito palūkanų norma ir jos apskaičiavimo tvarka ir, jeigu taikoma, netesybos už įsipareigojimų nevykdymą]
+
+2.2. Jeigu toliau nurodytos informacijos neįmanoma gerai matomai pateikti viename puslapyje, ji pateikiama pirmoje formos dalyje antrame puslapyje:
+
+ Įmokų mokėjimas ir (tam tikrais atvejais) paskirstymo tvarka
+ Turėsite sumokėti: [Vartojimo kredito gavėjui privalomų įmokų dydis, jų skaičius ir periodiškumas]   Palūkanos ir (arba) mokesčiai mokami tokia tvarka:
+
+ Įmokų mokėjimo nevykdymo ar vėlavimo mokėti įmokas pasekmės Įmokų nemokėjimas arba vėlavimas jas mokėti Jums gali turėti rimtų pasekmių (pvz., priverstinis pardavimas) ir gali pasunkinti vartojimo kredito gavimą ateityje
+
+ Teisės atsisakyti vartojimo kredito sutarties įgyvendinimas Turite teisę atsisakyti vartojimo kredito sutarties per 14 dienų
+ Taip / Ne
+
+ Vartojimo kredito grąžinimas anksčiau nustatyto termino Turite teisę bet kuriuo metu anksčiau nustatyto termino grąžinti visą vartojimo kreditą arba jo dalį   Vartojimo kredito davėjas ir paskolos davėjas, jeigu taikoma, vartojimo kreditą grąžinus anksčiau nustatyto termino turi teisę gauti kompensaciją
+ Taip
+
+ Vartojimo kredito davėjas Buveinės adresas Ryšio numeris Elektroninio pašto adresas Interneto svetainės adresas*
+
+ Jeigu taikoma   Vartojimo kredito tarpininkas Buveinės adresas arba veiklos vietos adresas Ryšio numeris Elektroninio pašto adresas Interneto svetainės adresas*
+
+3. Papildoma informacija apie vartojimo kredito sutartį:
+
+3.1. vartojimo kredito pagrindinių ypatybių apibūdinimas:
 
  Kredito rūšis
 
- Bendra vartojimo kredito suma   Limitas arba suma, kurią galima naudoti pagal vartojimo kredito sutartį
+ Lėšų išmokėjimo sąlygos Kokiu būdu ir kada Jums išmokės vartojimo kreditą   Jeigu taikoma Atitinkamos rūšies vartojimo kredito sutarčiai taikant kitus lėšų išmokėjimo būdus, bendros vartojimo kredito kainos metinė norma gali būti didesnė
+ [Kai vartojimo kredito sutartyje numatomi skirtingi lėšų išmokėjimo būdai su skirtingais mokesčiais ar vartojimo kredito palūkanų normomis ir vartojimo kredito davėjas remiasi šia prielaida – jeigu vartojimo kredito sutartyje vartojimo kredito gavėjui suteikiama teisė pačiam pasirinkti lėšų išmokėjimo būdą, tačiau, išmokant lėšas skirtingais išmokėjimo būdais, taip pat nustatomi vartojimo kredito sumos ir jos išmokėjimo termino apribojimai, laikoma, kad vartojimo kredito suma vartojimo kredito gavėjui išmokama anksčiausią vartojimo kredito sutartyje nurodytą dieną ir laikantis vartojimo kredito sutartyje nustatytų lėšų išmokėjimo apribojimų, – nurodoma, kad atitinkamos rūšies vartojimo kredito sutarčiai taikant kitus lėšų išmokėjimo būdus bendros vartojimo kredito kainos metinė norma gali būti didesnė]
 
- Vartojimo kredito sutarties trukmė
+ Jeigu taikoma   Reikalaujamas prievolių įvykdymo užtikrinimas Su vartojimo kredito sutartimi susijusio prievolių įvykdymo užtikrinimo, kurį privalote pateikti, apibūdinimas
+ [Prievolių įvykdymo užtikrinimo rūšis]
 
- Jei taikoma   Bet kuriuo metu Jūsų gali būti paprašyta grąžinti visą vartojimo kredito sumą pagal reikalavimą.
+ Jeigu taikoma   Vartojimo kredito įmokos nepadengia bendros vartojimo kredito sumos
 
-2.3. bendra vartojimo kredito kaina:
+ Jeigu taikoma   Vartojimo kredito kaina yra asmeniškai pritaikyta, remiantis automatizuotu sprendimų priėmimu
 
- Vartojimo kredito palūkanų norma arba, jei taikoma, skirtingos vartojimo kredito palūkanų normos
- [Procentais: – fiksuotoji ar – kintamoji (kartu nurodomas pradinei vartojimo kredito palūkanų normai taikomas indeksas ar orientacinė palūkanų norma)]
+3.2. bendra vartojimo kredito kaina:
 
- Bendros vartojimo kredito kainos metinė norma (MN)   Bendra vartojimo kredito kaina, išreikšta metiniu procentų dydžiu.    MN nurodoma siekiant padėti Jums palyginti skirtingus pasiūlymus.
- [Procentais, tipinis pavyzdys, kuriame nurodomos visos čia nustatytos normos apskaičiavimo prielaidos]
+ Jeigu taikoma   Vartojimo kredito sutarčiai taikomos skirtingos vartojimo kredito palūkanų normos
+ [Procentais: – fiksuotoji ar – kintamoji (kartu nurodomas pradinei vartojimo kredito palūkanų normai taikomas indeksas arba orientacinė vartojimo kredito palūkanų norma) – palūkanų nustatymo laikotarpiai – sąlygos, reglamentuojančios kiekvienos vartojimo kredito palūkanų normos taikymą – kiekvienos vartojimo kredito palūkanų normos keitimo laikotarpiai, sąlygos ir tvarka]
 
- Jei taikoma   Mokesčiai     Jei taikoma   Mokesčių keitimo sąlygos
-     [Nuo vartojimo kredito sutarties sudarymo dienos mokamos išlaidos ar taikomi mokesčiai]
+ Tipinis pavyzdys, kuriame nurodoma bendros vartojimo kredito kainos metinė norma (BVKKMN) ir bendra vartojimo kredito gavėjo mokama suma
+ [Procentais, tipinis pavyzdys, kuriame nurodomos visos čia nustatytos bendros vartojimo kredito kainos metinės normos apskaičiavimo prielaidos]
 
- Išlaidos pavėluoto įmokų mokėjimo atvejais
- Dėl įmokų nemokėjimo Jūs turėsite sumokėti [taikoma palūkanų norma ir jos tikslinimo tvarka, kai taikoma, netesybos už įsipareigojimų nevykdymą].
+ Ar tam, kad būtų suteiktas vartojimo kreditas ar vartojimo kreditui būtų taikomos skelbiamos sąlygos, būtina: – apdrausti vartojimo kreditą ar – sudaryti kitą papildomų paslaugų teikimo sutartį. Jeigu vartojimo kredito davėjas nežino šių paslaugų kainos, ji neįtraukiama į BVKKMN
+ Taip / Ne [Jeigu taip, nurodyti draudimo rūšis] Taip / Ne) [Jeigu taip, nurodyti papildomų paslaugų rūšis]
 
-Punkto pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+ Su vartojimo kredito sutartimi susijusios išlaidos
 
-2.4. kiti svarbūs aspektai:
+ Jeigu taikoma   Būtina mokėti išlaidas, susijusias su viena ar keliomis mokėjimo sąskaitomis, kurios reikalingos mokėjimo operacijoms registruoti ir lėšoms išmokėti
+
+ Jeigu taikoma   Konkrečių mokėjimo priemonių (pvz., kredito kortelių) naudojimo išlaidų suma
+
+ Jeigu taikoma   Kitos išlaidos, susijusios su vartojimo kredito sutartimi
+
+ Jeigu taikoma   Šioje formoje nurodytų išlaidų, susijusių su vartojimo kredito sutartimi, keitimo sąlygos
+
+ Jeigu taikoma   Pareiga padengti išlaidas už notaro paslaugas
+
+3.3. kiti svarbūs aspektai:
+
+ Jeigu taikoma   Jeigu vartojimo kreditas grąžinamas anksčiau nustatyto termino, vartojimo kredito davėjas ir paskolos davėjas turi teisę gauti kompensaciją
+ [Kompensacijos nustatymas (apskaičiavimo metodas) pagal Lietuvos Respublikos vartojimo kredito įstatymo 28 straipsnį]
+
+ Vartojimo kredito gavėjo kreditingumo tikrinimas registruose ir informacinėse sistemose   Vartojimo kredito davėjas privalo nedelsdamas, ne vėliau kaip per 3 darbo dienas nuo patikrinimo atlikimo dienos nemokamai pranešti Jums apie Jūsų kreditingumo patikrinimo registruose ir informacinėse sistemose rezultatus, jeigu Jūsų prašymas gauti vartojimo kreditą buvo atmestas remiantis tokiu patikrinimu
+
+ Teisė gauti vartojimo kredito sutarties projektą   Pateikęs prašymą, turite teisę nemokamai gauti vartojimo kredito sutarties projekto kopiją. Ši nuostata netaikoma, jeigu vartojimo kredito davėjas, gavęs Jūsų prašymą, nenori su Jumis sudaryti vartojimo kredito sutarties
+
+ Jeigu taikoma   Laikotarpis, kuriuo vartojimo kredito davėjas įsipareigoja pagal ikisutartinę informaciją
+ Ši informacija galioja nuo ... iki ...
+
+ Ginčų sprendimo ne teisme tvarka ir žalos atlyginimo tvarka   Turite teisę pasinaudoti ginčų sprendimo ne teisme ir žalos atlyginimo priemonėmis
+ [Vartojimo kredito gavėjui numatytos ginčų sprendimo ne teisme ir žalos atlyginimo priemonės ir naudojimosi jomis būdai]
+
+ Kitų įsipareigojimų nevykdymo teisinės ir finansinės pasekmės    Su vartojimo kredito sutartimi susijusių įsipareigojimų nevykdymo, išskyrus pavėluotas arba praleistas įmokas, pasekmės gali būti rimtos
+
+ Įmokų mokėjimo grafikas
+ [Įmokų mokėjimo grafikas, kuriame nurodomi visi įmokų mokėjimai ir grąžinimai, kuriuos vartojimo kredito sutarties galiojimo laikotarpiu turi atlikti vartojimo kredito gavėjas, įskaitant mokėjimus ir grąžinimus už bet kokias papildomas paslaugas]
+
+3.4. jeigu taikoma, papildoma informacija, kai finansinė paslauga teikiama pagal vartojimo kredito sutartį, sudaromą ryšio priemonėmis:
+
+3.4.1. su vartojimo kredito davėju susijusi informacija:
+
+ Jeigu taikoma   Vartojimo kredito davėjo atstovas Jūsų gyvenamosios vietos valstybėje narėje Buveinės adresas arba veiklos vietos adresas Ryšio numeris Elektroninio pašto adresas Interneto svetainės adresas*
+ [Pavadinimas] [Adresas, kurį turi naudoti vartojimo kredito gavėjas]
+
+ Jeigu taikoma   Registravimas
+ [Juridinių asmenų registras ar atitinkamas kitos valstybės registras, į kurį yra įrašytas vartojimo kredito davėjas, jo registracijos numeris ar tolygios vartojimo kredito davėjo identifikavimo tame registre priemonės]
+
+ Jeigu taikoma   Priežiūros institucija
+
+3.4.2. su vartojimo kredito sutartimi susijusi informacija:
+
+ Jeigu taikoma   Teisės atsisakyti vartojimo kredito sutarties įgyvendinimas
+ [Praktiniai nurodymai, susiję su teisės atsisakyti vartojimo kredito sutarties įgyvendinimu, įskaitant inter alia naudojimosi šia teise laikotarpį, adresą, kuriuo turėtų būti siunčiamas pranešimas apie sutarties atsisakymą, ir nesinaudojimo šia teise pasekmės]
+
+ Jeigu taikoma   Teisės aktas, kuris taikomas Jūsų ir vartojimo kredito davėjo santykiams iki vartojimo kredito sutarties sudarymo dienos
+
+ Jeigu taikoma   Nuostata dėl vartojimo kredito sutarčiai taikytinos teisės ir (arba) dėl kompetentingo teismo
+ [Čia išdėstoma atitinkama nuostata]
+
+ Jeigu taikoma   Vartojama kalba
+ Informacija ir sutarties sąlygos bus pateiktos [konkrečia kalba]. Vartojimo kredito sutarties galiojimo laikotarpiu vartojimo kredito gavėjo sutikimu ketiname bendrauti [konkrečia(-iomis) kalba (-omis)]
+
+_________________
+
+Lietuvos Respublikos
+vartojimo kredito įstatymo
+2 priedas
+
+(Standartinės informacijos apie tam tikras vartojimo kredito sutartis forma)
+
+STANDARTINĖ INFORMACIJA APIE TAM TIKRAS VARTOJIMO KREDITO SUTARTIS
+
+1. Kai vartojimo kredito sutartys sudaromos vadovaujantis Lietuvos Respublikos vartojimo kredito įstatymo 3 straipsnio 4 ir 5 dalimis, standartinės informacijos apie tam tikras vartojimo kredito sutartis formos laukuose su nuoroda „jeigu taikoma“ vartojimo kredito davėjas privalo įrašyti konkrečią informaciją apie vartojimo kreditą, o kai informacija su nuoroda „jeigu taikoma“ siūlomam vartojimo kreditui netinka, ją išbraukti (dalį ar visą). Kursyvu pateikti paaiškinimai skirti padėti vartojimo kredito gavėjui geriau suprasti pateikiamus skaičius. Laužtiniuose skliaustuose vartojimo kredito davėjui arba vartojimo kredito tarpininkui pateikiami paaiškinimai, kokią informaciją reikia pateikti tame formos lauke. Ženklu * pažymėtos informacijos vartojimo kredito davėjas neprivalo teikti.
+
+2. Kai vartojimo kredito sutartys sudaromos vadovaujantis Vartojimo kredito įstatymo 3 straipsnio 4 ir 5 dalimis, standartinės informacijos apie tam tikras vartojimo kredito sutartis formos pirmame puslapyje nurodoma:
+
+2.1. vartojimo kredito davėjo ir (ar) vartojimo kredito tarpininko (juridinio asmens) pavadinimas; kai vartojimo kredito tarpininkas yra fizinis asmuo, – jo vardas, pavardė, bendra vartojimo kredito suma, vartojimo kredito sutarties galiojimo laikotarpis ir vartojimo kredito grąžinimo terminas, kai jie nesutampa, vartojimo kredito palūkanų norma arba visos vartojimo kredito palūkanų normos, jeigu skirtingomis aplinkybėmis taikomos skirtingos vartojimo kredito palūkanų normos, bendros vartojimo kredito kainos metinė norma ir bendra vartojimo kredito gavėjo mokama suma, jeigu vartojimo kreditas yra suteikiamas atidedant įmokų už konkrečias prekes arba paslaugas mokėjimą arba yra susietas su konkrečių prekių tiekimu ar paslaugų teikimu, prekės arba paslaugos pavadinimas ir jų kaina, už pavėluotą įmokų mokėjimą mokamos netesybos ar palūkanos ir jų apskaičiavimo tvarka:
+
+ Vartojimo kredito davėjas
+ [Pavadinimas]
+
+ Jeigu taikoma   Vartojimo kredito tarpininkas
+   [Pavadinimas arba vardas ir pavardė]
+
+ Bendra vartojimo kredito suma   Limitas arba suma, kuriuos galima naudoti pagal vartojimo kredito sutartį
+
+ Vartojimo kredito sutarties galiojimo laikotarpis ir vartojimo kredito grąžinimo terminas (kai jie nesutampa)
+
+ Vartojimo kredito palūkanų norma arba, jeigu taikoma, skirtingos vartojimo kredito palūkanų normos
+ [Procentais: – fiksuotoji ar – kintamoji  – palūkanų nustatymo laikotarpiai]
+
+ Bendros vartojimo kredito kainos metinė norma (BVKKMN)   Bendra vartojimo kredito kaina, išreikšta metiniu bendros vartojimo kredito sumos procentų dydžiu   BVKKMN nurodoma siekiant padėti Jums palyginti skirtingus pasiūlymus
+
+ Bendra vartojimo kredito gavėjo mokama suma, kurią turėsite sumokėti   Suteiktas vartojimo kreditas ir taikomos palūkanos, taip pat kitos su vartojimo kreditu susijusios Jūsų išlaidos
+ [Bendros vartojimo kredito sumos ir bendros vartojimo kredito kainos suma]
+
+ Jeigu taikoma   Vartojimo kreditas suteikiamas atidedant mokėjimą už prekes ar paslaugas arba yra susijęs su konkrečių prekių tiekimu ar konkrečių paslaugų teikimu   Prekių ar paslaugų pavadinimas   Prekių ar paslaugų kaina
+
+ Už pavėluotą įmokų mokėjimą mokamos netesybos ar palūkanos
+ Jeigu pavėluosite mokėti įmokas, turėsite sumokėti [taikoma vartojimo kredito palūkanų norma ir jos apskaičiavimo tvarka ir, jeigu taikoma, netesybos už įsipareigojimų nevykdymą]
+
+2.2. jeigu toliau nurodytos informacijos neįmanoma gerai matomai pateikti viename puslapyje, ji pateikiama pirmoje formos dalyje antrame puslapyje:
+
+ Įmokų mokėjimas ir (tam tikrais atvejais) paskirstymo tvarka
+ Turėsite sumokėti: [Vartojimo kredito gavėjui privalomų įmokų dydis, jų skaičius ir periodiškumas]   Palūkanos ir (arba) mokesčiai mokami tokia tvarka:
+
+ Įmokų mokėjimo nevykdymo ar vėlavimo mokėti įmokas pasekmės  Įmokų nemokėjimas arba vėlavimas jas mokėti Jums gali turėti rimtų pasekmių (pvz., priverstinis pardavimas) ir gali pasunkinti vartojimo kredito gavimą ateityje
+
+ Teisės atsisakyti vartojimo kredito sutarties įgyvendinimas
+ Taip / Ne
+
+ Vartojimo kredito grąžinimas anksčiau nustatyto termino Turite teisę bet kuriuo metu anksčiau nustatyto termino grąžinti visą vartojimo kreditą arba jo dalį   Vartojimo kredito davėjas ir paskolos davėjas, jeigu taikoma, vartojimo kreditą grąžinus anksčiau nustatyto termino turi teisę gauti kompensaciją
+
+ Vartojimo kredito davėjas Buveinės adresas Ryšio numeris Elektroninio pašto adresas Interneto svetainės adresas*
+
+ Jeigu taikoma   Vartojimo kredito tarpininkas Buveinės arba veiklos vietos adresas Ryšio numeris Elektroninio pašto adresas Interneto svetainės adresas*
+
+3. Papildoma informacija apie vartojimo kredito sutartį:
+
+3.1. vartojimo kredito pagrindinių ypatybių apibūdinimas:
+
+ Kredito rūšis
+
+ Jeigu taikoma   Informacija, kad vartojimo kredito gavėjo bet kuriuo metu gali būti paprašyta grąžinti visą kredito sumą
+
+ Jeigu taikoma   Vartojimo kredito kaina yra asmeniškai pritaikyta, remiantis automatizuotu sprendimų priėmimu
+
+3.2. bendra vartojimo kredito kaina:
+
+ Jeigu taikoma   Vartojimo kredito sutarčiai taikomos skirtingos vartojimo kredito palūkanų normos
+ [Procentais: – fiksuotoji ar – kintamoji (kartu nurodomas pradinei vartojimo kredito palūkanų normai taikomas indeksas arba orientacinė vartojimo kredito palūkanų norma) – palūkanų nustatymo laikotarpiai – sąlygos, reglamentuojančios kiekvienos vartojimo kredito palūkanų normos taikymą]
+
+ Tipinis pavyzdys, kuriame nurodoma bendros vartojimo kredito kainos metinė norma (BVKKMN) ir bendra vartojimo kredito gavėjo mokama suma
+ [Procentais, tipinis pavyzdys, kuriame nurodomos visos čia nustatytos bendros vartojimo kredito kainos metinės normos apskaičiavimo prielaidos]
+
+ Jeigu taikoma   Mokesčiai   Jeigu taikoma   Mokesčių keitimo sąlygos
+ [Nuo vartojimo kredito sutarties sudarymo dienos mokamos išlaidos ar taikomi mokesčiai]
+
+3.3. kiti svarbūs aspektai:
 
  Vartojimo kredito sutarties nutraukimas
  [Vartojimo kredito sutarties nutraukimo sąlygos ir tvarka]
 
- Vartojimo kredito davėjas privalo nedelsdamas nemokamai pranešti Jums apie kreditingumo patikrinimo registruose ir informacinėse sistemose rezultatus, jeigu Jūsų prašymas gauti vartojimo kreditą buvo atmestas remiantis tokiu patikrinimu. Tai netaikoma, kai suteikti informaciją draudžiama pagal kitus teisės aktus arba tai prieštarauja viešosios tvarkos ar visuomenės saugumo tikslams.
+ Jeigu taikoma   Jeigu vartojimo kreditas grąžinamas anksčiau nustatyto termino, vartojimo kredito davėjas ir paskolos davėjas turi teisę gauti kompensaciją
+ [Kompensacijos nustatymas (apskaičiavimo metodas) pagal Vartojimo kredito įstatymo 28 straipsnį]
 
- Jei taikoma   Laikotarpis, kuriuo vartojimo kredito davėjas įsipareigoja pagal ikisutartinę informaciją.
-    Ši informacija galioja nuo … iki … .
+ Vartojimo kredito gavėjo kreditingumo tikrinimas registruose ir informacinėse sistemose   Vartojimo kredito davėjas privalo nedelsdamas, ne vėliau kaip per 3 darbo dienas nuo patikrinimo atlikimo dienos nemokamai pranešti Jums apie Jūsų kreditingumo patikrinimo registruose ir informacinėse sistemose rezultatus, jeigu Jūsų prašymas gauti vartojimo kreditą buvo atmestas remiantis tokiu patikrinimu
 
-Punkto pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+ Jeigu taikoma   Laikotarpis, kuriuo vartojimo kredito davėjas įsipareigoja pagal ikisutartinę informaciją
+ Ši informacija galioja nuo ... iki ...
 
-2.5. jei taikoma, papildoma informacija, kurią prieš vartojimo kredito sutarties sudarymą pateikia asmuo, nurodytas Lietuvos Respublikos vartojimo kredito įstatymo 3 straipsnio 5 dalyje, arba papildoma informacija, pateikiama skolos perskaičiavimui skirto vartojimo kredito atvejais:
+ Ginčų sprendimo ne teisme tvarka ir žalos atlyginimo tvarka   Turite teisę pasinaudoti ginčų sprendimo ne teisme ir žalos atlyginimo priemonėmis
+ [Vartojimo kredito gavėjui numatytos ginčų sprendimo ne teisme ir žalos atlyginimo priemonės ir naudojimosi jomis būdai]
 
- Dalinių įmokų mokėjimas ir (tam tikrais atvejais) paskirstymo tvarka
- Jūs turėsite sumokėti: [Dalinių įmokų mokėjimo grafiko, kuriame nurodoma vartojimo kredito gavėjui privalomų įmokų dydis, jų skaičius ir periodiškumas, tipinis pavyzdys]
+ Įspėjimas dėl įsipareigojimų nevykdymo teisinių ir finansinių pasekmių   Su vartojimo kredito sutartimi susijusių įsipareigojimų nevykdymo, išskyrus pavėluotas arba praleistas įmokas, pasekmės gali būti rimtos
 
- Bendra suma, kurią Jūs turėsite sumokėti
+ Įmokų mokėjimo grafikas
+ [Įmokų mokėjimo grafikas, kuriame nurodomi visi įmokų mokėjimai ir grąžinimai, kuriuos kredito sutarties galiojimo laikotarpiu turi atlikti vartojimo kredito gavėjas, įskaitant mokėjimus ir grąžinimus už bet kokias papildomas paslaugas]
 
- Išankstinis grąžinimas   Jūs turite teisę bet kuriuo metu anksčiau termino grąžinti visą vartojimo kreditą arba jo dalį.   Jei taikoma   Vartojimo kredito davėjas turi teisę gauti kompensaciją vartojimo kredito išankstinio grąžinimo atveju.
-                 [Kompensacijos nustatymas (apskaičiavimo metodas) pagal Lietuvos Respublikos vartojimo kredito įstatymo 17 straipsnį]
+3.4. jeigu taikoma, papildoma informacija, kai finansinė paslauga teikiama pagal vartojimo kredito sutartį, sudaromą ryšio priemonėmis:
 
-Punkto pakeitimai:
-[Nr. XII-1989](../../pakeitimai/2015/XII-1989.md), 2015-11-05, paskelbta TAR 2015-11-18, i. k. 2015-18269
+3.4.1. su vartojimo kredito davėju susijusi informacija:
 
-2.6. jei taikoma, papildoma informacija, kai finansinė paslauga teikiama pagal sutartį, sudaromą naudojant nuotolinio ryšio priemones:
+ Jeigu taikoma   Vartojimo kredito davėjo atstovas Jūsų gyvenamosios vietos valstybėje narėje Buveinės arba veiklos vietos adresas Ryšio numeris Elektroninio pašto adresas Interneto svetainės adresas*
+ [Pavadinimas] [Adresas, kurį turi naudoti vartojimo kredito gavėjas]
 
- 2.6.1. su vartojimo kredito davėju susijusi informacija
+ Jeigu taikoma   Registravimas
+ [Juridinių asmenų registras ar atitinkamas kitos valstybės registras, į kurį yra įrašytas vartojimo kredito davėjas, jo registracijos numeris ar tolygios vartojimo kredito davėjo identifikavimo tame registre priemonės]
 
- Jei taikoma
+ Jeigu taikoma   Priežiūros institucija
 
- Vartojimo kredito davėjo atstovas vartojimo kredito gavėjo gyvenamosios vietos valstybėje narėje
- [Pavadinimas]
+3.4.2. su vartojimo kredito sutartimi susijusi informacija:
 
- Adresas   Telefono numeris* Elektroninio pašto adresas* Fakso numeris* Interneto svetainė*
- [Adresas, kurį turi naudoti vartojimo kredito gavėjas]
+ Jeigu taikoma   Teisės atsisakyti vartojimo kredito sutarties įgyvendinimas
+ [Praktiniai nurodymai, susiję su teisės atsisakyti vartojimo kredito sutarties įgyvendinimu, įskaitant inter alia naudojimosi šia teise laikotarpį, adresą, kuriuo turėtų būti siunčiamas pranešimas apie sutarties atsisakymą, ir nesinaudojimo šia teise pasekmės]
 
- Jei taikoma
+ Jeigu taikoma   Teisės aktas, kuris taikomas Jūsų ir vartojimo kredito davėjo santykiams iki vartojimo kredito sutarties sudarymo dienos
 
- Registracija
- [Juridinių asmenų registras ar kitas atitinkamas registras kitoje valstybėje, į kurį yra įrašytas vartojimo kredito davėjas, jo registracijos numeris ar tolygios jo identifikavimo tame registre priemonės]
-
- Jei taikoma   Priežiūros institucija
-
- 2.6.2. su vartojimo kredito sutartimi susijusi informacija
-
- Teisė atsisakyti sutarties   Jūs turite teisę per 14 kalendorinių dienų atsisakyti vartojimo kredito sutarties.
-
- Teisės atsisakyti vartojimo kredito sutarties įgyvendinimas
- [Praktiniai nurodymai, susiję su teisės atsisakyti vartojimo kredito sutarties įgyvendinimu, įskaitant inter alia adresą, kuriuo turėtų būti siunčiamas pranešimas apie sutarties atsisakymą, ir nesinaudojimo šia teise pasekmes]
-
- Jei taikoma   Teisės aktas, kuris taikomas Jūsų ir vartojimo kredito davėjo santykiams iki vartojimo kredito sutarties sudarymo
-
- Jei taikoma
-
- Nuostata dėl vartojimo kredito sutarčiai taikytinos teisės ir (arba) dėl kompetentingo teismo
+ Jeigu taikoma   Nuostata dėl vartojimo kredito sutarčiai taikytinos teisės ir (arba) dėl kompetentingo teismo
  [Čia išdėstoma atitinkama nuostata]
 
- Jei taikoma
+ Jeigu taikoma   Vartojama kalba
+ Informacija ir sutarties sąlygos bus pateiktos [konkrečia kalba]. Vartojimo kredito sutarties galiojimo laikotarpiu vartojimo kredito gavėjo sutikimu ketiname bendrauti [konkrečia (-iomis) kalba (-omis)]
 
- Vartojama kalba
- Informacija ir sutarties sąlygos bus pateiktos [konkrečia kalba]. Vartojimo kredito sutarties galiojimo laikotarpiu mes Jūsų sutikimu ketiname bendrauti [konkrečia kalba (kalbomis)]
-
- 2.6.3. su žalos atlyginimu susijusi informacija
-
- Ginčų sprendimo ne teisme tvarka ir žalos atlyginimo tvarka
- [Ar vartojimo kredito gavėjui, kuris yra nuotolinio ryšio priemonėmis sudaromos sutarties šalis, yra numatyta ginčų sprendimo ne teisme tvarka, žalos atlyginimo tvarka ir, jei taip, naudojimosi ja būdai]
+_______________
 
 Lietuvos Respublikos
 vartojimo kredito įstatymo
@@ -1543,15 +1718,11 @@ vartojimo kredito įstatymo
 
 ĮGYVENDINAMI EUROPOS SĄJUNGOS TEISĖS AKTAI
 
-1. 2008 m. balandžio 23 d. Europos Parlamento ir Tarybos direktyva 2008/48/EB dėl vartojimo kredito sutarčių ir panaikinanti Tarybos direktyvą 87/102/EEB, su paskutiniais pakeitimais, padarytais Europos Parlamento ir Tarybos direktyva (ES) 2021/2167.
+1. 2014 m. vasario 4 d. Europos Parlamento ir Tarybos direktyva 2014/17/ES dėl vartojimo kredito sutarčių dėl gyvenamosios paskirties nekilnojamojo turto, kuria iš dalies keičiamos direktyvos 2008/48/EB ir 2013/36/ES bei Reglamentas (ES) Nr. 1093/2010, su paskutiniais pakeitimais, padarytais 2021 m. lapkričio 24 d. Europos Parlamento ir Tarybos direktyva (ES) 2021/2167.
 
-2. 2014 m. vasario 4 d. Europos Parlamento ir Tarybos direktyva 2014/17/ES dėl vartojimo kredito sutarčių dėl gyvenamosios paskirties nekilnojamojo turto, kuria iš dalies keičiamos direktyvos 2008/48/EB ir 2013/36/ES bei Reglamentas (ES) Nr. 1093/2010, su paskutiniais pakeitimais, padarytais Europos Parlamento ir Tarybos direktyva (ES) 2021/2167.
+2. 2023 m. spalio 18 d. Europos Parlamento ir Tarybos direktyva (ES) 2023/2225 dėl vartojimo kredito sutarčių, kuria panaikinama Direktyva 2008/48/EB.
 
-3. 2016 m. birželio 8 d. Europos Parlamento ir Tarybos reglamentas (ES) 2016/1011 dėl indeksų, kurie kaip lyginamieji indeksai naudojami finansinėse priemonėse ir finansinėse sutartyse arba siekiant įvertinti investicinių fondų veiklos rezultatus, kuriuo iš dalies keičiami direktyvos 2008/48/EB ir 2014/17/ES bei Reglamentas (ES) Nr. 596/2014, su paskutiniais pakeitimais, padarytais Europos Parlamento ir Tarybos reglamentu (ES) 2021/168.
-
-4. 2021 m. lapkričio 24 d. Europos Parlamento ir Tarybos direktyva (ES) 2021/2167 dėl kredito administratorių ir kredito pirkėjų, kuria iš dalies keičiamos direktyvos 2008/48/EB ir 2014/17/ES.
-Papildyta straipsnio dalimi:
-[Nr. XIV-2896](../../pakeitimai/2024/XIV-2896.md), 2024-07-11, paskelbta TAR 2024-07-24, i. k. 2024-13505
+_________________
 
 Priedo pakeitimai:
 [Nr. XII-2770](../../pakeitimai/2016/XII-2770.md), 2016-11-10, paskelbta TAR 2016-11-17, i. k. 2016-26969
