@@ -1,3 +1,5 @@
+Įstatymas paskelbtas: TAR 2022-05-27, i. k. 2022-11324
+
 LIETUVOS RESPUBLIKOS
 VETERINARINIŲ VAISTŲ
 ĮSTATYMAS
@@ -99,7 +101,9 @@ VETERINARINIŲ VAISTŲ REGISTRACIJA, TIEKIMAS RINKAI IR REKLAMA
 
 5) derina referencinių, generinių ir mišriųjų veterinarinių vaistų aprašus Reglamento (ES) 2019/6 69–71 straipsniuose nustatyta tvarka.
 
-2. Asmuo, siekiantis registruoti Lietuvos Respublikoje veterinarinį vaistą (toliau – pareiškėjas), Valstybinei maisto ir veterinarijos tarnybai elektronine forma pateikia Europos vaistų agentūros (toliau – Agentūra) nustatytos formos paraišką (toliau – veterinarinių vaistų registracijos paraiška) ir kitus Reglamento (ES) 2019/6 8 straipsnyje nustatytus dokumentus, išskyrus Reglamento (ES) 2019/6 18–22, 23, 25, 87 straipsniuose nustatytas išimtis generiniams, mišriesiems, sudėtiniams veterinariniams vaistams, taip pat homeopatiniams veterinariniams vaistams, atitinkantiems Reglamento (ES) 2019/6 86 straipsnyje nustatytas sąlygas, ir išimtis teikiant bibliografiniais duomenimis ar informuoto asmens sutikimu grindžiamas veterinarinių vaistų registracijos paraiškas, veterinarinių vaistų registracijos paraiškas, susijusias su ribota rinka, ar išimtinėmis aplinkybėmis teikiamas veterinarinių vaistų registracijos paraiškas. Teikiamiems techniniams dokumentams taikoma Reglamento (ES) 2019/6 38–41 straipsniuose nustatyta apsauga.
+2. Asmuo, siekiantis registruoti Lietuvos Respublikoje veterinarinį vaistą, (toliau – pareiškėjas) sumoka Lietuvos Respublikos Vyriausybės nustatyto dydžio valstybės rinkliavą ir Valstybinei maisto ir veterinarijos tarnybai elektronine forma pateikia Europos vaistų agentūros (toliau – Agentūra) nustatytos formos paraišką (toliau – veterinarinių vaistų registracijos paraiška) ir kitus Reglamento (ES) 2019/6 8 straipsnyje nustatytus dokumentus, išskyrus Reglamento (ES) 2019/6 18–22, 23, 25, 87 straipsniuose nustatytas išimtis generiniams, mišriesiems, sudėtiniams veterinariniams vaistams, taip pat homeopatiniams veterinariniams vaistams, atitinkantiems Reglamento (ES) 2019/6 86 straipsnyje nustatytas sąlygas, ir išimtis teikiant bibliografiniais duomenimis ar informuoto asmens sutikimu grindžiamas veterinarinių vaistų registracijos paraiškas, veterinarinių vaistų registracijos paraiškas, susijusias su ribota rinka, ar išimtinėmis aplinkybėmis teikiamas veterinarinių vaistų registracijos paraiškas. Teikiamiems techniniams dokumentams taikoma Reglamento (ES) 2019/6 38–41 straipsniuose nustatyta apsauga.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1213](../../pakeitimai/2026/XV-1213.md), 2026-10-08, paskelbta TAR 2026-10-14, i. k. 2026-16134
 
 3. Valstybinė maisto ir veterinarijos tarnyba per 15 kalendorinių dienų nuo veterinarinių vaistų registracijai būtinų dokumentų gavimo Valstybinėje maisto ir veterinarijos tarnyboje dienos:
 
@@ -189,6 +193,10 @@ Veterinarinių vaistų registruotojai privalo:
 
 2) nustačiusi, kad yra šio straipsnio 6 dalyje nustatytos objektyvios priežastys veterinarinio vaisto nelietuviška pakuote tiekimui rinkai.
 
+3) įsitikinusi, kad yra sumokėta Vyriausybės nustatyto dydžio valstybės rinkliava.
+Papildyta straipsnio punktu:
+[Nr. XV-1213](../../pakeitimai/2026/XV-1213.md), 2026-10-08, paskelbta TAR 2026-10-14, i. k. 2026-16134
+
 8. Valstybinė maisto ir veterinarijos tarnyba leidime tiekti rinkai veterinarinį vaistą nelietuviška pakuote:
 
 1) nustato terminą, iki kurio gali būti tiekiamas rinkai veterinarinis vaistas nelietuviška pakuote;
@@ -211,7 +219,9 @@ Veterinarinių vaistų registruotojai privalo:
 
 3. Veterinarinių vaistų lygiagrečios prekybos leidimus išduoda, juos keičia, sustabdo jų galiojimą, panaikina sustabdymo galiojimą ir panaikina jų galiojimą Valstybinė maisto ir veterinarijos tarnyba šiame straipsnyje ir Valstybinės maisto ir veterinarijos tarnybos direktoriaus tvirtinamame Veterinarinių vaistų lygiagrečios prekybos tvarkos apraše nustatyta tvarka.
 
-4. Veterinarinio vaisto lygiagrečios prekybos leidimas išduodamas ir leidžiamas lygiagrečiai parduoti veterinarinis vaistas įrašomas į Valstybinės maisto ir veterinarijos tarnybos interneto svetainėje viešai skelbiamą Lygiagrečiai parduodamų veterinarinių vaistų sąrašą arba asmeniui, pateikusiam prašymą išduoti veterinarinių vaistų lygiagrečios prekybos leidimą, pateikiamas motyvuotas atsisakymas išduoti veterinarinio vaisto lygiagrečios prekybos leidimą ne vėliau kaip per 30 kalendorinių dienų nuo tos dienos, kai Valstybinė maisto ir veterinarijos tarnyba gauna visus tinkamai įformintus dokumentus, nustatytus Reglamento (ES) 2019/6 102 straipsnio 6 dalies a–c punktuose ir Veterinarinių vaistų lygiagrečios prekybos tvarkos apraše, ir dokumentą, patvirtinantį valstybės rinkliavos sumokėjimą. Į šioje dalyje nurodytą 30 kalendorinių dienų terminą neįskaičiuojamas laikotarpis, per kurį Europos Sąjungos valstybės narės, iš kurios numatoma įvežti ketinamą lygiagrečiai parduoti veterinarinį vaistą (toliau – šaltinio valstybė narė), kompetentinga institucija pateikia informaciją pagal šio straipsnio 6 dalį, ar asmuo, pateikęs prašymą išduoti veterinarinių vaistų lygiagrečios prekybos leidimą, šalina šio straipsnio 5 dalyje Valstybinės maisto ir veterinarijos tarnybos nurodytus trūkumus.
+4. Veterinarinio vaisto lygiagrečios prekybos leidimas išduodamas ir leidžiamas lygiagrečiai parduoti veterinarinis vaistas įrašomas į Valstybinės maisto ir veterinarijos tarnybos interneto svetainėje viešai skelbiamą Lygiagrečiai parduodamų veterinarinių vaistų sąrašą arba asmeniui, pateikusiam prašymą išduoti veterinarinių vaistų lygiagrečios prekybos leidimą, pateikiamas motyvuotas atsisakymas išduoti veterinarinio vaisto lygiagrečios prekybos leidimą ne vėliau kaip per 30 kalendorinių dienų nuo tos dienos, kai Valstybinė maisto ir veterinarijos tarnyba gauna visus tinkamai įformintus dokumentus, nustatytus Reglamento (ES) 2019/6 102 straipsnio 6 dalies a–c punktuose ir Veterinarinių vaistų lygiagrečios prekybos tvarkos apraše, ir įsitikina, kad yra sumokėta Vyriausybės nustatyto dydžio valstybės rinkliava. Į šioje dalyje nurodytą 30 kalendorinių dienų terminą neįskaičiuojamas laikotarpis, per kurį Europos Sąjungos valstybės narės, iš kurios numatoma įvežti ketinamą lygiagrečiai parduoti veterinarinį vaistą, (toliau – šaltinio valstybė narė) kompetentinga institucija pateikia informaciją pagal šio straipsnio 6 dalį, ar asmuo, pateikęs prašymą išduoti veterinarinių vaistų lygiagrečios prekybos leidimą, šalina šio straipsnio 5 dalyje Valstybinės maisto ir veterinarijos tarnybos nurodytus trūkumus.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1213](../../pakeitimai/2026/XV-1213.md), 2026-10-08, paskelbta TAR 2026-10-14, i. k. 2026-16134
 
 5. Valstybinė maisto ir veterinarijos tarnyba, dokumentų tikrinimo metu nustačiusi trūkumų, informuoja apie tai asmenį, pateikusį prašymą išduoti veterinarinių vaistų lygiagrečios prekybos leidimą, ir nustato ne trumpesnį kaip 14 kalendorinių dienų terminą trūkumams pašalinti, kuris skaičiuojamas nuo nurodymo pašalinti trūkumus gavimo dienos.
 
@@ -227,7 +237,9 @@ Veterinarinių vaistų registruotojai privalo:
 
 4) prašymą išduoti veterinarinių vaistų lygiagrečios prekybos leidimą pateikęs asmuo nėra veterinarinių vaistų didmeninės prekybos licencijos turėtojas;
 
-5) nesumokėta nustatyto dydžio valstybės rinkliava;
+5) nesumokėta Vyriausybės nustatyto dydžio valstybės rinkliava;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1213](../../pakeitimai/2026/XV-1213.md), 2026-10-08, paskelbta TAR 2026-10-14, i. k. 2026-16134
 
 6) asmuo, kuris perpakuos lygiagrečiai parduodamus veterinarinius vaistus, neturi veterinarinių vaistų gamybos, importo licencijos, kuria suteikiama teisė atlikti veterinarinių vaistų pakavimą;
 
@@ -297,7 +309,9 @@ Veterinarinių vaistų registruotojai privalo:
 
 3) jeigu priimamas sprendimas panaikinti veterinarinio vaisto lygiagrečios prekybos leidimo galiojimą, bendradarbiaudamas su asmenimis, kurie iš jo įsigijo lygiagrečiai parduodamą veterinarinį vaistą, nedelsdamas atšaukti lygiagrečiai parduodamą veterinarinį vaistą iš rinkos, vykdyti Valstybinės maisto ir veterinarijos tarnybos nurodymus, susijusius su lygiagrečiai parduodamo veterinarinio vaisto atšaukimu iš rinkos;
 
-4) šio straipsnio 15 dalyje nurodytais atvejais teikti prašymus pakeisti veterinarinio vaisto lygiagrečios prekybos leidimą Veterinarinių vaistų lygiagrečios prekybos tvarkos apraše nustatyta tvarka, kartu pateikdamas ir dokumentą, patvirtinantį valstybės rinkliavos sumokėjimą;
+4) šio straipsnio 15 dalyje nurodytais atvejais teikti prašymus pakeisti veterinarinio vaisto lygiagrečios prekybos leidimą Veterinarinių vaistų lygiagrečios prekybos tvarkos apraše nustatyta tvarka ir sumokėti Vyriausybės nustatyto dydžio valstybės rinkliavą;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1213](../../pakeitimai/2026/XV-1213.md), 2026-10-08, paskelbta TAR 2026-10-14, i. k. 2026-16134
 
 5) vykdyti pareigas, nustatytas Reglamento (ES) 2019/6 102 straipsnio 6 dalyje;
 
@@ -357,7 +371,9 @@ VEIKLOS LICENCIJAVIMAS
 
 3. Veterinarinių vaistų gamybos, importo licencija nereikalinga veterinarijos vaistinės veiklos licencijos turėtojui, kuris veterinarijos vaistinėje gamina ekstemporaliuosius veterinarinius vaistus, jeigu jo veterinarijos vaistinės veiklos licencijoje nurodyta, kad leidžiama juos gaminti, arba veterinarijos vaistinėje veterinarinių vaistų išdavimo tikslu, laikydamasis Reglamento (ES) 2019/6 88 straipsnio 3 dalyje nustatytų reikalavimų, padalija išduodamus veterinarinius vaistus, keičia jų pakuotę ar pateikimo būdą.
 
-4. Ūkio subjektas, kreipdamasis dėl veterinarinės farmacijos ūkio subjekto licencijos išdavimo, turi pateikti Vyriausybės tvirtinamose Veterinarinės farmacijos ūkio subjektų licencijavimo taisyklėse nurodytus dokumentus, patvirtinančius jo atitiktį Reglamento (ES) 2019/6 93 ir 97 straipsniams ar šio įstatymo 8 straipsnio 4 ar 5 daliai, taip pat dokumentą, patvirtinantį valstybės rinkliavos sumokėjimą. Už dokumentuose nurodytų duomenų teisingumą atsako juos teikiantis ūkio subjektas.
+4. Ūkio subjektas, kreipdamasis dėl veterinarinės farmacijos ūkio subjekto licencijos išdavimo, turi pateikti Vyriausybės tvirtinamose Veterinarinės farmacijos ūkio subjektų licencijavimo taisyklėse nurodytus dokumentus, patvirtinančius jo atitiktį Reglamento (ES) 2019/6 93 ir 97 straipsniams ar šio įstatymo 8 straipsnio 4 ar 5 daliai, ir sumokėti Vyriausybės nustatyto dydžio valstybės rinkliavą. Už dokumentuose nurodytų duomenų teisingumą atsako juos teikiantis ūkio subjektas.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1213](../../pakeitimai/2026/XV-1213.md), 2026-10-08, paskelbta TAR 2026-10-14, i. k. 2026-16134
 
 5. Ūkio subjektas gali vykdyti licencijuojamą ūkio subjekto veterinarinės farmacijos veiklą tik veterinarinės farmacijos ūkio subjekto licencijoje nurodytoje (-ose) veterinarinės farmacijos veiklos vietoje (-ose).
 
@@ -379,13 +395,17 @@ VEIKLOS LICENCIJAVIMAS
 
 2) buvo panaikintas atitinkamos veterinarinės farmacijos ūkio subjekto licencijos galiojimas ir nuo veterinarinės farmacijos ūkio subjekto licencijos galiojimo panaikinimo nepraėjo 12 mėnesių; ši nuostata netaikoma, kai veterinarinės farmacijos ūkio subjekto licencijos galiojimas buvo panaikintas veterinarinės farmacijos ūkio subjekto licencijos turėtojo prašymu;
 
-3) nesumokėta nustatyto dydžio valstybės rinkliava;
+3) nesumokėta Vyriausybės nustatyto dydžio valstybės rinkliava;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1213](../../pakeitimai/2026/XV-1213.md), 2026-10-08, paskelbta TAR 2026-10-14, i. k. 2026-16134
 
 4) ūkio subjektas neatitinka šio įstatymo 8 straipsnio nuostatų;
 
 5) įsiteisėjusiu teismo sprendimu ūkio subjektui uždrausta verstis veterinarinės farmacijos ūkio subjekto veikla.
 
-13. Veterinarinės farmacijos ūkio subjekto licencija pakeičiama, jeigu pasikeičia joje ar jos prieduose nurodyti duomenys. Veterinarinės farmacijos ūkio subjekto licencijos turėtojas dėl licencijos pakeitimo Veterinarinės farmacijos ūkio subjektų licencijavimo taisyklėse nustatyta tvarka turi kreiptis į Valstybinę maisto ir veterinarijos tarnybą ir pateikti dokumentą, patvirtinantį valstybės rinkliavos sumokėjimą. Veterinarinės farmacijos ūkio subjekto licencija pakeičiama tik nustačius, kad veterinarinės farmacijos ūkio subjekto licencijos turėtojas atitinka šio įstatymo 8 straipsnio atitinkamos dalies nuostatas. Veterinarinių vaistų gamybos, importo licencijos pakeičiamos vadovaujantis Veterinarinės farmacijos ūkio subjektų licencijavimo taisyklėse ir Reglamento (ES) 2019/6 92 straipsnyje nustatyta tvarka.
+13. Veterinarinės farmacijos ūkio subjekto licencija pakeičiama, jeigu pasikeičia joje ar jos prieduose nurodyti duomenys. Veterinarinės farmacijos ūkio subjekto licencijos turėtojas dėl licencijos pakeitimo Veterinarinės farmacijos ūkio subjektų licencijavimo taisyklėse nustatyta tvarka turi kreiptis į Valstybinę maisto ir veterinarijos tarnybą ir sumokėti Vyriausybės nustatyto dydžio valstybės rinkliavą. Veterinarinės farmacijos ūkio subjekto licencija pakeičiama tik nustačius, kad veterinarinės farmacijos ūkio subjekto licencijos turėtojas atitinka šio įstatymo 8 straipsnio 2, 3, 4 ar 5 dalies nuostatas. Veterinarinių vaistų gamybos, importo licencijos pakeičiamos vadovaujantis Veterinarinės farmacijos ūkio subjektų licencijavimo taisyklėse ir Reglamento (ES) 2019/6 92 straipsnyje nustatyta tvarka.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1213](../../pakeitimai/2026/XV-1213.md), 2026-10-08, paskelbta TAR 2026-10-14, i. k. 2026-16134
 
 14. Valstybinė maisto ir veterinarijos tarnyba, išdavusi, atsisakiusi išduoti, pakeitusi ar atsisakiusi pakeisti veterinarinės farmacijos ūkio subjekto licenciją, Viešojo administravimo įstatymo 13 straipsnio 1 dalyje nustatyta tvarka išsiunčia ūkio subjektui apie tai pranešimą.
 
@@ -527,7 +547,9 @@ VEIKLOS LICENCIJAVIMAS
 
 2. Veterinarinių vaistų gamybos, importo licencijos turėtojas, siekiantis gauti veterinarinių vaistų geros gamybos praktikos pažymėjimą, turi atitikti Reglamento (ES) 2019/6 94 straipsnio 1 dalyje nurodytus reikalavimus.
 
-3. Veterinarinių vaistų gamybos, importo licencijos turėtojas, siekiantis gauti veterinarinių vaistų geros gamybos praktikos pažymėjimą, turi kreiptis į Valstybinę maisto ir veterinarijos tarnybą ir pateikti Valstybinės maisto ir veterinarijos tarnybos direktoriaus tvirtinamame Veterinarinių vaistų geros gamybos praktikos pažymėjimų išdavimo tvarkos apraše nustatytus dokumentus ir dokumentą, patvirtinantį valstybės rinkliavos sumokėjimą.
+3. Veterinarinių vaistų gamybos, importo licencijos turėtojas, siekiantis gauti veterinarinių vaistų geros gamybos praktikos pažymėjimą, turi kreiptis į Valstybinę maisto ir veterinarijos tarnybą ir pateikti Valstybinės maisto ir veterinarijos tarnybos direktoriaus tvirtinamame Veterinarinių vaistų geros gamybos praktikos pažymėjimų išdavimo tvarkos apraše nustatytus dokumentus ir sumokėti Vyriausybės nustatyto dydžio valstybės rinkliavą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1213](../../pakeitimai/2026/XV-1213.md), 2026-10-08, paskelbta TAR 2026-10-14, i. k. 2026-16134
 
 4. Valstybinė maisto ir veterinarijos tarnyba, gavusi veterinarinių vaistų gamybos, importo licencijos turėtojo pateiktus dokumentus, įvertina, ar pateikti dokumentai tinkamai užpildyti, ar juose pateikta visa reikalinga informacija veterinarinių vaistų geros gamybos praktikos patikrinimui atlikti ir veterinarinių vaistų geros gamybos praktikos pažymėjimui išduoti.
 
@@ -543,7 +565,9 @@ VEIKLOS LICENCIJAVIMAS
 
 1) veterinarinių vaistų gamybos, importo licencijos turėtojas neatitinka Reglamento (ES) 2019/6 94 straipsnio 1 dalyje nurodytų reikalavimų;
 
-2) nesumokėta nustatyto dydžio valstybės rinkliava.
+2) nesumokėta Vyriausybės nustatyto dydžio valstybės rinkliava.
+Straipsnio punkto pakeitimai:
+[Nr. XV-1213](../../pakeitimai/2026/XV-1213.md), 2026-10-08, paskelbta TAR 2026-10-14, i. k. 2026-16134
 
 10. Valstybinės maisto ir veterinarijos tarnybos direktorius tvirtina Veterinarinių vaistų geros gamybos praktikos pažymėjimų išdavimo tvarkos aprašą, veterinarinių vaistų geros gamybos praktikos pažymėjimo formą.
 
@@ -555,7 +579,9 @@ VEIKLOS LICENCIJAVIMAS
 
 3) jeigu nustatomi veterinarinių vaistų geros gamybos praktikos pažeidimai, kaip nurodyta Sąjungos tikrinimo ir keitimosi informacija procedūrų rinkinyje, dėl kurių veterinarinių vaistų gamybos, importo licencijos turėtojui turi būti panaikinta teisė vykdyti tam tikrus veterinarinių vaistų gamybos procesus.
 
-12. Veterinarinių vaistų geros gamybos praktikos pažymėjimo turėtojas ne vėliau kaip per 10 darbo dienų nuo jo duomenų (pavadinimo, teisinės formos, adreso, kitų kontaktinių duomenų) pasikeitimo dienos turi informuoti Valstybinę maisto ir veterinarijos tarnybą, prašydamas patikslinti veterinarinių vaistų geros gamybos praktikos pažymėjimą ir pateikdamas dokumentą, patvirtinantį valstybės rinkliavos sumokėjimą.
+12. Veterinarinių vaistų geros gamybos praktikos pažymėjimo turėtojas ne vėliau kaip per 10 darbo dienų nuo jo duomenų (pavadinimo, teisinės formos, adreso, kitų kontaktinių duomenų) pasikeitimo dienos turi informuoti Valstybinę maisto ir veterinarijos tarnybą, prašydamas patikslinti veterinarinių vaistų geros gamybos praktikos pažymėjimą ir sumokėti Vyriausybės nustatyto dydžio valstybės rinkliavą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1213](../../pakeitimai/2026/XV-1213.md), 2026-10-08, paskelbta TAR 2026-10-14, i. k. 2026-16134
 
 13. Valstybinė maisto ir veterinarijos tarnyba ne vėliau kaip per 20 darbo dienų nuo veterinarinių vaistų geros gamybos praktikos pažymėjimo turėtojo prašymo patikslinti veterinarinių vaistų geros gamybos praktikos pažymėjimą gavimo Valstybinėje maisto ir veterinarijos tarnyboje dienos:
 
@@ -590,7 +616,9 @@ VETERINARINĖS FARMACIJOS KVALIFIKUOTO ASMENS, VETERINARINĖS FARMACIJOS VADOVO 
 
 1. Fiziniai asmenys gali verstis veterinarinės farmacijos kvalifikuoto asmens veikla tik turėdami Valstybinės maisto ir veterinarijos tarnybos išduotą veterinarinės farmacijos kvalifikuoto asmens licenciją, veterinarinės farmacijos vadovo veikla – veterinarinės farmacijos vadovo licenciją. Veterinarinės farmacijos specialistų veterinarinės farmacijos paslaugų teikimas nėra licencijuojama veikla.
 
-2. Fizinis asmuo, kreipdamasis į Valstybinę maisto ir veterinarijos tarnybą dėl veterinarinės farmacijos kvalifikuoto asmens ar veterinarinės farmacijos vadovo licencijos išdavimo, turi jai pateikti dokumentus, įrodančius atitiktį šio straipsnio 3 ar 4 dalyje nustatytiems reikalavimams, Vyriausybės tvirtinamose Veterinarinės farmacijos kvalifikuoto asmens, veterinarinės farmacijos vadovo veiklos licencijavimo taisyklėse nustatyta tvarka ir dokumentą, patvirtinantį valstybės rinkliavos sumokėjimą. Fizinis asmuo, teikiantis dokumentus, atsako už juose nurodytų duomenų teisingumą.
+2. Fizinis asmuo, kreipdamasis į Valstybinę maisto ir veterinarijos tarnybą dėl veterinarinės farmacijos kvalifikuoto asmens ar veterinarinės farmacijos vadovo licencijos išdavimo, turi jai pateikti dokumentus, įrodančius atitiktį šio straipsnio 3 ar 4 dalyje nustatytiems reikalavimams, Vyriausybės tvirtinamose Veterinarinės farmacijos kvalifikuoto asmens, veterinarinės farmacijos vadovo veiklos licencijavimo taisyklėse nustatyta tvarka ir sumokėti Vyriausybės nustatyto dydžio valstybės rinkliavą. Fizinis asmuo, teikiantis dokumentus, atsako už juose nurodytų duomenų teisingumą.
+Straipsnio dalies pakeitimai:
+[Nr. XV-1213](../../pakeitimai/2026/XV-1213.md), 2026-10-08, paskelbta TAR 2026-10-14, i. k. 2026-16134
 
 3. Veterinarinės farmacijos kvalifikuoto asmens licencija išduodama fiziniam asmeniui:
 
@@ -614,13 +642,18 @@ VETERINARINĖS FARMACIJOS KVALIFIKUOTO ASMENS, VETERINARINĖS FARMACIJOS VADOVO 
 
 1) pateikti klaidingi duomenys, ne visi reikiami, netinkamai arba neteisingai užpildyti dokumentai, nurodyti Veterinarinės farmacijos kvalifikuoto asmens, veterinarinės farmacijos vadovo veiklos licencijavimo taisyklėse, ir šio straipsnio 2 dalyje nurodytas asmuo Veterinarinės farmacijos kvalifikuoto asmens, veterinarinės farmacijos vadovo veiklos licencijavimo taisyklėse nustatyta tvarka ir terminais neįvykdo Valstybinės maisto ir veterinarijos tarnybos reikalavimo ištaisyti šiuos trūkumus;
 
-2) nesumokėta nustatyto dydžio valstybės rinkliava;
+2) nesumokėta Vyriausybės nustatyto dydžio valstybės rinkliava;
+Straipsnio punkto pakeitimai:
+[Nr. XV-1213](../../pakeitimai/2026/XV-1213.md), 2026-10-08, paskelbta TAR 2026-10-14, i. k. 2026-16134
 
 3) fizinis asmuo neatitinka reikalavimų, nustatytų šio straipsnio 3 ar 4 dalyje.
 
 7. Veterinarinės farmacijos kvalifikuoto asmens licencija, veterinarinės farmacijos vadovo licencija Veterinarinės farmacijos kvalifikuoto asmens, veterinarinės farmacijos vadovo veiklos licencijavimo taisyklėse nustatyta tvarka ir terminais turi būti patikslinama, jeigu pasikeičia joje nurodyti fizinio asmens duomenys.
 
-8. Valstybinė maisto ir veterinarijos tarnyba, gavusi veterinarinės farmacijos kvalifikuoto asmens licencijos turėtojo, veterinarinės farmacijos vadovo licencijos turėtojo prašymą patikslinti licenciją ir dokumentą, patvirtinantį valstybės rinkliavos sumokėjimą, ne vėliau kaip per 5 darbo dienas:
+8. Valstybinė maisto ir veterinarijos tarnyba, gavusi veterinarinės farmacijos kvalifikuoto asmens licencijos turėtojo, veterinarinės farmacijos vadovo licencijos turėtojo prašymą patikslinti licenciją ir įsitikinusi, kad yra sumokėta Vyriausybės nustatyto dydžio valstybės rinkliava, ne vėliau kaip per 5 darbo dienas:
+
+Straipsnio dalies pakeitimai:
+[Nr. XV-1213](../../pakeitimai/2026/XV-1213.md), 2026-10-08, paskelbta TAR 2026-10-14, i. k. 2026-16134
 
 1) patikslina veterinarinės farmacijos kvalifikuoto asmens licenciją, veterinarinės farmacijos vadovo licenciją, jeigu nustato, kad pateikti duomenys teisingi;
 
@@ -851,3 +884,10 @@ priedas
 2018 m. gruodžio 11 d. Europos Parlamento ir Tarybos reglamentas (ES) 2019/6 dėl veterinarinių vaistų, kuriuo panaikinama Direktyva 2001/82/EB.
 
 ___________________
+
+Pakeitimai:
+
+1.
+Lietuvos Respublikos Seimas, Įstatymas
+[Nr. XV-1213](../../pakeitimai/2026/XV-1213.md), 2026-10-08, paskelbta TAR 2026-10-14, i. k. 2026-16134
+Lietuvos Respublikos veterinarinių vaistų įstatymo Nr. XIV-1088 3, 5, 6, 9, 12 ir 14 straipsnių pakeitimo įstatymas
